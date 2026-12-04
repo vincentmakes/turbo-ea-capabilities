@@ -1,0 +1,179 @@
+locale: de
+source: L1-digital-asset-financial-crime-management.yaml
+entries:
+  BC-5920:
+    name: Digital-Asset-Finanzkriminalitäts-Management
+    description: |
+      Prävention und Erkennung von Geldwäsche, Terrorismusfinanzierung, Sanktionsumgehung und Betrug über Dienstleistungen mit digitalen Vermögenswerten: Risikoanalysen zu Adressen und Transaktionen, Travel-Rule-Informationsaustausch, Betrugsprävention, Einfrieren von Vermögenswerten und Zusammenarbeit mit Strafverfolgungsbehörden sowie Ermittlungen und Meldungen.
+  BC-5920.10:
+    name: Blockchain-Transaktionsüberwachung
+    description: |
+      Risikoanalysen zu On-Chain-Strömen zu und von den Adressen des Unternehmens.
+    in_scope:
+      - Adressrisikobewertung
+      - Exposition gegenüber illegalen Quellen
+      - On-Chain-Typologien
+      - Alarm-Triage
+    out_of_scope:
+      - Fiat-Transaktionsüberwachung (Finanzkriminalitäts-Management)
+      - Überwachung von Marktmissbrauch (Digital-Asset-Handelsplattform-Management)
+  BC-5920.10.10:
+    name: Adressrisikobewertung
+    description: |
+      Risikobewertungen für Adressen und Cluster von Gegenparteien.
+  BC-5920.10.20:
+    name: Erkennung illegaler Exposition
+    description: |
+      Erkennung direkter und indirekter Exposition gegenüber illegalen Quellen.
+  BC-5920.10.30:
+    name: Gestaltung von On-Chain-Typologien
+    description: |
+      Gestaltung von Erkennungsszenarien für Geldwäschetypologien mit digitalen Vermögenswerten.
+  BC-5920.10.40:
+    name: On-Chain-Alarm-Triage
+    description: |
+      Priorisierung und Disposition von Alarmen aus der On-Chain-Überwachung.
+  BC-5920.20:
+    name: Adress-Sanktionsscreening
+    description: |
+      Verhinderung von Transfers an oder von sanktionierten Adressen und Einrichtungen.
+    in_scope:
+      - Listen sanktionierter Adressen
+      - Screening vor dem Transfer
+      - Indirekte Sanktionsexposition
+      - Trefferklärung
+    out_of_scope:
+      - Kunden-Namensscreening (Digital-Asset-Kundenmanagement)
+      - Sanktionsscreening von Banken (Finanzkriminalitäts-Management)
+  BC-5920.20.10:
+    name: Listen sanktionierter Adressen
+    description: |
+      Pflege von Listen sanktionierter Adressen.
+  BC-5920.20.20:
+    name: Adressscreening vor dem Transfer
+    description: |
+      Screening von Ziel- und Herkunftsadressen vor Freigabe oder Gutschrift.
+  BC-5920.20.30:
+    name: Indirekte Sanktionsexposition
+    description: |
+      Bewertung der Exposition gegenüber sanktionierten Parteien über Intermediäre.
+  BC-5920.20.40:
+    name: Klärung von Adress-Sanktionstreffern
+    description: |
+      Untersuchung und Entscheidung über Sanktionstreffer bei Adressen.
+  BC-5920.30:
+    name: Travel-Rule-Compliance
+    description: |
+      Austausch von Auftraggeber- und Begünstigteninformationen mit anderen Dienstleistern bei Transfers digitaler Vermögenswerte.
+    in_scope:
+      - Ermittlung und Due Diligence von Gegenpartei-Dienstleistern
+      - Austausch von Auftraggeber- und Begünstigtendaten
+      - Transfers mit selbstverwahrten Adressen
+      - Behebung fehlender Angaben
+    out_of_scope:
+      - Nachrichtenübermittlung bei Überweisungen (Zahlungsverkehrs- und Kartenmanagement)
+      - Kontrollnachweis für selbstverwahrte Adressen (Digital-Asset-Kundenmanagement)
+  BC-5920.30.10:
+    name: Ermittlung von Gegenpartei-Dienstleistern
+    description: |
+      Identifizierung des Dienstleisters auf der Gegenseite eines Transfers.
+  BC-5920.30.20:
+    name: Due Diligence von Gegenpartei-Dienstleistern
+    description: |
+      Due Diligence von Gegenpartei-Dienstleistern vor dem Datenaustausch.
+  BC-5920.30.30:
+    name: Austausch von Auftraggeber- und Begünstigtendaten
+    description: |
+      Übermittlung und Empfang der erforderlichen Transferangaben.
+  BC-5920.30.40:
+    name: Kontrollen für Transfers mit Selbstverwahrung
+    description: |
+      Zusätzliche Kontrollen für Transfers an oder von selbstverwahrten Adressen.
+  BC-5920.30.50:
+    name: Behebung fehlender Angaben
+    description: |
+      Maßnahmen, wenn erforderliche Transferangaben fehlen oder unvollständig sind.
+  BC-5920.40:
+    name: Digital-Asset-Betrugsprävention
+    description: |
+      Schutz von Kunden und Unternehmen vor Betrug, der für Konten und Transfers digitaler Vermögenswerte spezifisch ist.
+    in_scope:
+      - Kontoübernahme
+      - Durch Betrugsmaschen veranlasste Auszahlungen
+      - Address Poisoning
+      - Rückholung von Betrugsverlusten
+    out_of_scope:
+      - Karten- und Zahlungsbetrug (Zahlungsverkehrs- und Kartenmanagement)
+      - Unternehmensweite Identitäts- und Zugriffssicherheit (Cybersicherheitsmanagement)
+  BC-5920.40.10:
+    name: Verhinderung von Kundenkontoübernahmen
+    description: |
+      Erkennung und Verhinderung unbefugter Kontozugriffe.
+  BC-5920.40.20:
+    name: Intervention bei betrugsbedingten Auszahlungen
+    description: |
+      Eingreifen bei Auszahlungen, die wahrscheinlich durch Betrugsmaschen veranlasst wurden.
+  BC-5920.40.30:
+    name: Erkennung von Address Poisoning
+    description: |
+      Erkennung eingeschleuster, zum Verwechseln ähnlicher Adressen, mit denen Transfers umgeleitet werden sollen.
+  BC-5920.40.40:
+    name: Rückholung von Betrugsverlusten
+    description: |
+      Entscheidungen über Rückholung und Erstattung von Betrugsverlusten.
+  BC-5920.50:
+    name: Einfrieren von Vermögenswerten und Strafverfolgung
+    description: |
+      Sperrung digitaler Vermögenswerte und Zusammenarbeit mit Behörden bei Beschlagnahmen und Anfragen.
+    in_scope:
+      - Einfrieren von Kundenvermögen
+      - Einfrieren von Token durch den Emittenten
+      - Befolgung von Beschlagnahmeanordnungen
+      - Anfragen von Strafverfolgungsbehörden
+    out_of_scope:
+      - Geschäftsentscheidungen zur Pausierung eines Tokens (Token-Emissions- und Lebenszyklus-Management)
+      - Prozessführung (Rechtsmanagement)
+  BC-5920.50.10:
+    name: Einfrieren von Kundenvermögen
+    description: |
+      Einfrieren von Kundensalden aus rechtlichen oder Risikogründen.
+  BC-5920.50.20:
+    name: Einfrieren von Token durch den Emittenten
+    description: |
+      Einfrieren von Token auf Vertragsebene durch einen Emittenten.
+  BC-5920.50.30:
+    name: Befolgung von Beschlagnahmeanordnungen
+    description: |
+      Übertragung beschlagnahmter Vermögenswerte an Behörden aufgrund gerichtlicher Anordnungen.
+  BC-5920.50.40:
+    name: Anfragen von Strafverfolgungsbehörden zu digitalen Vermögenswerten
+    description: |
+      Beantwortung von Auskunfts- und Unterstützungsersuchen von Behörden.
+  BC-5920.60:
+    name: Ermittlung und Meldung von Finanzkriminalität
+    description: |
+      Untersuchung mutmaßlicher Finanzkriminalität und Meldung an die Behörden.
+    in_scope:
+      - Chainübergreifende Mittelverfolgung
+      - Fallermittlung
+      - Verdachtsmeldungen zu Transaktionen
+      - Austausch von Typologie-Erkenntnissen
+    out_of_scope:
+      - Verdachtsmeldungen von Banken (Finanzkriminalitäts-Management)
+      - Meldung von Marktmissbrauch (Digital-Asset-Handelsplattform-Management)
+  BC-5920.60.10:
+    name: Chainübergreifende Mittelverfolgung
+    description: |
+      Verfolgung von Mitteln über Adressen, Netzwerke und Dienste hinweg.
+  BC-5920.60.20:
+    name: Ermittlung von Finanzkriminalitätsfällen
+    description: |
+      Untersuchung und Dokumentation von Finanzkriminalitätsfällen.
+  BC-5920.60.30:
+    name: Verdachtsmeldewesen
+    description: |
+      Abgabe von Verdachtsmeldungen an zentrale Meldestellen (Financial Intelligence Units).
+  BC-5920.60.40:
+    name: Austausch von Typologie-Erkenntnissen
+    description: |
+      Austausch von Typologien und Indikatoren mit anderen Instituten und Behörden.

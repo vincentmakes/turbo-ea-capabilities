@@ -1,0 +1,186 @@
+locale: fr
+source: L1-token-issuance-lifecycle-management.yaml
+entries:
+  BC-5880:
+    name: Gestion de l'émission et du cycle de vie des jetons
+    description: |
+      Conception, lancement et gestion des jetons émis par l'entreprise ou pour le compte de clients émetteurs, y compris les actifs réels tokenisés au niveau de l'émission — économie du jeton, documents d'offre, distribution primaire, contrôle de l'offre et événements du cycle de vie des détenteurs.
+  BC-5880.10:
+    name: Conception et économie des jetons
+    description: |
+      Définition des droits, de l'offre et de l'allocation d'un jeton avant son émission.
+    in_scope:
+      - Droits des détenteurs
+      - Calendrier d'émission de l'offre
+      - Acquisition progressive et allocation
+      - Avis de qualification côté émetteur
+    out_of_scope:
+      - Qualification des jetons tiers pour l'admission à la négociation (Gestion de l'admission à la négociation des actifs numériques)
+      - Ingénierie des contrats intelligents (Gestion de l'ingénierie des produits logiciels)
+  BC-5880.10.10:
+    name: Définition des droits attachés aux jetons
+    description: |
+      Droits et obligations attachés à la détention du jeton.
+  BC-5880.10.20:
+    name: Conception de l'offre de jetons
+    description: |
+      Offre initiale, calendrier d'émission et plafonds.
+  BC-5880.10.30:
+    name: Calendrier d'acquisition et d'allocation
+    description: |
+      Allocation des jetons aux parties prenantes et leurs conditions d'acquisition progressive.
+  BC-5880.10.40:
+    name: Qualification des jetons par l'émetteur
+    description: |
+      Qualification juridique par l'émetteur de son propre jeton.
+  BC-5880.20:
+    name: Documentation d'offre
+    description: |
+      Préparation, notification et mise à jour des livres blancs et des communications relatives à l'offre.
+    in_scope:
+      - Rédaction des livres blancs
+      - Notification aux autorités
+      - Revue des communications relatives à l'offre
+      - Mises à jour des livres blancs
+    out_of_scope:
+      - Revue des livres blancs de tiers (Gestion de l'admission à la négociation des actifs numériques)
+      - Marketing général (Gestion du marketing)
+  BC-5880.20.10:
+    name: Rédaction du livre blanc
+    description: |
+      Rédaction du livre blanc du jeton comprenant les informations obligatoires.
+  BC-5880.20.20:
+    name: Notification du livre blanc
+    description: |
+      Notification ou approbation du livre blanc auprès des autorités compétentes.
+  BC-5880.20.30:
+    name: Revue des communications relatives à l'offre
+    description: |
+      Revue des communications commerciales relatives à l'offre.
+  BC-5880.20.40:
+    name: Mise à jour du livre blanc
+    description: |
+      Mises à jour du livre blanc à la suite de changements importants.
+  BC-5880.30:
+    name: Distribution primaire des jetons
+    description: |
+      Offre, placement et allocation des jetons nouvellement émis à leurs premiers détenteurs.
+    in_scope:
+      - Offres et ventes au public
+      - Placement
+      - Protection des fonds de souscription
+      - Registres d'allocation
+      - Demandes d'admission à la négociation
+    out_of_scope:
+      - Émission de dette de l'entreprise (Gestion de la trésorerie)
+      - Décisions d'admission par la plateforme (Gestion de l'admission à la négociation des actifs numériques)
+  BC-5880.30.10:
+    name: Administration des ventes de jetons
+    description: |
+      Administration des offres au public et des ventes de jetons.
+  BC-5880.30.20:
+    name: Placement des jetons
+    description: |
+      Placement des jetons auprès des investisseurs via des intermédiaires.
+  BC-5880.30.30:
+    name: Protection des fonds de souscription
+    description: |
+      Protection des fonds reçus avant la clôture de l'offre.
+  BC-5880.30.40:
+    name: Registres d'allocation et de distribution
+    description: |
+      Registres des jetons alloués et livrés à chaque détenteur.
+  BC-5880.30.50:
+    name: Demande d'admission à la négociation
+    description: |
+      Demandes d'admission du jeton à la négociation sur des plateformes.
+  BC-5880.40:
+    name: Contrôle de l'offre de jetons
+    description: |
+      Gouvernance de la capacité de l'émetteur à créer, détruire, suspendre ou mettre en réserve des jetons.
+    in_scope:
+      - Pouvoir de frappe et de destruction
+      - Plafonds d'offre
+      - Gouvernance des capacités de suspension et de gel
+      - Réserve de jetons de l'émetteur
+    out_of_scope:
+      - Frappe de stablecoins contre monnaie fiduciaire (Gestion des réserves et du remboursement des stablecoins)
+      - Sécurité des rôles privilégiés des contrats (Gestion des risques liés aux protocoles et aux contrats intelligents)
+      - Gel à des fins répressives (Gestion de la criminalité financière liée aux actifs numériques)
+  BC-5880.40.10:
+    name: Pouvoir de frappe et de destruction
+    description: |
+      Règles définissant qui peut créer et détruire des jetons, et à quel moment.
+  BC-5880.40.20:
+    name: Application des plafonds d'offre
+    description: |
+      Assurance que l'offre en circulation reste dans les limites définies.
+  BC-5880.40.30:
+    name: Gouvernance de la suspension des jetons
+    description: |
+      Critères et approbations pour la suspension des transferts de jetons.
+  BC-5880.40.40:
+    name: Réserve de jetons de l'émetteur
+    description: |
+      Gestion des jetons conservés par l'émetteur.
+  BC-5880.50:
+    name: Cycle de vie des détenteurs de jetons
+    description: |
+      Événements et obligations dus aux détenteurs de jetons après l'émission.
+    in_scope:
+      - Registre des détenteurs
+      - Distributions aux détenteurs
+      - Restrictions de transfert
+      - Échéance et remboursement des instruments tokenisés
+      - Communications aux détenteurs
+    out_of_scope:
+      - Services post-négociation des titres tokenisés par les conservateurs (Gestion des opérations sur les marchés des capitaux)
+      - Services des conservateurs sur les droits des clients (Gestion de la conservation d'actifs numériques)
+  BC-5880.50.10:
+    name: Registre des détenteurs de jetons
+    description: |
+      Registre des détenteurs lorsque la nature juridique du jeton l'exige.
+  BC-5880.50.20:
+    name: Événements de distribution aux détenteurs
+    description: |
+      Versement de revenus ou d'autres distributions aux détenteurs.
+  BC-5880.50.30:
+    name: Règles de restriction des transferts
+    description: |
+      Restrictions d'éligibilité et de transfert intégrées au jeton.
+  BC-5880.50.40:
+    name: Échéance et remboursement des jetons
+    description: |
+      Remboursement des jetons à l'échéance ou à la demande du détenteur.
+  BC-5880.50.50:
+    name: Communications aux détenteurs
+    description: |
+      Avis et rapports adressés aux détenteurs de jetons.
+  BC-5880.60:
+    name: Structuration des actifs tokenisés
+    description: |
+      Structuration des jetons représentant des actifs réels, de sorte que le jeton reflète fidèlement le sous-jacent.
+    in_scope:
+      - Lien entre le jeton et l'actif sous-jacent
+      - Structure juridique de la tokenisation
+      - Vérification des actifs off-chain
+      - Enregistrement des instruments tokenisés
+    out_of_scope:
+      - Gestion de l'immobilier, des fonds ou des titres sous-jacents (L1 sectoriels concernés)
+      - Stablecoins (Gestion des réserves et du remboursement des stablecoins)
+  BC-5880.60.10:
+    name: Rattachement à l'actif sous-jacent
+    description: |
+      Mécanismes liant chaque jeton à son actif sous-jacent.
+  BC-5880.60.20:
+    name: Structure juridique de la tokenisation
+    description: |
+      Véhicule juridique et documentation conférant aux jetons leur créance.
+  BC-5880.60.30:
+    name: Vérification des actifs off-chain
+    description: |
+      Vérification indépendante de l'existence des actifs sous-jacents.
+  BC-5880.60.40:
+    name: Enregistrement des instruments tokenisés
+    description: |
+      Enregistrement et identification des instruments tokenisés.
