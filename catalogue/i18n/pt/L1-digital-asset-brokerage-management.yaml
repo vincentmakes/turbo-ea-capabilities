@@ -1,0 +1,147 @@
+locale: pt
+source: L1-digital-asset-brokerage-management.yaml
+entries:
+  BC-5830:
+    name: Gestão de corretagem de ativos digitais
+    description: |
+      Negociação de ativos digitais com clientes: troca por moeda fiduciária ou por outros ativos digitais, execução e transmissão de ordens de clientes em várias plataformas de negociação, e negociação por pedido de cotação e de balcão (OTC), sob controlos de melhor execução e de conflitos de interesses.
+  BC-5830.10:
+    name: Execução de ordens de ativos digitais
+    description: |
+      Execução de ordens de clientes nas melhores condições disponíveis nas plataformas de negociação próprias da empresa e de terceiros.
+    in_scope:
+      - Aceitação de ordens de clientes
+      - Encaminhamento entre plataformas de negociação
+      - Política de melhor execução
+      - Revisão da qualidade de execução
+    out_of_scope:
+      - Correspondência de ordens na plataforma de negociação da empresa (Gestão de plataformas de negociação de ativos digitais)
+      - Gestão de ordens de front-office bancário (Gestão de negociação nos mercados de capitais)
+  BC-5830.10.10:
+    name: Aceitação de ordens de clientes
+    description: |
+      Aceitação e validação de ordens e instruções de clientes.
+  BC-5830.10.20:
+    name: Encaminhamento de ordens em múltiplas plataformas
+    description: |
+      Encaminhamento das ordens de clientes para a plataforma de negociação que oferece o melhor resultado.
+  BC-5830.10.30:
+    name: Política de melhor execução
+    description: |
+      Política que define os fatores de execução e a seleção de plataformas de negociação para as ordens de clientes.
+  BC-5830.10.40:
+    name: Revisão da qualidade de execução
+    description: |
+      Revisão periódica dos resultados de execução face à política de melhor execução.
+  BC-5830.20:
+    name: Conversão entre moeda fiduciária e criptoativos
+    description: |
+      Troca de ativos digitais por moeda fiduciária ou por outros ativos digitais para clientes, a preços cotados.
+    in_scope:
+      - Compra e venda contra moeda fiduciária
+      - Conversão entre criptoativos
+      - Spreads de conversão cotados
+      - Planos de compra recorrente
+    out_of_scope:
+      - Circuitos de pagamento em moeda fiduciária (Gestão de pagamentos e cartões)
+      - Risco cambial da empresa (Gestão de tesouraria)
+  BC-5830.20.10:
+    name: Cotação de conversão instantânea
+    description: |
+      Cotações firmes aos clientes para conversão imediata.
+  BC-5830.20.20:
+    name: Gestão de spreads de conversão
+    description: |
+      Definição e monitorização dos spreads aplicados às conversões.
+  BC-5830.20.30:
+    name: Conversão entre criptoativos
+    description: |
+      Troca direta entre dois ativos digitais para clientes.
+  BC-5830.20.40:
+    name: Planos de compra recorrente
+    description: |
+      Compras programadas de ativos digitais pelos clientes.
+  BC-5830.30:
+    name: Negociação de balcão
+    description: |
+      Negociação bilateral com clientes institucionais e de elevado património fora do livro de ordens.
+    in_scope:
+      - Negociação por pedido de cotação
+      - Negócios em bloco
+      - Cobertura comercial institucional
+      - Condições de liquidação bilateral
+    out_of_scope:
+      - Livros de ordens da plataforma de negociação (Gestão de plataformas de negociação de ativos digitais)
+      - Liquidação de negócios OTC acordados (Gestão de transferência e liquidação de ativos digitais)
+  BC-5830.30.10:
+    name: Negociação por pedido de cotação
+    description: |
+      Fornecimento de preços firmes de compra e venda em resposta a pedidos de clientes.
+  BC-5830.30.20:
+    name: Negociação de negócios em bloco
+    description: |
+      Negociação de operações de grande dimensão com impacto mínimo no mercado.
+  BC-5830.30.30:
+    name: Cobertura comercial institucional
+    description: |
+      Gestão da relação com clientes institucionais de negociação.
+  BC-5830.30.40:
+    name: Condições de liquidação bilateral
+    description: |
+      Prazos de liquidação, pré-financiamento e condições de crédito acordados para negócios OTC.
+  BC-5830.40:
+    name: Liquidez e inventário por conta própria
+    description: |
+      Gestão do inventário de negociação e das fontes de liquidez da empresa utilizados para satisfazer os negócios dos clientes.
+    in_scope:
+      - Inventário de negociação
+      - Cobertura do fluxo de clientes
+      - Fornecedores externos de liquidez
+      - Limites de risco do inventário
+    out_of_scope:
+      - Detenções de tesouraria da empresa (Gestão de tesouraria)
+      - Programas de criadores de mercado da plataforma de negociação (Gestão de plataformas de negociação de ativos digitais)
+  BC-5830.40.10:
+    name: Gestão do inventário de negociação
+    description: |
+      Detenção e reequilíbrio do inventário de ativos digitais para facilitar as operações dos clientes.
+  BC-5830.40.20:
+    name: Cobertura do fluxo de clientes
+    description: |
+      Cobertura das exposições criadas pelos negócios dos clientes.
+  BC-5830.40.30:
+    name: Relações com fornecedores de liquidez
+    description: |
+      Seleção e supervisão de fornecedores externos de liquidez.
+  BC-5830.40.40:
+    name: Limites de risco do inventário
+    description: |
+      Limites às posições de negociação e respetiva monitorização.
+  BC-5830.50:
+    name: Controlos de conduta da corretagem
+    description: |
+      Controlos que mantêm a negociação com clientes equitativa quando a empresa atua em várias qualidades.
+    in_scope:
+      - Controlos de conflitos de interesses
+      - Tratamento e prioridade equitativos das ordens
+      - Controlos de benefícios ilegítimos
+      - Registos de reconstituição de negócios
+    out_of_scope:
+      - Programa de ética e conduta da empresa (Gestão da conformidade)
+      - Vigilância de abuso de mercado (Gestão de plataformas de negociação de ativos digitais)
+  BC-5830.50.10:
+    name: Controlos de conflitos na negociação
+    description: |
+      Gestão de conflitos entre a negociação por conta própria e as ordens de clientes.
+  BC-5830.50.20:
+    name: Prioridade equitativa de ordens
+    description: |
+      Sequenciação equitativa das ordens de clientes entre si e face à empresa.
+  BC-5830.50.30:
+    name: Controlos de benefícios ilegítimos
+    description: |
+      Restrições aos pagamentos e benefícios recebidos pelo encaminhamento de ordens de clientes.
+  BC-5830.50.40:
+    name: Registos de reconstituição de negócios
+    description: |
+      Registos suficientes para reconstituir cada ordem de cliente e a respetiva execução.
