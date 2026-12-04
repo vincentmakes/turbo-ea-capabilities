@@ -1,0 +1,248 @@
+locale: pt
+source: L1-online-game-services-management.yaml
+entries:
+  BC-5640:
+    name: Gestão de serviços de jogo online
+    description: |
+      Contas e identidade de jogadores, matchmaking, alojamento de servidores
+      de jogo, jogo e progressão multiplataforma, funcionalidades sociais,
+      dados e gravações de jogadores e streaming de jogos na nuvem, que
+      permitem às pessoas jogar juntas online.
+  BC-5640.10:
+    name: Serviços de conta e identidade de jogadores
+    description: |
+      Criação e ciclo de vida das contas de jogadores e das suas ligações
+      entre plataformas e títulos.
+    in_scope:
+      - Registo de contas
+      - Associação de contas entre plataformas
+      - Perfis de jogadores
+      - Recuperação de contas
+      - Pedidos de exercício de direitos sobre dados de jogadores
+    out_of_scope:
+      - Identidade dos colaboradores da empresa (Gestão de cibersegurança, BC-620)
+      - Deteção de usurpação de contas (Prevenção de abusos de contas e da economia de jogo, BC-5680.50)
+      - Política e governação de privacidade (Gestão da conformidade, BC-130)
+  BC-5640.10.10:
+    name: Registo de contas de jogadores
+    description: |
+      Criação de contas de jogadores, incluindo a recolha da idade e a
+      aceitação dos termos.
+  BC-5640.10.20:
+    name: Associação de contas entre plataformas
+    description: |
+      Associação das contas de plataforma de um jogador a uma única conta da
+      editora.
+  BC-5640.10.30:
+    name: Gestão de perfis de jogadores
+    description: |
+      Nomes de jogador, avatares, preferências e visibilidade do perfil.
+  BC-5640.10.40:
+    name: Serviços de recuperação de contas
+    description: |
+      Recuperação do acesso às contas após perda de credenciais.
+  BC-5640.10.50:
+    name: Pedidos de exercício de direitos sobre dados de jogadores
+    description: |
+      Resposta aos pedidos dos jogadores para aceder, retificar, exportar ou
+      eliminar os dados da conta.
+  BC-5640.20:
+    name: Serviços de matchmaking e sessões
+    description: |
+      Agrupamento de jogadores em partidas e sessões de jogo justas e
+      atempadas.
+    in_scope:
+      - Classificação de habilidade
+      - Regras de matchmaking
+      - Salas de espera e grupos
+      - Atribuição de sessões
+    out_of_scope:
+      - Regras competitivas para esports organizados (Regras competitivas e arbitragem, BC-5690.50)
+      - Capacidade da frota de servidores (Gestão do alojamento de servidores de jogo, BC-5640.30)
+  BC-5640.20.10:
+    name: Gestão da classificação de habilidade
+    description: |
+      Cálculo e manutenção das classificações de habilidade e de ranking dos
+      jogadores.
+  BC-5640.20.20:
+    name: Gestão de regras de matchmaking
+    description: |
+      Regras que equilibram a qualidade das partidas, o tempo de espera, a
+      latência e a composição dos grupos.
+  BC-5640.20.30:
+    name: Serviços de salas de espera e grupos
+    description: |
+      Agrupamento dos jogadores em grupos e salas de espera antes da partida.
+  BC-5640.20.40:
+    name: Atribuição de sessões de jogo
+    description: |
+      Atribuição dos jogadores emparelhados a sessões de jogo e servidores.
+  BC-5640.30:
+    name: Gestão do alojamento de servidores de jogo
+    description: |
+      Disponibilização e operação da capacidade de servidores em que decorrem
+      as sessões de jogo online.
+    in_scope:
+      - Frotas de servidores dedicados
+      - Localização regional de servidores
+      - Previsão da capacidade de servidores
+      - Implementação de builds de servidor
+      - Desativação de servidores
+    out_of_scope:
+      - Práticas de fiabilidade do serviço, resposta a incidentes e recuperação de desastres (Gestão de operações da plataforma SaaS, BC-4220)
+      - Infraestrutura empresarial (Gestão de tecnologia de informação, BC-600)
+  BC-5640.30.10:
+    name: Gestão da frota de servidores dedicados
+    description: |
+      Escalabilidade e estado de funcionamento da frota de servidores de jogo
+      entre fornecedores de alojamento.
+  BC-5640.30.20:
+    name: Localização regional de servidores
+    description: |
+      Localização de servidores por região para cumprir necessidades de
+      latência e de residência de dados.
+  BC-5640.30.30:
+    name: Previsão da capacidade de servidores
+    description: |
+      Previsão da procura de jogadores em simultâneo em torno de lançamentos
+      e eventos ao vivo.
+  BC-5640.30.40:
+    name: Implementação de builds de servidor
+    description: |
+      Implementação de builds de servidor em sintonia com os lançamentos do
+      cliente.
+  BC-5640.30.50:
+    name: Desativação de servidores
+    description: |
+      Encerramento progressivo de servidores e funcionalidades online no fim
+      do serviço.
+  BC-5640.40:
+    name: Serviços de jogo e progressão multiplataforma
+    description: |
+      Permitir que jogadores em diferentes plataformas joguem juntos e
+      mantenham o seu progresso e as suas compras ao mudarem de plataforma.
+    in_scope:
+      - Jogo entre plataformas
+      - Sincronização da progressão
+      - Reconciliação de direitos entre plataformas
+      - Conformidade com as políticas de jogo multiplataforma
+    out_of_scope:
+      - Registos de itens e moedas (Gestão de itens virtuais e direitos, BC-5660.40)
+      - Associação de contas (Serviços de conta e identidade de jogadores, BC-5640.10)
+  BC-5640.40.10:
+    name: Interoperabilidade de jogo multiplataforma
+    description: |
+      Jogo partilhado entre plataformas, incluindo adesão voluntária e
+      agrupamento por tipo de dispositivo de entrada.
+  BC-5640.40.20:
+    name: Sincronização da progressão
+    description: |
+      Sincronização do progresso do jogador entre plataformas e
+      dispositivos.
+  BC-5640.40.30:
+    name: Reconciliação de direitos entre plataformas
+    description: |
+      Reconhecimento das compras efetuadas numa plataforma quando se joga
+      noutra.
+  BC-5640.40.40:
+    name: Conformidade com as políticas de jogo multiplataforma
+    description: |
+      Conformidade das funcionalidades de jogo multiplataforma com as
+      políticas de cada plataforma.
+  BC-5640.50:
+    name: Serviços sociais para jogadores
+    description: |
+      Funcionalidades que permitem aos jogadores encontrar outros jogadores,
+      comunicar com eles e comparar-se com eles.
+    in_scope:
+      - Amigos e presença
+      - Chat de texto e de voz
+      - Clãs e grupos
+      - Tabelas de classificação e conquistas
+      - Notificações aos jogadores
+    out_of_scope:
+      - Moderação do chat e da conduta (Moderação de comunicações em tempo real, BC-5680.30)
+      - Canais da comunidade fora do jogo (Gestão de canais da comunidade, BC-5670.20)
+  BC-5640.50.10:
+    name: Serviços de amigos e presença
+    description: |
+      Listas de amigos, convites e presença online.
+  BC-5640.50.20:
+    name: Serviços de chat de texto e de voz
+    description: |
+      Comunicação por texto e voz entre jogadores dentro do jogo.
+  BC-5640.50.30:
+    name: Serviços de clãs e grupos
+    description: |
+      Grupos persistentes de jogadores, clãs e guildas.
+  BC-5640.50.40:
+    name: Tabelas de classificação e conquistas
+    description: |
+      Tabelas de classificação, conquistas e estatísticas de jogadores.
+  BC-5640.50.50:
+    name: Serviços de notificações aos jogadores
+    description: |
+      Notificações aos jogadores sobre convites, atividade social e
+      recompensas.
+  BC-5640.60:
+    name: Serviços de dados e gravações de jogadores
+    description: |
+      Gestão do progresso, das gravações e dos dados de eventos de jogo dos
+      jogadores gerados pelo jogo online.
+    in_scope:
+      - Gravações na nuvem
+      - Registos de progressão
+      - Recolha de telemetria de jogo
+      - Conservação de dados de jogadores
+    out_of_scope:
+      - Análise de dados de jogo (Análise de jogos ao vivo, BC-5650.50)
+      - Governação empresarial de dados (Gestão de informação e dados, BC-610)
+  BC-5640.60.10:
+    name: Gestão de gravações na nuvem
+    description: |
+      Armazenamento e restauro das gravações dos jogadores entre
+      dispositivos.
+  BC-5640.60.20:
+    name: Gestão de dados de progressão
+    description: |
+      Integridade e restauro dos registos de progressão dos jogadores.
+  BC-5640.60.30:
+    name: Recolha de telemetria de jogo
+    description: |
+      Recolha de eventos de jogo a partir dos clientes e dos servidores.
+  BC-5640.60.40:
+    name: Conservação de dados de jogadores
+    description: |
+      Conservação e eliminação dos dados dos jogadores em conformidade com a
+      política e a lei.
+  BC-5640.70:
+    name: Serviços de streaming de jogos na nuvem
+    description: |
+      Execução de jogos em hardware remoto e transmissão do jogo para os
+      dispositivos dos jogadores.
+    in_scope:
+      - Disponibilização de sessões de streaming
+      - Qualidade da transmissão
+      - Capacidade de streaming
+      - Latência de entrada
+    out_of_scope:
+      - Streaming de conteúdos de vídeo (Gestão de distribuição e entrega de conteúdos, BC-3740)
+      - Disponibilização de rede (Gestão de operações de rede de telecomunicações, BC-2600)
+  BC-5640.70.10:
+    name: Disponibilização de sessões de streaming
+    description: |
+      Atribuição de hardware de streaming e arranque de sessões de jogo para
+      os jogadores.
+  BC-5640.70.20:
+    name: Gestão da qualidade da transmissão
+    description: |
+      Qualidade de vídeo, resolução e adaptação às condições da rede.
+  BC-5640.70.30:
+    name: Gestão da capacidade de streaming
+    description: |
+      Planeamento da capacidade de hardware de streaming por região.
+  BC-5640.70.40:
+    name: Gestão da latência de entrada
+    description: |
+      Obtenção de uma latência de entrada de ponta a ponta aceitável para o
+      jogo transmitido.
