@@ -1,0 +1,175 @@
+locale: pt
+source: L1-digital-asset-custody-management.yaml
+entries:
+  BC-5850:
+    name: Gestão de custódia de ativos digitais
+    description: |
+      Guarda e administração de ativos digitais para clientes e para a empresa: controlo das chaves de assinatura, estrutura de carteiras, segregação, registos de ativos de clientes, reconciliação e evidência de reservas, e serviços sobre ativos.
+  BC-5850.10:
+    name: Gestão do ciclo de vida das chaves
+    description: |
+      Geração, armazenamento, cópia de segurança, rotação e destruição seguros das chaves que controlam os ativos digitais dos clientes e da empresa.
+    in_scope:
+      - Cerimónias de geração de chaves
+      - Cópia de segurança e armazenamento de chaves
+      - Guardiões de fragmentos de chaves
+      - Rotação e destruição de chaves
+    out_of_scope:
+      - Criptografia e PKI da empresa (Gestão de cibersegurança)
+      - Chaves de assinatura de validadores (Gestão de operações de redes blockchain)
+  BC-5850.10.10:
+    name: Cerimónia de geração de chaves
+    description: |
+      Geração controlada e testemunhada das chaves de custódia.
+  BC-5850.10.20:
+    name: Cópia de segurança e armazenamento de chaves
+    description: |
+      Cópia de segurança geograficamente resiliente e armazenamento seguro do material criptográfico.
+  BC-5850.10.30:
+    name: Guarda de fragmentos de chaves
+    description: |
+      Nomeação e supervisão das pessoas que detêm fragmentos de chaves.
+  BC-5850.10.40:
+    name: Rotação e destruição de chaves
+    description: |
+      Rotação e destruição segura do material criptográfico retirado de uso.
+  BC-5850.20:
+    name: Governação da autorização de assinatura
+    description: |
+      Regras que determinam quem pode autorizar movimentos de ativos em custódia e em que condições.
+    in_scope:
+      - Quóruns de assinatura
+      - Políticas de aprovação de transações
+      - Mecanismos de assinatura de emergência
+      - Recertificação do acesso dos signatários
+    out_of_scope:
+      - Limites e filas de levantamentos (Gestão de transferência e liquidação de ativos digitais)
+      - Gestão de acessos da empresa (Gestão de cibersegurança)
+  BC-5850.20.10:
+    name: Política de quórum de assinatura
+    description: |
+      Número e funções dos aprovadores necessários para assinar transferências.
+  BC-5850.20.20:
+    name: Política de aprovação de transações
+    description: |
+      Regras sobre montantes, destinos e horários que exigem aprovação adicional.
+  BC-5850.20.30:
+    name: Mecanismos de assinatura de emergência
+    description: |
+      Mecanismos previamente acordados para assinar quando os aprovadores habituais não estão disponíveis.
+  BC-5850.20.40:
+    name: Recertificação do acesso dos signatários
+    description: |
+      Revisão periódica de quem detém poderes de assinatura.
+  BC-5850.30:
+    name: Estrutura e níveis de carteiras
+    description: |
+      Conceção e operação do conjunto de carteiras da empresa nos níveis online e offline.
+    in_scope:
+      - Política de níveis quente, morno e frio
+      - Reequilíbrio entre níveis
+      - Geração de endereços de depósito
+      - Inventário de carteiras
+    out_of_scope:
+      - Endereços externos dos clientes (Gestão de clientes de ativos digitais)
+      - Construção e difusão de transferências (Gestão de transferência e liquidação de ativos digitais)
+  BC-5850.30.10:
+    name: Política de níveis de carteiras
+    description: |
+      Proporção dos ativos detidos em cada nível e respetivos controlos.
+  BC-5850.30.20:
+    name: Limiares de reequilíbrio de carteiras
+    description: |
+      Limiares e aprovações para a movimentação de ativos entre níveis.
+  BC-5850.30.30:
+    name: Geração de endereços de depósito
+    description: |
+      Emissão de endereços de depósito para os clientes.
+  BC-5850.30.40:
+    name: Registo do inventário de carteiras
+    description: |
+      Registo de todas as carteiras, da sua finalidade, responsável e controlos.
+  BC-5850.40:
+    name: Segregação e registos de ativos de clientes
+    description: |
+      Mecanismos jurídicos e de manutenção de registos que mantêm os ativos digitais dos clientes identificáveis e protegidos dos credores da empresa.
+    in_scope:
+      - Modelos ómnibus e segregados
+      - Registo de direitos dos clientes
+      - Mecanismos de proteção em caso de insolvência
+      - Supervisão de subcustodiantes
+    out_of_scope:
+      - Guarda de valores mobiliários através de centrais de valores mobiliários (Gestão de operações dos mercados de capitais)
+      - Segregação das reservas de stablecoins (Gestão de reservas e resgate de stablecoins)
+  BC-5850.40.10:
+    name: Conceção do modelo de segregação
+    description: |
+      Escolha entre estruturas de detenção ómnibus ou segregadas individualmente.
+  BC-5850.40.20:
+    name: Registo de direitos dos clientes
+    description: |
+      Livros e registos dos direitos de cada cliente sobre ativos digitais.
+  BC-5850.40.30:
+    name: Mecanismos de proteção de ativos de clientes
+    description: |
+      Proteções fiduciárias, de afastamento do risco de insolvência e contratuais para os ativos dos clientes.
+  BC-5850.40.40:
+    name: Supervisão de subcustodiantes
+    description: |
+      Diligência devida e monitorização de custodiantes terceiros.
+  BC-5850.50:
+    name: Reconciliação e reservas de custódia
+    description: |
+      Evidência de que as detenções no registo distribuído correspondem aos direitos dos clientes e às responsabilidades da empresa.
+    in_scope:
+      - Reconciliação entre on-chain e registos internos
+      - Resolução de discrepâncias
+      - Prova de reservas
+      - Completude das responsabilidades perante clientes
+    out_of_scope:
+      - Atestação das reservas de stablecoins (Gestão de reservas e resgate de stablecoins)
+      - Reconciliação do razão geral (Gestão financeira)
+  BC-5850.50.10:
+    name: Reconciliação de saldos on-chain
+    description: |
+      Reconciliação dos saldos on-chain com os registos dos clientes e da empresa.
+  BC-5850.50.20:
+    name: Resolução de discrepâncias de reconciliação
+    description: |
+      Investigação e resolução de diferenças de reconciliação.
+  BC-5850.50.30:
+    name: Atestação da prova de reservas
+    description: |
+      Evidência independente de que os ativos detidos cobrem as responsabilidades perante os clientes.
+  BC-5850.50.40:
+    name: Verificação da completude das responsabilidades
+    description: |
+      Verificação de que todas as responsabilidades perante clientes estão incluídas na evidência de reservas.
+  BC-5850.60:
+    name: Serviços sobre ativos em custódia
+    description: |
+      Administração dos eventos que afetam os ativos em custódia em nome dos seus titulares.
+    in_scope:
+      - Direitos resultantes de forks e airdrops
+      - Migrações de tokens
+      - Votação de governação por conta de clientes
+      - Recuperação técnica de ativos mal encaminhados
+    out_of_scope:
+      - Decisões de suporte a eventos de rede (Gestão de listagem de ativos digitais)
+      - Recompensas de staking (Gestão de staking de ativos digitais)
+  BC-5850.60.10:
+    name: Direitos resultantes de forks e airdrops
+    description: |
+      Cálculo e crédito dos direitos dos clientes resultantes de forks e airdrops.
+  BC-5850.60.20:
+    name: Serviços de migração de tokens
+    description: |
+      Conversão das detenções dos clientes durante migrações de contratos ou de redes.
+  BC-5850.60.30:
+    name: Votação de governação por conta de clientes
+    description: |
+      Exercício de votos de governação on-chain segundo as instruções dos clientes.
+  BC-5850.60.40:
+    name: Recuperação de ativos mal encaminhados
+    description: |
+      Recuperação técnica de ativos enviados para endereços ou redes não suportados.
