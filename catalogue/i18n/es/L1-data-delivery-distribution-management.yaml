@@ -1,0 +1,229 @@
+locale: es
+source: L1-data-delivery-distribution-management.yaml
+entries:
+  BC-5470:
+    name: Gestión de la entrega y distribución de datos
+    description: |
+      Entrega fiable de productos de datos a clientes y canales en las
+      modalidades que necesitan, incluidos flujos en tiempo real, ficheros,
+      acceso bajo demanda, visualización y compartición en la nube, con
+      control de publicación y niveles de servicio de entrega.
+  BC-5470.10:
+    name: Distribución de flujos en tiempo real
+    description: |
+      Datos en streaming entregados a los clientes con la latencia, la
+      integridad y la recuperación que han contratado.
+    in_scope:
+      - Flujos de baja latencia y consolidados
+      - Flujos agregados
+      - Recuperación y reproducción de flujos
+    out_of_scope:
+      - Supervisión de flujos de entrada (cubierta por Gestión de operaciones de contenidos de datos)
+      - Streaming audiovisual (cubierto por Gestión de distribución y entrega de contenidos)
+  BC-5470.10.10:
+    name: Provisión de flujos de baja latencia
+    description: |
+      Provisión de flujos directos y coubicados para clientes sensibles a la
+      latencia.
+  BC-5470.10.20:
+    name: Provisión de flujos agregados
+    description: |
+      Provisión de flujos con frecuencia limitada para visualización y usos
+      menos sensibles.
+  BC-5470.10.30:
+    name: Recuperación y reproducción de flujos
+    description: |
+      Recuperación de mensajes perdidos y reproducción del histórico de los
+      flujos.
+  BC-5470.20:
+    name: Entrega masiva y de ficheros
+    description: |
+      Entregas de ficheros programadas y a petición que llegan completas, a
+      tiempo y confirmadas.
+    in_scope:
+      - Entrega programada de ficheros
+      - Descarga masiva de conjuntos de datos
+      - Confirmación de entregas
+    out_of_scope:
+      - Incorporación masiva de fuentes (cubierta por Gestión de operaciones de contenidos de datos)
+  BC-5470.20.10:
+    name: Entrega programada de ficheros
+    description: |
+      Entrega de ficheros periódicos de productos en los destinos de los
+      clientes.
+  BC-5470.20.20:
+    name: Descarga masiva de conjuntos de datos
+    description: |
+      Descarga en autoservicio de conjuntos de datos completos e
+      incrementales.
+  BC-5470.20.30:
+    name: Confirmación de entrega de ficheros
+    description: |
+      Confirmación y conciliación con los clientes de los ficheros
+      entregados.
+  BC-5470.30:
+    name: Acceso a datos bajo demanda
+    description: |
+      Clientes capaces de consultar y obtener exactamente los datos que
+      necesitan en el momento en que los necesitan.
+    in_scope:
+      - Servicios de consulta y búsqueda
+      - Servicios geoespaciales de mapas y entidades
+      - Atención de solicitudes de datos
+    out_of_scope:
+      - Portal de desarrolladores y SDK para productos de software (cubiertos por Gestión de la plataforma de desarrolladores y ecosistema de API)
+      - Reglas de derechos de acceso (cubiertas por Gestión de licencias de datos y derechos de acceso)
+  BC-5470.30.10:
+    name: Servicio de consulta de datos
+    description: |
+      Provisión de acceso de consulta y búsqueda al contenido de los
+      productos.
+  BC-5470.30.20:
+    name: Servicios de mapas y entidades
+    description: |
+      Provisión de servicios geoespaciales de mapas, teselas y entidades.
+  BC-5470.30.30:
+    name: Atención de solicitudes de datos puntuales
+    description: |
+      Atención de solicitudes de datos puntuales de clientes a partir de
+      contenidos estándar.
+  BC-5470.40:
+    name: Entrega de visualizaciones y alertas
+    description: |
+      Datos que las personas pueden usar directamente mediante aplicaciones de
+      visualización, gráficos, mapas y alertas.
+    in_scope:
+      - Servicios de visualización interactiva
+      - Representación de mapas y gráficos
+      - Alertas y notificaciones
+    out_of_scope:
+      - Ingeniería de producto de software de aplicaciones de visualización (cubierta por Gestión de ingeniería de productos de software)
+      - Avisos meteorológicos públicos de autoridades nacionales (cubiertos por Gestión de seguridad pública y emergencias)
+  BC-5470.40.10:
+    name: Servicio de visualización interactiva
+    description: |
+      Provisión de visualización interactiva de datos a los usuarios
+      finales.
+  BC-5470.40.20:
+    name: Representación de mapas y gráficos
+    description: |
+      Representación de mapas, gráficos y productos visuales a partir de
+      datos.
+  BC-5470.40.30:
+    name: Notificación de alertas de datos
+    description: |
+      Notificación a los usuarios cuando los datos cumplen condiciones
+      definidas.
+  BC-5470.50:
+    name: Compartición de datos en la nube
+    description: |
+      Productos de datos puestos a disposición in situ dentro de los entornos
+      de nube y colaboración de los clientes.
+    in_scope:
+      - Aprovisionamiento de comparticiones en la nube
+      - Colaboración en salas limpias de datos
+      - Gestión de publicaciones en mercados de datos en la nube
+    out_of_scope:
+      - Alojamiento de inquilinos para productos de software (cubierto por Gestión de inquilinos SaaS)
+      - Operaciones de la plataforma en la nube de la empresa (cubiertas por Gestión de tecnología de la información)
+  BC-5470.50.10:
+    name: Aprovisionamiento de comparticiones en la nube
+    description: |
+      Aprovisionamiento de comparticiones de datos in situ en las cuentas de
+      nube de los clientes.
+  BC-5470.50.20:
+    name: Colaboración en salas limpias de datos
+    description: |
+      Análisis conjunto con los clientes sin intercambiar los registros
+      subyacentes.
+  BC-5470.50.30:
+    name: Gestión de publicaciones en mercados de datos en la nube
+    description: |
+      Gestión de las fichas de productos en los mercados de intercambio de
+      datos en la nube.
+  BC-5470.60:
+    name: Gestión de canales de redistribución
+    description: |
+      Amplio alcance de mercado a través de redistribuidores y socios de canal
+      que llevan los datos del proveedor a sus propios clientes.
+    in_scope:
+      - Incorporación de redistribuidores
+      - Entrega de contenidos a canales
+      - Planificación de la cobertura de canales
+    out_of_scope:
+      - Condiciones y auditoría de licencias de redistribución (cubiertas por Gestión de licencias de datos y derechos de acceso)
+      - Relación con socios de mercados de software (cubierta por Gestión de la plataforma de desarrolladores y ecosistema de API)
+  BC-5470.60.10:
+    name: Incorporación de redistribuidores
+    description: |
+      Incorporación técnica y comercial de redistribuidores.
+  BC-5470.60.20:
+    name: Entrega de contenidos a canales
+    description: |
+      Entrega de contenidos a los redistribuidores y sus plataformas.
+  BC-5470.60.30:
+    name: Planificación de la cobertura de canales
+    description: |
+      Planificación de la cobertura de canales por segmentos de clientes y
+      regiones.
+  BC-5470.70:
+    name: Gestión de publicaciones y embargos
+    description: |
+      Datos oficiales y sensibles para el mercado publicados a la hora
+      anunciada, para todos los usuarios por igual, con control del acceso
+      previo a la publicación.
+    in_scope:
+      - Calendarios de publicación
+      - Control de embargos y confinamiento
+      - Control del acceso previo a la publicación
+      - Garantía de publicación simultánea
+    out_of_scope:
+      - Programación de la producción (cubierta por Gestión de operaciones de contenidos de datos)
+      - Divulgación al mercado de los resultados propios de la empresa (cubierta por Gestión de relaciones con inversores)
+  BC-5470.70.10:
+    name: Gestión del calendario de publicaciones
+    description: |
+      Publicación y mantenimiento de calendarios anticipados de
+      publicaciones.
+  BC-5470.70.20:
+    name: Control de embargos y confinamiento
+    description: |
+      Control de las publicaciones bajo embargo y de los dispositivos de
+      confinamiento previo.
+  BC-5470.70.30:
+    name: Control del acceso previo a la publicación
+    description: |
+      Control y divulgación del acceso privilegiado previo a la
+      publicación.
+  BC-5470.70.40:
+    name: Garantía de publicación simultánea
+    description: |
+      Garantía de que las publicaciones llegan a todos los usuarios al mismo
+      tiempo.
+  BC-5470.80:
+    name: Gestión de niveles de servicio de entrega
+    description: |
+      Rendimiento de entrega que cumple los niveles de servicio acordados con
+      los clientes, con una comunicación clara cuando no es así.
+    in_scope:
+      - Supervisión del rendimiento de entrega
+      - Comunicación de incidentes de entrega a clientes
+      - Mecanismos de continuidad de la entrega
+    out_of_scope:
+      - Condiciones contractuales de niveles de servicio (cubiertas por Gestión de licencias de datos y derechos de acceso)
+      - Continuidad del negocio de la empresa (cubierta por Gestión de la continuidad del negocio)
+  BC-5470.80.10:
+    name: Supervisión del rendimiento de entrega
+    description: |
+      Supervisión de la puntualidad y la integridad de las entregas frente a
+      los niveles de servicio.
+  BC-5470.80.20:
+    name: Comunicación de incidentes de entrega
+    description: |
+      Comunicación con los clientes sobre los incidentes de entrega y su
+      recuperación.
+  BC-5470.80.30:
+    name: Mecanismos de continuidad de la entrega
+    description: |
+      Rutas y emplazamientos de entrega alternativos que mantienen las
+      entregas a los clientes.

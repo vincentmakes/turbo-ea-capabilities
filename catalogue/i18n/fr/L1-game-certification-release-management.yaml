@@ -1,0 +1,233 @@
+locale: fr
+source: L1-game-certification-release-management.yaml
+entries:
+  BC-5620:
+    name: Gestion de la certification et de la sortie des jeux
+    description: |
+      Classification par âge et par contenu, licences d'accès aux marchés, certification plateforme, gestion des versions candidates et des SKU, sortie physique et numérique, mises à jour et retrait des titres qui mettent un jeu terminé entre les mains des joueurs de manière licite et conforme aux normes des plateformes.
+  BC-5620.10:
+    name: Gestion de la classification par âge des jeux
+    description: |
+      Obtention et maintien des classifications par âge et par contenu de chaque titre sur chaque marché où il est proposé.
+    in_scope:
+      - Questionnaires de classification et soumissions aux organismes de classification
+      - Descripteurs de contenu, y compris les mentions d'achats en jeu et d'objets aléatoires
+      - Reclassification après modification du contenu
+      - Affichage de la classification sur les emballages et les pages de boutique
+    out_of_scope:
+      - Classification des films, programmes télévisés et autres contenus audiovisuels (Gestion de la classification et de l'évaluation des contenus, BC-3780.10)
+      - Contrôles parentaux au niveau de la plateforme (Contrôles parentaux et familiaux de la plateforme, BC-5630.90)
+  BC-5620.10.10:
+    name: Gestion des questionnaires de classification
+    description: |
+      Remplissage et mise à jour des questionnaires d'autoévaluation de classification utilisés par les boutiques numériques.
+  BC-5620.10.20:
+    name: Soumission aux organismes de classification
+    description: |
+      Soumission des titres et des éléments probants aux organismes nationaux de classification qui examinent directement les jeux.
+  BC-5620.10.30:
+    name: Gestion des descripteurs de contenu
+    description: |
+      Gestion des descripteurs de contenu et des mentions relatives aux éléments interactifs, aux achats en jeu et aux objets aléatoires payants.
+  BC-5620.10.40:
+    name: Gestion des reclassifications
+    description: |
+      Réévaluation des classifications lorsque des mises à jour ou des contenus ajoutés modifient le contenu classifié d'un titre.
+  BC-5620.10.50:
+    name: Conformité de l'affichage des classifications
+    description: |
+      Affichage correct des classifications et des descripteurs sur les emballages, les pages de boutique et les supports marketing.
+  BC-5620.20:
+    name: Licences d'accès aux marchés
+    description: |
+      Obtention des approbations ou licences gouvernementales requises avant qu'un jeu puisse être publié ou exploité sur un marché.
+    in_scope:
+      - Approbations de publication des jeux
+      - Accords avec des éditeurs partenaires locaux
+      - Restrictions de contenu propres à chaque marché
+      - Registre des licences par marché
+    out_of_scope:
+      - Classification par âge (Gestion de la classification par âge des jeux, BC-5620.10)
+      - Veille réglementaire générale (Gestion de la conformité, BC-130)
+      - Investissements étrangers et licences de l'entreprise (Gestion juridique, BC-150)
+  BC-5620.20.10:
+    name: Approbation de publication des jeux
+    description: |
+      Demandes d'approbation gouvernementale pour publier ou exploiter un titre sur les marchés qui l'exigent.
+  BC-5620.20.20:
+    name: Accords avec des éditeurs locaux
+    description: |
+      Accords avec des éditeurs ou exploitants locaux agréés lorsque les éditeurs étrangers ne peuvent pas publier directement.
+  BC-5620.20.30:
+    name: Revue des restrictions de contenu par marché
+    description: |
+      Évaluation des contenus au regard des interdictions propres à chaque marché avant soumission.
+  BC-5620.20.40:
+    name: Registre des licences par marché
+    description: |
+      Enregistrement des approbations, numéros de licence, conditions et dates de renouvellement par titre et par marché.
+  BC-5620.30:
+    name: Gestion de la certification plateforme
+    description: |
+      Respect des exigences techniques et des politiques fixées par les détenteurs de plateformes avant qu'un titre ou une mise à jour puisse sortir sur leur plateforme.
+    in_scope:
+      - Suivi des exigences des plateformes
+      - Tests de conformité avant certification
+      - Soumissions de certification, dérogations et correction des échecs
+    out_of_scope:
+      - Rédaction des critères de certification par un opérateur de plateforme (Gestion des politiques et exigences de la plateforme, BC-5630.20)
+      - Tests fonctionnels généraux (Assurance qualité des jeux, BC-5610.80)
+  BC-5620.30.10:
+    name: Suivi des exigences des plateformes
+    description: |
+      Suivi des exigences de certification en vigueur pour chaque plateforme cible.
+  BC-5620.30.20:
+    name: Tests de conformité avant certification
+    description: |
+      Tests des builds au regard des exigences des plateformes avant la soumission formelle.
+  BC-5620.30.30:
+    name: Soumission à la certification plateforme
+    description: |
+      Préparation, soumission et suivi de l'état des builds envoyés en certification plateforme.
+  BC-5620.30.40:
+    name: Gestion des dérogations de certification
+    description: |
+      Demandes et suivi des exceptions convenues aux exigences des plateformes.
+  BC-5620.30.50:
+    name: Correction des échecs de certification
+    description: |
+      Résolution et nouvelle soumission après l'échec d'un build en certification.
+  BC-5620.40:
+    name: Gestion des versions candidates et des SKU
+    description: |
+      Définition des produits à commercialiser et approbation des builds finaux de chaque produit.
+    in_scope:
+      - Éditions, offres groupées et SKU régionaux
+      - Approbation du gold master
+      - Préparation du paquet de sortie
+    out_of_scope:
+      - Production interne des builds (Gestion des builds et des versions de jeu, BC-5610.50)
+      - Données de référence produit hors jeux (Gestion du cycle de vie produit, BC-820)
+  BC-5620.40.10:
+    name: Définition des SKU et des éditions
+    description: |
+      Définition des éditions, des offres groupées et des unités de gestion de stock (SKU) par plateforme et par région.
+  BC-5620.40.20:
+    name: Gestion des variantes régionales
+    description: |
+      Gestion des builds propres à chaque région, des variantes de contenu et des ensembles de langues.
+  BC-5620.40.30:
+    name: Approbation du gold master
+    description: |
+      Validation formelle du build final pour la fabrication ou la sortie numérique.
+  BC-5620.40.40:
+    name: Préparation du paquet de sortie
+    description: |
+      Assemblage des builds, métadonnées, visuels et mentions légales requis pour la sortie.
+  BC-5620.50:
+    name: Production physique des jeux
+    description: |
+      Fabrication et allocation des supports physiques de jeu et des emballages pour la sortie en commerce de détail.
+    in_scope:
+      - Commandes de fabrication de disques et de cartouches
+      - Visuels des emballages
+      - Allocation au commerce de détail
+    out_of_scope:
+      - Entreposage et logistique (Gestion de la chaîne d'approvisionnement, BC-520)
+      - Ventes au détail et conditions commerciales (Gestion des ventes, BC-410)
+  BC-5620.50.10:
+    name: Fabrication des supports physiques
+    description: |
+      Commande et contrôle qualité des disques, cartouches et codes physiques.
+  BC-5620.50.20:
+    name: Visuels des emballages et des encarts
+    description: |
+      Production et approbation des emballages, des encarts et des marquages légalement requis.
+  BC-5620.50.30:
+    name: Allocation au commerce de détail physique
+    description: |
+      Allocation des unités fabriquées aux canaux de distribution et aux territoires.
+  BC-5620.60:
+    name: Gestion des sorties numériques
+    description: |
+      Publication des titres et des contenus additionnels sur les boutiques numériques et leur déverrouillage pour les joueurs au lancement.
+    in_scope:
+      - Fiches produit sur les boutiques numériques
+      - Précommandes et préchargements
+      - Calendrier de sortie par région
+      - Préparation au lancement
+    out_of_scope:
+      - Exploitation de la boutique numérique elle-même (Catalogue et merchandising de la boutique numérique, BC-5630.40)
+      - Campagnes marketing de lancement (Gestion du marketing, BC-400)
+  BC-5620.60.10:
+    name: Fiches produit sur les boutiques numériques
+    description: |
+      Création et mise à jour des fiches des titres et des contenus additionnels sur chaque boutique numérique.
+  BC-5620.60.20:
+    name: Gestion des précommandes et des préchargements
+    description: |
+      Configuration des précommandes, des fenêtres de préchargement et des droits liés aux précommandes.
+  BC-5620.60.30:
+    name: Calendrier de sortie par région
+    description: |
+      Coordination des dates de sortie et des heures de déverrouillage entre régions et plateformes.
+  BC-5620.60.40:
+    name: Revue de préparation au lancement
+    description: |
+      Revue transverse de décision de lancement avant la mise en ligne d'un titre.
+  BC-5620.70:
+    name: Sortie des mises à jour et des correctifs
+    description: |
+      Diffusion aux joueurs des mises à jour client après lancement, des contenus téléchargeables et des correctifs urgents.
+    in_scope:
+      - Planification des correctifs
+      - Sortie des contenus téléchargeables
+      - Correctifs urgents côté client
+      - Notes de mise à jour
+    out_of_scope:
+      - Modifications de configuration côté serveur (Gestion de la configuration live, BC-5650.40)
+      - Recertification des mises à jour (Gestion de la certification plateforme, BC-5620.30)
+  BC-5620.70.10:
+    name: Planification de la sortie des correctifs
+    description: |
+      Planification des mises à jour client en fonction des délais de certification et des événements live.
+  BC-5620.70.20:
+    name: Sortie des contenus téléchargeables
+    description: |
+      Diffusion des paquets de contenus additionnels payants et gratuits.
+  BC-5620.70.30:
+    name: Sortie des correctifs urgents côté client
+    description: |
+      Diffusion accélérée des correctifs client urgents.
+  BC-5620.70.40:
+    name: Publication des notes de mise à jour
+    description: |
+      Publication à destination des joueurs de notes décrivant le contenu et les changements des mises à jour.
+  BC-5620.80:
+    name: Retrait et déréférencement des titres
+    description: |
+      Arrêt ordonné de la vente et du service des titres, avec un traitement équitable des joueurs qui les possèdent.
+    in_scope:
+      - Décisions de déréférencement
+      - Avis de fin de service
+      - Déréférencement à l'expiration des licences
+      - Préservation des titres
+    out_of_scope:
+      - Mise hors service des serveurs de jeu (Gestion de l'hébergement des serveurs de jeu, BC-5640.30)
+      - Politique de conservation des archives (Gestion de l'information et des données, BC-610)
+  BC-5620.80.10:
+    name: Autorisation de déréférencement
+    description: |
+      Décisions de retirer de la vente des titres ou des contenus additionnels et traitement commercial associé.
+  BC-5620.80.20:
+    name: Avis de fin de service aux joueurs
+    description: |
+      Préavis aux joueurs de l'arrêt des services en ligne et de ses effets sur leurs achats.
+  BC-5620.80.30:
+    name: Déréférencement à l'expiration des licences
+    description: |
+      Retrait ou modification des titres à l'expiration des droits sur les contenus sous licence.
+  BC-5620.80.40:
+    name: Préservation et archivage des titres
+    description: |
+      Archivage des builds finaux, du code source et des ressources à des fins de préservation et de réédition future.

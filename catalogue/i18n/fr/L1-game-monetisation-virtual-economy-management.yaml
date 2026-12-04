@@ -1,0 +1,243 @@
+locale: fr
+source: L1-game-monetisation-virtual-economy-management.yaml
+entries:
+  BC-5660:
+    name: Gestion de la monétisation et de l'économie virtuelle des jeux
+    description: |
+      Conception de la monétisation, boutiques en jeu, monnaies virtuelles, objets virtuels et droits d'accès, passes de saison, récompenses aléatoires, équilibre de l'économie et protection des achats qui permettent à un jeu de générer des revenus de manière équitable et licite.
+  BC-5660.10:
+    name: Stratégie et conception de la monétisation
+    description: |
+      Choix du modèle économique et conception de la manière dont un jeu génère des revenus auprès des joueurs.
+    in_scope:
+      - Modèle de monétisation
+      - Architecture des niveaux de prix
+      - Conception des offres et des lots
+      - Revue de l'équité de la monétisation
+    out_of_scope:
+      - Stratégie tarifaire de l'entreprise (Gestion de la tarification, BC-440)
+      - Prix des titres complets sur les boutiques numériques (Tarification régionale de la boutique numérique, BC-5630.50.50)
+  BC-5660.10.10:
+    name: Conception du modèle de monétisation
+    description: |
+      Choix entre les modèles économiques premium, free-to-play, par abonnement ou hybrides.
+  BC-5660.10.20:
+    name: Architecture des niveaux de prix
+    description: |
+      Structure des niveaux de prix et des tailles de packs de monnaie selon les marchés.
+  BC-5660.10.30:
+    name: Conception des offres et des lots
+    description: |
+      Conception des offres, des lots et des packs de démarrage.
+  BC-5660.10.40:
+    name: Revue de l'équité de la monétisation
+    description: |
+      Examen des conceptions de monétisation sous l'angle de la transparence, des techniques de pression et des effets sur les mineurs.
+  BC-5660.20:
+    name: Gestion de la boutique en jeu
+    description: |
+      Exploitation de la boutique intégrée à un jeu, où les joueurs achètent des objets, de la monnaie et des offres.
+    in_scope:
+      - Catalogue en jeu
+      - Rotation de la boutique
+      - Offres personnalisées
+      - Contrôles de confirmation d'achat
+    out_of_scope:
+      - Boutique numérique de la plateforme (Catalogue et merchandising de la boutique numérique, BC-5630.40)
+      - Traitement des paiements (Gestion des transactions de la boutique numérique, BC-5630.50)
+  BC-5660.20.10:
+    name: Gestion du catalogue en jeu
+    description: |
+      Produits, prix et disponibilité dans la boutique en jeu.
+  BC-5660.20.20:
+    name: Rotation et mise en avant de la boutique
+    description: |
+      Rotation et mise en avant des objets de la boutique dans le temps.
+  BC-5660.20.30:
+    name: Gestion des offres personnalisées
+    description: |
+      Offres adaptées aux segments de joueurs, dans le respect des règles d'équité.
+  BC-5660.20.40:
+    name: Contrôles de confirmation d'achat
+    description: |
+      Affichage clair des prix en argent réel et étapes de confirmation avant l'achat.
+  BC-5660.30:
+    name: Gestion des monnaies virtuelles
+    description: |
+      Émission et gestion des monnaies en jeu achetables en tant que forme de valeur stockée due aux joueurs.
+    in_scope:
+      - Émission et tarification de la monnaie
+      - Registre des soldes de monnaie
+      - Passif lié à la monnaie non dépensée
+      - Monnaie non utilisée (breakage)
+      - Notifications relatives aux instruments de paiement prépayés
+    out_of_scope:
+      - Portefeuilles de la plateforme (Gestion du portefeuille de la plateforme, BC-5630.50.30)
+      - Actifs tokenisés ou fondés sur la blockchain (secteur Actifs numériques et blockchain)
+      - Politique de comptabilisation des revenus (Gestion financière, BC-200)
+  BC-5660.30.10:
+    name: Émission de monnaie virtuelle
+    description: |
+      Définition et vente des packs de monnaie, y compris la monnaie bonus.
+  BC-5660.30.20:
+    name: Registre des soldes de monnaie
+    description: |
+      Enregistrement de référence des soldes de monnaie payante et gagnée de chaque joueur.
+  BC-5660.30.30:
+    name: Passif lié à la monnaie non dépensée
+    description: |
+      Mesure des soldes de monnaie en circulation dus aux joueurs, à des fins comptables et réglementaires.
+  BC-5660.30.40:
+    name: Gestion de la monnaie non utilisée
+    description: |
+      Traitement de la monnaie dont on prévoit qu'elle ne sera jamais utilisée (breakage).
+  BC-5660.30.50:
+    name: Notification des instruments de paiement prépayés
+    description: |
+      Notifications réglementaires et protection des fonds lorsque la monnaie en jeu est considérée comme un instrument de paiement prépayé.
+  BC-5660.40:
+    name: Gestion des objets virtuels et des droits d'accès
+    description: |
+      Définition des objets virtuels et enregistrement de ce que possède chaque joueur.
+    in_scope:
+      - Catalogue des objets virtuels
+      - Registre d'inventaire des joueurs
+      - Octroi et révocation des droits d'accès
+      - Contrôles des échanges et des cadeaux
+    out_of_scope:
+      - Synchronisation entre plateformes (Services de jeu et de progression multiplateformes, BC-5640.40)
+      - Abus liés aux échanges (Prévention des abus de comptes et d'économie de jeu, BC-5680.50)
+  BC-5660.40.10:
+    name: Catalogue des objets virtuels
+    description: |
+      Définition des objets, de leurs raretés et de leurs attributs.
+  BC-5660.40.20:
+    name: Registre d'inventaire des joueurs
+    description: |
+      Enregistrement de référence des objets possédés par chaque joueur.
+  BC-5660.40.30:
+    name: Octroi et révocation des droits sur les objets
+    description: |
+      Octroi des droits d'accès achetés ou gagnés et leur révocation après remboursement ou sanction.
+  BC-5660.40.40:
+    name: Contrôles des échanges et des cadeaux d'objets
+    description: |
+      Règles applicables aux échanges et aux cadeaux d'objets entre joueurs.
+  BC-5660.50:
+    name: Passes de saison et offres de progression
+    description: |
+      Conception et exploitation de parcours de récompenses limités dans le temps et d'offres de progression payantes qui récompensent la poursuite du jeu tout en restant équitables pour les joueurs non payants.
+    in_scope:
+      - Parcours de récompenses des passes
+      - Niveaux premium
+      - Accélérateurs de progression payants
+      - Suivi de l'achèvement des passes
+    out_of_scope:
+      - Abonnements à l'échelle de la plateforme (Gestion du service d'abonnement de la plateforme, BC-5630.60)
+      - Cycle de vie des abonnements SaaS (Gestion du cycle de vie de l'abonnement, BC-4240)
+  BC-5660.50.10:
+    name: Conception des parcours de récompenses des passes
+    description: |
+      Conception des parcours de récompenses gratuits et premium de chaque saison.
+  BC-5660.50.20:
+    name: Gestion des niveaux de passe premium
+    description: |
+      Tarification et contenu des niveaux de passe premium.
+  BC-5660.50.30:
+    name: Accélérateurs de progression payants
+    description: |
+      Offres qui accélèrent la progression contre paiement, dans le respect des règles d'équité.
+  BC-5660.50.40:
+    name: Suivi de l'achèvement des passes
+    description: |
+      Vérification que l'achèvement des passes est atteignable avec un temps de jeu raisonnable.
+  BC-5660.60:
+    name: Gestion des récompenses aléatoires
+    description: |
+      Conception, information et contrôle des récompenses aléatoires payantes telles que les loot boxes.
+    in_scope:
+      - Configuration des taux d'obtention
+      - Publication des probabilités
+      - Mécanismes de garantie
+      - Restrictions d'accès
+      - Audit des probabilités
+    out_of_scope:
+      - Jeux d'argent en argent réel (hors périmètre de ce secteur)
+      - Descripteurs de classification pour les objets aléatoires (Gestion des descripteurs de contenu, BC-5620.10.30)
+  BC-5660.60.10:
+    name: Configuration des taux d'obtention
+    description: |
+      Configuration et contrôle des modifications des probabilités d'obtention des objets.
+  BC-5660.60.20:
+    name: Gestion de la publication des probabilités
+    description: |
+      Publication aux joueurs des probabilités d'obtention des objets lorsque cela est requis ou a fait l'objet d'un engagement.
+  BC-5660.60.30:
+    name: Gestion des mécanismes de garantie
+    description: |
+      Compteurs de pitié et résultats garantis qui plafonnent les dépenses d'un joueur pour obtenir un résultat.
+  BC-5660.60.40:
+    name: Restrictions d'accès aux récompenses aléatoires
+    description: |
+      Restrictions liées à l'âge et à la juridiction applicables aux récompenses aléatoires payantes.
+  BC-5660.60.50:
+    name: Audit des probabilités publiées
+    description: |
+      Vérification que les résultats effectifs correspondent aux probabilités publiées.
+  BC-5660.70:
+    name: Gestion de l'équilibre de l'économie virtuelle
+    description: |
+      Maintien de la stabilité et de l'équité de l'économie en jeu au fil des entrées et sorties de monnaies et d'objets.
+    in_scope:
+      - Sources et puits
+      - Surveillance de l'inflation
+      - Modélisation de l'économie
+      - Interventions sur l'économie
+    out_of_scope:
+      - Équilibrage du gameplay (Équilibrage et réglage du jeu, BC-5650.30)
+      - Infrastructure analytique (Analytique du jeu live, BC-5650.50)
+  BC-5660.70.10:
+    name: Équilibre des sources et des puits de l'économie
+    description: |
+      Équilibre entre les entrées et les sorties de monnaies et d'objets.
+  BC-5660.70.20:
+    name: Surveillance de l'inflation de l'économie
+    description: |
+      Surveillance des prix et des soldes pour détecter l'inflation ou la déflation.
+  BC-5660.70.30:
+    name: Simulation et modélisation de l'économie
+    description: |
+      Modélisation de l'effet des modifications avant leur mise en production.
+  BC-5660.70.40:
+    name: Gestion des interventions sur l'économie
+    description: |
+      Modifications correctives lorsque l'économie se déséquilibre.
+  BC-5660.80:
+    name: Gestion de la protection des achats et des remboursements
+    description: |
+      Protection des joueurs qui achètent des contenus en jeu, y compris les remboursements et les contrôles des dépenses.
+    in_scope:
+      - Droits de rétractation
+      - Remboursements en jeu
+      - Contrôles des dépenses des joueurs
+      - Correction des achats non autorisés
+    out_of_scope:
+      - Contrôles parentaux des dépenses au niveau de la plateforme (Contrôles parentaux et familiaux de la plateforme, BC-5630.90)
+      - Détection de la fraude au paiement (Prévention des abus de comptes et d'économie de jeu, BC-5680.50)
+      - Réclamations générales (Gestion du service client, BC-430)
+  BC-5660.80.10:
+    name: Droits de rétractation sur les achats
+    description: |
+      Respect des droits légaux de rétractation et d'annulation applicables aux achats numériques.
+  BC-5660.80.20:
+    name: Gestion des remboursements en jeu
+    description: |
+      Remboursement des achats en jeu et annulation des droits d'accès associés.
+  BC-5660.80.30:
+    name: Contrôles des dépenses des joueurs
+    description: |
+      Plafonds de dépenses et alertes au sein d'un titre.
+  BC-5660.80.40:
+    name: Correction des achats non autorisés
+    description: |
+      Mesures correctives pour les achats effectués sans le consentement du titulaire du compte, y compris par des mineurs.

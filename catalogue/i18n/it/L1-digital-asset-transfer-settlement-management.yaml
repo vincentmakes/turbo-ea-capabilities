@@ -1,0 +1,180 @@
+# Gestione dei trasferimenti e del regolamento di asset digitali (it) — translations for L1-digital-asset-transfer-settlement-management.yaml
+locale: it
+source: L1-digital-asset-transfer-settlement-management.yaml
+entries:
+  BC-5860:
+    name: Gestione dei trasferimenti e del regolamento di asset digitali
+    description: |
+      Movimentazione di asset digitali su e tra registri per conto della clientela e dell'impresa:
+      depositi, prelievi, commissioni di rete, finalità ed eccezioni, trasferimenti cross-chain e
+      regolamento delle operazioni e delle componenti in valuta fiat.
+  BC-5860.10:
+    name: Accredito dei depositi
+    description: |
+      Riconoscimento dei trasferimenti in entrata e accredito dei saldi della clientela una volta che
+      il regolamento è sufficientemente definitivo.
+    in_scope:
+      - Rilevamento dei trasferimenti in entrata
+      - Soglie di conferma
+      - Accredito alla clientela
+      - Quarantena dei depositi non supportati
+    out_of_scope:
+      - Richieste della clientela per depositi inviati erroneamente (Gestione della clientela di asset digitali)
+      - Screening dei fondi in entrata (Gestione della criminalità finanziaria negli asset digitali)
+  BC-5860.10.10:
+    name: Rilevamento dei trasferimenti in entrata
+    description: |
+      Rilevamento dei trasferimenti verso indirizzi controllati dall'impresa.
+  BC-5860.10.20:
+    name: Politica delle soglie di conferma
+    description: |
+      Numero di conferme richieste per ciascuna rete prima dell'accredito.
+  BC-5860.10.30:
+    name: Accredito dei depositi della clientela
+    description: |
+      Accredito dei depositi confermati sui saldi della clientela.
+  BC-5860.10.40:
+    name: Quarantena dei depositi non supportati
+    description: |
+      Isolamento dei depositi in asset o reti non supportati.
+  BC-5860.20:
+    name: Rilascio dei prelievi
+    description: |
+      Rilascio dei trasferimenti in uscita della clientela entro i limiti e in una sequenza ordinata.
+    in_scope:
+      - Validazione dei prelievi
+      - Limiti e frequenza dei prelievi
+      - Raggruppamento in batch
+      - Code di prelievo
+    out_of_scope:
+      - Approvazioni di firma (Gestione della custodia di asset digitali)
+      - Indirizzi della clientela in allow-list (Gestione della clientela di asset digitali)
+  BC-5860.20.10:
+    name: Validazione delle richieste di prelievo
+    description: |
+      Validazione di saldo, indirizzo e rete per le richieste di prelievo.
+  BC-5860.20.20:
+    name: Controlli sui limiti di prelievo
+    description: |
+      Limiti per cliente e aggregati sugli importi e sulla frequenza dei prelievi.
+  BC-5860.20.30:
+    name: Raggruppamento in batch dei prelievi
+    description: |
+      Raggruppamento dei prelievi per ottimizzare commissioni e firme.
+  BC-5860.20.40:
+    name: Gestione delle code di prelievo
+    description: |
+      Ordinamento e prioritizzazione dei prelievi in attesa.
+  BC-5860.30:
+    name: Gestione delle commissioni di rete
+    description: |
+      Stima, pianificazione del budget e recupero delle commissioni pagate alle reti per i trasferimenti.
+    in_scope:
+      - Stima delle commissioni
+      - Accelerazione dei trasferimenti bloccati
+      - Riaddebito delle commissioni alla clientela
+      - Budget delle commissioni
+    out_of_scope:
+      - Informativa alla clientela sulle commissioni (Gestione della clientela di asset digitali)
+      - Contabilità analitica aziendale (Gestione finanziaria)
+  BC-5860.30.10:
+    name: Stima delle commissioni di rete
+    description: |
+      Stima delle commissioni necessarie per l'inclusione tempestiva dei trasferimenti.
+  BC-5860.30.20:
+    name: Accelerazione dei trasferimenti bloccati
+    description: |
+      Sostituzione o accelerazione dei trasferimenti che restano non confermati.
+  BC-5860.30.30:
+    name: Riaddebito delle commissioni di rete
+    description: |
+      Recupero delle commissioni di rete dalla clientela.
+  BC-5860.30.40:
+    name: Monitoraggio del budget delle commissioni
+    description: |
+      Monitoraggio della spesa per commissioni di rete rispetto al budget.
+  BC-5860.40:
+    name: Finalità del regolamento ed eccezioni
+    description: |
+      Garanzia che i trasferimenti siano definitivi e risoluzione dei trasferimenti non riusciti o stornati.
+    in_scope:
+      - Monitoraggio della finalità
+      - Risposta alle riorganizzazioni della catena
+      - Trasferimenti non riusciti e scartati
+      - Code delle eccezioni
+    out_of_scope:
+      - Incidenti a livello dell'intera rete (Gestione operativa delle reti blockchain)
+      - Discrepanze di riconciliazione della custodia (Gestione della custodia di asset digitali)
+  BC-5860.40.10:
+    name: Monitoraggio dello stato di finalità
+    description: |
+      Tracciamento dei trasferimenti fino al raggiungimento della finalità richiesta.
+  BC-5860.40.20:
+    name: Risposta alle riorganizzazioni della catena
+    description: |
+      Rettifica dei saldi a seguito di una riorganizzazione della catena.
+  BC-5860.40.30:
+    name: Indagine sui trasferimenti non riusciti
+    description: |
+      Indagine sui trasferimenti non riusciti, annullati o scartati.
+  BC-5860.40.40:
+    name: Coda delle eccezioni sui trasferimenti
+    description: |
+      Coda e responsabilità delle eccezioni sui trasferimenti non risolte.
+  BC-5860.50:
+    name: Gestione dei trasferimenti cross-chain
+    description: |
+      Movimentazione di asset tra reti a registro distribuito per conto della clientela e dell'impresa.
+    in_scope:
+      - Selezione dei percorsi cross-chain
+      - Conversione degli asset wrapped
+      - Tracciamento dei trasferimenti tramite bridge
+    out_of_scope:
+      - Valutazione della sicurezza dei bridge (Gestione del rischio dei protocolli e degli smart contract)
+  BC-5860.50.10:
+    name: Selezione dei percorsi cross-chain
+    description: |
+      Selezione della rete e del percorso utilizzati per trasferire un asset.
+  BC-5860.50.20:
+    name: Conversione degli asset wrapped
+    description: |
+      Conversione tra asset nativi e le loro rappresentazioni wrapped.
+  BC-5860.50.30:
+    name: Tracciamento dei trasferimenti tramite bridge
+    description: |
+      Tracciamento dei trasferimenti in transito tra reti.
+  BC-5860.60:
+    name: Regolamento delle operazioni e in valuta fiat
+    description: |
+      Regolamento delle operazioni in asset digitali e delle componenti in valuta fiat in entrata e
+      in uscita dalla piattaforma.
+    in_scope:
+      - Regolamento delle operazioni OTC e tra sedi di negoziazione
+      - Accordi di regolamento off-exchange
+      - Regolamento dei flussi fiat in entrata e in uscita (on-ramp e off-ramp)
+      - Regolamento con i partner bancari
+    out_of_scope:
+      - Elaborazione dei pagamenti in valuta fiat (Gestione dei pagamenti e delle carte)
+      - Gestione dei conti bancari (Gestione della tesoreria)
+      - Regolamento titoli (Gestione delle operazioni sui mercati dei capitali)
+  BC-5860.60.10:
+    name: Regolamento delle operazioni OTC
+    description: |
+      Consegna di asset e fondi per le operazioni bilaterali concordate.
+  BC-5860.60.20:
+    name: Accordi di regolamento off-exchange
+    description: |
+      Accordi che consentono alla clientela di negoziare nelle sedi di negoziazione mentre gli asset
+      restano presso un depositario.
+  BC-5860.60.30:
+    name: Regolamento on-ramp in valuta fiat
+    description: |
+      Abbinamento dei flussi fiat in entrata ai saldi della clientela.
+  BC-5860.60.40:
+    name: Regolamento off-ramp in valuta fiat
+    description: |
+      Rilascio dei proventi in valuta fiat sui conti bancari della clientela.
+  BC-5860.60.50:
+    name: Regolamento con i partner bancari
+    description: |
+      Regolamento e quadratura delle posizioni con i partner bancari in valuta fiat.

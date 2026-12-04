@@ -1,0 +1,191 @@
+locale: fr
+source: L1-identifier-reference-entity-management.yaml
+entries:
+  BC-5430:
+    name: Gestion des identifiants et des entités de référence
+    description: |
+      Identification faisant autorité de ce que décrivent les données, notamment
+      les instruments financiers, les entités juridiques, les lieux et les
+      nomenclatures, que le fournisseur émette les identifiants ou qu'il
+      maintienne les entités de référence et les tables de correspondance pour le
+      marché.
+  BC-5430.10:
+    name: Gestion de l'émission des identifiants
+    description: |
+      Identifiants équitables, uniques et pérennes émis pour le marché par le
+      fournisseur en tant qu'agence de codification, organisme émetteur ou
+      autorité d'enregistrement.
+    in_scope:
+      - Règles d'attribution des identifiants
+      - Assignation et enregistrement des identifiants
+      - Cycle de vie et maintien du statut des identifiants
+      - Obligations de l'autorité d'enregistrement
+    out_of_scope:
+      - Utilisation des identifiants au sein de l'entreprise (couverte par la gestion de l'information et des données)
+      - Identifiants des œuvres audiovisuelles (couverts par la gestion des actifs médias)
+  BC-5430.10.10:
+    name: Règles d'attribution des identifiants
+    description: |
+      Règles régissant l'éligibilité, l'unicité et la structure des identifiants
+      émis.
+  BC-5430.10.20:
+    name: Assignation des identifiants
+    description: |
+      Assignation et enregistrement des identifiants sur demande ou lors
+      d'événements d'émission.
+  BC-5430.10.30:
+    name: Maintien du cycle de vie des identifiants
+    description: |
+      Statuts de renouvellement, de caducité, de fusion et de retrait des
+      identifiants émis.
+  BC-5430.10.40:
+    name: Conformité de l'autorité d'enregistrement
+    description: |
+      Respect des obligations dues, en tant qu'émetteur, aux organismes de
+      normalisation et aux comités de surveillance.
+  BC-5430.20:
+    name: Données de référence des instruments financiers
+    description: |
+      Caractéristiques, classifications et données d'événements complètes et
+      exactes sur les instruments financiers fournies au marché.
+    in_scope:
+      - Caractéristiques des instruments
+      - Classification des instruments
+      - Données sur les opérations sur titres
+      - Données de référence des plateformes de négociation
+    out_of_scope:
+      - Traitement des opérations sur titres par les conservateurs (couvert par la gestion des opérations sur les marchés des capitaux)
+      - Prix évalués (couverts par la gestion des données évaluées et dérivées)
+  BC-5430.20.10:
+    name: Caractéristiques des instruments
+    description: |
+      Capture et maintenance des caractéristiques descriptives des instruments
+      émis.
+  BC-5430.20.20:
+    name: Attribution de la classification des instruments
+    description: |
+      Attribution de codes de classification standard et de noms abrégés aux
+      instruments.
+  BC-5430.20.30:
+    name: Données sur les opérations sur titres
+    description: |
+      Capture des annonces et maintenance du détail des opérations sur titres.
+  BC-5430.20.40:
+    name: Données de référence des plateformes de négociation
+    description: |
+      Données de référence sur les bourses, les plateformes de négociation et
+      leurs cotations.
+  BC-5430.30:
+    name: Entités juridiques et liens capitalistiques
+    description: |
+      Identité unique et vérifiée pour chaque organisation et son arbre de groupe
+      comprenant sociétés mères, filiales et bénéficiaires effectifs.
+    in_scope:
+      - Résolution de l'identité des entités
+      - Liens de hiérarchie des groupes
+      - Données sur les bénéficiaires effectifs
+      - Suivi du statut des entités
+    out_of_scope:
+      - Données de référence clients et fournisseurs propres à l'entreprise (couvertes par la gestion de l'information et des données)
+      - Contrôles de connaissance du client par les banques (couverts par la gestion de la clientèle bancaire)
+  BC-5430.30.10:
+    name: Résolution de l'identité des entités
+    description: |
+      Rapprochement des enregistrements issus de multiples sources avec une
+      entité juridique unique et vérifiée.
+  BC-5430.30.20:
+    name: Liens de hiérarchie des groupes
+    description: |
+      Maintenance des relations entre sociétés mères, filiales et succursales.
+  BC-5430.30.30:
+    name: Données sur les bénéficiaires effectifs
+    description: |
+      Capture et maintenance des informations sur les bénéficiaires effectifs
+      ultimes.
+  BC-5430.30.40:
+    name: Suivi du statut des entités
+    description: |
+      Suivi des immatriculations, dissolutions, procédures d'insolvabilité et
+      changements de dénomination.
+  BC-5430.40:
+    name: Référentiel des lieux et des localisations
+    description: |
+      Données de référence faisant autorité sur les lieux, les adresses, les
+      circonscriptions administratives et les sites d'observation.
+    in_scope:
+      - Répertoires toponymiques et noms de lieux
+      - Données de référence des adresses
+      - Limites administratives
+      - Registre des stations d'observation
+    out_of_scope:
+      - Capture des éléments cartographiques (couverte par la gestion de la collecte de données primaires)
+      - Jeux de données aéronautiques (couverts par la gestion de l'information aéronautique)
+  BC-5430.40.10:
+    name: Gestion des répertoires toponymiques
+    description: |
+      Maintenance des noms de lieux faisant autorité et de leurs localisations.
+  BC-5430.40.20:
+    name: Gestion du référentiel des adresses
+    description: |
+      Maintenance des enregistrements d'adresses faisant autorité et de leurs
+      géocodes.
+  BC-5430.40.30:
+    name: Données des limites administratives
+    description: |
+      Maintenance dans le temps des données de limites administratives et
+      statistiques.
+  BC-5430.40.40:
+    name: Registre des stations d'observation
+    description: |
+      Registre des stations d'observation, de leurs identifiants et de leurs
+      caractéristiques.
+  BC-5430.50:
+    name: Tables de correspondance et symbologie
+    description: |
+      Correspondance fiable entre les nombreux identifiants et symboles utilisés
+      pour un même instrument, une même entité ou un même lieu.
+    in_scope:
+      - Tables de correspondance des identifiants
+      - Correspondance des codes mnémoniques et des symboles
+      - Notation de la confiance des liens
+    out_of_scope:
+      - Mise en correspondance des schémas sources (couverte par la gestion des opérations de contenu de données)
+  BC-5430.50.10:
+    name: Maintenance des correspondances d'identifiants
+    description: |
+      Maintenance des correspondances entre identifiants émis, publics et
+      propriétaires.
+  BC-5430.50.20:
+    name: Correspondance des codes mnémoniques
+    description: |
+      Correspondance entre les codes mnémoniques des plateformes et les symboles
+      d'affichage et des identifiants stables.
+  BC-5430.50.30:
+    name: Notation de la confiance des liens
+    description: |
+      Notation du niveau de confiance de chaque lien de correspondance.
+  BC-5430.60:
+    name: Gestion des nomenclatures
+    description: |
+      Nomenclatures stables et versionnées des secteurs d'activité, des produits
+      et des secteurs, et leur attribution cohérente aux entités et aux
+      instruments.
+    in_scope:
+      - Classification sectorielle et par secteur d'activité
+      - Versionnage des nomenclatures
+      - Concordance entre nomenclatures
+    out_of_scope:
+      - Taxonomies d'entreprise pour les contenus de connaissance (couvertes par la gestion des connaissances)
+      - Classification des produits de distribution (couverte par la gestion de l'information produit)
+  BC-5430.60.10:
+    name: Attribution de la classification sectorielle
+    description: |
+      Attribution de codes de secteur d'activité et de secteur aux entités.
+  BC-5430.60.20:
+    name: Gestion des versions des nomenclatures
+    description: |
+      Versionnage et contrôle des modifications des nomenclatures.
+  BC-5430.60.30:
+    name: Gestion des concordances entre nomenclatures
+    description: |
+      Maintenance des correspondances entre nomenclatures et entre leurs versions.

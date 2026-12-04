@@ -1,0 +1,179 @@
+locale: fr
+source: L1-digital-asset-financial-crime-management.yaml
+entries:
+  BC-5920:
+    name: Gestion de la criminalité financière liée aux actifs numériques
+    description: |
+      Prévention et détection du blanchiment de capitaux, du financement du terrorisme, du contournement des sanctions et de la fraude via les services sur actifs numériques — analytique de risque des adresses et des transactions, échange d'informations Travel Rule, prévention de la fraude, gel d'actifs et coopération avec les autorités répressives, enquêtes et déclarations.
+  BC-5920.10:
+    name: Surveillance des transactions blockchain
+    description: |
+      Analytique de risque des flux on-chain à destination et en provenance des adresses de l'entreprise.
+    in_scope:
+      - Notation du risque des adresses
+      - Exposition à des sources illicites
+      - Typologies on-chain
+      - Triage des alertes
+    out_of_scope:
+      - Surveillance des transactions en monnaie fiduciaire (Gestion de la criminalité financière)
+      - Surveillance des abus de marché (Gestion des plateformes de négociation d'actifs numériques)
+  BC-5920.10.10:
+    name: Notation du risque des adresses
+    description: |
+      Scores de risque des adresses et des clusters d'adresses des contreparties.
+  BC-5920.10.20:
+    name: Détection de l'exposition illicite
+    description: |
+      Détection de l'exposition directe et indirecte à des sources illicites.
+  BC-5920.10.30:
+    name: Conception des typologies on-chain
+    description: |
+      Conception de scénarios de détection pour les typologies de blanchiment via les actifs numériques.
+  BC-5920.10.40:
+    name: Triage des alertes on-chain
+    description: |
+      Priorisation et traitement des alertes de surveillance on-chain.
+  BC-5920.20:
+    name: Filtrage sanctions des adresses
+    description: |
+      Prévention des transferts à destination ou en provenance d'adresses et d'entités sanctionnées.
+    in_scope:
+      - Listes d'adresses sanctionnées
+      - Filtrage préalable aux transferts
+      - Exposition indirecte aux sanctions
+      - Résolution des correspondances
+    out_of_scope:
+      - Filtrage des noms des clients (Gestion de la clientèle d'actifs numériques)
+      - Criblage des sanctions bancaire (Gestion de la criminalité financière)
+  BC-5920.20.10:
+    name: Listes d'adresses sanctionnées
+    description: |
+      Tenue des listes d'adresses sanctionnées.
+  BC-5920.20.20:
+    name: Filtrage des adresses avant transfert
+    description: |
+      Filtrage des adresses de destination et d'origine avant la libération ou le crédit des fonds.
+  BC-5920.20.30:
+    name: Exposition indirecte aux sanctions
+    description: |
+      Évaluation de l'exposition à des parties sanctionnées par l'intermédiaire de tiers.
+  BC-5920.20.40:
+    name: Résolution des correspondances sanctions sur adresses
+    description: |
+      Analyse et décision concernant les correspondances sanctions sur adresses.
+  BC-5920.30:
+    name: Conformité à la Travel Rule
+    description: |
+      Échange des informations sur le donneur d'ordre et le bénéficiaire avec les autres prestataires de services pour les transferts d'actifs numériques.
+    in_scope:
+      - Identification et vigilance à l'égard des prestataires contreparties
+      - Échange des données du donneur d'ordre et du bénéficiaire
+      - Transferts impliquant des adresses auto-hébergées
+      - Remédiation des informations manquantes
+    out_of_scope:
+      - Messagerie des virements (Gestion des paiements et des cartes)
+      - Preuve du contrôle des adresses auto-hébergées (Gestion de la clientèle d'actifs numériques)
+  BC-5920.30.10:
+    name: Identification des prestataires contreparties
+    description: |
+      Identification du prestataire de services situé de l'autre côté d'un transfert.
+  BC-5920.30.20:
+    name: Vigilance à l'égard des prestataires contreparties
+    description: |
+      Vigilance à l'égard des prestataires contreparties avant tout échange de données.
+  BC-5920.30.30:
+    name: Échange des données du donneur d'ordre et du bénéficiaire
+    description: |
+      Transmission et réception des informations de transfert requises.
+  BC-5920.30.40:
+    name: Contrôles des transferts auto-hébergés
+    description: |
+      Contrôles supplémentaires pour les transferts à destination ou en provenance d'adresses auto-hébergées.
+  BC-5920.30.50:
+    name: Remédiation des informations manquantes
+    description: |
+      Mesures prises lorsque les informations de transfert requises sont manquantes ou incomplètes.
+  BC-5920.40:
+    name: Prévention de la fraude sur actifs numériques
+    description: |
+      Protection des clients et de l'entreprise contre la fraude propre aux comptes et transferts d'actifs numériques.
+    in_scope:
+      - Prise de contrôle de comptes
+      - Retraits induits par des escroqueries
+      - Empoisonnement d'adresses
+      - Recouvrement des pertes liées à la fraude
+    out_of_scope:
+      - Fraude aux cartes et aux paiements (Gestion des paiements et des cartes)
+      - Sécurité des identités et des accès de l'entreprise (Gestion de la cybersécurité)
+  BC-5920.40.10:
+    name: Prévention de la prise de contrôle des comptes clients
+    description: |
+      Détection et prévention des accès non autorisés aux comptes.
+  BC-5920.40.20:
+    name: Intervention sur les retraits frauduleux
+    description: |
+      Intervention sur les retraits susceptibles d'être induits par des escroqueries.
+  BC-5920.40.30:
+    name: Détection de l'empoisonnement d'adresses
+    description: |
+      Détection des adresses ressemblantes insérées pour détourner des transferts.
+  BC-5920.40.40:
+    name: Recouvrement des pertes liées à la fraude
+    description: |
+      Décisions de recouvrement et de remboursement des pertes liées à la fraude.
+  BC-5920.50:
+    name: Gel d'actifs et coopération avec les autorités répressives
+    description: |
+      Immobilisation des actifs numériques et coopération avec les autorités en matière de saisies et de réquisitions.
+    in_scope:
+      - Gel des actifs des clients
+      - Gel de jetons par l'émetteur
+      - Exécution des ordonnances de saisie
+      - Réquisitions des autorités répressives
+    out_of_scope:
+      - Décisions commerciales de suspension d'un jeton (Gestion de l'émission et du cycle de vie des jetons)
+      - Gestion des contentieux (Gestion juridique)
+  BC-5920.50.10:
+    name: Gel des actifs des clients
+    description: |
+      Gel des soldes des clients pour des motifs juridiques ou de risque.
+  BC-5920.50.20:
+    name: Gel de jetons par l'émetteur
+    description: |
+      Gel de jetons au niveau du contrat par un émetteur.
+  BC-5920.50.30:
+    name: Exécution des ordonnances de saisie
+    description: |
+      Transfert des actifs saisis aux autorités en exécution de décisions de justice.
+  BC-5920.50.40:
+    name: Réquisitions des autorités sur les actifs numériques
+    description: |
+      Réponse aux demandes d'information et d'assistance émanant des autorités.
+  BC-5920.60:
+    name: Enquêtes et déclarations en matière de criminalité financière
+    description: |
+      Enquête sur les soupçons de criminalité financière et déclaration aux autorités.
+    in_scope:
+      - Traçage inter-chaînes des fonds
+      - Instruction des dossiers
+      - Déclarations de transactions suspectes
+      - Partage de renseignements sur les typologies
+    out_of_scope:
+      - Déclaration d'activités suspectes bancaires (Gestion de la criminalité financière)
+      - Déclaration des abus de marché (Gestion des plateformes de négociation d'actifs numériques)
+  BC-5920.60.10:
+    name: Traçage inter-chaînes des fonds
+    description: |
+      Traçage des fonds à travers les adresses, les réseaux et les services.
+  BC-5920.60.20:
+    name: Instruction des dossiers de criminalité financière
+    description: |
+      Instruction et documentation des dossiers de criminalité financière.
+  BC-5920.60.30:
+    name: Déclaration de transactions suspectes
+    description: |
+      Dépôt des déclarations de transactions suspectes auprès des cellules de renseignement financier.
+  BC-5920.60.40:
+    name: Partage de renseignements sur les typologies
+    description: |
+      Partage de typologies et d'indicateurs avec les pairs et les autorités.

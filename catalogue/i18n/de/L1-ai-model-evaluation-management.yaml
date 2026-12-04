@@ -1,0 +1,219 @@
+locale: de
+source: L1-ai-model-evaluation-management.yaml
+entries:
+  BC-5230:
+    name: KI-Modellevaluierungs-Management
+    description: |
+      Messung von Fähigkeiten, Qualität, Vertrauenswürdigkeit und Effizienz der
+      Modelle, die vergleichbare und reproduzierbare Nachweise für
+      Entwicklungs-, Release- und Positionierungsentscheidungen liefert.
+  BC-5230.10:
+    name: Evaluierungsstrategie und -standards
+    description: |
+      Gemeinsamer Rahmen dafür, was wie evaluiert wird, sodass Ergebnisse über
+      Modelle, Teams und Zeit hinweg vergleichbar sind.
+    in_scope:
+      - Evaluierungstaxonomie
+      - Metrikdefinitionen
+      - Methodikstandards
+      - Planung der Evaluierungsabdeckung
+    out_of_scope:
+      - Risikoschwellen und Kriterien für gefährliche Fähigkeiten (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+      - Unternehmensweites Qualitätsmanagementsystem (abgedeckt durch Qualitätsmanagement)
+  BC-5230.10.10:
+    name: Evaluierungstaxonomie-Management
+    description: |
+      Pflege der Taxonomie der Fähigkeiten und Eigenschaften, die der Anbieter
+      evaluiert.
+  BC-5230.10.20:
+    name: Definition von Evaluierungsmetriken
+    description: |
+      Festlegung von Metriken, Bewertungsregeln und Akzeptanzkriterien.
+  BC-5230.10.30:
+    name: Standards für Evaluierungsmethodik
+    description: |
+      Standards für Stichprobenziehung, statistische Signifikanz und
+      Reproduzierbarkeit von Evaluierungen.
+  BC-5230.10.40:
+    name: Planung der Evaluierungsabdeckung
+    description: |
+      Planung, welche Evaluierungen jedes Modell in jeder Phase bestehen muss.
+  BC-5230.20:
+    name: Benchmark-Management
+    description: |
+      Kuratierte, vertrauenswürdige Benchmark-Suiten, die auch bei
+      fortschreitender Modellverbesserung aussagekräftige Unterschiede messen.
+    in_scope:
+      - Kuratierung öffentlicher Benchmarks
+      - Entwicklung proprietärer Benchmarks
+      - Schutz zurückgehaltener Testdatensätze
+      - Ausmusterung gesättigter Benchmarks
+    out_of_scope:
+      - Herausfiltern von Benchmark-Inhalten aus Trainingsdaten (abgedeckt durch KI-Trainingsdaten-Management)
+  BC-5230.20.10:
+    name: Kuratierung öffentlicher Benchmarks
+    description: |
+      Auswahl und Validierung öffentlicher Benchmarks für Vergleiche.
+  BC-5230.20.20:
+    name: Entwicklung proprietärer Benchmarks
+    description: |
+      Erstellung interner Benchmarks für Fähigkeiten, die öffentliche
+      Benchmarks nicht erfassen.
+  BC-5230.20.30:
+    name: Schutz zurückgehaltener Testdatensätze
+    description: |
+      Zugriffskontrolle und Schutz vor Datenabfluss für zurückgehaltene
+      Evaluierungsdaten.
+  BC-5230.20.40:
+    name: Überprüfung der Benchmark-Sättigung
+    description: |
+      Überprüfung und Ausmusterung von Benchmarks, die nicht mehr zwischen
+      Modellen unterscheiden.
+  BC-5230.30:
+    name: Fähigkeitsevaluierung
+    description: |
+      Messung dessen, was Modelle in Wissen, logischem Schließen,
+      Programmierung, Sprachen, Modalitäten und mehrstufigen Aufgaben leisten
+      können.
+    in_scope:
+      - Logisches Schließen und Wissen
+      - Programmierung
+      - Mehrsprachige Fähigkeiten
+      - Multimodale Fähigkeiten
+      - Leistung bei agentischen Aufgaben
+    out_of_scope:
+      - Bewertung gefährlicher Fähigkeiten (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+      - Messung von Effizienz und Kosten (abgedeckt durch Effizienz-Benchmarking)
+  BC-5230.30.10:
+    name: Evaluierung von logischem Schließen und Wissen
+    description: |
+      Evaluierung von Faktenwissen, logischem Schließen und Problemlösung.
+  BC-5230.30.20:
+    name: Evaluierung der Programmierfähigkeit
+    description: |
+      Evaluierung von Codegenerierung, Codeverständnis und der Erledigung von
+      Softwareaufgaben.
+  BC-5230.30.30:
+    name: Evaluierung mehrsprachiger Fähigkeiten
+    description: |
+      Evaluierung der Fähigkeiten über Sprachen und Sprachregionen hinweg.
+  BC-5230.30.40:
+    name: Evaluierung multimodaler Fähigkeiten
+    description: |
+      Evaluierung von Verständnis und Generierung über Bilder, Audio und Video
+      hinweg.
+  BC-5230.30.50:
+    name: Evaluierung agentischer Aufgaben
+    description: |
+      Evaluierung der Erledigung mehrstufiger Aufgaben mit Werkzeugen und
+      Umgebungen.
+  BC-5230.40:
+    name: Menschliche und Experten-Evaluierung
+    description: |
+      Beurteilung der Modellqualität durch Menschen, wo automatisierte Metriken
+      das Wesentliche nicht erfassen können.
+    in_scope:
+      - Studien zu menschlichen Präferenzen
+      - Bewertung durch Domänenexperten
+      - Kalibrierung der Evaluatoren
+    out_of_scope:
+      - Erstellung von Trainingsannotationen und -präferenzen (abgedeckt durch KI-Trainingsdaten-Management)
+  BC-5230.40.10:
+    name: Studien zu menschlichen Präferenzen
+    description: |
+      Verblindete Vergleichsstudien von Modellausgaben, die von Menschen
+      beurteilt werden.
+  BC-5230.40.20:
+    name: Bewertung durch Domänenexperten
+    description: |
+      Bewertung von Ausgaben in Fachdomänen durch qualifizierte Experten.
+  BC-5230.40.30:
+    name: Evaluatorenkalibrierung
+    description: |
+      Kalibrierung menschlicher Evaluatoren auf Konsistenz und Zuverlässigkeit.
+  BC-5230.50:
+    name: Vertrauenswürdigkeitsevaluierung
+    description: |
+      Messung, wie robust, fair, faktentreu und gut kalibriert Modelle unter
+      realistischen und gestörten Bedingungen sind.
+    in_scope:
+      - Robustheit gegenüber Störungen und Verteilungsverschiebungen
+      - Bias und Fairness
+      - Faktentreue und Halluzinationen
+      - Unsicherheitskalibrierung
+    out_of_scope:
+      - Tests gegen adversariale Angriffe (abgedeckt durch KI-Modell-Security-Management)
+      - Red Teaming für schwerwiegende Schäden (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+  BC-5230.50.10:
+    name: Robustheitsevaluierung
+    description: |
+      Messung der Leistungsstabilität unter Störungen und
+      Verteilungsverschiebungen.
+  BC-5230.50.20:
+    name: Bias- und Fairness-Evaluierung
+    description: |
+      Messung unerwünschter Verzerrungen und ungleicher Leistung zwischen
+      Gruppen.
+  BC-5230.50.30:
+    name: Faktentreue-Evaluierung
+    description: |
+      Messung der faktischen Genauigkeit und der Häufigkeit unbelegter
+      Aussagen.
+  BC-5230.50.40:
+    name: Evaluierung der Unsicherheitskalibrierung
+    description: |
+      Messung, wie gut die geäußerte Konfidenz mit der tatsächlichen
+      Richtigkeit übereinstimmt.
+  BC-5230.60:
+    name: Effizienz-Benchmarking
+    description: |
+      Vergleichbare Messung von Geschwindigkeit, Kosten und Energieverbrauch
+      beim Training und Betrieb von Modellen.
+    in_scope:
+      - Inferenzlatenz und -durchsatz
+      - Trainingseffizienz
+      - Energie-Fußabdruck pro Modell
+    out_of_scope:
+      - Überwachung der Service-Levels im Produktivbetrieb (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+      - Energiereporting der Rechenzentren (abgedeckt durch KI-Recheninfrastruktur-Management)
+  BC-5230.60.10:
+    name: Benchmarking der Inferenzeffizienz
+    description: |
+      Benchmarking von Latenz, Durchsatz und Kosten pro Aufgabe für
+      Kandidatenmodelle.
+  BC-5230.60.20:
+    name: Benchmarking der Trainingseffizienz
+    description: |
+      Benchmarking der Rechenkapazität und Zeit, die zum Erreichen der
+      Zielqualität erforderlich sind.
+  BC-5230.60.30:
+    name: Messung des Modell-Energie-Fußabdrucks
+    description: |
+      Schätzung der Energie, die für Training und Serving jedes Modells
+      verbraucht wird.
+  BC-5230.70:
+    name: Evaluierungsergebnis-Management
+    description: |
+      Zuverlässige Infrastruktur und Aufzeichnungen, die Evaluierungsergebnisse
+      reproduzierbar, vergleichbar und für Entscheidungsträger verfügbar machen.
+    in_scope:
+      - Evaluierungs-Harnesses
+      - Ergebnisregister
+      - Berichte zum Modellvergleich
+    out_of_scope:
+      - Öffentliche Model Cards und System Cards (abgedeckt durch KI-Regulierungs-Compliance- und Transparenz-Management)
+  BC-5230.70.10:
+    name: Evaluierungs-Harness-Management
+    description: |
+      Pflege der Harnesses, die Evaluierungen konsistent und in großem Maßstab
+      ausführen.
+  BC-5230.70.20:
+    name: Register der Evaluierungsergebnisse
+    description: |
+      Versionierte Aufzeichnung der Evaluierungsergebnisse je Modell, Benchmark
+      und Konfiguration.
+  BC-5230.70.30:
+    name: Berichterstattung zum Modellvergleich
+    description: |
+      Berichterstattung, die Kandidatenmodelle für Release- und
+      Investitionsentscheidungen vergleicht.

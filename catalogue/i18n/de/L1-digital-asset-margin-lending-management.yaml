@@ -1,0 +1,157 @@
+locale: de
+source: L1-digital-asset-margin-lending-management.yaml
+entries:
+  BC-5840:
+    name: Digital-Asset-Margin- und Kreditvergabe-Management
+    description: |
+      Bereitstellung von Hebel und Kredit gegen Sicherheiten in digitalen Vermögenswerten: Margin-Handel, automatisierte Liquidation, besicherte Kreditvergabe und -aufnahme sowie die Ausfallressourcen, die Fehlbeträge auffangen.
+  BC-5840.10:
+    name: Margin-Konto-Management
+    description: |
+      Bedingungen und Anforderungen, unter denen Kunden gehebelte Positionen in digitalen Vermögenswerten halten.
+    in_scope:
+      - Initial- und Maintenance-Margin
+      - Hebelgrenzen
+      - Cross- und Isolated-Margin-Modi
+      - Benachrichtigung bei Nachschussforderungen
+    out_of_scope:
+      - Clearinghaus-Margin (Kapitalmarktabwicklungs-Management)
+      - Zulässigkeit von Kunden für Hebelprodukte (Digital-Asset-Kundenmanagement)
+  BC-5840.10.10:
+    name: Kalibrierung des Margin-Modells
+    description: |
+      Kalibrierung der Anforderungen an Initial- und Maintenance-Margin.
+  BC-5840.10.20:
+    name: Festlegung von Hebelgrenzen
+    description: |
+      Maximaler Hebel nach Produkt, Vermögenswert und Kundenkategorie.
+  BC-5840.10.30:
+    name: Cross- und Isolated-Margin
+    description: |
+      Regeln zur gemeinsamen Nutzung oder Abschottung von Sicherheiten über Positionen hinweg.
+  BC-5840.10.40:
+    name: Benachrichtigung bei Nachschussforderungen
+    description: |
+      Zeitnahe Benachrichtigung von Kunden, die sich Margin-Schwellen nähern.
+  BC-5840.20:
+    name: Sicherheitenbewertung und Bewertungsabschläge
+    description: |
+      Zulässigkeit, Bewertung und Bewertungsabschläge von Sicherheiten in digitalen Vermögenswerten und Fiatgeld.
+    in_scope:
+      - Verzeichnis zulässiger Sicherheiten
+      - Bewertungsabschläge
+      - Konzentrationslimits
+      - Preisquellen für Sicherheiten
+    out_of_scope:
+      - Veröffentlichung von Handelsplatzdaten (Digital-Asset-Handelsplattform-Management)
+      - Sicherheitenoptimierung von Banken (Kapitalmarktabwicklungs-Management)
+  BC-5840.20.10:
+    name: Verzeichnis zulässiger Sicherheiten
+    description: |
+      Liste der als Sicherheit akzeptierten Vermögenswerte und ihrer Bedingungen.
+  BC-5840.20.20:
+    name: Kalibrierung von Sicherheitenabschlägen
+    description: |
+      Bewertungsabschläge, die Volatilität und Liquidität jedes Sicherheitenwerts widerspiegeln.
+  BC-5840.20.30:
+    name: Konzentrationslimits für Sicherheiten
+    description: |
+      Limits für die Abhängigkeit von einem einzelnen Sicherheitenwert.
+  BC-5840.20.40:
+    name: Beschaffung von Sicherheitenpreisen
+    description: |
+      Robuste Referenzpreise zur Bewertung von Sicherheiten.
+  BC-5840.30:
+    name: Liquidations- und Ausfallmanagement
+    description: |
+      Glattstellung unterbesicherter Positionen und Zuordnung der daraus entstehenden Verluste.
+    in_scope:
+      - Liquidationsschwellen
+      - Liquidation von Positionen
+      - Automatisches Deleveraging
+      - Versicherungsfonds
+      - Verlustsozialisierung
+    out_of_scope:
+      - Handelsaussetzungen (Digital-Asset-Handelsplattform-Management)
+      - Unternehmensweites Forderungsinkasso (Finanzmanagement)
+  BC-5840.30.10:
+    name: Überwachung von Liquidationsschwellen
+    description: |
+      Laufende Überwachung von Positionen anhand der Liquidationsschwellen.
+  BC-5840.30.20:
+    name: Liquidation von Positionen
+    description: |
+      Geordnete Glattstellung von Positionen, die die Maintenance-Anforderungen verletzen.
+  BC-5840.30.30:
+    name: Auto-Deleveraging-Governance
+    description: |
+      Regeln zur Reduzierung gegenläufiger Positionen, wenn die Ausfallressourcen erschöpft sind.
+  BC-5840.30.40:
+    name: Versicherungsfonds-Management
+    description: |
+      Dotierung, Verwendung und Offenlegung des Ausfallversicherungsfonds.
+  BC-5840.30.50:
+    name: Richtlinie zur Verlustsozialisierung
+    description: |
+      Richtlinie zur Verteilung verbleibender Verluste auf die Teilnehmer.
+  BC-5840.40:
+    name: Digital-Asset-Kreditvergabe
+    description: |
+      Verleihen und Entleihen digitaler Vermögenswerte sowie Fiatkredite, besichert durch digitale Vermögenswerte.
+    in_scope:
+      - Krypto-besicherte Kredite an Kunden
+      - Entleihung von Kundenvermögen im Rahmen von Verleihprogrammen
+      - Institutionelle Verleihung digitaler Vermögenswerte
+      - Zustimmung zur Weiterverpfändung
+    out_of_scope:
+      - Fiat-Kreditwürdigkeitsprüfung (Kredit- und Kreditvergabe-Management)
+      - Wertpapierleihe (Kapitalmarktabwicklungs-Management)
+      - Staking-Programme (Digital-Asset-Staking-Management)
+  BC-5840.40.10:
+    name: Vergabe krypto-besicherter Kredite
+    description: |
+      Vergabe von Krediten, die durch Sicherheiten in digitalen Vermögenswerten besichert sind.
+  BC-5840.40.20:
+    name: Überwachung von Kreditsicherheiten
+    description: |
+      Überwachung des Beleihungsauslaufs und von Sicherheitennachschüssen während der Kreditlaufzeit.
+  BC-5840.40.30:
+    name: Institutionelle Asset-Entleihung
+    description: |
+      Entleihung digitaler Vermögenswerte von institutionellen Verleihern.
+  BC-5840.40.40:
+    name: Kundenverleihprogramm
+    description: |
+      Programme, in deren Rahmen Kunden ihre Vermögenswerte an das Unternehmen oder Dritte verleihen.
+  BC-5840.40.50:
+    name: Zustimmung zur Weiterverpfändung
+    description: |
+      Kundenzustimmung und Limits für die Weiterverwendung verpfändeter Vermögenswerte.
+  BC-5840.50:
+    name: Kreditrisikopositionen und Limits
+    description: |
+      Messung und Begrenzung von Kreditrisikopositionen gegenüber Gegenparteien und Kunden im Bereich digitaler Vermögenswerte.
+    in_scope:
+      - Bonitätsbewertung von Gegenparteien
+      - Kreditlinien
+      - Aggregation von Risikopositionen
+      - Eskalation von Limitüberschreitungen
+    out_of_scope:
+      - Gegenparteiausfallrisiko von Banken (Bankenrisiko-Management)
+      - Unternehmensweiter Risikoappetit (Unternehmensweites Risikomanagement)
+  BC-5840.50.10:
+    name: Bonitätsbewertung von Gegenparteien
+    description: |
+      Bewertung der Kreditwürdigkeit institutioneller Kunden und Gegenparteien.
+  BC-5840.50.20:
+    name: Kreditlinienverwaltung
+    description: |
+      Genehmigung und Pflege von Kreditlinien und Verzichten auf Vorfinanzierung.
+  BC-5840.50.30:
+    name: Aggregation von Risikopositionen
+    description: |
+      Aggregation von Risikopositionen über Handelsplätze, Produkte und juristische Personen hinweg.
+  BC-5840.50.40:
+    name: Eskalation von Limitüberschreitungen
+    description: |
+      Eskalation und Behebung von Überschreitungen der Kreditlimits.

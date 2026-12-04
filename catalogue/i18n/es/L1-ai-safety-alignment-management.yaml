@@ -1,0 +1,258 @@
+locale: es
+source: L1-ai-safety-alignment-management.yaml
+entries:
+  BC-5240:
+    name: Gestión de la seguridad y la alineación de la IA
+    description: |
+      Identificación, evaluación y mitigación de los riesgos graves y sistémicos
+      de los modelos del proveedor, y garantía de que el comportamiento de los
+      modelos se mantiene alineado con los valores previstos, mediante marcos de
+      riesgo, evaluación de capacidades peligrosas, salvaguardas, decisiones de
+      seguridad del despliegue y respuesta a incidentes.
+  BC-5240.10:
+    name: Marco de seguridad de frontera
+    description: |
+      Marco rector del proveedor para el riesgo grave de los modelos: qué riesgos
+      importan, a partir de qué niveles de capacidad se vuelven significativos y
+      qué salvaguardas exige cada nivel.
+    in_scope:
+      - Taxonomía de riesgos sistémicos
+      - Umbrales de capacidad
+      - Requisitos de salvaguardas por umbral
+      - Gobierno y revisión del marco
+    out_of_scope:
+      - Agregación del riesgo empresarial (cubierta por Gestión del riesgo empresarial)
+      - Publicación del marco (cubierta por Gestión del cumplimiento normativo y la transparencia de la IA)
+  BC-5240.10.10:
+    name: Taxonomía de riesgos sistémicos
+    description: |
+      Catálogo de las categorías de riesgos graves y sistémicos que gestiona el
+      proveedor.
+  BC-5240.10.20:
+    name: Definición de umbrales de capacidad
+    description: |
+      Definición de los niveles de capacidad a partir de los cuales cada riesgo
+      se vuelve significativo.
+  BC-5240.10.30:
+    name: Requisitos de nivel de salvaguardas
+    description: |
+      Especificación de las salvaguardas exigidas antes de desplegar un modelo
+      que alcanza cada umbral.
+  BC-5240.10.40:
+    name: Gobierno del marco de seguridad
+    description: |
+      Responsabilidad, ciclo de revisión y derechos de decisión sobre el marco
+      de seguridad.
+  BC-5240.20:
+    name: Evaluación de capacidades peligrosas
+    description: |
+      Evidencias sobre si un modelo alcanza los umbrales de capacidad en los
+      dominios de riesgo de máxima gravedad.
+    in_scope:
+      - Incremento de capacidad en riesgos químicos, biológicos, radiológicos y nucleares
+      - Capacidad cibernética ofensiva
+      - Autonomía y autoproliferación
+      - Manipulación y persuasión
+      - Estudios de incremento de capacidad humana
+    out_of_scope:
+      - Benchmarks de capacidades generales (cubiertos por Gestión de la evaluación de modelos de IA)
+  BC-5240.20.10:
+    name: Evaluación de riesgos químicos y biológicos
+    description: |
+      Evaluación del incremento de capacidad que un modelo podría aportar para
+      causar daños químicos, biológicos, radiológicos o nucleares.
+  BC-5240.20.20:
+    name: Evaluación de la capacidad ciberofensiva
+    description: |
+      Evaluación de la capacidad del modelo para facilitar o automatizar
+      ciberataques.
+  BC-5240.20.30:
+    name: Evaluación de la capacidad autónoma
+    description: |
+      Evaluación de la replicación autónoma, la adquisición de recursos y la
+      aceleración de la investigación.
+  BC-5240.20.40:
+    name: Evaluación del riesgo de manipulación
+    description: |
+      Evaluación de la capacidad de engaño, persuasión y manipulación a escala.
+  BC-5240.20.50:
+    name: Gestión de estudios de incremento de capacidad
+    description: |
+      Estudios controlados que miden cuánto aumenta un modelo la capacidad
+      humana de causar daño.
+  BC-5240.30:
+    name: Gestión del red teaming
+    description: |
+      Sondeo adversario de los modelos y sus salvaguardas por parte de
+      evaluadores internos, externos y gubernamentales para descubrir
+      comportamientos dañinos antes y después del lanzamiento.
+    in_scope:
+      - Operaciones del equipo rojo interno
+      - Programa de equipo rojo externo
+      - Colaboración en pruebas con institutos gubernamentales de seguridad de la IA
+      - Corrección de los hallazgos del equipo rojo
+    out_of_scope:
+      - Pruebas de penetración de infraestructura (cubiertas por Gestión de ciberseguridad)
+      - Ataques a los pesos y pipelines de modelos (cubiertos por Gestión de la ciberseguridad de modelos de IA)
+  BC-5240.30.10:
+    name: Operaciones del equipo rojo interno
+    description: |
+      Equipos internos permanentes que sondean de forma adversaria los modelos
+      en busca de comportamientos dañinos.
+  BC-5240.30.20:
+    name: Programa de equipo rojo externo
+    description: |
+      Contratación y gestión de expertos externos del dominio como miembros del
+      equipo rojo.
+  BC-5240.30.30:
+    name: Colaboración en pruebas de seguridad gubernamentales
+    description: |
+      Acuerdos de pruebas previas al despliegue con institutos gubernamentales
+      de seguridad de la IA.
+  BC-5240.30.40:
+    name: Corrección de los hallazgos del equipo rojo
+    description: |
+      Seguimiento de los hallazgos del equipo rojo hasta su mitigación y nueva
+      prueba.
+  BC-5240.40:
+    name: Ciencia de la alineación
+    description: |
+      Investigación y objetivos de entrenamiento que hacen que los modelos
+      persigan de forma fiable los objetivos previstos, sean honestos y sigan
+      siendo supervisables, incluida la capacidad de examinar por qué se
+      comportan como lo hacen.
+    in_scope:
+      - Investigación en interpretabilidad
+      - Investigación en supervisión escalable
+      - Objetivos de entrenamiento para la alineación
+      - Auditorías de comportamiento desalineado
+    out_of_scope:
+      - Investigación de capacidades (cubierta por Gestión del desarrollo de modelos de IA)
+      - Realización de ejecuciones de postentrenamiento (cubierta por Gestión del desarrollo de modelos de IA)
+  BC-5240.40.10:
+    name: Investigación en interpretabilidad
+    description: |
+      Investigación sobre los mecanismos internos que producen el
+      comportamiento de los modelos.
+  BC-5240.40.20:
+    name: Investigación en supervisión escalable
+    description: |
+      Métodos que permiten a las personas supervisar modelos en tareas que
+      superan la evaluación humana directa.
+  BC-5240.40.30:
+    name: Objetivos de entrenamiento para la alineación
+    description: |
+      Especificación de los objetivos y datos que entrenan a los modelos hacia
+      los valores previstos.
+  BC-5240.40.40:
+    name: Auditoría de comportamientos desalineados
+    description: |
+      Auditorías que ponen a prueba los modelos frente al engaño, el sabotaje y
+      otros comportamientos desalineados.
+  BC-5240.50:
+    name: Gestión de las salvaguardas de modelos
+    description: |
+      Salvaguardas técnicas en el modelo y a su alrededor que impiden salidas
+      dañinas, con evidencias de que funcionan.
+    in_scope:
+      - Comportamiento de rechazo del modelo
+      - Clasificadores de seguridad
+      - Filtrado de salidas
+      - Pruebas de eficacia de las salvaguardas
+    out_of_scope:
+      - Aplicación de medidas contra el uso indebido a nivel de cuenta (cubierta por Gestión de la política de uso y el uso indebido de la IA)
+      - Defensa frente a ataques de inyección de prompts y de extracción (cubierta por Gestión de la ciberseguridad de modelos de IA)
+  BC-5240.50.10:
+    name: Política de comportamiento de rechazo
+    description: |
+      Especificación de qué solicitudes debe rechazar un modelo y de qué forma.
+  BC-5240.50.20:
+    name: Gestión de clasificadores de seguridad
+    description: |
+      Desarrollo y ajuste de clasificadores que detectan entradas y salidas
+      dañinas.
+  BC-5240.50.30:
+    name: Salvaguardas de filtrado de salidas
+    description: |
+      Filtros a nivel de sistema que bloquean o modifican las salidas dañinas
+      de los modelos.
+  BC-5240.50.40:
+    name: Pruebas de eficacia de las salvaguardas
+    description: |
+      Medición de la fiabilidad con que las salvaguardas previenen los daños a
+      los que se dirigen.
+  BC-5240.60:
+    name: Decisiones de seguridad del despliegue
+    description: |
+      Decisiones basadas en evidencias sobre si un modelo puede desplegarse,
+      cómo y para quién, y monitoreo continuo de que la decisión sigue siendo
+      válida tras el lanzamiento.
+    in_scope:
+      - Casos de seguridad
+      - Revisión de riesgos previa al despliegue
+      - Decisiones de acceso escalonado y condicionado
+      - Evaluación del riesgo de la publicación de pesos abiertos
+      - Monitoreo de la seguridad posterior al despliegue
+    out_of_scope:
+      - Calendario y empaquetado del lanzamiento comercial (cubiertos por Gestión de la oferta de servicios de IA)
+      - Mecánica del despliegue en el servicio de inferencia (cubierta por Gestión de operaciones de inferencia de modelos de IA)
+  BC-5240.60.10:
+    name: Desarrollo de casos de seguridad de modelos
+    description: |
+      Argumentos estructurados y evidencias de que un modelo es lo bastante
+      seguro para su despliegue.
+  BC-5240.60.20:
+    name: Revisión de riesgos previa al despliegue
+    description: |
+      Revisión formal y decisión sobre el despliegue conforme al marco de
+      seguridad.
+  BC-5240.60.30:
+    name: Decisiones de acceso escalonado
+    description: |
+      Decisiones sobre las etapas de acceso restringido, de evaluadores de
+      confianza y de disponibilidad general.
+  BC-5240.60.40:
+    name: Evaluación de la publicación de pesos abiertos
+    description: |
+      Evaluación de los riesgos irreversibles de publicar los pesos de un
+      modelo.
+  BC-5240.60.50:
+    name: Monitoreo de la seguridad posterior al despliegue
+    description: |
+      Monitoreo de los modelos desplegados ante riesgos emergentes que alteren
+      la decisión de despliegue.
+  BC-5240.70:
+    name: Gestión de incidentes de seguridad
+    description: |
+      Detección, investigación, notificación y aprendizaje a partir de
+      incidentes en los que un modelo causa o está a punto de causar daños
+      graves.
+    in_scope:
+      - Detección de incidentes de seguridad
+      - Investigación de incidentes
+      - Notificación de incidentes críticos a las autoridades
+      - Lecciones aprendidas
+    out_of_scope:
+      - Interrupciones del servicio (cubiertas por Gestión de operaciones de inferencia de modelos de IA)
+      - Ciberincidentes (cubiertos por Gestión de ciberseguridad y Gestión de la ciberseguridad de modelos de IA)
+      - Inventario de obligaciones normativas (cubierto por Gestión del cumplimiento normativo y la transparencia de la IA)
+  BC-5240.70.10:
+    name: Detección de incidentes de seguridad
+    description: |
+      Identificación de los eventos en los que el comportamiento de un modelo
+      causa o pone en riesgo de causar daños graves.
+  BC-5240.70.20:
+    name: Investigación de incidentes de seguridad
+    description: |
+      Investigación de las causas raíz de los incidentes de seguridad y de los
+      cuasiincidentes.
+  BC-5240.70.30:
+    name: Notificación de incidentes críticos
+    description: |
+      Notificación de incidentes de seguridad graves o críticos a las
+      autoridades en los plazos exigidos.
+  BC-5240.70.40:
+    name: Aprendizaje de incidentes de seguridad
+    description: |
+      Incorporación de las lecciones de los incidentes al marco, las
+      salvaguardas y el entrenamiento.

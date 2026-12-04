@@ -1,0 +1,168 @@
+locale: fr
+source: L1-protocol-smart-contract-risk-management.yaml
+entries:
+  BC-5910:
+    name: Gestion des risques liés aux protocoles et aux contrats intelligents
+    description: |
+      Identification, évaluation et maîtrise des risques propres à la technologie des registres distribués — risques de protocole et de consensus, défauts des contrats intelligents, risques liés aux rôles privilégiés et aux mises à niveau, risques des ponts et des oracles, exposition aux protocoles externes et réponse aux exploits on-chain.
+  BC-5910.10:
+    name: Évaluation des risques de protocole
+    description: |
+      Évaluation de la sécurité et de la résilience des réseaux utilisés par l'entreprise.
+    in_scope:
+      - Sécurité du consensus
+      - Concentration des validateurs et de la puissance de hachage
+      - Notation de la maturité des protocoles
+      - Registre des risques de protocole
+    out_of_scope:
+      - Intégrité du marché des jetons (Gestion de l'admission à la négociation des actifs numériques)
+      - Cadre de gestion des risques de l'entreprise (Gestion des risques d'entreprise)
+  BC-5910.10.10:
+    name: Évaluation de la sécurité du consensus
+    description: |
+      Évaluation du coût et de la probabilité des attaques contre le consensus.
+  BC-5910.10.20:
+    name: Analyse de la concentration du réseau
+    description: |
+      Analyse de la concentration des validateurs, du minage ou des logiciels clients.
+  BC-5910.10.30:
+    name: Notation de la maturité des protocoles
+    description: |
+      Notation de la maturité, de la gouvernance et de l'historique des incidents des protocoles.
+  BC-5910.10.40:
+    name: Registre des risques de protocole
+    description: |
+      Registre des risques de protocole et de leurs traitements.
+  BC-5910.20:
+    name: Assurance des contrats intelligents
+    description: |
+      Assurance que les contrats intelligents que l'entreprise déploie ou dont elle dépend sont sécurisés et se comportent comme prévu.
+    in_scope:
+      - Normes de sécurité des contrats
+      - Audits indépendants
+      - Vérification formelle
+      - Programmes de bug bounty
+      - Suivi des certifications
+    out_of_scope:
+      - Développement des contrats (Gestion de l'ingénierie des produits logiciels)
+      - Sécurité applicative des systèmes off-chain (Gestion de la cybersécurité)
+  BC-5910.20.10:
+    name: Normes de sécurité des contrats
+    description: |
+      Exigences de sécurité appliquées aux contrats intelligents.
+  BC-5910.20.20:
+    name: Audit indépendant des contrats
+    description: |
+      Audits de sécurité par des tiers avant et après le déploiement.
+  BC-5910.20.30:
+    name: Vérification formelle
+    description: |
+      Vérification mathématique des propriétés critiques des contrats.
+  BC-5910.20.40:
+    name: Programme de bug bounty
+    description: |
+      Récompenses pour la divulgation responsable des vulnérabilités des contrats.
+  BC-5910.20.50:
+    name: Suivi des certifications des contrats
+    description: |
+      Suivi des niveaux de certification de sécurité atteints par les contrats.
+  BC-5910.30:
+    name: Mise à niveau des contrats et accès privilégiés
+    description: |
+      Maîtrise des personnes habilitées à modifier les contrats déployés ou à exercer des rôles privilégiés.
+    in_scope:
+      - Politique d'évolutivité
+      - Gouvernance des rôles privilégiés
+      - Verrous temporels
+      - Approbation des déploiements
+    out_of_scope:
+      - Décisions commerciales de frappe, de destruction ou de suspension (Gestion de l'émission et du cycle de vie des jetons)
+      - Quorums de signature de conservation (Gestion de la conservation d'actifs numériques)
+  BC-5910.30.10:
+    name: Politique d'évolutivité
+    description: |
+      Politique précisant si et comment les contrats déployés peuvent être mis à niveau.
+  BC-5910.30.20:
+    name: Gouvernance des rôles privilégiés
+    description: |
+      Attribution et contrôle multipartite des rôles d'administration des contrats.
+  BC-5910.30.30:
+    name: Contrôles des verrous temporels de mise à niveau
+    description: |
+      Délais obligatoires et préavis avant l'entrée en vigueur des modifications de contrats.
+  BC-5910.30.40:
+    name: Approbation du déploiement des contrats
+    description: |
+      Point d'approbation avant le déploiement des contrats sur les réseaux de production.
+  BC-5910.40:
+    name: Risques des ponts et des oracles
+    description: |
+      Évaluation et limitation des dépendances envers les ponts inter-chaînes et les flux de données externes.
+    in_scope:
+      - Évaluation de la sécurité des ponts
+      - Évaluation des dépendances envers les oracles
+      - Limites d'exposition inter-chaînes
+    out_of_scope:
+      - Transferts inter-chaînes opérationnels (Gestion des transferts et du règlement d'actifs numériques)
+  BC-5910.40.10:
+    name: Évaluation de la sécurité des ponts
+    description: |
+      Évaluation de la conception, de la conservation et de la sécurité des validateurs des ponts.
+  BC-5910.40.20:
+    name: Évaluation des dépendances envers les oracles
+    description: |
+      Évaluation de la dépendance envers les flux de prix et de données externes.
+  BC-5910.40.30:
+    name: Limites d'exposition inter-chaînes
+    description: |
+      Limites sur les actifs détenus dans des ponts ou qui en dépendent.
+  BC-5910.50:
+    name: Exposition aux protocoles externes
+    description: |
+      Maîtrise de l'exposition qui naît lorsque les actifs de l'entreprise ou des clients interagissent avec des protocoles tiers.
+    in_scope:
+      - Diligence raisonnable sur les protocoles externes
+      - Limites d'exposition aux protocoles
+      - Revue de la couverture des actifs encapsulés
+    out_of_scope:
+      - Exposition de crédit envers les contreparties juridiques (Gestion des marges et des prêts d'actifs numériques)
+  BC-5910.50.10:
+    name: Diligence raisonnable sur les protocoles externes
+    description: |
+      Diligence raisonnable sur les protocoles tiers avant leur utilisation.
+  BC-5910.50.20:
+    name: Limites d'exposition aux protocoles
+    description: |
+      Limites sur les actifs déployés dans des protocoles tiers.
+  BC-5910.50.30:
+    name: Revue de la couverture des actifs encapsulés
+    description: |
+      Revue de la couverture des actifs encapsulés et transférés par pont détenus.
+  BC-5910.60:
+    name: Réponse aux exploits on-chain
+    description: |
+      Détection et confinement des exploits visant les contrats ou protocoles dont dépend l'entreprise, et rétablissement après ceux-ci.
+    in_scope:
+      - Surveillance de l'activité des contrats
+      - Confinement des exploits
+      - Récupération des fonds détournés
+      - Revue post-exploit
+    out_of_scope:
+      - Réponse aux cyberincidents de l'entreprise (Gestion de la cybersécurité)
+      - Traçage des fonds pour les enquêtes (Gestion de la criminalité financière liée aux actifs numériques)
+  BC-5910.60.10:
+    name: Surveillance de l'activité des contrats
+    description: |
+      Surveillance en temps réel des contrats afin de détecter toute activité anormale.
+  BC-5910.60.20:
+    name: Confinement des exploits
+    description: |
+      Suspension, limitation ou isolement des contrats et actifs affectés.
+  BC-5910.60.30:
+    name: Récupération des fonds détournés
+    description: |
+      Coordination visant à récupérer ou geler les fonds détournés par un exploit.
+  BC-5910.60.40:
+    name: Revue post-exploit
+    description: |
+      Analyse des causes profondes et remédiation après un exploit.

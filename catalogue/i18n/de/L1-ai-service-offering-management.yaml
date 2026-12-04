@@ -1,0 +1,216 @@
+locale: de
+source: L1-ai-service-offering-management.yaml
+entries:
+  BC-5270:
+    name: KI-Serviceangebots-Management
+    description: |
+      Definition, Paketierung und Lebenszyklus der KI-Angebote des Anbieters –
+      einschließlich Modellfamilien und -versionen, Zugangsstufen,
+      Anpassungs- und Bereitstellungsoptionen, Lizenzbedingungen und
+      Vertriebskanälen von der Markteinführung bis zu Abkündigung und
+      Außerbetriebnahme.
+  BC-5270.10:
+    name: KI-Angebotsportfolio-Management
+    description: |
+      Stimmiges Portfolio von KI-Angeboten, das auf Kundenbedürfnisse und den
+      Markt ausgerichtet ist.
+    in_scope:
+      - Strategie des Angebotsportfolios
+      - Positionierung der Modelllinien
+      - Angebots-Roadmap
+      - Analyse der Marktpositionierung
+    out_of_scope:
+      - Unternehmensstrategie (abgedeckt durch Strategisches Management)
+      - Preisfestsetzung (abgedeckt durch Preismanagement)
+      - Fähigkeitsziele der Modelle (abgedeckt durch KI-Modellentwicklungs-Management)
+  BC-5270.10.10:
+    name: Strategie des Angebotsportfolios
+    description: |
+      Strategie für den Mix aus angebotenen Modellen, Stufen und
+      Bereitstellungsoptionen.
+  BC-5270.10.20:
+    name: Positionierung der Modelllinien
+    description: |
+      Positionierung jeder Modelllinie nach Fähigkeit, Geschwindigkeit und
+      Kosten.
+  BC-5270.10.30:
+    name: Angebots-Roadmap-Management
+    description: |
+      Roadmap geplanter Markteinführungen, Upgrades und Außerbetriebnahmen.
+  BC-5270.10.40:
+    name: Analyse der Marktpositionierung
+    description: |
+      Analyse der Angebote des Anbieters im Vergleich zu Marktalternativen.
+  BC-5270.20:
+    name: Modellverfügbarkeits-Lebenszyklus
+    description: |
+      Planbare Verfügbarkeit jeder Modellversion für Kunden von der
+      Markteinführung bis zur Außerbetriebnahme, mit geordneter Migration, wenn
+      Modelle abgelöst werden.
+    in_scope:
+      - Bereitschaft zur Markteinführung
+      - Verfügbarkeit von Versionen und Aliasen
+      - Abkündigungszeitpläne
+      - Außerbetriebnahme und Kundenmigration
+    out_of_scope:
+      - Sicherheitsentscheidungen zur Bereitstellung (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+      - Mechanik des Serving-Rollouts (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+  BC-5270.20.10:
+    name: Bereitschaft zur Modell-Markteinführung
+    description: |
+      Prüfungen der kommerziellen Bereitschaft, bevor ein Modell für Kunden
+      verfügbar wird.
+  BC-5270.20.20:
+    name: Verfügbarkeit von Modellversionen
+    description: |
+      Steuerung, welche Versionen und Aliase auf welchen Kanälen verfügbar sind.
+  BC-5270.20.30:
+    name: Planung von Modellabkündigungen
+    description: |
+      Ankündigung und Terminierung von Modellabkündigungen mit den
+      erforderlichen Fristen.
+  BC-5270.20.40:
+    name: Außerbetriebnahme und Migration von Modellen
+    description: |
+      Außerbetriebnahme von Modellen und Unterstützung der Kunden bei der
+      Migration auf Nachfolgemodelle.
+  BC-5270.30:
+    name: Design von Zugangsstufen und Berechtigungen
+    description: |
+      Festlegung der Zugangsstufen, über die Kunden Modelle nutzen, und dessen,
+      wozu jede Stufe berechtigt.
+    in_scope:
+      - Definition von Zugangsstufen
+      - Design von Nutzungslimits
+      - Berechtigungen für Modellfunktionen
+    out_of_scope:
+      - Abonnementvertragsabschluss und Durchsetzung von Berechtigungen zur Laufzeit (abgedeckt durch Abonnement-Lebenszyklus-Management)
+      - Nutzungsmessung und Rechnungsstellung (abgedeckt durch Abonnementabrechnung und -Umsatz-Management)
+  BC-5270.30.10:
+    name: Definition von Zugangsstufen
+    description: |
+      Festlegung von Zugangsstufen für Verbraucher, Entwickler und Unternehmen.
+  BC-5270.30.20:
+    name: Design von Nutzungslimits
+    description: |
+      Gestaltung von Nutzungslimits und -kontingenten je Stufe.
+  BC-5270.30.30:
+    name: Berechtigungen für Modellfunktionen
+    description: |
+      Festlegung, welche Modelle und Modellfunktionen jede Stufe umfasst.
+  BC-5270.40:
+    name: Services zur Modellanpassung
+    description: |
+      Angebote, die die Modelle des Anbieters an die Domäne, die Daten und die
+      Aufgaben eines Kunden anpassen.
+    in_scope:
+      - Fine-Tuning durch Kunden
+      - Programme für kundenspezifische Modelle
+      - Grounding in Kundenwissen
+      - Evaluierungsunterstützung für Kunden
+    out_of_scope:
+      - Eigenes Post-Training des Anbieters (abgedeckt durch KI-Modellentwicklungs-Management)
+      - Kundenakzeptanz und Kundengesundheit (abgedeckt durch Customer Success Management)
+  BC-5270.40.10:
+    name: Fine-Tuning-Service für Kunden
+    description: |
+      Angebot, über das Kunden Modelle mit eigenen Daten per Fine-Tuning
+      anpassen.
+  BC-5270.40.20:
+    name: Programm für kundenspezifische Modelle
+    description: |
+      Individuelle Modellentwicklungsprojekte für strategische Kunden.
+  BC-5270.40.30:
+    name: Grounding in Unternehmenswissen
+    description: |
+      Angebote, die Modellantworten in Kundeninhalten verankern.
+  BC-5270.40.40:
+    name: Evaluierungsunterstützung für Kunden
+    description: |
+      Unterstützung von Kunden bei der Evaluierung von Modellen für ihre
+      eigenen Aufgaben.
+  BC-5270.50:
+    name: Private und souveräne Bereitstellung
+    description: |
+      Bereitstellungsangebote für Kunden, die eine dedizierte, isolierte oder an
+      einen Rechtsraum gebundene Nutzung der Modelle des Anbieters benötigen.
+    in_scope:
+      - Angebote für dedizierte Bereitstellung
+      - Angebote für souveräne und behördliche Bereitstellung
+      - Optionen für Zusagen zur Datenaufbewahrung
+    out_of_scope:
+      - Betrieb dieser Umgebungen (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+      - Mandantenisolation in SaaS-Anwendungen (abgedeckt durch SaaS-Mandanten-Management)
+  BC-5270.50.10:
+    name: Angebot für dedizierte Bereitstellung
+    description: |
+      Angebote, die Kunden isolierte, dedizierte Modellkapazität bereitstellen.
+  BC-5270.50.20:
+    name: Angebot für souveräne Bereitstellung
+    description: |
+      Angebote, die nationale Souveränitäts- und behördliche
+      Sicherheitsanforderungen erfüllen.
+  BC-5270.50.30:
+    name: Optionen für Zusagen zur Datenaufbewahrung
+    description: |
+      Vertragliche Optionen, die Aufbewahrung und Nutzung von Kundeneingaben und
+      -ausgaben begrenzen.
+  BC-5270.60:
+    name: Modelllizenz-Management
+    description: |
+      Lizenzbedingungen, unter denen Modelle und ihre Ausgaben genutzt werden
+      dürfen, und Sicherstellung, dass Lizenznehmer sie einhalten.
+    in_scope:
+      - Gestaltung von Open-Weight-Lizenzen
+      - Kommerzielle Lizenzierung von Gewichten
+      - Bedingungen zu Ausgaberechten und Freistellungen
+      - Lizenzkonformität der Lizenznehmer
+    out_of_scope:
+      - Patente und Marken (abgedeckt durch Schutzrechtsmanagement)
+      - Eingehende Lizenzen für Trainingsinhalte (abgedeckt durch KI-Trainingsdaten-Management)
+  BC-5270.60.10:
+    name: Gestaltung von Open-Weight-Lizenzen
+    description: |
+      Gestaltung der Lizenz und der Nutzungsbeschränkungen für offen
+      veröffentlichte Gewichte.
+  BC-5270.60.20:
+    name: Kommerzielle Lizenzierung von Gewichten
+    description: |
+      Lizenzierung von Modellgewichten an Partner für On-Premises- oder
+      Embedded-Nutzung.
+  BC-5270.60.30:
+    name: Bedingungen zu Ausgaberechten und Freistellungen
+    description: |
+      Bedingungen zum Eigentum an Ausgaben und zu den Kunden angebotenen
+      Freistellungen.
+  BC-5270.60.40:
+    name: Überwachung der Lizenzkonformität
+    description: |
+      Überwachung, dass Lizenznehmer Modelle im Rahmen der Lizenzbedingungen
+      nutzen.
+  BC-5270.70:
+    name: KI-Vertriebskanal-Management
+    description: |
+      Verfügbarkeit der Modelle des Anbieters über Partnerplattformen und
+      Embedded-Vereinbarungen.
+    in_scope:
+      - Vertrieb über Cloud-Plattformen
+      - Partnerschaften für eingebettete Modelle
+      - Befähigung von Channel-Partnern
+    out_of_scope:
+      - Entwicklerportal, SDKs und Einträge auf Software-Marktplätzen (abgedeckt durch Entwicklerplattform und API-Ökosystem)
+      - Direktvertrieb (abgedeckt durch Vertriebsmanagement)
+  BC-5270.70.10:
+    name: Vertrieb über Cloud-Plattformen
+    description: |
+      Verfügbarkeit von Modellen über Cloud-Plattformen von Drittanbietern.
+  BC-5270.70.20:
+    name: Partnerschaften für eingebettete Modelle
+    description: |
+      Partnerschaften, die die Modelle des Anbieters in Produkte und Geräte von
+      Partnern einbetten.
+  BC-5270.70.30:
+    name: Befähigung von KI-Channel-Partnern
+    description: |
+      Befähigung von Channel-Partnern, die Angebote zu verkaufen und zu
+      betreuen.

@@ -1,0 +1,186 @@
+locale: de
+source: L1-token-issuance-lifecycle-management.yaml
+entries:
+  BC-5880:
+    name: Token-Emissions- und Lebenszyklus-Management
+    description: |
+      Gestaltung, Einführung und Betreuung von Token, die vom Unternehmen oder für Emittentenkunden ausgegeben werden, einschließlich tokenisierter Real-World-Assets auf Emissionsebene: Token-Ökonomie, Angebotsdokumente, Primärplatzierung, Angebotsmengenkontrollen und Lebenszyklusereignisse der Inhaber.
+  BC-5880.10:
+    name: Token-Design und -Ökonomie
+    description: |
+      Festlegung der Rechte, der Angebotsmenge und der Zuteilung eines Tokens vor der Emission.
+    in_scope:
+      - Inhaberrechte
+      - Emissionsplan
+      - Vesting und Zuteilung
+      - Einstufungsgutachten auf Emittentenseite
+    out_of_scope:
+      - Einstufung von Drittanbieter-Token für das Listing (Digital-Asset-Listing-Management)
+      - Smart-Contract-Entwicklung (Software-Produktentwicklung Management)
+  BC-5880.10.10:
+    name: Festlegung der Token-Rechte
+    description: |
+      Mit dem Halten des Tokens verbundene Rechte und Pflichten.
+  BC-5880.10.20:
+    name: Gestaltung der Token-Angebotsmenge
+    description: |
+      Anfängliche Angebotsmenge, Emissionsplan und Obergrenzen.
+  BC-5880.10.30:
+    name: Vesting- und Zuteilungsplan
+    description: |
+      Zuteilung von Token an Stakeholder und deren Vesting-Bedingungen.
+  BC-5880.10.40:
+    name: Token-Einstufung durch den Emittenten
+    description: |
+      Rechtliche Einstufung des eigenen Tokens durch den Emittenten.
+  BC-5880.20:
+    name: Angebotsdokumentation
+    description: |
+      Erstellung, Notifizierung und Pflege von Whitepapers und Angebotskommunikation.
+    in_scope:
+      - Erstellung von Whitepapers
+      - Notifizierung an Behörden
+      - Prüfung der Angebotskommunikation
+      - Aktualisierung von Whitepapers
+    out_of_scope:
+      - Prüfung von Whitepapers Dritter (Digital-Asset-Listing-Management)
+      - Allgemeines Marketing (Marketing-Management)
+  BC-5880.20.10:
+    name: Whitepaper-Erstellung
+    description: |
+      Abfassung des Token-Whitepapers mit den vorgeschriebenen Offenlegungen.
+  BC-5880.20.20:
+    name: Whitepaper-Notifizierung
+    description: |
+      Notifizierung oder Genehmigung des Whitepapers bei den zuständigen Behörden.
+  BC-5880.20.30:
+    name: Prüfung der Angebotskommunikation
+    description: |
+      Prüfung von Marketingmitteilungen im Zusammenhang mit dem Angebot.
+  BC-5880.20.40:
+    name: Whitepaper-Pflege
+    description: |
+      Aktualisierung des Whitepapers nach wesentlichen Änderungen.
+  BC-5880.30:
+    name: Primärplatzierung von Token
+    description: |
+      Angebot, Platzierung und Zuteilung neu ausgegebener Token an ihre ersten Inhaber.
+    in_scope:
+      - Öffentliche Angebote und Verkäufe
+      - Platzierung
+      - Sicherung von Zeichnungsgeldern
+      - Zuteilungsaufzeichnungen
+      - Anträge auf Zulassung zum Handel
+    out_of_scope:
+      - Emission von Unternehmensanleihen (Treasury-Management)
+      - Zulassungsentscheidungen des Handelsplatzes (Digital-Asset-Listing-Management)
+  BC-5880.30.10:
+    name: Verwaltung von Token-Verkäufen
+    description: |
+      Verwaltung öffentlicher Angebote und Verkäufe von Token.
+  BC-5880.30.20:
+    name: Token-Platzierung
+    description: |
+      Platzierung von Token bei Anlegern über Intermediäre.
+  BC-5880.30.30:
+    name: Sicherung von Zeichnungsgeldern
+    description: |
+      Sicherung der vor Abschluss des Angebots eingegangenen Gelder.
+  BC-5880.30.40:
+    name: Zuteilungs- und Verteilungsaufzeichnungen
+    description: |
+      Aufzeichnungen über die jedem Inhaber zugeteilten und gelieferten Token.
+  BC-5880.30.50:
+    name: Antrag auf Handelszulassung
+    description: |
+      Anträge auf Zulassung des Tokens zum Handel an Handelsplätzen.
+  BC-5880.40:
+    name: Token-Angebotsmengenkontrolle
+    description: |
+      Steuerung der Befugnis des Emittenten, Token zu erzeugen, zu vernichten, zu pausieren oder zurückzuhalten.
+    in_scope:
+      - Befugnis zu Prägung und Vernichtung (Mint und Burn)
+      - Obergrenzen der Angebotsmenge
+      - Governance der Pausier- und Einfrierfunktion
+      - Token-Reserve des Emittenten
+    out_of_scope:
+      - Prägung von Stablecoins gegen Fiatgeld (Stablecoin-Reserve- und Rücktausch-Management)
+      - Sicherheit privilegierter Vertragsrollen (Protokoll- und Smart-Contract-Risikomanagement)
+      - Einfrieren für Strafverfolgungszwecke (Digital-Asset-Finanzkriminalitäts-Management)
+  BC-5880.40.10:
+    name: Mint- und Burn-Befugnis
+    description: |
+      Regeln dazu, wer Token erzeugen und vernichten darf und wann.
+  BC-5880.40.20:
+    name: Durchsetzung der Angebotsobergrenze
+    description: |
+      Sicherstellung, dass die umlaufende Menge innerhalb festgelegter Grenzen bleibt.
+  BC-5880.40.30:
+    name: Governance der Token-Pausierung
+    description: |
+      Kriterien und Genehmigungen für das Pausieren von Token-Transfers.
+  BC-5880.40.40:
+    name: Token-Reserve des Emittenten
+    description: |
+      Verwaltung der vom Emittenten zurückbehaltenen Token.
+  BC-5880.50:
+    name: Lebenszyklus der Token-Inhaber
+    description: |
+      Ereignisse und Pflichten gegenüber Token-Inhabern nach der Emission.
+    in_scope:
+      - Inhaberregister
+      - Ausschüttungen an Inhaber
+      - Übertragungsbeschränkungen
+      - Fälligkeit und Rückzahlung tokenisierter Instrumente
+      - Inhaberkommunikation
+    out_of_scope:
+      - Nachhandels-Servicing tokenisierter Wertpapiere durch Verwahrer (Kapitalmarktabwicklungs-Management)
+      - Verwahrer-Servicing von Kundenansprüchen (Digital-Asset-Verwahrungs-Management)
+  BC-5880.50.10:
+    name: Token-Inhaberregister
+    description: |
+      Register der Inhaber, soweit es die Rechtsnatur des Tokens erfordert.
+  BC-5880.50.20:
+    name: Ausschüttungsereignisse an Inhaber
+    description: |
+      Zahlung von Erträgen oder sonstigen Ausschüttungen an Inhaber.
+  BC-5880.50.30:
+    name: Regeln für Übertragungsbeschränkungen
+    description: |
+      Im Token verankerte Zulässigkeits- und Übertragungsbeschränkungen.
+  BC-5880.50.40:
+    name: Token-Fälligkeit und -Rückzahlung
+    description: |
+      Rückzahlung von Token bei Fälligkeit oder auf Verlangen des Inhabers.
+  BC-5880.50.50:
+    name: Inhaberkommunikation
+    description: |
+      Mitteilungen und Berichte an Token-Inhaber.
+  BC-5880.60:
+    name: Strukturierung tokenisierter Vermögenswerte
+    description: |
+      Strukturierung von Token, die Real-World-Assets repräsentieren, sodass der Token den Basiswert zuverlässig abbildet.
+    in_scope:
+      - Verknüpfung zwischen Token und Basiswert
+      - Rechtsstruktur der Tokenisierung
+      - Off-Chain-Prüfung des Basiswerts
+      - Registrierung tokenisierter Instrumente
+    out_of_scope:
+      - Management der zugrunde liegenden Immobilien, Fonds oder Wertpapiere (jeweilige Branchen-L1s)
+      - Stablecoins (Stablecoin-Reserve- und Rücktausch-Management)
+  BC-5880.60.10:
+    name: Verknüpfung mit dem Basiswert
+    description: |
+      Mechanismen, die jeden Token an seinen Basiswert binden.
+  BC-5880.60.20:
+    name: Rechtsstruktur der Tokenisierung
+    description: |
+      Rechtliches Vehikel und Dokumentation, die den Token ihren Anspruch verleihen.
+  BC-5880.60.30:
+    name: Off-Chain-Prüfung von Vermögenswerten
+    description: |
+      Unabhängige Prüfung des Bestehens der zugrunde liegenden Vermögenswerte.
+  BC-5880.60.40:
+    name: Registrierung tokenisierter Instrumente
+    description: |
+      Registrierung und Identifizierung tokenisierter Instrumente.

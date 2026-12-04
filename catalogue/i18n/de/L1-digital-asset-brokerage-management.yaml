@@ -1,0 +1,147 @@
+locale: de
+source: L1-digital-asset-brokerage-management.yaml
+entries:
+  BC-5830:
+    name: Digital-Asset-Brokerage-Management
+    description: |
+      Kundenbezogener Handel mit digitalen Vermögenswerten: Umtausch gegen Fiatgeld oder andere digitale Vermögenswerte, Ausführung und Weiterleitung von Kundenaufträgen über Handelsplätze hinweg sowie Request-for-Quote- und OTC-Handel, unter Kontrollen zu Best Execution und Interessenkonflikten.
+  BC-5830.10:
+    name: Digital-Asset-Auftragsausführung
+    description: |
+      Ausführung von Kundenaufträgen zu den bestmöglichen Bedingungen über eigene und fremde Handelsplätze.
+    in_scope:
+      - Annahme von Kundenaufträgen
+      - Routing über Handelsplätze
+      - Best-Execution-Richtlinie
+      - Überprüfung der Ausführungsqualität
+    out_of_scope:
+      - Auftragszusammenführung am eigenen Handelsplatz (Digital-Asset-Handelsplattform-Management)
+      - Auftragsmanagement im Bank-Front-Office (Kapitalmarkthandel-Management)
+  BC-5830.10.10:
+    name: Annahme von Kundenaufträgen
+    description: |
+      Annahme und Validierung von Kundenaufträgen und -weisungen.
+  BC-5830.10.20:
+    name: Auftrags-Routing über mehrere Handelsplätze
+    description: |
+      Weiterleitung von Kundenaufträgen an den Handelsplatz mit dem besten Ergebnis.
+  BC-5830.10.30:
+    name: Best-Execution-Richtlinie
+    description: |
+      Richtlinie, die Ausführungsfaktoren und die Auswahl von Handelsplätzen für Kundenaufträge festlegt.
+  BC-5830.10.40:
+    name: Überprüfung der Ausführungsqualität
+    description: |
+      Regelmäßige Überprüfung der Ausführungsergebnisse anhand der Best-Execution-Richtlinie.
+  BC-5830.20:
+    name: Fiat- und Krypto-Umtausch
+    description: |
+      Umtausch digitaler Vermögenswerte gegen Fiatwährung oder andere digitale Vermögenswerte für Kunden zu quotierten Preisen.
+    in_scope:
+      - Kauf und Verkauf gegen Fiatgeld
+      - Krypto-zu-Krypto-Umtausch
+      - Quotierte Umtausch-Spreads
+      - Sparpläne
+    out_of_scope:
+      - Fiat-Zahlungsinfrastrukturen (Zahlungsverkehrs- und Kartenmanagement)
+      - Unternehmensweites Fremdwährungsrisiko (Treasury-Management)
+  BC-5830.20.10:
+    name: Quotierung für Sofortumtausch
+    description: |
+      Verbindliche Kurse an Kunden für den sofortigen Umtausch.
+  BC-5830.20.20:
+    name: Umtausch-Spread-Management
+    description: |
+      Festlegung und Überwachung der auf Umtauschvorgänge angewendeten Spreads.
+  BC-5830.20.30:
+    name: Krypto-zu-Krypto-Umtausch
+    description: |
+      Direkter Tausch zwischen zwei digitalen Vermögenswerten für Kunden.
+  BC-5830.20.40:
+    name: Sparpläne
+    description: |
+      Planmäßige Käufe digitaler Vermögenswerte durch Kunden.
+  BC-5830.30:
+    name: OTC-Handel
+    description: |
+      Bilateraler Handel mit institutionellen und vermögenden Kunden außerhalb des Orderbuchs.
+    in_scope:
+      - Request-for-Quote-Handel
+      - Blockgeschäfte
+      - Betreuung durch den institutionellen Handelstisch
+      - Bilaterale Abwicklungsbedingungen
+    out_of_scope:
+      - Orderbücher des Handelsplatzes (Digital-Asset-Handelsplattform-Management)
+      - Abwicklung vereinbarter OTC-Geschäfte (Digital-Asset-Transfer- und Abwicklungs-Management)
+  BC-5830.30.10:
+    name: Request-for-Quote-Handel
+    description: |
+      Stellung verbindlicher Geld- und Briefkurse auf Kundenanfrage.
+  BC-5830.30.20:
+    name: Verhandlung von Blockgeschäften
+    description: |
+      Verhandlung großer Geschäfte mit minimaler Marktwirkung.
+  BC-5830.30.30:
+    name: Betreuung durch den institutionellen Handelstisch
+    description: |
+      Beziehungsbetreuung institutioneller Handelskunden.
+  BC-5830.30.40:
+    name: Bilaterale Abwicklungsbedingungen
+    description: |
+      Vereinbarte Abwicklungszeitpunkte, Vorfinanzierung und Kreditbedingungen für OTC-Geschäfte.
+  BC-5830.40:
+    name: Eigenhandelsliquidität und -inventar
+    description: |
+      Steuerung des Handelsinventars und der Liquiditätsquellen des Unternehmens zur Ausführung von Kundengeschäften.
+    in_scope:
+      - Handelsinventar
+      - Absicherung des Kundenflusses
+      - Externe Liquiditätsanbieter
+      - Inventarrisikolimits
+    out_of_scope:
+      - Treasury-Bestände des Unternehmens (Treasury-Management)
+      - Market-Maker-Programme des Handelsplatzes (Digital-Asset-Handelsplattform-Management)
+  BC-5830.40.10:
+    name: Händlerinventar-Management
+    description: |
+      Halten und Umschichten des Inventars an digitalen Vermögenswerten zur Abwicklung von Kundengeschäften.
+  BC-5830.40.20:
+    name: Absicherung des Kundenflusses
+    description: |
+      Absicherung der durch Kundengeschäfte entstehenden Risikopositionen.
+  BC-5830.40.30:
+    name: Beziehungen zu Liquiditätsanbietern
+    description: |
+      Auswahl und Überwachung externer Liquiditätsanbieter.
+  BC-5830.40.40:
+    name: Inventarrisikolimits
+    description: |
+      Limits für Handelspositionen und deren Überwachung.
+  BC-5830.50:
+    name: Brokerage-Verhaltenskontrollen
+    description: |
+      Kontrollen, die den Handel mit Kunden fair halten, wenn das Unternehmen in mehreren Funktionen tätig ist.
+    in_scope:
+      - Kontrollen von Interessenkonflikten
+      - Faire Auftragsbearbeitung und -priorisierung
+      - Kontrollen von Zuwendungen
+      - Aufzeichnungen zur Geschäftsrekonstruktion
+    out_of_scope:
+      - Unternehmensweites Ethik- und Verhaltensprogramm (Compliance-Management)
+      - Überwachung von Marktmissbrauch (Digital-Asset-Handelsplattform-Management)
+  BC-5830.50.10:
+    name: Kontrollen von Handelskonflikten
+    description: |
+      Steuerung von Konflikten zwischen Eigenhandel und Kundenaufträgen.
+  BC-5830.50.20:
+    name: Faire Auftragspriorität
+    description: |
+      Faire Reihenfolge von Kundenaufträgen untereinander und gegenüber dem Unternehmen.
+  BC-5830.50.30:
+    name: Zuwendungskontrollen
+    description: |
+      Beschränkungen von Zahlungen und Vorteilen, die für die Weiterleitung von Kundenaufträgen erhalten werden.
+  BC-5830.50.40:
+    name: Aufzeichnungen zur Geschäftsrekonstruktion
+    description: |
+      Aufzeichnungen, die ausreichen, um jeden Kundenauftrag und seine Ausführung zu rekonstruieren.

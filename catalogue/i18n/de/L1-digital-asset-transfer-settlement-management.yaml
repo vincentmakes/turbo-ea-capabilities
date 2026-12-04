@@ -1,0 +1,174 @@
+locale: de
+source: L1-digital-asset-transfer-settlement-management.yaml
+entries:
+  BC-5860:
+    name: Digital-Asset-Transfer- und Abwicklungs-Management
+    description: |
+      Bewegung digitaler Vermögenswerte auf und zwischen Ledgern für Kunden und das Unternehmen: Einzahlungen, Auszahlungen, Netzwerkgebühren, Finalität und Ausnahmen, Cross-Chain-Transfers sowie Abwicklung von Geschäften und Fiat-Zahlungsseiten.
+  BC-5860.10:
+    name: Einzahlungsgutschrift
+    description: |
+      Erkennung eingehender Transfers und Gutschrift auf Kundensalden, sobald die Abwicklung hinreichend endgültig ist.
+    in_scope:
+      - Erkennung eingehender Transfers
+      - Bestätigungsschwellen
+      - Kundengutschrift
+      - Quarantäne nicht unterstützter Einzahlungen
+    out_of_scope:
+      - Kundenansprüche aus fehlgeleiteten Einzahlungen (Digital-Asset-Kundenmanagement)
+      - Screening eingehender Mittel (Digital-Asset-Finanzkriminalitäts-Management)
+  BC-5860.10.10:
+    name: Erkennung eingehender Transfers
+    description: |
+      Erkennung von Transfers an vom Unternehmen kontrollierte Adressen.
+  BC-5860.10.20:
+    name: Richtlinie für Bestätigungsschwellen
+    description: |
+      Anzahl der je Netzwerk erforderlichen Bestätigungen vor der Gutschrift.
+  BC-5860.10.30:
+    name: Gutschrift von Kundeneinzahlungen
+    description: |
+      Gutschrift bestätigter Einzahlungen auf Kundensalden.
+  BC-5860.10.40:
+    name: Quarantäne nicht unterstützter Einzahlungen
+    description: |
+      Isolierung von Einzahlungen in nicht unterstützten Vermögenswerten oder Netzwerken.
+  BC-5860.20:
+    name: Auszahlungsfreigabe
+    description: |
+      Freigabe ausgehender Kundentransfers innerhalb von Limits und in geordneter Reihenfolge.
+    in_scope:
+      - Auszahlungsvalidierung
+      - Auszahlungslimits und -frequenz
+      - Bündelung
+      - Auszahlungswarteschlangen
+    out_of_scope:
+      - Signaturfreigaben (Digital-Asset-Verwahrungs-Management)
+      - Freigelistete Kundenadressen (Digital-Asset-Kundenmanagement)
+  BC-5860.20.10:
+    name: Validierung von Auszahlungsanträgen
+    description: |
+      Prüfung von Saldo, Adresse und Netzwerk bei Auszahlungsanträgen.
+  BC-5860.20.20:
+    name: Auszahlungslimitkontrollen
+    description: |
+      Kundenbezogene und aggregierte Limits für Auszahlungsbeträge und -häufigkeit.
+  BC-5860.20.30:
+    name: Auszahlungsbündelung
+    description: |
+      Zusammenfassung von Auszahlungen zur Optimierung von Gebühren und Signaturen.
+  BC-5860.20.40:
+    name: Auszahlungswarteschlangen-Management
+    description: |
+      Reihenfolge und Priorisierung ausstehender Auszahlungen.
+  BC-5860.30:
+    name: Netzwerkgebühren-Management
+    description: |
+      Schätzung, Budgetierung und Weiterbelastung der für Transfers an Netzwerke gezahlten Gebühren.
+    in_scope:
+      - Gebührenschätzung
+      - Beschleunigung hängender Transfers
+      - Weiterbelastung von Gebühren an Kunden
+      - Gebührenbudgets
+    out_of_scope:
+      - Offenlegung von Kundengebühren (Digital-Asset-Kundenmanagement)
+      - Unternehmensweite Kostenrechnung (Finanzmanagement)
+  BC-5860.30.10:
+    name: Netzwerkgebührenschätzung
+    description: |
+      Schätzung der Gebühren, die für eine zeitnahe Aufnahme von Transfers erforderlich sind.
+  BC-5860.30.20:
+    name: Beschleunigung hängender Transfers
+    description: |
+      Ersetzung oder Beschleunigung von Transfers, die unbestätigt bleiben.
+  BC-5860.30.30:
+    name: Weiterbelastung von Netzwerkgebühren
+    description: |
+      Rückforderung von Netzwerkgebühren von Kunden.
+  BC-5860.30.40:
+    name: Überwachung des Gebührenbudgets
+    description: |
+      Überwachung der Ausgaben für Netzwerkgebühren im Vergleich zum Budget.
+  BC-5860.40:
+    name: Abwicklungsfinalität und Ausnahmen
+    description: |
+      Sicherstellung der Endgültigkeit von Transfers und Klärung fehlgeschlagener oder rückgängig gemachter Transfers.
+    in_scope:
+      - Finalitätsüberwachung
+      - Reaktion auf Chain-Reorganisationen
+      - Fehlgeschlagene und verworfene Transfers
+      - Ausnahmewarteschlangen
+    out_of_scope:
+      - Netzwerkweite Vorfälle (Blockchain-Netzwerkbetriebs-Management)
+      - Abstimmungsdifferenzen in der Verwahrung (Digital-Asset-Verwahrungs-Management)
+  BC-5860.40.10:
+    name: Überwachung des Finalitätsstatus
+    description: |
+      Verfolgung von Transfers, bis sie die erforderliche Finalität erreichen.
+  BC-5860.40.20:
+    name: Reaktion auf Chain-Reorganisationen
+    description: |
+      Korrektur von Salden nach einer Chain-Reorganisation.
+  BC-5860.40.30:
+    name: Untersuchung fehlgeschlagener Transfers
+    description: |
+      Untersuchung von Transfers, die fehlschlagen, rückgängig gemacht oder verworfen werden.
+  BC-5860.40.40:
+    name: Transfer-Ausnahmewarteschlange
+    description: |
+      Warteschlange und Verantwortlichkeit für ungeklärte Transferausnahmen.
+  BC-5860.50:
+    name: Cross-Chain-Transfer-Management
+    description: |
+      Bewegung von Vermögenswerten zwischen Distributed-Ledger-Netzwerken für Kunden und das Unternehmen.
+    in_scope:
+      - Auswahl von Cross-Chain-Routen
+      - Umwandlung von Wrapped Assets
+      - Verfolgung von Bridge-Transfers
+    out_of_scope:
+      - Bewertung der Bridge-Sicherheit (Protokoll- und Smart-Contract-Risikomanagement)
+  BC-5860.50.10:
+    name: Auswahl von Cross-Chain-Routen
+    description: |
+      Auswahl des Netzwerks und der Route für die Bewegung eines Vermögenswerts.
+  BC-5860.50.20:
+    name: Umwandlung von Wrapped Assets
+    description: |
+      Umwandlung zwischen nativen Vermögenswerten und ihren Wrapped-Darstellungen.
+  BC-5860.50.30:
+    name: Verfolgung von Bridge-Transfers
+    description: |
+      Verfolgung von Transfers, die sich zwischen Netzwerken in Übertragung befinden.
+  BC-5860.60:
+    name: Handels- und Fiat-Abwicklung
+    description: |
+      Abwicklung von Geschäften mit digitalen Vermögenswerten und von Fiat-Zahlungsseiten, die in die Plattform eingehen oder sie verlassen.
+    in_scope:
+      - Abwicklung von OTC- und handelsplatzübergreifenden Geschäften
+      - Off-Exchange-Abwicklungsvereinbarungen
+      - Abwicklung von Fiat-On-Ramp und -Off-Ramp
+      - Abwicklung mit Bankpartnern
+    out_of_scope:
+      - Fiat-Zahlungsverarbeitung (Zahlungsverkehrs- und Kartenmanagement)
+      - Bankkontoverwaltung (Treasury-Management)
+      - Wertpapierabwicklung (Kapitalmarktabwicklungs-Management)
+  BC-5860.60.10:
+    name: OTC-Geschäftsabwicklung
+    description: |
+      Lieferung von Vermögenswerten und Geldern für vereinbarte bilaterale Geschäfte.
+  BC-5860.60.20:
+    name: Off-Exchange-Abwicklungsvereinbarungen
+    description: |
+      Vereinbarungen, die Kunden den Handel an Handelsplätzen ermöglichen, während die Vermögenswerte bei einem Verwahrer verbleiben.
+  BC-5860.60.30:
+    name: Fiat-On-Ramp-Abwicklung
+    description: |
+      Zuordnung eingehender Fiatgelder zu Kundensalden.
+  BC-5860.60.40:
+    name: Fiat-Off-Ramp-Abwicklung
+    description: |
+      Auszahlung von Fiat-Erlösen auf Bankkonten der Kunden.
+  BC-5860.60.50:
+    name: Abwicklung mit Bankpartnern
+    description: |
+      Abwicklung und Positionsabgleich mit Fiat-Bankpartnern.

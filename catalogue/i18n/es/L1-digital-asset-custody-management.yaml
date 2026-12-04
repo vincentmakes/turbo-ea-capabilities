@@ -1,0 +1,188 @@
+locale: es
+source: L1-digital-asset-custody-management.yaml
+entries:
+  BC-5850:
+    name: Gestión de custodia de activos digitales
+    description: |
+      Salvaguarda y administración de activos digitales por cuenta de los clientes y de la
+      empresa: control de las claves de firma, estructura de monederos, segregación, registros
+      de activos de clientes, conciliación y evidencia de reservas, y servicios a los activos.
+  BC-5850.10:
+    name: Gestión del ciclo de vida de claves
+    description: |
+      Generación, almacenamiento, copia de seguridad, rotación y destrucción seguras de las
+      claves que controlan los activos digitales de los clientes y de la empresa.
+    in_scope:
+      - "Ceremonias de generación de claves"
+      - "Copia de seguridad y almacenamiento de claves"
+      - "Custodios de fragmentos de claves"
+      - "Rotación y destrucción de claves"
+    out_of_scope:
+      - "Criptografía corporativa y PKI (Gestión de ciberseguridad)"
+      - "Claves de firma de validadores (Gestión de operaciones de redes blockchain)"
+  BC-5850.10.10:
+    name: Ceremonia de generación de claves
+    description: |
+      Generación controlada y atestiguada de las claves de custodia.
+  BC-5850.10.20:
+    name: Copia de seguridad y almacenamiento de claves
+    description: |
+      Copia de seguridad geográficamente resiliente y almacenamiento seguro del material
+      criptográfico.
+  BC-5850.10.30:
+    name: Custodia de fragmentos de claves
+    description: |
+      Designación y supervisión de las personas que custodian fragmentos de claves.
+  BC-5850.10.40:
+    name: Rotación y destrucción de claves
+    description: |
+      Rotación y destrucción segura del material criptográfico retirado.
+  BC-5850.20:
+    name: Gobierno de la autorización de firmas
+    description: |
+      Normas que determinan quién puede autorizar los movimientos de activos custodiados y en
+      qué condiciones.
+    in_scope:
+      - "Quórums de firma"
+      - "Políticas de aprobación de transacciones"
+      - "Mecanismos de firma de emergencia"
+      - "Recertificación del acceso de los firmantes"
+    out_of_scope:
+      - "Límites y colas de retirada (Gestión de transferencia y liquidación de activos digitales)"
+      - "Gestión de accesos corporativa (Gestión de ciberseguridad)"
+  BC-5850.20.10:
+    name: Política de quórum de firma
+    description: |
+      Número y funciones de los aprobadores necesarios para firmar transferencias.
+  BC-5850.20.20:
+    name: Política de aprobación de transacciones
+    description: |
+      Normas sobre importes, destinos y plazos que exigen una aprobación adicional.
+  BC-5850.20.30:
+    name: Mecanismos de firma de emergencia
+    description: |
+      Mecanismos acordados previamente para firmar cuando los aprobadores habituales no están
+      disponibles.
+  BC-5850.20.40:
+    name: Recertificación del acceso de los firmantes
+    description: |
+      Revisión periódica de quién ostenta la facultad de firma.
+  BC-5850.30:
+    name: Estructura y niveles de monederos
+    description: |
+      Diseño y operación del conjunto de monederos de la empresa en los niveles en línea y
+      fuera de línea.
+    in_scope:
+      - "Política de niveles caliente, templado y frío"
+      - "Reequilibrio entre niveles"
+      - "Generación de direcciones de depósito"
+      - "Inventario de monederos"
+    out_of_scope:
+      - "Direcciones externas de clientes (Gestión de clientes de activos digitales)"
+      - "Construcción y difusión de transferencias (Gestión de transferencia y liquidación de activos digitales)"
+  BC-5850.30.10:
+    name: Política de niveles de monederos
+    description: |
+      Proporción de activos mantenida en cada nivel y controles aplicables a cada uno.
+  BC-5850.30.20:
+    name: Umbrales de reequilibrio de monederos
+    description: |
+      Umbrales y aprobaciones para mover activos entre niveles.
+  BC-5850.30.30:
+    name: Generación de direcciones de depósito
+    description: |
+      Emisión de direcciones de depósito a los clientes.
+  BC-5850.30.40:
+    name: Registro de inventario de monederos
+    description: |
+      Registro de todos los monederos, su finalidad, responsable y controles.
+  BC-5850.40:
+    name: Segregación y registros de activos de clientes
+    description: |
+      Mecanismos jurídicos y de registro que mantienen los activos digitales de los clientes
+      identificables y protegidos frente a los acreedores de la empresa.
+    in_scope:
+      - "Modelos ómnibus y segregados"
+      - "Libro de derechos de los clientes"
+      - "Mecanismos de protección frente a la insolvencia"
+      - "Supervisión de subcustodios"
+    out_of_scope:
+      - "Custodia de valores a través de depositarios centrales de valores (Operaciones en mercados de capitales)"
+      - "Segregación de las reservas de stablecoins (Gestión de reservas y reembolso de stablecoins)"
+  BC-5850.40.10:
+    name: Diseño del modelo de segregación
+    description: |
+      Elección entre estructuras de tenencia ómnibus o segregadas individualmente.
+  BC-5850.40.20:
+    name: Libro de derechos de los clientes
+    description: |
+      Libros y registros de los derechos sobre activos digitales de cada cliente.
+  BC-5850.40.30:
+    name: Mecanismos de protección de activos de clientes
+    description: |
+      Protecciones fiduciarias, de aislamiento concursal y contractuales de los activos de los
+      clientes.
+  BC-5850.40.40:
+    name: Supervisión de subcustodios
+    description: |
+      Diligencia debida y seguimiento de los custodios externos.
+  BC-5850.50:
+    name: Conciliación y reservas de custodia
+    description: |
+      Evidencia de que las tenencias registradas en la cadena coinciden con los derechos de los
+      clientes y los pasivos de la empresa.
+    in_scope:
+      - "Conciliación entre la cadena y el libro interno"
+      - "Resolución de descuadres"
+      - "Prueba de reservas"
+      - "Exhaustividad de los pasivos frente a clientes"
+    out_of_scope:
+      - "Atestación de reservas de stablecoins (Gestión de reservas y reembolso de stablecoins)"
+      - "Conciliación del libro mayor (Gestión financiera)"
+  BC-5850.50.10:
+    name: Conciliación de saldos en cadena
+    description: |
+      Conciliación de los saldos en cadena con los registros de los clientes y de la empresa.
+  BC-5850.50.20:
+    name: Resolución de descuadres de conciliación
+    description: |
+      Investigación y resolución de las diferencias de conciliación.
+  BC-5850.50.30:
+    name: Atestación de prueba de reservas
+    description: |
+      Evidencia independiente de que los activos mantenidos cubren los pasivos frente a los
+      clientes.
+  BC-5850.50.40:
+    name: Verificación de la exhaustividad de pasivos
+    description: |
+      Verificación de que todos los pasivos frente a clientes se incluyen en la evidencia de
+      reservas.
+  BC-5850.60:
+    name: Servicios a activos en custodia
+    description: |
+      Administración de los eventos que afectan a los activos custodiados por cuenta de sus
+      titulares.
+    in_scope:
+      - "Derechos derivados de bifurcaciones y airdrops"
+      - "Migraciones de tokens"
+      - "Votaciones de gobernanza por cuenta de clientes"
+      - "Recuperación técnica de activos mal dirigidos"
+    out_of_scope:
+      - "Decisiones de soporte de eventos de red (Gestión de admisión a negociación de activos digitales)"
+      - "Recompensas de staking (Gestión de staking de activos digitales)"
+  BC-5850.60.10:
+    name: Derechos por bifurcaciones y airdrops
+    description: |
+      Cálculo y abono de los derechos de los clientes derivados de bifurcaciones y airdrops.
+  BC-5850.60.20:
+    name: Servicios de migración de tokens
+    description: |
+      Conversión de las tenencias de los clientes durante migraciones de contratos o de redes.
+  BC-5850.60.30:
+    name: Votaciones de gobernanza de clientes
+    description: |
+      Ejercicio de los votos de gobernanza en cadena según las instrucciones de los clientes.
+  BC-5850.60.40:
+    name: Recuperación de activos mal dirigidos
+    description: |
+      Recuperación técnica de activos enviados a direcciones o redes no admitidas.

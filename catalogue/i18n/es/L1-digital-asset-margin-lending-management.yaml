@@ -1,0 +1,168 @@
+locale: es
+source: L1-digital-asset-margin-lending-management.yaml
+entries:
+  BC-5840:
+    name: Gestión de margen y préstamos de activos digitales
+    description: |
+      Concesión de apalancamiento y crédito contra garantías en activos digitales: negociación
+      con margen, liquidación forzosa automatizada, préstamos y tomas en préstamo garantizados y
+      los recursos ante incumplimientos que absorben los déficits.
+  BC-5840.10:
+    name: Gestión de cuentas de margen
+    description: |
+      Condiciones y requisitos con arreglo a los cuales los clientes mantienen posiciones
+      apalancadas en activos digitales.
+    in_scope:
+      - "Margen inicial y de mantenimiento"
+      - "Límites de apalancamiento"
+      - "Modalidades de margen cruzado y aislado"
+      - "Notificación de llamadas de margen"
+    out_of_scope:
+      - "Margen de la cámara de compensación (Operaciones en mercados de capitales)"
+      - "Elegibilidad de los clientes para el apalancamiento (Gestión de clientes de activos digitales)"
+  BC-5840.10.10:
+    name: Calibración del modelo de margen
+    description: |
+      Calibración de los requisitos de margen inicial y de mantenimiento.
+  BC-5840.10.20:
+    name: Fijación de límites de apalancamiento
+    description: |
+      Apalancamiento máximo por producto, activo y categoría de cliente.
+  BC-5840.10.30:
+    name: Margen cruzado y aislado
+    description: |
+      Normas para compartir o aislar las garantías entre posiciones.
+  BC-5840.10.40:
+    name: Notificación de llamadas de margen
+    description: |
+      Aviso oportuno a los clientes que se aproximan a los umbrales de margen.
+  BC-5840.20:
+    name: Valoración de garantías y recortes
+    description: |
+      Elegibilidad, valoración y recortes de las garantías en activos digitales y en moneda
+      fiduciaria.
+    in_scope:
+      - "Lista de garantías admisibles"
+      - "Recortes"
+      - "Límites de concentración"
+      - "Fuentes de precios de las garantías"
+    out_of_scope:
+      - "Publicación de datos del centro de negociación (Gestión de plataformas de negociación de activos digitales)"
+      - "Optimización de garantías bancarias (Operaciones en mercados de capitales)"
+  BC-5840.20.10:
+    name: Lista de garantías admisibles
+    description: |
+      Relación de activos aceptados como garantía y sus condiciones.
+  BC-5840.20.20:
+    name: Calibración de recortes de garantías
+    description: |
+      Recortes que reflejan la volatilidad y la liquidez de cada activo de garantía.
+  BC-5840.20.30:
+    name: Límites de concentración de garantías
+    description: |
+      Límites a la dependencia de un único activo de garantía.
+  BC-5840.20.40:
+    name: Obtención de precios de garantías
+    description: |
+      Precios de referencia robustos utilizados para valorar las garantías.
+  BC-5840.30:
+    name: Gestión de liquidaciones forzosas e incumplimientos
+    description: |
+      Cierre de las posiciones con garantía insuficiente y asignación de las pérdidas
+      resultantes.
+    in_scope:
+      - "Umbrales de liquidación forzosa"
+      - "Liquidación forzosa de posiciones"
+      - "Desapalancamiento automático"
+      - "Fondos de seguro"
+      - "Socialización de pérdidas"
+    out_of_scope:
+      - "Suspensiones de negociación (Gestión de plataformas de negociación de activos digitales)"
+      - "Cobro de créditos de la empresa (Gestión financiera)"
+  BC-5840.30.10:
+    name: Seguimiento de umbrales de liquidación forzosa
+    description: |
+      Seguimiento continuo de las posiciones frente a los umbrales de liquidación forzosa.
+  BC-5840.30.20:
+    name: Liquidación forzosa de posiciones
+    description: |
+      Cierre ordenado de las posiciones que incumplen los requisitos de mantenimiento.
+  BC-5840.30.30:
+    name: Gobierno del desapalancamiento automático
+    description: |
+      Normas para reducir las posiciones contrarias cuando se agotan los recursos ante
+      incumplimientos.
+  BC-5840.30.40:
+    name: Gestión del fondo de seguro
+    description: |
+      Dotación, uso y divulgación del fondo de seguro ante incumplimientos.
+  BC-5840.30.50:
+    name: Política de socialización de pérdidas
+    description: |
+      Política de asignación de las pérdidas residuales entre los participantes.
+  BC-5840.40:
+    name: Préstamos de activos digitales
+    description: |
+      Préstamo y toma en préstamo de activos digitales y de moneda fiduciaria garantizados con
+      activos digitales.
+    in_scope:
+      - "Préstamos a clientes con garantía en criptoactivos"
+      - "Toma en préstamo de activos de clientes en programas de préstamo"
+      - "Préstamo institucional de activos digitales"
+      - "Consentimiento para la reutilización de garantías"
+    out_of_scope:
+      - "Análisis de crédito en moneda fiduciaria (Gestión de crédito y préstamos)"
+      - "Préstamo de valores (Operaciones en mercados de capitales)"
+      - "Programas de staking (Gestión de staking de activos digitales)"
+  BC-5840.40.10:
+    name: Originación de préstamos con garantía en criptoactivos
+    description: |
+      Originación de préstamos garantizados con activos digitales.
+  BC-5840.40.20:
+    name: Seguimiento de garantías de préstamos
+    description: |
+      Seguimiento de la relación préstamo-valor y de las aportaciones adicionales de garantía
+      durante la vida del préstamo.
+  BC-5840.40.30:
+    name: Toma en préstamo de activos institucionales
+    description: |
+      Toma en préstamo de activos digitales de prestamistas institucionales.
+  BC-5840.40.40:
+    name: Programa de préstamo de clientes
+    description: |
+      Programas mediante los cuales los clientes prestan sus activos a la empresa o a terceros.
+  BC-5840.40.50:
+    name: Consentimiento para la reutilización de garantías
+    description: |
+      Consentimiento del cliente y límites para la reutilización de los activos pignorados.
+  BC-5840.50:
+    name: Exposición crediticia y límites
+    description: |
+      Medición y limitación de la exposición crediticia frente a contrapartes y clientes de
+      activos digitales.
+    in_scope:
+      - "Evaluación crediticia de contrapartes"
+      - "Líneas de crédito"
+      - "Agregación de exposiciones"
+      - "Escalado de excesos de límites"
+    out_of_scope:
+      - "Riesgo de crédito de contraparte bancario (Gestión del riesgo bancario)"
+      - "Apetito de riesgo de la empresa (Gestión del riesgo empresarial)"
+  BC-5840.50.10:
+    name: Evaluación crediticia de contrapartes
+    description: |
+      Evaluación de la solvencia de los clientes institucionales y las contrapartes.
+  BC-5840.50.20:
+    name: Administración de líneas de crédito
+    description: |
+      Aprobación y mantenimiento de las líneas de crédito y de las exenciones de
+      prefinanciación.
+  BC-5840.50.30:
+    name: Agregación de exposiciones
+    description: |
+      Agregación de la exposición entre centros de negociación, productos y entidades
+      jurídicas.
+  BC-5840.50.40:
+    name: Escalado de excesos de límites
+    description: |
+      Escalado y corrección de los excesos de los límites de crédito.

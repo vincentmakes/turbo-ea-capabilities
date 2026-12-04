@@ -1,0 +1,188 @@
+locale: es
+source: L1-blockchain-network-operations-management.yaml
+entries:
+  BC-5900:
+    name: Gestión de operaciones de redes blockchain
+    description: |
+      Operación de la participación de la empresa en redes de registro distribuido: nodos,
+      validadores y secuenciadores, servicios de acceso a datos del registro, software cliente y
+      actualizaciones de red, participación en el gobierno de protocolos y resiliencia a nivel
+      de red.
+  BC-5900.10:
+    name: Operaciones de infraestructura de nodos
+    description: |
+      Operación de nodos completos y de archivo que proporcionan a la empresa una visión
+      independiente de cada registro admitido.
+    in_scope:
+      - "Aprovisionamiento de nodos"
+      - "Salud de los nodos"
+      - "Sincronización del registro"
+      - "Diversidad de nodos entre ubicaciones y proveedores"
+    out_of_scope:
+      - "Alojamiento general y operaciones en la nube (Gestión de tecnología de la información)"
+      - "Fiabilidad del servicio SaaS (Gestión de operaciones de plataforma SaaS)"
+  BC-5900.10.10:
+    name: Aprovisionamiento de la flota de nodos
+    description: |
+      Aprovisionamiento y configuración de nodos para cada red admitida.
+  BC-5900.10.20:
+    name: Monitorización de la salud de los nodos
+    description: |
+      Monitorización de la disponibilidad, la sincronización y el rendimiento de los nodos.
+  BC-5900.10.30:
+    name: Sincronización de datos del registro
+    description: |
+      Sincronización inicial y continua del estado del registro.
+  BC-5900.10.40:
+    name: Gestión de la diversidad de nodos
+    description: |
+      Diversidad de ubicaciones de alojamiento y de proveedores para los nodos.
+  BC-5900.20:
+    name: Operaciones de validadores y secuenciadores
+    description: |
+      Participación en la producción y ordenación de bloques con el staking propio de la empresa
+      y el delegado.
+    in_scope:
+      - "Operaciones de firma de validadores"
+      - "Participación en la producción de bloques"
+      - "Prevención del slashing"
+      - "Operación de secuenciadores"
+      - "Rendimiento de los validadores"
+    out_of_scope:
+      - "Condiciones y recompensas de staking de clientes (Gestión de staking de activos digitales)"
+      - "Claves de firma de custodia (Gestión de custodia de activos digitales)"
+  BC-5900.20.10:
+    name: Operaciones con claves de validadores
+    description: |
+      Operación segura de las claves de firma de los validadores.
+  BC-5900.20.20:
+    name: Participación en la producción de bloques
+    description: |
+      Propuesta y atestación de bloques.
+  BC-5900.20.30:
+    name: Controles de prevención del slashing
+    description: |
+      Controles que impiden la doble firma y otros comportamientos penalizados.
+  BC-5900.20.40:
+    name: Operaciones de secuenciadores
+    description: |
+      Ordenación de transacciones en las redes operadas por la empresa.
+  BC-5900.20.50:
+    name: Monitorización del rendimiento de validadores
+    description: |
+      Monitorización del tiempo de actividad, las funciones no cumplidas y las recompensas.
+  BC-5900.30:
+    name: Servicios de acceso a datos de la red
+    description: |
+      Suministro de un acceso fiable a los datos del registro para los sistemas internos y los
+      consumidores externos.
+    in_scope:
+      - "Puntos de acceso de llamada a procedimiento remoto"
+      - "Indexación de datos del registro"
+      - "Archivos históricos"
+      - "Niveles de servicio de acceso a datos"
+    out_of_scope:
+      - "Productos comerciales de analítica y datos (sector de servicios de datos e información)"
+      - "Programas de API públicas (Gestión de la plataforma de desarrolladores y ecosistema de API)"
+  BC-5900.30.10:
+    name: Puntos de acceso de llamada a procedimiento remoto
+    description: |
+      Puntos de acceso para consultar el estado del registro y enviar transacciones.
+  BC-5900.30.20:
+    name: Indexación de datos del registro
+    description: |
+      Indexación de los datos del registro para consultas eficientes.
+  BC-5900.30.30:
+    name: Archivo histórico del registro
+    description: |
+      Conservación de los datos históricos completos del registro.
+  BC-5900.30.40:
+    name: Niveles de servicio de acceso a datos
+    description: |
+      Niveles de servicio para el acceso a los datos del registro.
+  BC-5900.40:
+    name: Software cliente y actualizaciones de red
+    description: |
+      Selección y actualización oportuna del software cliente de los nodos, incluidas las
+      actualizaciones de red programadas.
+    in_scope:
+      - "Diversidad de software cliente"
+      - "Gestión de versiones"
+      - "Preparación para bifurcaciones duras"
+      - "Participación en redes de prueba"
+    out_of_scope:
+      - "Publicación del software propio de la empresa (Gestión de tecnología de la información)"
+      - "Decisiones de soporte de bifurcaciones controvertidas (Gestión de admisión a negociación de activos digitales)"
+  BC-5900.40.10:
+    name: Diversidad de software cliente
+    description: |
+      Uso de varias implementaciones de cliente independientes.
+  BC-5900.40.20:
+    name: Gestión de versiones del cliente
+    description: |
+      Seguimiento y actualización de las versiones del software cliente.
+  BC-5900.40.30:
+    name: Preparación para bifurcaciones duras
+    description: |
+      Preparación para las actualizaciones de protocolo programadas.
+  BC-5900.40.40:
+    name: Participación en redes de prueba
+    description: |
+      Participación en redes de prueba antes de las actualizaciones.
+  BC-5900.50:
+    name: Participación en el gobierno de protocolos
+    description: |
+      Voz propia de la empresa en la evolución de los protocolos de los que depende.
+    in_scope:
+      - "Seguimiento de propuestas de mejora"
+      - "Votación con las tenencias propias de la empresa"
+      - "Relación con la comunidad del protocolo"
+      - "Programas de subvenciones al ecosistema"
+    out_of_scope:
+      - "Votación por cuenta de clientes (Gestión de custodia de activos digitales)"
+      - "Actividades de representación de asociaciones sectoriales (Gestión de las comunicaciones corporativas)"
+  BC-5900.50.10:
+    name: Seguimiento de propuestas de mejora
+    description: |
+      Seguimiento y evaluación del impacto de las propuestas de cambio de protocolo.
+  BC-5900.50.20:
+    name: Votación de gobernanza por cuenta propia
+    description: |
+      Votación con los tokens propios de la empresa en las decisiones sobre el protocolo.
+  BC-5900.50.30:
+    name: Relación con la comunidad del protocolo
+    description: |
+      Participación en las comunidades de desarrolladores y validadores.
+  BC-5900.50.40:
+    name: Programas de subvenciones al ecosistema
+    description: |
+      Subvenciones que financian el desarrollo de los protocolos de los que depende la empresa.
+  BC-5900.60:
+    name: Incidentes y resiliencia de la red
+    description: |
+      Detección de los fallos a nivel de red que afectan a la empresa y respuesta coordinada a
+      ellos.
+    in_scope:
+      - "Vigilancia de la salud de la red"
+      - "Respuesta a fallos de consenso"
+      - "Recuperación coordinada de la red"
+      - "Pruebas de resiliencia de los nodos"
+    out_of_scope:
+      - "Respuesta a ciberincidentes de la empresa (Gestión de ciberseguridad)"
+      - "Ataques a contratos inteligentes (Gestión de riesgos de protocolos y contratos inteligentes)"
+  BC-5900.60.10:
+    name: Vigilancia de la salud de la red
+    description: |
+      Seguimiento de indicadores de toda la red, como retrasos en la firmeza y paradas.
+  BC-5900.60.20:
+    name: Respuesta a fallos de consenso
+    description: |
+      Respuesta a paradas, bifurcaciones y fallos de consenso.
+  BC-5900.60.30:
+    name: Recuperación coordinada de la red
+    description: |
+      Coordinación con otros operadores para restablecer una red.
+  BC-5900.60.40:
+    name: Pruebas de resiliencia de los nodos
+    description: |
+      Pruebas de conmutación por error y de recuperación de la infraestructura de nodos.

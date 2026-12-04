@@ -1,0 +1,174 @@
+locale: de
+source: L1-stablecoin-reserve-redemption-management.yaml
+entries:
+  BC-5890:
+    name: Stablecoin-Reserve- und Rücktausch-Management
+    description: |
+      Wahrung des Anspruchs der Stablecoin-Inhaber zum Nennwert: Primäremission und Rücktausch, Zusammensetzung und Verwahrung der Reservevermögenswerte, Stabilität der Kursbindung, Offenlegung und Testierung der Reserven sowie Sanierung und geordnete Abwicklung.
+  BC-5890.10:
+    name: Primäremission und Rücktausch
+    description: |
+      Ausgabe von Stablecoins gegen erhaltene Gelder und deren Rücktausch zum Nennwert.
+    in_scope:
+      - Rücktauschrechte der Inhaber
+      - Prägung gegen Fiatgeld
+      - Abwicklung des Rücktauschs zum Nennwert
+      - Rücktauschgebühren
+      - Zulässigkeit direkter Inhaber
+    out_of_scope:
+      - Allgemeine Steuerung der Token-Angebotsmenge (Token-Emissions- und Lebenszyklus-Management)
+      - Fiat-Zahlungsinfrastrukturen (Zahlungsverkehrs- und Kartenmanagement)
+  BC-5890.10.10:
+    name: Verwaltung der Rücktauschrechte
+    description: |
+      Verwaltung der vertraglichen und gesetzlichen Rücktauschrechte der Inhaber.
+  BC-5890.10.20:
+    name: Fiatgedeckte Prägung
+    description: |
+      Ausgabe neuer Stablecoins ausschließlich gegen erhaltene Reservegelder.
+  BC-5890.10.30:
+    name: Abwicklung des Rücktauschs zum Nennwert
+    description: |
+      Fristgerechte Zahlung des Nennwerts beim Rücktausch.
+  BC-5890.10.40:
+    name: Rücktauschgebühren-Richtlinie
+    description: |
+      Gegebenenfalls bei Ausgabe und Rücktausch erhobene Gebühren.
+  BC-5890.10.50:
+    name: Zulässigkeit direkter Inhaber
+    description: |
+      Onboarding und Zulässigkeit von Inhabern, die direkt prägen und zurücktauschen.
+  BC-5890.20:
+    name: Reservevermögens-Management
+    description: |
+      Zusammensetzung, Qualität und Anlage der Vermögenswerte, die umlaufende Stablecoins decken.
+    in_scope:
+      - Zulässige Reservevermögenswerte
+      - Zusammensetzungs- und Laufzeitlimits
+      - Reserveanlage
+      - Reserveerträge
+    out_of_scope:
+      - Unternehmensliquidität und -anlagen (Treasury-Management)
+      - Liquiditätspuffer von Banken (Treasury und Aktiv-Passiv-Steuerung)
+  BC-5890.20.10:
+    name: Richtlinie für zulässige Reservevermögenswerte
+    description: |
+      In der Reserve zugelassene Vermögenswerte und ihre Qualitätskriterien.
+  BC-5890.20.20:
+    name: Limits für die Reservezusammensetzung
+    description: |
+      Konzentrations- und Laufzeitlimits für Reservebestände.
+  BC-5890.20.30:
+    name: Reserveanlagebetrieb
+    description: |
+      Anlage und Wiederanlage von Reservevermögenswerten im Rahmen der Richtlinie.
+  BC-5890.20.40:
+    name: Zuordnung von Reserveerträgen
+    description: |
+      Zuordnung der auf Reservevermögenswerte erzielten Erträge.
+  BC-5890.30:
+    name: Reserveverwahrung und -trennung
+    description: |
+      Verwahrung der Reservevermögenswerte getrennt vom eigenen Vermögen des Emittenten.
+    in_scope:
+      - Getrennte Reservekonten
+      - Reserveverwahrer
+      - Insolvenzferne
+      - Diversifizierung der Bankpartner
+    out_of_scope:
+      - Trennung digitaler Kundenvermögenswerte (Digital-Asset-Verwahrungs-Management)
+      - Management von Bankbeziehungen (Treasury-Management)
+  BC-5890.30.10:
+    name: Getrennte Reservekonten
+    description: |
+      Konten, die Reservevermögenswerte getrennt von den Mitteln des Emittenten halten.
+  BC-5890.30.20:
+    name: Überwachung der Reserveverwahrer
+    description: |
+      Auswahl und Überwachung der Verwahrer, die Reservevermögenswerte halten.
+  BC-5890.30.30:
+    name: Insolvenzferne der Reserven
+    description: |
+      Rechtlicher Schutz der Reserven zugunsten der Inhaber bei Insolvenz des Emittenten.
+  BC-5890.30.40:
+    name: Diversifizierung der Reservebanken
+    description: |
+      Verteilung der Reserveeinlagen auf mehrere Bankpartner.
+  BC-5890.40:
+    name: Kursbindungsstabilität und Liquidität
+    description: |
+      Erhalt des Werts des Stablecoins und der Fähigkeit des Emittenten, Rücktauschforderungen auch unter Stress zu erfüllen.
+    in_scope:
+      - Überwachung von Abweichungen von der Kursbindung
+      - Liquiditätspuffer
+      - Stresstests für Rücktauschforderungen
+      - Reaktion auf De-Pegging
+    out_of_scope:
+      - Unternehmensweite Liquiditätsprognose (Treasury-Management)
+      - Marktkontrollen an Handelsplätzen (Digital-Asset-Handelsplattform-Management)
+  BC-5890.40.10:
+    name: Überwachung von Kursbindungsabweichungen
+    description: |
+      Überwachung der Sekundärmarktpreise im Vergleich zum Nennwert.
+  BC-5890.40.20:
+    name: Liquiditätspuffer für Rücktausch
+    description: |
+      Liquide Reserven zur Erfüllung von Rücktauschforderungen am selben Tag.
+  BC-5890.40.30:
+    name: Rücktausch-Stresstests
+    description: |
+      Stressszenarien für massenhafte Rücktauschforderungen.
+  BC-5890.40.40:
+    name: De-Peg-Reaktionsplan
+    description: |
+      Vorab vereinbarte Maßnahmen, wenn der Stablecoin abseits des Nennwerts gehandelt wird.
+  BC-5890.50:
+    name: Reserveoffenlegung und -testierung
+    description: |
+      Öffentliche und aufsichtliche Nachweise über umlaufende Token, die Zusammensetzung der Reserven und die Kontrollen des Emittenten.
+    in_scope:
+      - Berichte zur Reservezusammensetzung
+      - Berichte zu umlaufenden Token
+      - Unabhängige Reservetestate
+      - Testierung der Kontrollen über Token-Operationen
+    out_of_scope:
+      - Reservennachweis für verwahrtes Kundenvermögen (Digital-Asset-Verwahrungs-Management)
+      - Gesetzliche Jahresabschlüsse (Finanzmanagement)
+  BC-5890.50.10:
+    name: Berichterstattung zur Reservezusammensetzung
+    description: |
+      Regelmäßige Veröffentlichung der Reservezusammensetzung.
+  BC-5890.50.20:
+    name: Berichterstattung zu umlaufenden Token
+    description: |
+      Regelmäßige Veröffentlichung der im Umlauf befindlichen Stablecoins.
+  BC-5890.50.30:
+    name: Unabhängiges Reservetestat
+    description: |
+      Testat eines Wirtschaftsprüfers über die Reserven im Verhältnis zu den umlaufenden Token.
+  BC-5890.50.40:
+    name: Testat der Kontrollen über Token-Operationen
+    description: |
+      Unabhängiges Testat der Kontrollen über Prägung, Rücktausch und Schlüssel.
+  BC-5890.60:
+    name: Stablecoin-Sanierung und -Abwicklung
+    description: |
+      Pläne, die Inhaber schützen, wenn der Emittent unter Stress gerät oder aus dem Markt ausscheidet.
+    in_scope:
+      - Sanierungspläne
+      - Pläne für einen geordneten Rücktausch
+      - Priorisierung von Inhaberansprüchen
+    out_of_scope:
+      - Unternehmensweite Betriebskontinuität (Betriebskontinuitätsmanagement)
+  BC-5890.60.10:
+    name: Stablecoin-Sanierungsplan
+    description: |
+      Maßnahmen zur Wiederherstellung von Reserven oder Liquidität unter Stress.
+  BC-5890.60.20:
+    name: Plan für geordneten Rücktausch
+    description: |
+      Plan für den Rücktausch gegenüber allen Inhabern bei einer Abwicklung.
+  BC-5890.60.30:
+    name: Priorisierung von Inhaberansprüchen
+    description: |
+      Vorrang der Inhaberansprüche auf die Reservevermögenswerte.

@@ -1,0 +1,193 @@
+locale: de
+source: L1-identifier-reference-entity-management.yaml
+entries:
+  BC-5430:
+    name: Kennungs- und Referenzentitäten-Management
+    description: |
+      Maßgebliche Identifikation der Objekte, die Daten beschreiben, darunter
+      Finanzinstrumente, Rechtsträger, Orte und Klassifikationsschemata,
+      unabhängig davon, ob der Anbieter die Kennungen vergibt oder
+      Referenzentitäten und Querverweise für den Markt pflegt.
+  BC-5430.10:
+    name: Kennungsvergabe-Management
+    description: |
+      Faire, eindeutige und dauerhafte Kennungen, die der Anbieter als
+      Nummerierungsstelle, ausgebende Organisation oder
+      Registrierungsstelle an den Markt vergibt.
+    in_scope:
+      - Regeln zur Kennungszuteilung
+      - Zuweisung und Registrierung von Kennungen
+      - Lebenszyklus- und Statuspflege von Kennungen
+      - Pflichten als Registrierungsstelle
+    out_of_scope:
+      - Nutzung von Kennungen innerhalb des Unternehmens (abgedeckt durch Informations- und Datenmanagement)
+      - Kennungen für audiovisuelle Werke (abgedeckt durch Medienobjekte und Media Assets)
+  BC-5430.10.10:
+    name: Regeln zur Kennungszuteilung
+    description: |
+      Regeln für Berechtigung, Eindeutigkeit und Struktur vergebener
+      Kennungen.
+  BC-5430.10.20:
+    name: Kennungszuweisung
+    description: |
+      Zuweisung und Registrierung von Kennungen auf Anfrage oder bei
+      Emissionsereignissen.
+  BC-5430.10.30:
+    name: Lebenszykluspflege von Kennungen
+    description: |
+      Status von Verlängerung, Erlöschen, Fusion und Stilllegung
+      vergebener Kennungen.
+  BC-5430.10.40:
+    name: Compliance als Registrierungsstelle
+    description: |
+      Erfüllung der Pflichten als Vergabestelle gegenüber
+      Normungsgremien und Aufsichtsausschüssen.
+  BC-5430.20:
+    name: Finanzinstrument-Referenzdaten
+    description: |
+      Vollständige und genaue Ausstattungs-, Klassifikations- und
+      Ereignisdaten zu Finanzinstrumenten, die dem Markt bereitgestellt
+      werden.
+    in_scope:
+      - Ausstattungsmerkmale von Instrumenten
+      - Klassifikation von Instrumenten
+      - Ereignisdaten zu Kapitalmaßnahmen
+      - Referenzdaten zu Handelsplätzen
+    out_of_scope:
+      - Abwicklung von Kapitalmaßnahmen durch Verwahrstellen (abgedeckt durch Kapitalmarktabwicklungs-Management)
+      - Bewertete Preise (abgedeckt durch Management bewerteter und abgeleiteter Daten)
+  BC-5430.20.10:
+    name: Ausstattungsmerkmale von Instrumenten
+    description: |
+      Erfassung und Pflege der beschreibenden Ausstattungsmerkmale
+      emittierter Instrumente.
+  BC-5430.20.20:
+    name: Klassifikationszuweisung für Instrumente
+    description: |
+      Zuweisung standardisierter Klassifikationscodes und Kurznamen zu
+      Instrumenten.
+  BC-5430.20.30:
+    name: Ereignisdaten zu Kapitalmaßnahmen
+    description: |
+      Erfassung von Ankündigungen und Pflege der Ereignisdetails zu
+      Kapitalmaßnahmen.
+  BC-5430.20.40:
+    name: Referenzdaten zu Handelsplätzen
+    description: |
+      Referenzdaten zu Börsen, Handelsplattformen und deren Notierungen.
+  BC-5430.30:
+    name: Rechtsträger- und Konzernverflechtung
+    description: |
+      Eine einheitliche, verifizierte Identität für jede Organisation und
+      ihren Konzernstammbaum aus Muttergesellschaften,
+      Tochtergesellschaften und wirtschaftlich Berechtigten.
+    in_scope:
+      - Identitätsauflösung von Entitäten
+      - Verknüpfung von Konzernhierarchien
+      - Daten zu wirtschaftlich Berechtigten
+      - Überwachung des Entitätsstatus
+    out_of_scope:
+      - Eigene Kunden- und Lieferantenstammdaten des Unternehmens (abgedeckt durch Informations- und Datenmanagement)
+      - Know-Your-Customer-Prüfungen durch Banken (abgedeckt durch Bankkunden-Management)
+  BC-5430.30.10:
+    name: Identitätsauflösung von Entitäten
+    description: |
+      Zuordnung von Datensätzen aus vielen Quellen zu einem
+      verifizierten Rechtsträger.
+  BC-5430.30.20:
+    name: Verknüpfung von Konzernhierarchien
+    description: |
+      Pflege der Beziehungen zwischen Mutter-, Tochtergesellschaften und
+      Niederlassungen von Entitäten.
+  BC-5430.30.30:
+    name: Daten zu wirtschaftlich Berechtigten
+    description: |
+      Erfassung und Pflege von Informationen zu den letztlich
+      wirtschaftlich Berechtigten.
+  BC-5430.30.40:
+    name: Überwachung des Entitätsstatus
+    description: |
+      Nachverfolgung von Gründung, Auflösung, Insolvenz und
+      Namensänderungen.
+  BC-5430.40:
+    name: Orts- und Standortreferenz
+    description: |
+      Maßgebliche Referenzdaten zu Orten, Adressen,
+      Verwaltungsgebieten und Beobachtungsstandorten.
+    in_scope:
+      - Ortsnamenverzeichnisse und Ortsnamen
+      - Adressreferenzdaten
+      - Verwaltungsgrenzen
+      - Verzeichnis der Beobachtungsstationen
+    out_of_scope:
+      - Erfassung von Kartenobjekten (abgedeckt durch Primärdatenerhebungs-Management)
+      - Luftfahrtdatensätze (abgedeckt durch Luftfahrtinformationsmanagement)
+  BC-5430.40.10:
+    name: Ortsnamenverzeichnis-Management
+    description: |
+      Pflege maßgeblicher Ortsnamen und ihrer Lage.
+  BC-5430.40.20:
+    name: Adressreferenz-Management
+    description: |
+      Pflege maßgeblicher Adressdatensätze und ihrer Geocodes.
+  BC-5430.40.30:
+    name: Verwaltungsgrenzendaten
+    description: |
+      Pflege von Verwaltungs- und Statistikgrenzdaten im Zeitverlauf.
+  BC-5430.40.40:
+    name: Verzeichnis der Beobachtungsstationen
+    description: |
+      Verzeichnis der Beobachtungsstationen mit ihren Kennungen und
+      Merkmalen.
+  BC-5430.50:
+    name: Querverweis- und Symbologie-Mapping
+    description: |
+      Zuverlässige Übersetzung zwischen den vielen Kennungen und Symbolen,
+      die für dasselbe Instrument, dieselbe Entität oder denselben Ort
+      verwendet werden.
+    in_scope:
+      - Querverweistabellen für Kennungen
+      - Ticker- und Symbol-Mapping
+      - Konfidenzbewertung von Verknüpfungen
+    out_of_scope:
+      - Mapping von Quellschemata (abgedeckt durch Dateninhalts-Betriebsmanagement)
+  BC-5430.50.10:
+    name: Pflege von Kennungsquerverweisen
+    description: |
+      Pflege der Zuordnungen zwischen vergebenen, öffentlichen und
+      proprietären Kennungen.
+  BC-5430.50.20:
+    name: Ticker-Symbologie-Mapping
+    description: |
+      Zuordnung von Handelsplatz-Tickern und Anzeigesymbolen zu stabilen
+      Kennungen.
+  BC-5430.50.30:
+    name: Konfidenzbewertung von Verknüpfungen
+    description: |
+      Bewertung der Konfidenz jeder Querverweisverknüpfung.
+  BC-5430.60:
+    name: Klassifikationsschema-Management
+    description: |
+      Stabile, versionierte Klassifikationsschemata für Branchen,
+      Produkte und Sektoren sowie deren konsistente Zuweisung zu
+      Entitäten und Instrumenten.
+    in_scope:
+      - Branchen- und Sektorklassifikation
+      - Versionierung von Klassifikationen
+      - Konkordanz zwischen Schemata
+    out_of_scope:
+      - Unternehmenstaxonomien für Wissensinhalte (abgedeckt durch Wissensmanagement)
+      - Klassifikation von Einzelhandelsprodukten (abgedeckt durch Produktinformations-Management)
+  BC-5430.60.10:
+    name: Zuweisung der Branchenklassifikation
+    description: |
+      Zuweisung von Branchen- und Sektorcodes zu Entitäten.
+  BC-5430.60.20:
+    name: Klassifikationsversions-Management
+    description: |
+      Versionierung und Änderungssteuerung von Klassifikationsschemata.
+  BC-5430.60.30:
+    name: Klassifikationskonkordanz-Management
+    description: |
+      Pflege der Entsprechungen zwischen Klassifikationsschemata und
+      -versionen.

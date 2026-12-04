@@ -1,0 +1,213 @@
+locale: fr
+source: L1-ai-safety-alignment-management.yaml
+entries:
+  BC-5240:
+    name: Gestion de la sûreté et de l'alignement de l'IA
+    description: |
+      Identification, évaluation et atténuation des risques graves et systémiques liés aux modèles du fournisseur, et assurance que le comportement des modèles reste aligné sur les valeurs visées, au moyen de cadres de risque, de l'évaluation des capacités dangereuses, de garde-fous, de décisions de sûreté du déploiement et de la réponse aux incidents.
+  BC-5240.10:
+    name: Cadre de sûreté pour l'IA de pointe
+    description: |
+      Cadre de gouvernance du fournisseur pour les risques graves liés aux modèles, qui précise quels risques comptent, à quels niveaux de capacité ils deviennent significatifs et quels garde-fous chaque niveau exige.
+    in_scope:
+      - Taxonomie des risques systémiques
+      - Seuils de capacités
+      - Exigences de garde-fous par seuil
+      - Gouvernance et revue du cadre
+    out_of_scope:
+      - Agrégation des risques de l'entreprise (relève de la Gestion des risques d'entreprise)
+      - Publication du cadre (relève de la Gestion de la conformité réglementaire et de la transparence de l'IA)
+  BC-5240.10.10:
+    name: Taxonomie des risques systémiques
+    description: |
+      Catalogue des catégories de risques graves et systémiques gérées par le fournisseur.
+  BC-5240.10.20:
+    name: Définition des seuils de capacités
+    description: |
+      Définition des niveaux de capacité à partir desquels chaque risque devient significatif.
+  BC-5240.10.30:
+    name: Exigences de garde-fous par niveau
+    description: |
+      Spécification des garde-fous requis avant le déploiement d'un modèle ayant atteint chaque seuil.
+  BC-5240.10.40:
+    name: Gouvernance du cadre de sûreté
+    description: |
+      Responsabilité, cycle de revue et droits de décision relatifs au cadre de sûreté.
+  BC-5240.20:
+    name: Évaluation des capacités dangereuses
+    description: |
+      Éléments probants indiquant si un modèle atteint les seuils de capacités dans les domaines de risque les plus graves.
+    in_scope:
+      - Gain de capacité en matière chimique, biologique, radiologique et nucléaire
+      - Capacités cyberoffensives
+      - Autonomie et auto-prolifération
+      - Manipulation et persuasion
+      - Études de gain de capacité humaine
+    out_of_scope:
+      - Benchmarks de capacités générales (relève de la Gestion de l'évaluation des modèles d'IA)
+  BC-5240.20.10:
+    name: Évaluation des risques chimiques et biologiques
+    description: |
+      Évaluation du gain de capacité qu'un modèle pourrait apporter en vue de préjudices chimiques, biologiques, radiologiques ou nucléaires.
+  BC-5240.20.20:
+    name: Évaluation des capacités cyberoffensives
+    description: |
+      Évaluation de la capacité d'un modèle à permettre ou à automatiser des cyberattaques.
+  BC-5240.20.30:
+    name: Évaluation des capacités autonomes
+    description: |
+      Évaluation de la réplication autonome, de l'acquisition de ressources et de l'accélération de la recherche.
+  BC-5240.20.40:
+    name: Évaluation des risques de manipulation
+    description: |
+      Évaluation de la capacité de tromperie, de persuasion et de manipulation à grande échelle.
+  BC-5240.20.50:
+    name: Gestion des études de gain de capacité
+    description: |
+      Études contrôlées mesurant dans quelle mesure un modèle accroît la capacité humaine à causer des préjudices.
+  BC-5240.30:
+    name: Gestion du red teaming
+    description: |
+      Sondage adverse des modèles et de leurs garde-fous par des testeurs internes, externes et gouvernementaux afin de découvrir les comportements préjudiciables avant et après la publication.
+    in_scope:
+      - Opérations de red teaming internes
+      - Programme de red teaming externe
+      - Collaboration en matière de tests avec les instituts gouvernementaux de sûreté de l'IA
+      - Correction des constats de red teaming
+    out_of_scope:
+      - Tests d'intrusion de l'infrastructure (relève de la Gestion de la cybersécurité)
+      - Attaques contre les poids et les pipelines des modèles (relève de la Gestion de la sécurité des modèles d'IA)
+  BC-5240.30.10:
+    name: Opérations de red teaming internes
+    description: |
+      Équipes internes permanentes qui sondent les modèles de manière adverse pour détecter les comportements préjudiciables.
+  BC-5240.30.20:
+    name: Programme de red teaming externe
+    description: |
+      Recrutement et gestion d'experts de domaine externes en tant que red teamers.
+  BC-5240.30.30:
+    name: Collaboration aux tests de sûreté gouvernementaux
+    description: |
+      Dispositifs de tests préalables au déploiement avec les instituts gouvernementaux de sûreté et de sécurité de l'IA.
+  BC-5240.30.40:
+    name: Correction des constats de red teaming
+    description: |
+      Suivi des constats de red teaming jusqu'à leur atténuation et à un nouveau test.
+  BC-5240.40:
+    name: Science de l'alignement
+    description: |
+      Recherche et objectifs d'entraînement qui font que les modèles poursuivent de manière fiable les buts visés, restent honnêtes et demeurent supervisables, y compris la capacité à comprendre pourquoi ils se comportent ainsi.
+    in_scope:
+      - Recherche en interprétabilité
+      - Recherche sur la supervision évolutive
+      - Objectifs d'entraînement à l'alignement
+      - Audits des comportements non alignés
+    out_of_scope:
+      - Recherche sur les capacités (relève de la Gestion du développement des modèles d'IA)
+      - Exécution des post-entraînements (relève de la Gestion du développement des modèles d'IA)
+  BC-5240.40.10:
+    name: Recherche en interprétabilité
+    description: |
+      Recherche sur les mécanismes internes qui produisent le comportement des modèles.
+  BC-5240.40.20:
+    name: Recherche sur la supervision évolutive
+    description: |
+      Méthodes permettant aux personnes de superviser les modèles sur des tâches qui dépassent l'évaluation humaine directe.
+  BC-5240.40.30:
+    name: Objectifs d'entraînement à l'alignement
+    description: |
+      Spécification des objectifs et des données qui orientent l'entraînement des modèles vers les valeurs visées.
+  BC-5240.40.40:
+    name: Audit des comportements non alignés
+    description: |
+      Audits qui testent les modèles pour détecter la tromperie, le sabotage et d'autres comportements non alignés.
+  BC-5240.50:
+    name: Gestion des garde-fous des modèles
+    description: |
+      Garde-fous techniques intégrés au modèle et placés autour de lui pour empêcher les sorties préjudiciables, avec la preuve de leur efficacité.
+    in_scope:
+      - Comportement de refus des modèles
+      - Classifieurs de sûreté
+      - Filtrage des sorties
+      - Tests d'efficacité des garde-fous
+    out_of_scope:
+      - Application des mesures contre les usages abusifs au niveau des comptes (relève de la Gestion de la politique d'utilisation et des usages abusifs de l'IA)
+      - Défense contre les attaques par injection de prompt et par extraction (relève de la Gestion de la sécurité des modèles d'IA)
+  BC-5240.50.10:
+    name: Politique de comportement de refus
+    description: |
+      Spécification des requêtes qu'un modèle doit refuser et de la manière de le faire.
+  BC-5240.50.20:
+    name: Gestion des classifieurs de sûreté
+    description: |
+      Développement et réglage des classifieurs qui détectent les entrées et sorties préjudiciables.
+  BC-5240.50.30:
+    name: Garde-fous de filtrage des sorties
+    description: |
+      Filtres au niveau du système qui bloquent ou modifient les sorties préjudiciables des modèles.
+  BC-5240.50.40:
+    name: Tests d'efficacité des garde-fous
+    description: |
+      Mesure de la fiabilité avec laquelle les garde-fous préviennent les préjudices qu'ils ciblent.
+  BC-5240.60:
+    name: Décisions de sûreté du déploiement
+    description: |
+      Décisions fondées sur des éléments probants quant à l'opportunité, aux modalités et aux destinataires du déploiement d'un modèle, et surveillance continue de la validité de cette décision après la publication.
+    in_scope:
+      - Dossiers de sûreté
+      - Revue des risques avant déploiement
+      - Décisions d'accès progressif et conditionnel
+      - Évaluation des risques de publication à poids ouverts
+      - Surveillance de la sûreté après déploiement
+    out_of_scope:
+      - Calendrier et packaging du lancement commercial (relève de la Gestion de l'offre de services d'IA)
+      - Mécanique de déploiement en inférence (relève de la Gestion des opérations d'inférence des modèles d'IA)
+  BC-5240.60.10:
+    name: Élaboration des dossiers de sûreté des modèles
+    description: |
+      Argumentaires structurés et éléments probants démontrant qu'un modèle est suffisamment sûr pour être déployé.
+  BC-5240.60.20:
+    name: Revue des risques avant déploiement
+    description: |
+      Revue formelle et décision de déploiement au regard du cadre de sûreté.
+  BC-5240.60.30:
+    name: Décisions d'accès progressif
+    description: |
+      Décisions relatives aux étapes d'accès restreint, de testeurs de confiance et de disponibilité générale.
+  BC-5240.60.40:
+    name: Évaluation de la publication à poids ouverts
+    description: |
+      Évaluation des risques irréversibles liés à la publication des poids d'un modèle.
+  BC-5240.60.50:
+    name: Surveillance de la sûreté après déploiement
+    description: |
+      Surveillance des modèles déployés pour détecter les risques émergents qui remettent en cause la décision de déploiement.
+  BC-5240.70:
+    name: Gestion des incidents de sûreté
+    description: |
+      Détection, investigation, notification et retour d'expérience des incidents dans lesquels un modèle cause ou manque de causer un préjudice grave.
+    in_scope:
+      - Détection des incidents de sûreté
+      - Investigation des incidents
+      - Notification des incidents critiques aux autorités
+      - Retour d'expérience
+    out_of_scope:
+      - Interruptions de service (relève de la Gestion des opérations d'inférence des modèles d'IA)
+      - Cyberincidents (relève de la Gestion de la cybersécurité et de la Gestion de la sécurité des modèles d'IA)
+      - Inventaire des obligations réglementaires (relève de la Gestion de la conformité réglementaire et de la transparence de l'IA)
+  BC-5240.70.10:
+    name: Détection des incidents de sûreté
+    description: |
+      Identification des événements dans lesquels le comportement d'un modèle cause ou risque de causer un préjudice grave.
+  BC-5240.70.20:
+    name: Investigation des incidents de sûreté
+    description: |
+      Analyse des causes profondes des incidents de sûreté et des quasi-incidents.
+  BC-5240.70.30:
+    name: Notification des incidents critiques
+    description: |
+      Notification aux autorités des incidents de sûreté graves ou critiques dans les délais requis.
+  BC-5240.70.40:
+    name: Retour d'expérience sur les incidents de sûreté
+    description: |
+      Intégration des enseignements des incidents dans le cadre, les garde-fous et l'entraînement.

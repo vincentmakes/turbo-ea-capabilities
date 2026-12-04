@@ -1,0 +1,179 @@
+# Gestione delle riserve e del rimborso delle stablecoin (it) — translations for L1-stablecoin-reserve-redemption-management.yaml
+locale: it
+source: L1-stablecoin-reserve-redemption-management.yaml
+entries:
+  BC-5890:
+    name: Gestione delle riserve e del rimborso delle stablecoin
+    description: |
+      Mantenimento del diritto alla pari dei detentori di stablecoin: emissione e rimborso primari,
+      composizione e custodia delle attività di riserva, stabilità dell'ancoraggio, informativa e
+      attestazione delle riserve, risanamento e liquidazione ordinata.
+  BC-5890.10:
+    name: Emissione e rimborso primari
+    description: |
+      Emissione di stablecoin a fronte dei fondi ricevuti e loro rimborso alla pari.
+    in_scope:
+      - Diritti di rimborso dei detentori
+      - Mint contro valuta fiat
+      - Regolamento dei rimborsi alla pari
+      - Commissioni di rimborso
+      - Idoneità dei detentori diretti
+    out_of_scope:
+      - Governance dell'offerta dei token in generale (Gestione dell'emissione e del ciclo di vita dei token)
+      - Circuiti di pagamento in valuta fiat (Gestione dei pagamenti e delle carte)
+  BC-5890.10.10:
+    name: Amministrazione dei diritti di rimborso
+    description: |
+      Amministrazione dei diritti di rimborso contrattuali e di legge dei detentori.
+  BC-5890.10.20:
+    name: Mint garantito da valuta fiat
+    description: |
+      Emissione di nuove stablecoin esclusivamente a fronte di fondi di riserva ricevuti.
+  BC-5890.10.30:
+    name: Regolamento dei rimborsi alla pari
+    description: |
+      Pagamento tempestivo del valore nominale al momento del rimborso.
+  BC-5890.10.40:
+    name: Politica delle commissioni di rimborso
+    description: |
+      Eventuali commissioni applicate all'emissione e al rimborso.
+  BC-5890.10.50:
+    name: Idoneità dei detentori diretti
+    description: |
+      Onboarding e idoneità dei detentori che effettuano direttamente mint e rimborsi.
+  BC-5890.20:
+    name: Gestione delle attività di riserva
+    description: |
+      Composizione, qualità e investimento delle attività a copertura delle stablecoin in circolazione.
+    in_scope:
+      - Attività di riserva ammissibili
+      - Limiti di composizione e di scadenza
+      - Investimento della riserva
+      - Proventi della riserva
+    out_of_scope:
+      - Liquidità e investimenti aziendali (Gestione della tesoreria)
+      - Riserve di attività liquide bancarie (Tesoreria e gestione dell'attivo e del passivo)
+  BC-5890.20.10:
+    name: Politica sulle attività di riserva ammissibili
+    description: |
+      Attività ammesse nella riserva e relativi criteri di qualità.
+  BC-5890.20.20:
+    name: Limiti di composizione della riserva
+    description: |
+      Limiti di concentrazione e di scadenza sulle disponibilità della riserva.
+  BC-5890.20.30:
+    name: Operazioni di investimento della riserva
+    description: |
+      Investimento e rinnovo delle attività di riserva nel rispetto della politica.
+  BC-5890.20.40:
+    name: Allocazione dei proventi della riserva
+    description: |
+      Allocazione dei proventi generati dalle attività di riserva.
+  BC-5890.30:
+    name: Custodia e segregazione della riserva
+    description: |
+      Custodia delle attività di riserva separatamente dalle attività proprie dell'emittente.
+    in_scope:
+      - Conti di riserva segregati
+      - Depositari della riserva
+      - Separazione dal rischio di fallimento
+      - Diversificazione dei partner bancari
+    out_of_scope:
+      - Segregazione degli asset digitali della clientela (Gestione della custodia di asset digitali)
+      - Gestione delle relazioni bancarie (Gestione della tesoreria)
+  BC-5890.30.10:
+    name: Conti di riserva segregati
+    description: |
+      Conti che detengono le attività di riserva separatamente dai fondi dell'emittente.
+  BC-5890.30.20:
+    name: Supervisione dei depositari della riserva
+    description: |
+      Selezione e monitoraggio dei depositari che detengono le attività di riserva.
+  BC-5890.30.30:
+    name: Separazione della riserva dal rischio di fallimento
+    description: |
+      Tutela giuridica delle riserve a favore dei detentori in caso di insolvenza dell'emittente.
+  BC-5890.30.40:
+    name: Diversificazione bancaria della riserva
+    description: |
+      Diversificazione dei depositi della riserva tra i partner bancari.
+  BC-5890.40:
+    name: Stabilità dell'ancoraggio e liquidità
+    description: |
+      Preservazione del valore della stablecoin e della capacità dell'emittente di far fronte ai
+      rimborsi in condizioni di stress.
+    in_scope:
+      - Monitoraggio degli scostamenti dall'ancoraggio
+      - Riserve di liquidità
+      - Stress test sui rimborsi
+      - Risposta alla perdita dell'ancoraggio
+    out_of_scope:
+      - Previsione della liquidità aziendale (Gestione della tesoreria)
+      - Controlli di mercato nelle sedi di negoziazione (Gestione della piattaforma di trading di asset digitali)
+  BC-5890.40.10:
+    name: Monitoraggio degli scostamenti dall'ancoraggio
+    description: |
+      Monitoraggio dei prezzi sul mercato secondario rispetto alla pari.
+  BC-5890.40.20:
+    name: Riserva di liquidità per i rimborsi
+    description: |
+      Riserve liquide detenute per far fronte ai rimborsi in giornata.
+  BC-5890.40.30:
+    name: Stress test sui rimborsi
+    description: |
+      Scenari di stress per rimborsi massivi.
+  BC-5890.40.40:
+    name: Piano di risposta alla perdita dell'ancoraggio
+    description: |
+      Azioni concordate in anticipo per quando la stablecoin viene scambiata a un prezzo diverso dalla pari.
+  BC-5890.50:
+    name: Informativa e attestazione delle riserve
+    description: |
+      Evidenze pubbliche e di vigilanza sui token in circolazione, sulla composizione della riserva
+      e sui controlli dell'emittente.
+    in_scope:
+      - Report sulla composizione della riserva
+      - Report sui token in circolazione
+      - Attestazioni indipendenti delle riserve
+      - Attestazione dei controlli sulle operazioni sui token
+    out_of_scope:
+      - Prova delle riserve per gli asset della clientela in custodia (Gestione della custodia di asset digitali)
+      - Bilancio d'esercizio (Gestione finanziaria)
+  BC-5890.50.10:
+    name: Rendicontazione della composizione della riserva
+    description: |
+      Pubblicazione periodica della composizione della riserva.
+  BC-5890.50.20:
+    name: Rendicontazione dei token in circolazione
+    description: |
+      Pubblicazione periodica delle stablecoin in circolazione.
+  BC-5890.50.30:
+    name: Attestazione indipendente delle riserve
+    description: |
+      Attestazione da parte di un revisore delle riserve rispetto ai token in circolazione.
+  BC-5890.50.40:
+    name: Attestazione dei controlli sulle operazioni sui token
+    description: |
+      Attestazione indipendente dei controlli su mint, rimborsi e chiavi.
+  BC-5890.60:
+    name: Risanamento e liquidazione ordinata delle stablecoin
+    description: |
+      Piani che tutelano i detentori in caso di stress o di uscita dell'emittente.
+    in_scope:
+      - Piani di risanamento
+      - Piani di rimborso ordinato
+      - Priorità dei diritti dei detentori
+    out_of_scope:
+      - Continuità operativa aziendale (Gestione della continuità operativa)
+  BC-5890.60.10:
+    name: Piano di risanamento della stablecoin
+    description: |
+      Misure per ripristinare riserve o liquidità in condizioni di stress.
+  BC-5890.60.20:
+    name: Piano di rimborso ordinato
+    description: |
+      Piano per il rimborso di tutti i detentori in caso di liquidazione.
+  BC-5890.60.30:
+    name: Priorità dei diritti dei detentori
+    description: |
+      Priorità dei diritti dei detentori sulle attività di riserva.

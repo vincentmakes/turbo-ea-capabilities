@@ -1,0 +1,160 @@
+# Gestione della marginazione e del prestito di asset digitali (it) — translations for L1-digital-asset-margin-lending-management.yaml
+locale: it
+source: L1-digital-asset-margin-lending-management.yaml
+entries:
+  BC-5840:
+    name: Gestione della marginazione e del prestito di asset digitali
+    description: |
+      Concessione di leva e credito a fronte di garanzie in asset digitali: trading a margine,
+      liquidazione automatica, prestiti e assunzione di prestiti garantiti, e risorse in caso di
+      default che assorbono le perdite.
+  BC-5840.10:
+    name: Gestione dei conti a margine
+    description: |
+      Condizioni e requisiti in base ai quali la clientela detiene posizioni con leva in asset digitali.
+    in_scope:
+      - Margine iniziale e di mantenimento
+      - Limiti di leva
+      - Modalità di margine incrociato e isolato
+      - Notifica delle richieste di margine
+    out_of_scope:
+      - Margini della controparte centrale (Gestione delle operazioni sui mercati dei capitali)
+      - Idoneità della clientela alla leva (Gestione della clientela di asset digitali)
+  BC-5840.10.10:
+    name: Calibrazione dei modelli di marginazione
+    description: |
+      Calibrazione dei requisiti di margine iniziale e di mantenimento.
+  BC-5840.10.20:
+    name: Definizione dei limiti di leva
+    description: |
+      Leva massima per prodotto, asset e categoria di clientela.
+  BC-5840.10.30:
+    name: Margine incrociato e isolato
+    description: |
+      Regole per la condivisione o la separazione delle garanzie tra le posizioni.
+  BC-5840.10.40:
+    name: Notifica delle richieste di margine
+    description: |
+      Comunicazione tempestiva alla clientela che si avvicina alle soglie di margine.
+  BC-5840.20:
+    name: Valutazione delle garanzie e haircut
+    description: |
+      Ammissibilità, valutazione e haircut delle garanzie in asset digitali e in valuta fiat.
+    in_scope:
+      - Elenco delle garanzie ammissibili
+      - Haircut
+      - Limiti di concentrazione
+      - Fonti dei prezzi delle garanzie
+    out_of_scope:
+      - Pubblicazione dei dati della sede di negoziazione (Gestione della piattaforma di trading di asset digitali)
+      - Ottimizzazione delle garanzie bancarie (Gestione delle operazioni sui mercati dei capitali)
+  BC-5840.20.10:
+    name: Elenco delle garanzie ammissibili
+    description: |
+      Elenco degli asset accettati in garanzia e delle relative condizioni.
+  BC-5840.20.20:
+    name: Calibrazione degli haircut sulle garanzie
+    description: |
+      Haircut che riflettono la volatilità e la liquidità di ciascun asset in garanzia.
+  BC-5840.20.30:
+    name: Limiti di concentrazione delle garanzie
+    description: |
+      Limiti alla dipendenza da un singolo asset in garanzia.
+  BC-5840.20.40:
+    name: Reperimento dei prezzi delle garanzie
+    description: |
+      Prezzi di riferimento robusti utilizzati per valutare le garanzie.
+  BC-5840.30:
+    name: Gestione delle liquidazioni e dei default
+    description: |
+      Chiusura delle posizioni con garanzie insufficienti e ripartizione delle perdite che ne derivano.
+    in_scope:
+      - Soglie di liquidazione
+      - Liquidazione delle posizioni
+      - Auto-deleveraging
+      - Fondi assicurativi
+      - Socializzazione delle perdite
+    out_of_scope:
+      - Sospensioni della negoziazione (Gestione della piattaforma di trading di asset digitali)
+      - Recupero crediti aziendale (Gestione finanziaria)
+  BC-5840.30.10:
+    name: Monitoraggio delle soglie di liquidazione
+    description: |
+      Monitoraggio continuo delle posizioni rispetto alle soglie di liquidazione.
+  BC-5840.30.20:
+    name: Liquidazione delle posizioni
+    description: |
+      Chiusura ordinata delle posizioni che violano i requisiti di mantenimento.
+  BC-5840.30.30:
+    name: Governance dell'auto-deleveraging
+    description: |
+      Regole per la riduzione delle posizioni contrapposte quando le risorse in caso di default sono esaurite.
+  BC-5840.30.40:
+    name: Gestione del fondo assicurativo
+    description: |
+      Finanziamento, utilizzo e informativa del fondo assicurativo per i default.
+  BC-5840.30.50:
+    name: Politica di socializzazione delle perdite
+    description: |
+      Politica di ripartizione delle perdite residue tra i partecipanti.
+  BC-5840.40:
+    name: Prestito di asset digitali
+    description: |
+      Concessione e assunzione di prestiti in asset digitali e in valuta fiat garantiti da asset digitali.
+    in_scope:
+      - Prestiti alla clientela garantiti da cripto-attività
+      - Assunzione in prestito di asset della clientela nell'ambito di programmi di prestito
+      - Prestito istituzionale di asset digitali
+      - Consenso al riutilizzo (rehypothecation)
+    out_of_scope:
+      - Valutazione del merito creditizio in valuta fiat (Gestione del credito e della concessione del credito)
+      - Prestito titoli (Gestione delle operazioni sui mercati dei capitali)
+      - Programmi di staking (Gestione dello staking di asset digitali)
+  BC-5840.40.10:
+    name: Erogazione di prestiti garantiti da cripto-attività
+    description: |
+      Erogazione di prestiti garantiti da asset digitali.
+  BC-5840.40.20:
+    name: Monitoraggio delle garanzie sui prestiti
+    description: |
+      Monitoraggio del rapporto loan-to-value e delle integrazioni di garanzia per la durata del prestito.
+  BC-5840.40.30:
+    name: Assunzione in prestito di asset istituzionali
+    description: |
+      Assunzione in prestito di asset digitali da prestatori istituzionali.
+  BC-5840.40.40:
+    name: Programma di prestito della clientela
+    description: |
+      Programmi in base ai quali la clientela presta i propri asset all'impresa o a terzi.
+  BC-5840.40.50:
+    name: Consenso al riutilizzo delle garanzie
+    description: |
+      Consenso della clientela e limiti al riutilizzo degli asset costituiti in pegno.
+  BC-5840.50:
+    name: Esposizione creditizia e limiti
+    description: |
+      Misurazione e limitazione dell'esposizione creditizia verso controparti e clientela di asset digitali.
+    in_scope:
+      - Valutazione creditizia delle controparti
+      - Linee di credito
+      - Aggregazione delle esposizioni
+      - Escalation degli sforamenti dei limiti
+    out_of_scope:
+      - Rischio di credito di controparte bancario (Gestione del rischio bancario)
+      - Propensione al rischio aziendale (Gestione del rischio d'impresa)
+  BC-5840.50.10:
+    name: Valutazione creditizia delle controparti
+    description: |
+      Valutazione del merito creditizio della clientela istituzionale e delle controparti.
+  BC-5840.50.20:
+    name: Amministrazione delle linee di credito
+    description: |
+      Approvazione e mantenimento delle linee di credito e delle deroghe al prefinanziamento.
+  BC-5840.50.30:
+    name: Aggregazione delle esposizioni
+    description: |
+      Aggregazione delle esposizioni tra sedi di negoziazione, prodotti ed entità giuridiche.
+  BC-5840.50.40:
+    name: Escalation degli sforamenti dei limiti
+    description: |
+      Escalation e rimedio degli sforamenti dei limiti di credito.

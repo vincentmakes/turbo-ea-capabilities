@@ -1,0 +1,176 @@
+locale: fr
+source: L1-ai-usage-policy-misuse-management.yaml
+entries:
+  BC-5280:
+    name: Gestion de la politique d'utilisation et des usages abusifs de l'IA
+    description: |
+      Définition et application des règles d'utilisation des services d'IA du fournisseur par les clients et les utilisateurs finaux, avec détection, investigation et traitement des usages abusifs afin que les services ne soient pas utilisés pour causer des préjudices.
+  BC-5280.10:
+    name: Gestion de la politique d'utilisation
+    description: |
+      Règles claires et à jour sur les usages autorisés et interdits des services d'IA du fournisseur.
+    in_scope:
+      - Politique d'utilisation acceptable
+      - Politiques relatives aux cas d'usage sensibles
+      - Dérogations d'utilisation autorisées
+      - Communication des politiques
+    out_of_scope:
+      - Comportement de refus des modèles (relève de la Gestion de la sûreté et de l'alignement de l'IA)
+      - Rédaction des conditions d'utilisation (relève de la Gestion juridique)
+  BC-5280.10.10:
+    name: Définition de la politique d'utilisation acceptable
+    description: |
+      Définition des usages autorisés et interdits des services.
+  BC-5280.10.20:
+    name: Politiques relatives aux cas d'usage sensibles
+    description: |
+      Règles spécifiques aux domaines à haut risque tels que la santé, les élections et les mineurs.
+  BC-5280.10.30:
+    name: Dérogations d'utilisation autorisées
+    description: |
+      Approbation d'usages normalement restreints pour des clients et des finalités contrôlés.
+  BC-5280.10.40:
+    name: Communication de la politique d'utilisation
+    description: |
+      Communication des politiques d'utilisation et de leurs modifications aux clients et aux utilisateurs.
+  BC-5280.20:
+    name: Contrôle des cas d'usage des clients
+    description: |
+      Assurance que les clients qui demandent un accès, en particulier pour des usages à haut risque, sont bien ceux qu'ils prétendent être et visent un usage légitime.
+    in_scope:
+      - Vérification de l'identité des clients
+      - Examen des cas d'usage à haut risque
+      - Réévaluation continue du risque client
+    out_of_scope:
+      - Due diligence d'intégrité des tiers (relève de la Gestion de la conformité)
+      - Identité et accès des clients aux applications (relève de la Gestion de la cybersécurité)
+  BC-5280.20.10:
+    name: Vérification de l'identité des clients
+    description: |
+      Vérification de l'identité des clients pour l'accès aux services.
+  BC-5280.20.20:
+    name: Examen des cas d'usage à haut risque
+    description: |
+      Examen et approbation des applications des clients dans les domaines à haut risque.
+  BC-5280.20.30:
+    name: Réévaluation continue du risque client
+    description: |
+      Réévaluation périodique du risque client à mesure que l'utilisation évolue.
+  BC-5280.30:
+    name: Détection des usages abusifs
+    description: |
+      Détection rapide des usages abusifs des services, au niveau des comptes, des applications et des campagnes coordonnées.
+    in_scope:
+      - Surveillance des signaux d'usage abusif
+      - Détection des abus coordonnés
+      - Détection des comptes frauduleux
+      - Renseignement sur les menaces d'usage abusif
+    out_of_scope:
+      - Attaques contre les modèles et les systèmes du fournisseur (relève de la Gestion de la sécurité des modèles d'IA)
+      - Surveillance de la qualité des sorties en production (relève de la Gestion des opérations d'inférence des modèles d'IA)
+  BC-5280.30.10:
+    name: Surveillance des signaux d'usage abusif
+    description: |
+      Surveillance des signaux d'utilisation révélant des violations des politiques.
+  BC-5280.30.20:
+    name: Détection des abus coordonnés
+    description: |
+      Détection des campagnes coordonnées telles que les opérations d'influence et les escroqueries.
+  BC-5280.30.30:
+    name: Détection des comptes frauduleux
+    description: |
+      Détection des comptes frauduleux, cherchant à se soustraire aux contrôles ou récidivistes.
+  BC-5280.30.40:
+    name: Renseignement sur les menaces d'usage abusif
+    description: |
+      Renseignement sur les acteurs et les méthodes visant à détourner les services d'IA.
+  BC-5280.40:
+    name: Investigation des usages abusifs
+    description: |
+      Investigation fondée sur des éléments probants des usages abusifs présumés et partage des constats avec les pairs du secteur.
+    in_scope:
+      - Gestion des dossiers d'usage abusif
+      - Analyse d'investigation
+      - Partage d'informations sur les menaces au sein du secteur
+    out_of_scope:
+      - Enquêtes sur la conduite des collaborateurs (relève de la Gestion de la conformité)
+      - Contentieux (relève de la Gestion juridique)
+  BC-5280.40.10:
+    name: Gestion des dossiers d'usage abusif
+    description: |
+      Gestion des dossiers d'usage abusif, du tri jusqu'à la clôture.
+  BC-5280.40.20:
+    name: Analyse d'investigation des usages abusifs
+    description: |
+      Analyse de l'activité des comptes et des contenus pour établir un usage abusif.
+  BC-5280.40.30:
+    name: Partage d'informations sur les menaces au sein du secteur
+    description: |
+      Échange d'indicateurs d'usage abusif avec d'autres fournisseurs et plateformes.
+  BC-5280.50:
+    name: Application des règles et recours
+    description: |
+      Mesures proportionnées et cohérentes contre les violations des politiques, assorties d'une voie de recours équitable.
+    in_scope:
+      - Mesures d'application
+      - Recours
+      - Application des règles sur les plateformes en aval
+    out_of_scope:
+      - Résiliation de contrats et litiges (relève de la Gestion juridique)
+  BC-5280.50.10:
+    name: Gestion des mesures d'application
+    description: |
+      Application d'avertissements, de restrictions, de suspensions et de résiliations.
+  BC-5280.50.20:
+    name: Recours contre les mesures d'application
+    description: |
+      Examen des recours des clients et des utilisateurs contre les décisions d'application.
+  BC-5280.50.30:
+    name: Application des règles sur les plateformes en aval
+    description: |
+      Application des règles contre les violations survenant dans les applications développées par les clients.
+  BC-5280.60:
+    name: Signalement des sorties préjudiciables
+    description: |
+      Réception des signalements de sorties préjudiciables et respect des obligations de signalement aux autorités.
+    in_scope:
+      - Signalements de préjudices par les utilisateurs
+      - Signalements relatifs à la protection de l'enfance
+      - Réponse aux images intimes non consenties
+    out_of_scope:
+      - Incidents de sûreté graves et leur notification (relève de la Gestion de la sûreté et de l'alignement de l'IA)
+  BC-5280.60.10:
+    name: Réception des signalements de préjudices
+    description: |
+      Réception et tri des signalements de sorties préjudiciables émanant des utilisateurs et de tiers.
+  BC-5280.60.20:
+    name: Signalements relatifs à la protection de l'enfance
+    description: |
+      Signalement des contenus d'abus sexuels sur mineurs et de l'exploitation des enfants aux organismes compétents.
+  BC-5280.60.30:
+    name: Réponse aux images non consenties
+    description: |
+      Réponse aux signalements d'images intimes ou sexuelles non consenties.
+  BC-5280.70:
+    name: Gestion des réquisitions légales
+    description: |
+      Réponse licite et cohérente aux demandes des autorités portant sur les données des utilisateurs des services.
+    in_scope:
+      - Réquisitions des forces de l'ordre
+      - Demandes de divulgation d'urgence
+      - Demandes de données gouvernementales
+    out_of_scope:
+      - Demandes des autorités de surveillance et de régulation (relève de la Gestion de la conformité réglementaire et de la transparence de l'IA)
+      - Communication de pièces dans le cadre de contentieux (relève de la Gestion juridique)
+  BC-5280.70.10:
+    name: Réquisitions des forces de l'ordre visant les services d'IA
+    description: |
+      Examen des réquisitions des forces de l'ordre portant sur les données des utilisateurs et réponse à celles-ci.
+  BC-5280.70.20:
+    name: Demandes de divulgation d'urgence
+    description: |
+      Réponse aux demandes urgentes impliquant un risque imminent pour la vie.
+  BC-5280.70.30:
+    name: Demandes de données gouvernementales
+    description: |
+      Examen des demandes de données gouvernementales, notamment au titre de la sécurité nationale.

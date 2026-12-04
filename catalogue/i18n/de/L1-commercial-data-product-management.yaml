@@ -1,0 +1,220 @@
+locale: de
+source: L1-commercial-data-product-management.yaml
+entries:
+  BC-5460:
+    name: Kommerzielles Datenproduktmanagement
+    description: |
+      Definition und Lebenszyklus der Datenprodukte, die der Anbieter
+      verkauft oder veröffentlicht, einschließlich Portfolio,
+      Inhaltsdefinition, Schema und Versionen, Historientiefe,
+      Paketierung, Testphasen, offener Datensätze und Einstellung.
+  BC-5460.10:
+    name: Datenprodukt-Portfoliostrategie
+    description: |
+      Ein Portfolio von Datenprodukten, das auf Kundenanwendungsfälle,
+      Marktchancen und die Inhaltsbestände des Anbieters ausgerichtet ist.
+    in_scope:
+      - Portfolioplanung
+      - Erforschung von Kundenanwendungsfällen
+      - Priorisierung von Produktinvestitionen
+    out_of_scope:
+      - Unternehmensstrategie (abgedeckt durch Strategisches Management)
+      - Lebenszyklus physischer Produkte (abgedeckt durch Produktlebenszyklusmanagement)
+  BC-5460.10.10:
+    name: Datenportfolioplanung
+    description: |
+      Planung des Datenproduktportfolios und seiner Weiterentwicklung.
+  BC-5460.10.20:
+    name: Erforschung von Kundenanwendungsfällen
+    description: |
+      Erforschung, wie Kunden Daten nutzen und was sie als Nächstes
+      benötigen.
+  BC-5460.10.30:
+    name: Priorisierung von Produktinvestitionen
+    description: |
+      Priorisierung von Investitionen über Datenprodukte hinweg.
+  BC-5460.20:
+    name: Datenproduktdefinition
+    description: |
+      Klare Definition dessen, was jedes Produkt enthält, abdeckt und
+      bedeutet.
+    in_scope:
+      - Inhalts- und Feldspezifikation
+      - Definition von Abdeckung und Universum
+      - Datenwörterbücher und Produktdokumentation
+    out_of_scope:
+      - Methodikdokumentation für abgeleitete Ergebnisse (abgedeckt durch Management bewerteter und abgeleiteter Daten)
+      - Interner Datenkatalog (abgedeckt durch Informations- und Datenmanagement)
+  BC-5460.20.10:
+    name: Inhaltsspezifikation von Datensätzen
+    description: |
+      Spezifikation der Felder, Granularität und Frequenz eines
+      Produkts.
+  BC-5460.20.20:
+    name: Definition von Abdeckung und Universum
+    description: |
+      Definition der Entitäten, Instrumente oder Gebiete, die ein
+      Produkt abdeckt.
+  BC-5460.20.30:
+    name: Datenwörterbuch-Management
+    description: |
+      Pflege der Felddefinitionen und zulässigen Werte für Kunden.
+  BC-5460.20.40:
+    name: Produktdokumentations-Management
+    description: |
+      Pflege von Benutzerhandbüchern und Release Notes für
+      Datenprodukte.
+  BC-5460.30:
+    name: Produktschema- und Versionsmanagement
+    description: |
+      Kontrollierte Weiterentwicklung von Produktstrukturen, sodass
+      Kunden Änderungen ohne Unterbrechung übernehmen können.
+    in_scope:
+      - Schemaversionierung
+      - Änderungsbenachrichtigung
+      - Abwärtskompatibilität
+    out_of_scope:
+      - Stichtagsbezogene Versionierung auf Datensatzebene (abgedeckt durch Dateninhalts-Betriebsmanagement)
+      - Versionierung öffentlicher APIs für Softwareplattformen (abgedeckt durch Entwicklerplattform und API-Ökosystem)
+  BC-5460.30.10:
+    name: Produktschemaversionierung
+    description: |
+      Versionierung von Produktschemata und -formaten.
+  BC-5460.30.20:
+    name: Benachrichtigung über Produktänderungen
+    description: |
+      Vorabbenachrichtigung von Kunden über Produkt- und
+      Schemaänderungen.
+  BC-5460.30.30:
+    name: Abwärtskompatibilitäts-Management
+    description: |
+      Sicherstellung von Kompatibilitätszeiträumen für abgelöste
+      Versionen.
+  BC-5460.40:
+    name: Historientiefen-Management
+    description: |
+      Produkte, die die Historientiefe und Altdatenbestände bieten, die
+      Kunden für Research, Backtesting und Analyse benötigen.
+    in_scope:
+      - Altdatenprodukte
+      - Zusagen zur Historientiefe
+      - Paketierung von Archivdatensätzen
+    out_of_scope:
+      - Produktion stichtagsbezogener Inhalte (abgedeckt durch Dateninhalts-Betriebsmanagement)
+      - Unternehmensweite Aufbewahrung von Aufzeichnungen (abgedeckt durch Informations- und Datenmanagement)
+  BC-5460.40.10:
+    name: Altdatenprodukt-Management
+    description: |
+      Definition und Pflege historischer Altdatenprodukte.
+  BC-5460.40.20:
+    name: Zusagen zur Historientiefe
+    description: |
+      Definition und Sicherstellung der Historientiefe, die jedes
+      Produkt zusagt.
+  BC-5460.40.30:
+    name: Paketierung von Archivdatensätzen
+    description: |
+      Paketierung archivierter Inhalte zu Datensätzen, die Kunden
+      evaluieren und kaufen können.
+  BC-5460.50:
+    name: Datenproduktpaketierung
+    description: |
+      Produkte, die in Module, Stufen und Extrakte paketiert sind, die
+      der Art entsprechen, wie Kunden Daten kaufen und nutzen.
+    in_scope:
+      - Zusammenstellung von Paketen und Bündeln
+      - Produktstufen
+      - Spezifikation kundenspezifischer Extrakte
+    out_of_scope:
+      - Preisfestsetzung (abgedeckt durch Preismanagement)
+      - Lizenzbedingungen (abgedeckt durch Datenlizenzierungs- und Berechtigungsmanagement)
+  BC-5460.50.10:
+    name: Zusammenstellung von Datenpaketen
+    description: |
+      Zusammenstellung von Paketen und Bündeln aus Inhaltsmodulen.
+  BC-5460.50.20:
+    name: Definition von Produktstufen
+    description: |
+      Definition von Stufen nach Tiefe, Aktualität und Abdeckung.
+  BC-5460.50.30:
+    name: Spezifikation kundenspezifischer Extrakte
+    description: |
+      Spezifikation kundenspezifischer Extrakte aus Standardprodukten.
+  BC-5460.60:
+    name: Produkttest und -evaluierung
+    description: |
+      Interessenten, die Datenprodukte schnell und zu fairen Bedingungen
+      evaluieren können.
+    in_scope:
+      - Musterdatensätze
+      - Testphasen und Proofs of Concept
+      - Nachverfolgung von Testergebnissen
+    out_of_scope:
+      - Vertriebspipeline und Opportunity-Management (abgedeckt durch Vertriebsmanagement)
+      - Bedingungen für Evaluierungslizenzen (abgedeckt durch Datenlizenzierungs- und Berechtigungsmanagement)
+  BC-5460.60.10:
+    name: Bereitstellung von Musterdatensätzen
+    description: |
+      Bereitstellung repräsentativer Stichproben von Produktinhalten.
+  BC-5460.60.20:
+    name: Produkttest-Management
+    description: |
+      Einrichtung und Betreuung zeitlich begrenzter Produkttests.
+  BC-5460.60.30:
+    name: Nachverfolgung von Testergebnissen
+    description: |
+      Nachverfolgung der Nutzung und Ergebnisse von Testphasen als
+      Grundlage für Produktentscheidungen.
+  BC-5460.70:
+    name: Management offener Datensätze
+    description: |
+      Zur freien Weiterverwendung veröffentlichte Datensätze,
+      einschließlich Datensätzen aus öffentlichem Auftrag und
+      hochwertiger Datensätze, die auffindbar, dokumentiert und
+      wiederverwendbar sind.
+    in_scope:
+      - Angebot hochwertiger Datensätze
+      - Katalogisierung offener Datensätze
+      - Rückmeldungen von Weiterverwendern
+    out_of_scope:
+      - Gesetzliche Pflichten zu Weiterverwendung und Entgelten (abgedeckt durch Regulatorisches Compliance-Management für Informationsdienste)
+      - Zuweisung offener Lizenzen (abgedeckt durch Datenlizenzierungs- und Berechtigungsmanagement)
+  BC-5460.70.10:
+    name: Angebot hochwertiger Datensätze
+    description: |
+      Definition und Pflege von Datensätzen, die als hochwertige
+      Datensätze oder Datensätze aus öffentlichem Auftrag angeboten
+      werden.
+  BC-5460.70.20:
+    name: Katalogisierung offener Datensätze
+    description: |
+      Beschreibung offener Datensätze mit standardisierten
+      Katalogmetadaten.
+  BC-5460.70.30:
+    name: Management von Weiterverwender-Rückmeldungen
+    description: |
+      Erfassung und Beantwortung von Rückmeldungen der Weiterverwender
+      offener Datensätze.
+  BC-5460.80:
+    name: Einstellung von Datenprodukten
+    description: |
+      Geordneter Rückzug von Datenprodukten mit angemessener
+      Vorankündigung und Migrationspfaden für Kunden.
+    in_scope:
+      - Planung der Produktabkündigung
+      - Kundenmigration
+      - Außerbetriebnahme von Altprodukten
+    out_of_scope:
+      - Einstellung von Benchmarks (abgedeckt durch Index- und Benchmark-Administration)
+  BC-5460.80.10:
+    name: Planung der Produktabkündigung
+    description: |
+      Planung und Ankündigung des Produktrückzugs.
+  BC-5460.80.20:
+    name: Unterstützung der Kundenmigration
+    description: |
+      Unterstützung von Kunden beim Wechsel zu Ersatzprodukten.
+  BC-5460.80.30:
+    name: Außerbetriebnahme von Altprodukten
+    description: |
+      Außerbetriebnahme zurückgezogener Produkte und ihrer Lieferungen.

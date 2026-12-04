@@ -1,0 +1,235 @@
+locale: de
+source: L1-evaluated-derived-data-management.yaml
+entries:
+  BC-5440:
+    name: Management bewerteter und abgeleiteter Daten
+    description: |
+      Wertschöpfende veröffentlichte Daten, die per Methodik oder Modell
+      erzeugt werden, etwa bewertete Preise, Kredit- und Risikoscores,
+      ESG-Ratings, Prognosen, abgeleitete Geodatenprodukte und
+      statistische Schätzungen, einschließlich der Governance der
+      zugrunde liegenden Methodiken.
+  BC-5440.10:
+    name: Management bewerteter Preise
+    description: |
+      Belastbare Preise für Instrumente, die nicht fortlaufend gehandelt
+      werden, mit Transparenz über die Inputs hinter jeder Bewertung.
+    in_scope:
+      - Bewertung von festverzinslichen Wertpapieren und Derivaten
+      - Bewertung illiquider und privater Vermögenswerte
+      - Anfechtungen von Bewertungen durch Kunden
+      - Transparenz der Bewertungsinputs
+    out_of_scope:
+      - Index- und Benchmark-Werte (abgedeckt durch Index- und Benchmark-Administration)
+      - Bewertung der eigenen Positionen des Unternehmens (abgedeckt durch Finanzmanagement)
+  BC-5440.10.10:
+    name: Bewertete Anleihepreise
+    description: |
+      Bewertung von Anleihe- und Rentenpreisen aus beobachteten und
+      modellierten Inputs.
+  BC-5440.10.20:
+    name: Bewertung illiquider Vermögenswerte
+    description: |
+      Bewertung wenig gehandelter und privater Vermögenswerte.
+  BC-5440.10.30:
+    name: Prüfung von Bewertungsanfechtungen
+    description: |
+      Prüfung und Beantwortung, wenn Kunden einen bewerteten Preis
+      anfechten.
+  BC-5440.10.40:
+    name: Transparenz der Bewertungsinputs
+    description: |
+      Offenlegung der Qualität und Beobachtbarkeit der Inputs hinter
+      jeder Bewertung.
+  BC-5440.20:
+    name: Kredit- und Risikoscoring
+    description: |
+      Prädiktive, erklärbare Scores zu Kredit-, Betrugs- und
+      Identitätsrisiken für Verbraucher und Unternehmen.
+    in_scope:
+      - Verbraucher-Bonitätsscores
+      - Gewerbliche Bonitäts- und Ausfallscores
+      - Betrugs- und Identitätsrisikoscores
+      - Begründungscodes für Scores
+    out_of_scope:
+      - Interne Kreditmodelle der Kreditgeber (abgedeckt durch Kredit- und Kreditvergabe-Management)
+      - Kreditratings registrierter Ratingagenturen (nicht Gegenstand dieser Branche)
+  BC-5440.20.10:
+    name: Verbraucher-Bonitätsscoring
+    description: |
+      Entwicklung und Produktion von Kreditrisikoscores für Verbraucher.
+  BC-5440.20.20:
+    name: Gewerbliches Bonitätsscoring
+    description: |
+      Entwicklung und Produktion von Kredit- und Ausfallrisikoscores für
+      Unternehmen.
+  BC-5440.20.30:
+    name: Betrugs- und Identitätsrisikoscoring
+    description: |
+      Entwicklung und Produktion von Betrugs- und
+      Identitätsrisikoscores.
+  BC-5440.20.40:
+    name: Management von Score-Begründungscodes
+    description: |
+      Pflege der Begründungscodes, die einzelne Scores erklären.
+  BC-5440.30:
+    name: ESG-Rating- und Score-Erstellung
+    description: |
+      Konsistente ESG-Ratings, -Scores und -Indikatoren auf Basis
+      offengelegter Methodiken und Nachweise.
+    in_scope:
+      - Schätzung von ESG-Indikatoren
+      - ESG-Rating-Beurteilung
+      - Kontroversenbeurteilung
+    out_of_scope:
+      - Regulatorische Verhaltenspflichten von ESG-Rating-Anbietern (abgedeckt durch Regulatorisches Compliance-Management für Informationsdienste)
+      - Eigene Nachhaltigkeitsberichterstattung des Unternehmens (abgedeckt durch Nachhaltigkeitsmanagement)
+  BC-5440.30.10:
+    name: Schätzung von ESG-Indikatoren
+    description: |
+      Schätzung von ESG-Indikatoren, wenn Emittenten diese nicht
+      offenlegen.
+  BC-5440.30.20:
+    name: ESG-Rating-Beurteilung
+    description: |
+      Beurteilung von Emittenten anhand von ESG-Rating-Methodiken.
+  BC-5440.30.30:
+    name: Kontroversenbeurteilung
+    description: |
+      Beurteilung von Kontroversen und Vorfällen, die sich auf
+      ESG-Ratings auswirken.
+  BC-5440.40:
+    name: Prognose- und Vorhersageprodukte
+    description: |
+      Treffsichere Prognosen, Nowcasts und Projektionen von Wetter-,
+      Klima- und Umweltbedingungen für kommerzielle und öffentliche
+      Nutzung.
+    in_scope:
+      - Numerische Vorhersage
+      - Nowcasting
+      - Prognosekalibrierung und Downscaling
+      - Klimaprojektionsprodukte
+      - Prognoseverifikation
+    out_of_scope:
+      - Flugwettervorhersagen (abgedeckt durch Luftfahrtmeteorologie-Management)
+      - Finanzprognosen für das Unternehmen (abgedeckt durch Finanzplanung und -analyse)
+  BC-5440.40.10:
+    name: Betrieb numerischer Vorhersagemodelle
+    description: |
+      Betrieb numerischer Vorhersagemodelle, die Prognosefelder
+      erzeugen.
+  BC-5440.40.20:
+    name: Nowcast-Erstellung
+    description: |
+      Erstellung von Kürzestfristvorhersagen aus den neuesten
+      Beobachtungen.
+  BC-5440.40.30:
+    name: Prognosekalibrierung und Downscaling
+    description: |
+      Statistische Kalibrierung und Downscaling von Modellausgaben auf
+      lokale Bedingungen.
+  BC-5440.40.40:
+    name: Klimaprojektionsprodukte
+    description: |
+      Erstellung von Klimaprojektionen und Szenariodatensätzen.
+  BC-5440.40.50:
+    name: Prognoseverifikation
+    description: |
+      Verifikation der Prognosegüte anhand beobachteter Ergebnisse.
+  BC-5440.50:
+    name: Abgeleitete Geodatenprodukte
+    description: |
+      Geodatenprodukte, die aus erfassten und beschafften Daten
+      abgeleitet werden, etwa Geländemodelle, Landbedeckung,
+      navigierbare Netze und Kartografie.
+    in_scope:
+      - Höhen- und Geländemodelle
+      - Klassifikation von Landbedeckung und Landnutzung
+      - Daten navigierbarer Netze
+      - Kartografische Produkte
+    out_of_scope:
+      - Primärerfassung von Bilddaten und Objekten (abgedeckt durch Primärdatenerhebungs-Management)
+      - Bauwerksinformationsmodelle für eigene Anlagen (abgedeckt durch Digital-Engineering- und Anlageninformationsmanagement)
+  BC-5440.50.10:
+    name: Höhen- und Geländemodelle
+    description: |
+      Erstellung von Höhen-, Oberflächen- und Geländemodellen.
+  BC-5440.50.20:
+    name: Landbedeckungsklassifikation
+    description: |
+      Klassifikation von Landbedeckung und Landnutzung aus Bilddaten.
+  BC-5440.50.30:
+    name: Daten navigierbarer Netze
+    description: |
+      Erstellung routingfähiger Straßen-, Wege- und
+      Verkehrsnetzdaten.
+  BC-5440.50.40:
+    name: Kartografische Produkterstellung
+    description: |
+      Zusammenstellung von Karten und kartografischen Produkten in
+      festgelegten Maßstäben.
+  BC-5440.60:
+    name: Statistische Schätzungen und Indikatoren
+    description: |
+      Verlässliche statistische Schätzungen, Aggregate und Indikatoren,
+      zusammengestellt aus Erhebungs-, Verwaltungs- und Marktdaten.
+    in_scope:
+      - Konsens- und Analystenschätzungen
+      - Imputation und Schätzung
+      - Saisonbereinigung
+      - Wirtschafts- und Sozialindikatoren
+    out_of_scope:
+      - Erhebungsdesign und Feldarbeit (abgedeckt durch Primärdatenerhebungs-Management)
+      - Internes Management-Reporting (abgedeckt durch Informations- und Datenmanagement)
+  BC-5440.60.10:
+    name: Erstellung von Konsensschätzungen
+    description: |
+      Zusammenstellung von Konsensprognosen aus beigetragenen
+      Analystenschätzungen.
+  BC-5440.60.20:
+    name: Statistische Imputation
+    description: |
+      Schätzung fehlender Werte und Antwortausfälle mit dokumentierten
+      Methoden.
+  BC-5440.60.30:
+    name: Saisonbereinigung
+    description: |
+      Saison- und Kalenderbereinigung von Zeitreihen.
+  BC-5440.60.40:
+    name: Indikatorenerstellung
+    description: |
+      Zusammenstellung wirtschaftlicher, sozialer und ökologischer
+      Indikatoren.
+  BC-5440.70:
+    name: Methodik- und Ausgabemodell-Governance
+    description: |
+      Methodiken und Modelle hinter veröffentlichten Ergebnissen, die
+      dokumentiert, validiert, konsultiert und kontrolliert geändert
+      werden.
+    in_scope:
+      - Dokumentation und Freigabe von Methodiken
+      - Validierung von Ausgabemodellen
+      - Konsultation zu Methodikänderungen
+    out_of_scope:
+      - Index- und Benchmark-Methodik (abgedeckt durch Index- und Benchmark-Administration)
+      - KI-Modell-Governance für die eigene Nutzung des Unternehmens (abgedeckt durch Informations- und Datenmanagement)
+  BC-5440.70.10:
+    name: Methodikdokumentation und -freigabe
+    description: |
+      Dokumentation und formelle Freigabe von Methodiken für
+      veröffentlichte Ergebnisse.
+  BC-5440.70.20:
+    name: Validierung von Ausgabemodellen
+    description: |
+      Unabhängige Validierung von Modellen, die veröffentlichte
+      Ergebnisse erzeugen.
+  BC-5440.70.30:
+    name: Konsultation zu Methodikänderungen
+    description: |
+      Konsultation von Kunden und Stakeholdern zu wesentlichen
+      Methodikänderungen.
+  BC-5440.70.40:
+    name: Leistungsüberprüfung von Ausgabemodellen
+    description: |
+      Regelmäßige Überprüfung der Modellleistung anhand der
+      tatsächlichen Ergebnisse.

@@ -1,0 +1,199 @@
+# Gestione dell'esercizio dell'inferenza dei modelli AI (it) — translations for L1-ai-model-inference-operations-management.yaml
+locale: it
+source: L1-ai-model-inference-operations-management.yaml
+entries:
+  BC-5260:
+    name: Gestione dell'esercizio dell'inferenza dei modelli AI
+    description: |
+      Esercizio dei modelli rilasciati come servizio di inferenza in produzione, garantendo la capacità,
+      la latenza, il throughput, la disponibilità e l'efficienza dei costi su cui fanno affidamento clienti e prodotti.
+  BC-5260.10:
+    name: Gestione della capacità di inferenza
+    description: |
+      Capacità di erogazione per ogni modello, regione e tipo di deployment che tiene il passo con la domanda.
+    in_scope:
+      - Previsione della domanda di erogazione
+      - Predisposizione della capacità per modello
+      - Policy di autoscaling
+      - Capacità di erogazione regionale
+    out_of_scope:
+      - Allocazione a livello di parco tra ricerca, addestramento ed erogazione (coperta da Gestione dell'infrastruttura di calcolo AI)
+  BC-5260.10.10:
+    name: Previsione della domanda di inferenza
+    description: |
+      Previsione della domanda di richieste e di token per modello, livello cliente e regione.
+  BC-5260.10.20:
+    name: Predisposizione della capacità dei modelli
+    description: |
+      Predisposizione della capacità di erogazione per ciascun modello e versione.
+  BC-5260.10.30:
+    name: Policy di autoscaling dell'inferenza
+    description: |
+      Regole per adeguare la capacità di erogazione alla domanda.
+  BC-5260.10.40:
+    name: Capacità di erogazione regionale
+    description: |
+      Distribuzione della capacità di erogazione tra le regioni per soddisfare i requisiti di latenza
+      e di residenza dei dati.
+  BC-5260.20:
+    name: Ingegneria dell'erogazione dei modelli
+    description: |
+      Esecuzione efficiente e corretta dei modelli in produzione, confezionati per la piattaforma di erogazione.
+    in_scope:
+      - Runtime di erogazione
+      - Ottimizzazione del throughput
+      - Caching del contesto
+      - Packaging per il deployment
+    out_of_scope:
+      - Compressione offline dei modelli (coperta da Gestione dello sviluppo dei modelli AI)
+      - Release engineering generica (coperta da Gestione del rilascio e della distribuzione del software)
+  BC-5260.20.10:
+    name: Gestione del runtime di erogazione
+    description: |
+      Manutenzione del runtime che esegue i modelli in produzione.
+  BC-5260.20.20:
+    name: Ottimizzazione del throughput dell'inferenza
+    description: |
+      Aumento dei token erogati per acceleratore senza perdita di qualità.
+  BC-5260.20.30:
+    name: Gestione della cache del contesto
+    description: |
+      Riutilizzo del contesto già calcolato tra le richieste per ridurre latenza e costi.
+  BC-5260.20.40:
+    name: Packaging dei modelli per il deployment
+    description: |
+      Confezionamento dei modelli rilasciati in artefatti di erogazione distribuibili.
+  BC-5260.30:
+    name: Gestione del traffico di inferenza
+    description: |
+      Instradamento e ammissione delle richieste affinché ciascuna raggiunga il modello e la regione corretti
+      e la capacità sia condivisa in base al livello cliente e alla priorità.
+    in_scope:
+      - Instradamento delle richieste
+      - Applicazione dei rate limit
+      - Livelli di priorità
+      - Load shedding
+    out_of_scope:
+      - Definizione commerciale di livelli e limiti (coperta da Gestione dell'offerta di servizi AI)
+      - Chiavi API e credenziali degli sviluppatori (coperte da Gestione della piattaforma per sviluppatori ed ecosistema API)
+  BC-5260.30.10:
+    name: Instradamento delle richieste ai modelli
+    description: |
+      Instradamento delle richieste tra modelli, versioni e regioni.
+  BC-5260.30.20:
+    name: Applicazione dei rate limit
+    description: |
+      Applicazione dei limiti di richieste e di token per cliente e livello.
+  BC-5260.30.30:
+    name: Gestione delle priorità del traffico
+    description: |
+      Prioritizzazione delle classi di traffico quando la capacità è limitata.
+  BC-5260.30.40:
+    name: Gestione del load shedding
+    description: |
+      Rifiuto controllato del carico in eccesso per tutelare lo stato complessivo del servizio.
+  BC-5260.40:
+    name: Gestione dell'affidabilità dell'inferenza
+    description: |
+      Servizio di inferenza affidabile che rispetta i propri obiettivi, introduce in sicurezza le modifiche
+      ai modelli e si ripristina rapidamente in caso di guasto.
+    in_scope:
+      - Obiettivi di livello di servizio dell'inferenza
+      - Rollout dei modelli in erogazione
+      - Failover
+      - Risposta agli incidenti dell'inferenza
+    out_of_scope:
+      - Pratiche generiche di SRE e observability (coperte da Gestione operativa della piattaforma SaaS)
+      - Incidenti di sicurezza dell'AI (coperti da Gestione della sicurezza e dell'allineamento dell'AI)
+  BC-5260.40.10:
+    name: Obiettivi di livello di servizio dell'inferenza
+    description: |
+      Definizione e monitoraggio degli obiettivi di disponibilità e di latenza per l'erogazione.
+  BC-5260.40.20:
+    name: Gestione del rollout dei modelli
+    description: |
+      Rollout progressivo e rollback delle versioni dei modelli in erogazione.
+  BC-5260.40.30:
+    name: Gestione del failover dell'erogazione
+    description: |
+      Failover del traffico tra cluster e regioni in caso di disservizio.
+  BC-5260.40.40:
+    name: Risposta agli incidenti dell'inferenza
+    description: |
+      Risposta agli incidenti del servizio di inferenza e ripristino.
+  BC-5260.50:
+    name: Monitoraggio della qualità dell'inferenza
+    description: |
+      Fiducia che gli output erogati corrispondano alla qualità del modello rilasciato
+      e non regrediscano in produzione.
+    in_scope:
+      - Verifica della correttezza dell'erogazione
+      - Monitoraggio della qualità degli output
+      - Rilevamento delle regressioni
+    out_of_scope:
+      - Valutazione pre-rilascio (coperta da Gestione della valutazione dei modelli AI)
+      - Rilevamento dell'uso improprio (coperto da Gestione delle policy d'uso e dell'uso improprio dell'AI)
+  BC-5260.50.10:
+    name: Verifica della correttezza dell'erogazione
+    description: |
+      Verifica che l'erogazione in produzione riproduca gli output del modello di riferimento.
+  BC-5260.50.20:
+    name: Monitoraggio della qualità degli output
+    description: |
+      Monitoraggio nel tempo dei segnali di qualità degli output in produzione.
+  BC-5260.50.30:
+    name: Rilevamento delle regressioni dell'inferenza
+    description: |
+      Rilevamento delle regressioni di qualità introdotte da modifiche all'erogazione.
+  BC-5260.60:
+    name: Efficienza dei costi dell'inferenza
+    description: |
+      Costo di erogazione per unità di output che mantiene economicamente sostenibili le offerte del fornitore.
+    in_scope:
+      - Costo per token
+      - Utilizzo dell'erogazione
+      - Programma di efficienza dell'inferenza
+    out_of_scope:
+      - Definizione dei prezzi (coperta da Gestione della tariffazione e Gestione dell'offerta di servizi AI)
+      - Addebito e fatturazione (coperti da Gestione della fatturazione e dei ricavi da abbonamento)
+  BC-5260.60.10:
+    name: Gestione del costo per token
+    description: |
+      Misurazione e gestione del costo di erogazione per token per modello e deployment.
+  BC-5260.60.20:
+    name: Gestione dell'utilizzo dell'erogazione
+    description: |
+      Gestione dell'utilizzo degli acceleratori nei cluster di erogazione.
+  BC-5260.60.30:
+    name: Programma di efficienza dell'inferenza
+    description: |
+      Portafoglio di miglioramenti che riducono il costo di erogazione.
+  BC-5260.70:
+    name: Ambienti di deployment dell'inferenza
+    description: |
+      Esercizio dei modelli in ogni ambiente offerto dal fornitore, dall'erogazione condivisa multi-tenant
+      ai deployment dedicati, ospitati da partner e vincolati alla residenza dei dati.
+    in_scope:
+      - Ambiente di erogazione condiviso
+      - Ambienti a capacità dedicata
+      - Deployment su cloud dei partner
+      - Residenza dei dati dell'inferenza
+    out_of_scope:
+      - Progettazione contrattuale delle offerte di deployment (coperta da Gestione dell'offerta di servizi AI)
+      - Configurazione dei tenant delle applicazioni SaaS (coperta da Gestione dei tenant SaaS)
+  BC-5260.70.10:
+    name: Ambiente di inferenza condiviso
+    description: |
+      Esercizio dell'ambiente di erogazione multi-tenant.
+  BC-5260.70.20:
+    name: Ambienti a capacità dedicata
+    description: |
+      Esercizio della capacità riservata a singoli clienti.
+  BC-5260.70.30:
+    name: Esercizio dei deployment su cloud dei partner
+    description: |
+      Esercizio dei modelli ospitati sulle piattaforme cloud dei partner.
+  BC-5260.70.40:
+    name: Residenza dei dati dell'inferenza
+    description: |
+      Mantenimento dell'elaborazione e dei dati di inferenza all'interno delle giurisdizioni richieste.

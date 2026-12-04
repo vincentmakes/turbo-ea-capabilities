@@ -1,0 +1,255 @@
+locale: de
+source: L1-ai-safety-alignment-management.yaml
+entries:
+  BC-5240:
+    name: KI-Sicherheits- und Alignment-Management
+    description: |
+      Identifikation, Bewertung und Minderung schwerwiegender und systemischer
+      Risiken der Modelle des Anbieters sowie Sicherstellung, dass das
+      Modellverhalten an den beabsichtigten Werten ausgerichtet bleibt – durch
+      Risikorahmenwerke, Bewertung gefährlicher Fähigkeiten, Schutzmaßnahmen,
+      Sicherheitsentscheidungen zur Bereitstellung und Vorfallreaktion.
+  BC-5240.10:
+    name: Frontier-Sicherheitsrahmenwerk
+    description: |
+      Das maßgebliche Rahmenwerk des Anbieters für schwerwiegende Modellrisiken –
+      welche Risiken relevant sind, ab welchen Fähigkeitsniveaus sie wesentlich
+      werden und welche Schutzmaßnahmen jedes Niveau erfordert.
+    in_scope:
+      - Taxonomie systemischer Risiken
+      - Fähigkeitsschwellen
+      - Anforderungen an Schutzmaßnahmen je Schwelle
+      - Governance und Überprüfung des Rahmenwerks
+    out_of_scope:
+      - Unternehmensweite Risikoaggregation (abgedeckt durch Unternehmensweites Risikomanagement)
+      - Veröffentlichung des Rahmenwerks (abgedeckt durch KI-Regulierungs-Compliance- und Transparenz-Management)
+  BC-5240.10.10:
+    name: Taxonomie systemischer Risiken
+    description: |
+      Katalog der Kategorien schwerwiegender und systemischer Risiken, die der
+      Anbieter steuert.
+  BC-5240.10.20:
+    name: Definition von Fähigkeitsschwellen
+    description: |
+      Festlegung der Fähigkeitsniveaus, ab denen jedes Risiko wesentlich wird.
+  BC-5240.10.30:
+    name: Anforderungen an Schutzniveaus
+    description: |
+      Spezifikation der Schutzmaßnahmen, die erforderlich sind, bevor ein
+      Modell auf der jeweiligen Schwelle bereitgestellt wird.
+  BC-5240.10.40:
+    name: Governance des Sicherheitsrahmenwerks
+    description: |
+      Verantwortung, Überprüfungszyklus und Entscheidungsrechte für das
+      Sicherheitsrahmenwerk.
+  BC-5240.20:
+    name: Bewertung gefährlicher Fähigkeiten
+    description: |
+      Nachweise darüber, ob ein Modell in den Risikodomänen mit dem höchsten
+      Schweregrad Fähigkeitsschwellen erreicht.
+    in_scope:
+      - Befähigungsgewinn bei chemischen, biologischen, radiologischen und nuklearen Gefahren
+      - Offensive Cyberfähigkeiten
+      - Autonomie und Selbstverbreitung
+      - Manipulation und Überzeugung
+      - Studien zum Befähigungsgewinn von Menschen
+    out_of_scope:
+      - Allgemeine Fähigkeits-Benchmarks (abgedeckt durch KI-Modellevaluierungs-Management)
+  BC-5240.20.10:
+    name: Bewertung chemischer und biologischer Risiken
+    description: |
+      Bewertung des Befähigungsgewinns, den ein Modell für chemische,
+      biologische, radiologische oder nukleare Schäden liefern könnte.
+  BC-5240.20.20:
+    name: Bewertung offensiver Cyberfähigkeiten
+    description: |
+      Bewertung der Fähigkeit eines Modells, Cyberangriffe zu ermöglichen oder
+      zu automatisieren.
+  BC-5240.20.30:
+    name: Bewertung autonomer Fähigkeiten
+    description: |
+      Bewertung autonomer Replikation, Ressourcenbeschaffung und
+      Forschungsbeschleunigung.
+  BC-5240.20.40:
+    name: Bewertung von Manipulationsrisiken
+    description: |
+      Bewertung der Fähigkeit zu Täuschung, Überzeugung und Manipulation in
+      großem Maßstab.
+  BC-5240.20.50:
+    name: Management von Uplift-Studien
+    description: |
+      Kontrollierte Studien, die messen, wie stark ein Modell die menschliche
+      Fähigkeit erhöht, Schaden zu verursachen.
+  BC-5240.30:
+    name: Red-Teaming-Management
+    description: |
+      Adversariale Prüfung von Modellen und ihren Schutzmaßnahmen durch interne,
+      externe und staatliche Tester, um schädliches Verhalten vor und nach dem
+      Release aufzudecken.
+    in_scope:
+      - Betrieb interner Red Teams
+      - Externes Red-Team-Programm
+      - Testkooperation mit staatlichen KI-Sicherheitsinstituten
+      - Behebung von Red-Team-Befunden
+    out_of_scope:
+      - Penetrationstests der Infrastruktur (abgedeckt durch Cybersicherheitsmanagement)
+      - Angriffe auf Modellgewichte und Pipelines (abgedeckt durch KI-Modell-Security-Management)
+  BC-5240.30.10:
+    name: Betrieb interner Red Teams
+    description: |
+      Ständige interne Teams, die Modelle adversarial auf schädliches Verhalten
+      prüfen.
+  BC-5240.30.20:
+    name: Externes Red-Team-Programm
+    description: |
+      Einbindung und Steuerung externer Domänenexperten als Red Teamer.
+  BC-5240.30.30:
+    name: Kooperation bei staatlichen Sicherheitstests
+    description: |
+      Vereinbarungen über Tests vor der Bereitstellung mit staatlichen
+      Instituten für KI-Sicherheit.
+  BC-5240.30.40:
+    name: Behebung von Red-Team-Befunden
+    description: |
+      Nachverfolgung von Red-Team-Befunden bis zur Minderung und erneuten
+      Prüfung.
+  BC-5240.40:
+    name: Alignment-Forschung
+    description: |
+      Forschung und Trainingsziele, die dafür sorgen, dass Modelle zuverlässig
+      die beabsichtigten Ziele verfolgen, ehrlich sind und beaufsichtigbar
+      bleiben – einschließlich der Fähigkeit nachzuvollziehen, warum Modelle
+      sich so verhalten.
+    in_scope:
+      - Interpretierbarkeitsforschung
+      - Forschung zu skalierbarer Aufsicht
+      - Alignment-Trainingsziele
+      - Audits auf fehlausgerichtetes Verhalten
+    out_of_scope:
+      - Fähigkeitsforschung (abgedeckt durch KI-Modellentwicklungs-Management)
+      - Durchführung von Post-Training-Läufen (abgedeckt durch KI-Modellentwicklungs-Management)
+  BC-5240.40.10:
+    name: Interpretierbarkeitsforschung
+    description: |
+      Forschung zu den internen Mechanismen, die das Modellverhalten erzeugen.
+  BC-5240.40.20:
+    name: Forschung zu skalierbarer Aufsicht
+    description: |
+      Methoden, mit denen Menschen Modelle bei Aufgaben beaufsichtigen können,
+      die über eine direkte menschliche Bewertung hinausgehen.
+  BC-5240.40.30:
+    name: Alignment-Trainingsziele
+    description: |
+      Spezifikation der Ziele und Daten, die Modelle auf beabsichtigte Werte hin
+      trainieren.
+  BC-5240.40.40:
+    name: Audit von Fehlausrichtungsverhalten
+    description: |
+      Audits, die Modelle auf Täuschung, Sabotage und anderes
+      fehlausgerichtetes Verhalten prüfen.
+  BC-5240.50:
+    name: Management von Modell-Schutzmaßnahmen
+    description: |
+      Technische Schutzmaßnahmen im Modell und um das Modell herum, die
+      schädliche Ausgaben verhindern, samt Nachweis ihrer Wirksamkeit.
+    in_scope:
+      - Ablehnungsverhalten des Modells
+      - Sicherheitsklassifikatoren
+      - Ausgabefilterung
+      - Wirksamkeitstests der Schutzmaßnahmen
+    out_of_scope:
+      - Durchsetzung bei Missbrauch auf Kontoebene (abgedeckt durch KI-Nutzungsrichtlinien- und Missbrauchs-Management)
+      - Abwehr von Prompt-Injection- und Extraktionsangriffen (abgedeckt durch KI-Modell-Security-Management)
+  BC-5240.50.10:
+    name: Richtlinie zum Ablehnungsverhalten
+    description: |
+      Spezifikation, welche Anfragen ein Modell ablehnen muss und auf welche
+      Weise.
+  BC-5240.50.20:
+    name: Sicherheitsklassifikator-Management
+    description: |
+      Entwicklung und Feinabstimmung von Klassifikatoren, die schädliche
+      Eingaben und Ausgaben erkennen.
+  BC-5240.50.30:
+    name: Schutzmaßnahmen zur Ausgabefilterung
+    description: |
+      Filter auf Systemebene, die schädliche Modellausgaben blockieren oder
+      verändern.
+  BC-5240.50.40:
+    name: Wirksamkeitstests der Schutzmaßnahmen
+    description: |
+      Messung, wie zuverlässig Schutzmaßnahmen die Schäden verhindern, auf die
+      sie abzielen.
+  BC-5240.60:
+    name: Sicherheitsentscheidungen zur Bereitstellung
+    description: |
+      Evidenzbasierte Entscheidungen darüber, ob, wie und für wen ein Modell
+      bereitgestellt werden darf, sowie fortlaufende Überwachung, dass die
+      Entscheidung nach dem Release tragfähig bleibt.
+    in_scope:
+      - Safety Cases
+      - Risikoprüfung vor der Bereitstellung
+      - Entscheidungen über gestuften und kontrollierten Zugang
+      - Risikobewertung von Open-Weight-Releases
+      - Sicherheitsüberwachung nach der Bereitstellung
+    out_of_scope:
+      - Zeitpunkt und Paketierung der kommerziellen Markteinführung (abgedeckt durch KI-Serviceangebots-Management)
+      - Mechanik des Serving-Rollouts (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+  BC-5240.60.10:
+    name: Erstellung von Modell-Safety-Cases
+    description: |
+      Strukturierte Argumentation und Nachweise, dass ein Modell hinreichend
+      sicher für die Bereitstellung ist.
+  BC-5240.60.20:
+    name: Risikoprüfung vor der Bereitstellung
+    description: |
+      Formale Prüfung und Entscheidung über die Bereitstellung anhand des
+      Sicherheitsrahmenwerks.
+  BC-5240.60.30:
+    name: Entscheidungen über gestuften Zugang
+    description: |
+      Entscheidungen über die Phasen eingeschränkter Zugang, Zugang für
+      vertrauenswürdige Tester und allgemeine Verfügbarkeit.
+  BC-5240.60.40:
+    name: Bewertung von Open-Weight-Releases
+    description: |
+      Bewertung der irreversiblen Risiken einer öffentlichen Freigabe von
+      Modellgewichten.
+  BC-5240.60.50:
+    name: Sicherheitsüberwachung nach der Bereitstellung
+    description: |
+      Überwachung bereitgestellter Modelle auf neu entstehende Risiken, die die
+      Bereitstellungsentscheidung verändern.
+  BC-5240.70:
+    name: Sicherheitsvorfall-Management
+    description: |
+      Erkennung, Untersuchung, Meldung und Lernen aus Vorfällen, bei denen ein
+      Modell schweren Schaden verursacht oder beinahe verursacht.
+    in_scope:
+      - Erkennung von Sicherheitsvorfällen
+      - Vorfalluntersuchung
+      - Meldung kritischer Vorfälle an Behörden
+      - Lessons Learned
+    out_of_scope:
+      - Serviceausfälle (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+      - Cybervorfälle (abgedeckt durch Cybersicherheitsmanagement und KI-Modell-Security-Management)
+      - Verzeichnis regulatorischer Pflichten (abgedeckt durch KI-Regulierungs-Compliance- und Transparenz-Management)
+  BC-5240.70.10:
+    name: Erkennung von Sicherheitsvorfällen
+    description: |
+      Identifikation von Ereignissen, bei denen Modellverhalten schweren
+      Schaden verursacht oder riskiert.
+  BC-5240.70.20:
+    name: Untersuchung von Sicherheitsvorfällen
+    description: |
+      Ursachenanalyse von Sicherheitsvorfällen und Beinahe-Vorfällen.
+  BC-5240.70.30:
+    name: Meldung kritischer Vorfälle
+    description: |
+      Meldung schwerwiegender oder kritischer Sicherheitsvorfälle an Behörden
+      innerhalb der vorgeschriebenen Fristen.
+  BC-5240.70.40:
+    name: Lernen aus Sicherheitsvorfällen
+    description: |
+      Rückführung der Erkenntnisse aus Vorfällen in Rahmenwerk,
+      Schutzmaßnahmen und Training.

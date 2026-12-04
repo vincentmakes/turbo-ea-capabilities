@@ -1,0 +1,174 @@
+locale: fr
+source: L1-digital-asset-transfer-settlement-management.yaml
+entries:
+  BC-5860:
+    name: Gestion des transferts et du règlement d'actifs numériques
+    description: |
+      Mouvements d'actifs numériques sur les registres et entre registres pour les clients et l'entreprise — dépôts, retraits, frais de réseau, finalité et exceptions, transferts inter-chaînes, et règlement des transactions et des jambes en monnaie fiduciaire.
+  BC-5860.10:
+    name: Crédit des dépôts
+    description: |
+      Prise en compte des transferts entrants et crédit des soldes des clients dès que le règlement est suffisamment définitif.
+    in_scope:
+      - Détection des transferts entrants
+      - Seuils de confirmation
+      - Crédit des clients
+      - Mise en quarantaine des dépôts non pris en charge
+    out_of_scope:
+      - Réclamations des clients pour dépôts mal acheminés (Gestion de la clientèle d'actifs numériques)
+      - Filtrage des fonds entrants (Gestion de la criminalité financière liée aux actifs numériques)
+  BC-5860.10.10:
+    name: Détection des transferts entrants
+    description: |
+      Détection des transferts vers des adresses contrôlées par l'entreprise.
+  BC-5860.10.20:
+    name: Politique des seuils de confirmation
+    description: |
+      Nombre de confirmations requises par réseau avant le crédit.
+  BC-5860.10.30:
+    name: Crédit des dépôts des clients
+    description: |
+      Crédit des dépôts confirmés sur les soldes des clients.
+  BC-5860.10.40:
+    name: Mise en quarantaine des dépôts non pris en charge
+    description: |
+      Isolement des dépôts portant sur des actifs ou des réseaux non pris en charge.
+  BC-5860.20:
+    name: Libération des retraits
+    description: |
+      Libération des transferts sortants des clients dans le respect des limites et selon une séquence ordonnée.
+    in_scope:
+      - Validation des retraits
+      - Limites et fréquence des retraits
+      - Regroupement
+      - Files d'attente de retrait
+    out_of_scope:
+      - Approbations de signature (Gestion de la conservation d'actifs numériques)
+      - Adresses clientes sur liste d'autorisation (Gestion de la clientèle d'actifs numériques)
+  BC-5860.20.10:
+    name: Validation des demandes de retrait
+    description: |
+      Validation du solde, de l'adresse et du réseau pour les demandes de retrait.
+  BC-5860.20.20:
+    name: Contrôles des limites de retrait
+    description: |
+      Limites par client et globales sur les montants et la fréquence des retraits.
+  BC-5860.20.30:
+    name: Regroupement des retraits
+    description: |
+      Regroupement des retraits afin d'optimiser les frais et la signature.
+  BC-5860.20.40:
+    name: Gestion des files d'attente de retrait
+    description: |
+      Ordonnancement et priorisation des retraits en attente.
+  BC-5860.30:
+    name: Gestion des frais de réseau
+    description: |
+      Estimation, budgétisation et refacturation des frais versés aux réseaux pour les transferts.
+    in_scope:
+      - Estimation des frais
+      - Accélération des transferts bloqués
+      - Refacturation des frais aux clients
+      - Budgets de frais
+    out_of_scope:
+      - Information sur les frais des clients (Gestion de la clientèle d'actifs numériques)
+      - Comptabilité analytique de l'entreprise (Gestion financière)
+  BC-5860.30.10:
+    name: Estimation des frais de réseau
+    description: |
+      Estimation des frais nécessaires à l'inclusion des transferts en temps utile.
+  BC-5860.30.20:
+    name: Accélération des transferts bloqués
+    description: |
+      Remplacement ou accélération des transferts restés non confirmés.
+  BC-5860.30.30:
+    name: Refacturation des frais de réseau
+    description: |
+      Refacturation des frais de réseau aux clients.
+  BC-5860.30.40:
+    name: Suivi du budget de frais
+    description: |
+      Suivi des dépenses en frais de réseau au regard du budget.
+  BC-5860.40:
+    name: Finalité du règlement et exceptions
+    description: |
+      Assurance du caractère définitif des transferts et résolution des transferts échoués ou annulés.
+    in_scope:
+      - Suivi de la finalité
+      - Réponse aux réorganisations de chaîne
+      - Transferts échoués et abandonnés
+      - Files d'exceptions
+    out_of_scope:
+      - Incidents à l'échelle du réseau (Gestion des opérations de réseau blockchain)
+      - Écarts de rapprochement de la conservation (Gestion de la conservation d'actifs numériques)
+  BC-5860.40.10:
+    name: Suivi du statut de finalité
+    description: |
+      Suivi des transferts jusqu'à ce qu'ils atteignent la finalité requise.
+  BC-5860.40.20:
+    name: Réponse aux réorganisations de chaîne
+    description: |
+      Correction des soldes après une réorganisation de chaîne.
+  BC-5860.40.30:
+    name: Analyse des transferts échoués
+    description: |
+      Analyse des transferts qui échouent, sont annulés ou abandonnés.
+  BC-5860.40.40:
+    name: File d'exceptions de transfert
+    description: |
+      File d'attente et attribution des responsabilités pour les exceptions de transfert non résolues.
+  BC-5860.50:
+    name: Gestion des transferts inter-chaînes
+    description: |
+      Mouvements d'actifs entre réseaux de registres distribués pour les clients et l'entreprise.
+    in_scope:
+      - Sélection des itinéraires inter-chaînes
+      - Conversion des actifs encapsulés
+      - Suivi des transferts par pont
+    out_of_scope:
+      - Évaluation de la sécurité des ponts (Gestion des risques liés aux protocoles et aux contrats intelligents)
+  BC-5860.50.10:
+    name: Sélection des itinéraires inter-chaînes
+    description: |
+      Sélection du réseau et de l'itinéraire utilisés pour transférer un actif.
+  BC-5860.50.20:
+    name: Conversion des actifs encapsulés
+    description: |
+      Conversion entre les actifs natifs et leurs représentations encapsulées.
+  BC-5860.50.30:
+    name: Suivi des transferts par pont
+    description: |
+      Suivi des transferts en transit entre réseaux.
+  BC-5860.60:
+    name: Règlement des transactions et de la monnaie fiduciaire
+    description: |
+      Règlement des transactions sur actifs numériques et des jambes en monnaie fiduciaire entrant sur la plateforme et en sortant.
+    in_scope:
+      - Règlement des transactions de gré à gré et inter-plateformes
+      - Dispositifs de règlement hors plateforme
+      - Règlement des entrées et sorties en monnaie fiduciaire
+      - Règlement avec les partenaires bancaires
+    out_of_scope:
+      - Traitement des paiements en monnaie fiduciaire (Gestion des paiements et des cartes)
+      - Gestion des comptes bancaires (Gestion de la trésorerie)
+      - Règlement de titres (Gestion des opérations sur les marchés des capitaux)
+  BC-5860.60.10:
+    name: Règlement des transactions de gré à gré
+    description: |
+      Livraison des actifs et des fonds pour les transactions bilatérales convenues.
+  BC-5860.60.20:
+    name: Dispositifs de règlement hors plateforme
+    description: |
+      Dispositifs permettant aux clients de négocier sur les plateformes tandis que les actifs restent auprès d'un conservateur.
+  BC-5860.60.30:
+    name: Règlement des entrées en monnaie fiduciaire
+    description: |
+      Rapprochement des fonds en monnaie fiduciaire entrants avec les soldes des clients.
+  BC-5860.60.40:
+    name: Règlement des sorties en monnaie fiduciaire
+    description: |
+      Versement du produit en monnaie fiduciaire sur les comptes bancaires des clients.
+  BC-5860.60.50:
+    name: Règlement avec les partenaires bancaires
+    description: |
+      Règlement et accord sur les positions avec les partenaires bancaires en monnaie fiduciaire.

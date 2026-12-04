@@ -1,0 +1,191 @@
+locale: es
+source: L1-ai-model-security-management.yaml
+entries:
+  BC-5250:
+    name: Gestión de la ciberseguridad de modelos de IA
+    description: |
+      Protección de los pesos de los modelos, los pipelines de entrenamiento y la
+      cadena de suministro de modelos, y defensa de los modelos y servicios de IA
+      del proveedor frente a ataques adversarios dirigidos a sus datos,
+      parámetros o comportamiento.
+  BC-5250.10:
+    name: Protección de los pesos de modelos
+    description: |
+      Confidencialidad e integridad de los pesos de modelos no publicados y
+      propietarios frente al robo externo y el riesgo interno.
+    in_scope:
+      - Control de acceso a los pesos
+      - Almacenamiento seguro de los pesos
+      - Detección de exfiltración
+      - Riesgo interno en el acceso a los pesos
+    out_of_scope:
+      - Identidad empresarial y acceso privilegiado (cubiertos por Gestión de ciberseguridad)
+      - Seguridad física de los centros de datos (cubierta por Gestión de la infraestructura de cómputo de IA)
+  BC-5250.10.10:
+    name: Control de acceso a los pesos
+    description: |
+      Control de mínimo privilegio y aprobación de cada vía de acceso a los
+      pesos de los modelos.
+  BC-5250.10.20:
+    name: Seguridad del almacenamiento de pesos
+    description: |
+      Cifrado y bastionado de los sistemas que almacenan y transfieren los
+      pesos.
+  BC-5250.10.30:
+    name: Detección de exfiltración de pesos
+    description: |
+      Detección de intentos de copiar o transferir pesos fuera de los límites
+      autorizados.
+  BC-5250.10.40:
+    name: Gestión del riesgo interno sobre los pesos
+    description: |
+      Controles que limitan y supervisan la oportunidad de que personal
+      interno comprometa los pesos.
+  BC-5250.20:
+    name: Integridad del pipeline de entrenamiento
+    description: |
+      Garantía de que los datos y pipelines de entrenamiento no han sido
+      manipulados para implantar comportamientos ocultos en los modelos.
+    in_scope:
+      - Defensa frente al envenenamiento de datos
+      - Protección del pipeline contra manipulaciones
+      - Detección de puertas traseras
+    out_of_scope:
+      - Calidad de datos y filtrado de contenido dañino (cubiertos por Gestión de los datos de entrenamiento de IA)
+  BC-5250.20.10:
+    name: Defensa frente al envenenamiento de datos
+    description: |
+      Detección y prevención de datos de entrenamiento corrompidos
+      deliberadamente.
+  BC-5250.20.20:
+    name: Protección del pipeline de entrenamiento contra manipulaciones
+    description: |
+      Controles de integridad sobre el código, la configuración y los
+      artefactos de entrenamiento.
+  BC-5250.20.30:
+    name: Detección de puertas traseras en modelos
+    description: |
+      Pruebas de los modelos entrenados en busca de disparadores implantados y
+      comportamientos ocultos.
+  BC-5250.30:
+    name: Seguridad de la cadena de suministro de modelos
+    description: |
+      Incorporación, composición y distribución fiables de modelos, conjuntos
+      de datos y componentes de aprendizaje automático, con procedencia
+      verificable.
+    in_scope:
+      - Revisión de la incorporación de modelos de terceros
+      - Firma de artefactos de modelos
+      - Listas de materiales de IA
+      - Riesgo de dependencias de aprendizaje automático
+    out_of_scope:
+      - Seguridad genérica de la cadena de suministro de software (cubierta por Gestión de ingeniería de productos de software)
+      - Gestión del riesgo de proveedores (cubierta por Gestión de proveedores)
+      - Inventarios de conjuntos de datos (cubiertos por Gestión de los datos de entrenamiento de IA)
+  BC-5250.30.10:
+    name: Revisión de la incorporación de modelos de terceros
+    description: |
+      Revisión de seguridad de modelos y puntos de control externos antes de su
+      uso interno.
+  BC-5250.30.20:
+    name: Firma de artefactos de modelos
+    description: |
+      Firma criptográfica y verificación de los artefactos de modelos lanzados.
+  BC-5250.30.30:
+    name: Lista de materiales de IA
+    description: |
+      Inventario legible por máquina de los modelos, conjuntos de datos y
+      componentes que conforman un sistema de IA (AI BOM).
+  BC-5250.30.40:
+    name: Gestión del riesgo de dependencias de ML
+    description: |
+      Monitoreo de vulnerabilidades en bibliotecas y entornos de ejecución de
+      aprendizaje automático.
+  BC-5250.40:
+    name: Ingeniería de robustez adversaria
+    description: |
+      Resistencia de los modelos y servicios de IA frente a ataques que
+      manipulan las entradas para subvertir su comportamiento o extraer
+      información protegida.
+    in_scope:
+      - Defensa frente a la inyección de prompts
+      - Resistencia al jailbreak
+      - Defensa frente a la extracción de modelos
+      - Defensa frente a la inferencia de pertenencia y la inversión
+    out_of_scope:
+      - Definición del comportamiento de rechazo y de la política de daños (cubierta por Gestión de la seguridad y la alineación de la IA)
+  BC-5250.40.10:
+    name: Defensa frente a la inyección de prompts
+    description: |
+      Protección frente a instrucciones introducidas en las entradas del modelo
+      a partir de contenido no fiable.
+  BC-5250.40.20:
+    name: Resistencia al jailbreak
+    description: |
+      Refuerzo de los modelos frente a entradas diseñadas para eludir sus
+      salvaguardas.
+  BC-5250.40.30:
+    name: Defensa frente a la extracción de modelos
+    description: |
+      Prevención de la réplica de modelos o de su destilación no autorizada
+      mediante consultas.
+  BC-5250.40.40:
+    name: Defensa frente a la inferencia de datos de entrenamiento
+    description: |
+      Protección frente a la recuperación de datos de entrenamiento o de su
+      pertenencia a partir de las salidas del modelo.
+  BC-5250.50:
+    name: Pruebas de ciberseguridad de la IA
+    description: |
+      Pruebas ofensivas independientes de los sistemas de IA en busca de
+      debilidades de seguridad, también con la participación de investigadores
+      externos.
+    in_scope:
+      - Pruebas de aprendizaje automático adversario
+      - Pruebas de seguridad de aplicaciones de IA
+      - Divulgación de vulnerabilidades de IA
+    out_of_scope:
+      - Pruebas de penetración de infraestructura (cubiertas por Gestión de ciberseguridad)
+      - Red teaming de seguridad (cubierto por Gestión de la seguridad y la alineación de la IA)
+  BC-5250.50.10:
+    name: Pruebas de aprendizaje automático adversario
+    description: |
+      Pruebas de los modelos frente a ataques de evasión, envenenamiento,
+      extracción y privacidad.
+  BC-5250.50.20:
+    name: Pruebas de seguridad de aplicaciones de IA
+    description: |
+      Pruebas de seguridad de aplicaciones, agentes e integraciones basados en
+      IA.
+  BC-5250.50.30:
+    name: Programa de divulgación de vulnerabilidades de IA
+    description: |
+      Recepción y recompensa de vulnerabilidades de seguridad de IA notificadas
+      externamente.
+  BC-5250.60:
+    name: Respuesta a amenazas de IA
+    description: |
+      Conocimiento de los actores y técnicas que atacan los sistemas de IA, y
+      respuesta cuando se produce un incidente de seguridad específico de la
+      IA.
+    in_scope:
+      - Inteligencia de amenazas de IA
+      - Modelado de amenazas de IA
+      - Respuesta a incidentes de seguridad de IA
+    out_of_scope:
+      - Uso indebido del servicio por parte de clientes (cubierto por Gestión de la política de uso y el uso indebido de la IA)
+      - Operaciones de seguridad empresarial (cubiertas por Gestión de ciberseguridad)
+  BC-5250.60.10:
+    name: Inteligencia de amenazas de IA
+    description: |
+      Inteligencia sobre los actores y técnicas que atacan modelos, pesos y
+      servicios de IA.
+  BC-5250.60.20:
+    name: Modelado de amenazas de IA
+    description: |
+      Modelado de amenazas de los sistemas de IA a lo largo de su ciclo de vida.
+  BC-5250.60.30:
+    name: Respuesta a incidentes de seguridad de IA
+    description: |
+      Contención y recuperación de incidentes que afectan a modelos, pesos o
+      pipelines.

@@ -1,0 +1,185 @@
+locale: es
+source: L1-digital-asset-transfer-settlement-management.yaml
+entries:
+  BC-5860:
+    name: Gestión de transferencia y liquidación de activos digitales
+    description: |
+      Movimiento de activos digitales dentro de los registros distribuidos y entre ellos por
+      cuenta de los clientes y de la empresa: depósitos, retiradas, comisiones de red, firmeza y
+      excepciones, transferencias entre cadenas y liquidación de operaciones y de tramos en
+      moneda fiduciaria.
+  BC-5860.10:
+    name: Abono de depósitos
+    description: |
+      Reconocimiento de las transferencias entrantes y abono en los saldos de los clientes una
+      vez que la liquidación es suficientemente firme.
+    in_scope:
+      - "Detección de transferencias entrantes"
+      - "Umbrales de confirmación"
+      - "Abono a clientes"
+      - "Cuarentena de depósitos no admitidos"
+    out_of_scope:
+      - "Reclamaciones de clientes por depósitos mal dirigidos (Gestión de clientes de activos digitales)"
+      - "Filtrado de fondos entrantes (Gestión de delitos financieros con activos digitales)"
+  BC-5860.10.10:
+    name: Detección de transferencias entrantes
+    description: |
+      Detección de transferencias a direcciones controladas por la empresa.
+  BC-5860.10.20:
+    name: Política de umbrales de confirmación
+    description: |
+      Número de confirmaciones exigidas por red antes del abono.
+  BC-5860.10.30:
+    name: Abono de depósitos de clientes
+    description: |
+      Abono de los depósitos confirmados en los saldos de los clientes.
+  BC-5860.10.40:
+    name: Cuarentena de depósitos no admitidos
+    description: |
+      Aislamiento de los depósitos en activos o redes no admitidos.
+  BC-5860.20:
+    name: Liberación de retiradas
+    description: |
+      Liberación de las transferencias salientes de los clientes dentro de los límites y en una
+      secuencia ordenada.
+    in_scope:
+      - "Validación de retiradas"
+      - "Límites y velocidad de retiradas"
+      - "Agrupación"
+      - "Colas de retirada"
+    out_of_scope:
+      - "Aprobaciones de firma (Gestión de custodia de activos digitales)"
+      - "Direcciones de clientes en lista de permitidas (Gestión de clientes de activos digitales)"
+  BC-5860.20.10:
+    name: Validación de solicitudes de retirada
+    description: |
+      Validación del saldo, la dirección y la red de las solicitudes de retirada.
+  BC-5860.20.20:
+    name: Controles de límites de retirada
+    description: |
+      Límites por cliente y agregados sobre el importe y la frecuencia de las retiradas.
+  BC-5860.20.30:
+    name: Agrupación de retiradas
+    description: |
+      Agrupación de retiradas para optimizar las comisiones y la firma.
+  BC-5860.20.40:
+    name: Gestión de colas de retirada
+    description: |
+      Ordenación y priorización de las retiradas pendientes.
+  BC-5860.30:
+    name: Gestión de comisiones de red
+    description: |
+      Estimación, presupuestación y recuperación de las comisiones pagadas a las redes por las
+      transferencias.
+    in_scope:
+      - "Estimación de comisiones"
+      - "Aceleración de transferencias bloqueadas"
+      - "Repercusión de comisiones a los clientes"
+      - "Presupuestos de comisiones"
+    out_of_scope:
+      - "Información a clientes sobre comisiones (Gestión de clientes de activos digitales)"
+      - "Contabilidad de costes de la empresa (Gestión financiera)"
+  BC-5860.30.10:
+    name: Estimación de comisiones de red
+    description: |
+      Estimación de las comisiones necesarias para la inclusión oportuna de las transferencias.
+  BC-5860.30.20:
+    name: Aceleración de transferencias bloqueadas
+    description: |
+      Sustitución o aceleración de las transferencias que siguen sin confirmar.
+  BC-5860.30.30:
+    name: Repercusión de comisiones de red
+    description: |
+      Recuperación de las comisiones de red de los clientes.
+  BC-5860.30.40:
+    name: Seguimiento del presupuesto de comisiones
+    description: |
+      Seguimiento del gasto en comisiones de red frente al presupuesto.
+  BC-5860.40:
+    name: Firmeza de la liquidación y excepciones
+    description: |
+      Garantía de que las transferencias son firmes y resolución de las transferencias que
+      fallan o se revierten.
+    in_scope:
+      - "Seguimiento de la firmeza"
+      - "Respuesta a reorganizaciones de la cadena"
+      - "Transferencias fallidas y descartadas"
+      - "Colas de excepciones"
+    out_of_scope:
+      - "Incidentes que afectan a toda la red (Gestión de operaciones de redes blockchain)"
+      - "Descuadres de conciliación de custodia (Gestión de custodia de activos digitales)"
+  BC-5860.40.10:
+    name: Seguimiento del estado de firmeza
+    description: |
+      Seguimiento de las transferencias hasta que alcanzan la firmeza requerida.
+  BC-5860.40.20:
+    name: Respuesta a reorganizaciones de la cadena
+    description: |
+      Corrección de los saldos tras una reorganización de la cadena.
+  BC-5860.40.30:
+    name: Investigación de transferencias fallidas
+    description: |
+      Investigación de las transferencias que fallan, se revierten o se descartan.
+  BC-5860.40.40:
+    name: Cola de excepciones de transferencias
+    description: |
+      Cola y responsabilidad de las excepciones de transferencias no resueltas.
+  BC-5860.50:
+    name: Gestión de transferencias entre cadenas
+    description: |
+      Movimiento de activos entre redes de registro distribuido por cuenta de los clientes y de
+      la empresa.
+    in_scope:
+      - "Selección de rutas entre cadenas"
+      - "Conversión de activos envueltos"
+      - "Seguimiento de transferencias por puentes"
+    out_of_scope:
+      - "Evaluación de la seguridad de puentes (Gestión de riesgos de protocolos y contratos inteligentes)"
+  BC-5860.50.10:
+    name: Selección de rutas entre cadenas
+    description: |
+      Selección de la red y la ruta utilizadas para mover un activo.
+  BC-5860.50.20:
+    name: Conversión de activos envueltos
+    description: |
+      Conversión entre los activos nativos y sus representaciones envueltas.
+  BC-5860.50.30:
+    name: Seguimiento de transferencias por puentes
+    description: |
+      Seguimiento de las transferencias en tránsito entre redes.
+  BC-5860.60:
+    name: Liquidación de operaciones y de moneda fiduciaria
+    description: |
+      Liquidación de las operaciones con activos digitales y de los tramos en moneda fiduciaria
+      que entran en la plataforma y salen de ella.
+    in_scope:
+      - "Liquidación de operaciones OTC y entre centros de negociación"
+      - "Mecanismos de liquidación fuera del centro de negociación"
+      - "Liquidación de entradas y salidas de moneda fiduciaria"
+      - "Liquidación con bancos colaboradores"
+    out_of_scope:
+      - "Procesamiento de pagos en moneda fiduciaria (Gestión de pagos y tarjetas)"
+      - "Gestión de cuentas bancarias (Gestión de tesorería)"
+      - "Liquidación de valores (Operaciones en mercados de capitales)"
+  BC-5860.60.10:
+    name: Liquidación de operaciones OTC
+    description: |
+      Entrega de activos y fondos de las operaciones bilaterales acordadas.
+  BC-5860.60.20:
+    name: Mecanismos de liquidación fuera del centro de negociación
+    description: |
+      Mecanismos que permiten a los clientes negociar en centros de negociación mientras los
+      activos permanecen en un custodio.
+  BC-5860.60.30:
+    name: Liquidación de entradas de moneda fiduciaria
+    description: |
+      Asignación de la moneda fiduciaria entrante a los saldos de los clientes.
+  BC-5860.60.40:
+    name: Liquidación de salidas de moneda fiduciaria
+    description: |
+      Liberación de los importes en moneda fiduciaria a las cuentas bancarias de los clientes.
+  BC-5860.60.50:
+    name: Liquidación con bancos colaboradores
+    description: |
+      Liquidación y conformidad de posiciones con los bancos colaboradores en moneda
+      fiduciaria.
