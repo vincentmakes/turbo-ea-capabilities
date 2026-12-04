@@ -1,0 +1,217 @@
+locale: pt
+source: L1-ai-compute-infrastructure-management.yaml
+entries:
+  BC-5200:
+    name: Gestão de infraestrutura de computação de IA
+    description: |
+      Planeamento, garantia, operação e alocação da frota de computação com
+      aceleradores que treina e disponibiliza os modelos do fornecedor, desde
+      a estratégia de capacidade e energia a longo prazo até ao escalonamento
+      e utilização diários dos clusters.
+  BC-5200.10:
+    name: Estratégia de capacidade de computação
+    description: |
+      Visão de longo prazo sobre quanta computação com aceleradores o
+      fornecedor necessita, quando e de que fontes, para que as ambições de
+      investigação, treino e disponibilização sejam acompanhadas de
+      capacidade garantida.
+    in_scope:
+      - Perspetiva plurianual da procura de computação para investigação, treino e inferência
+      - Decisões sobre o mix de capacidade própria, arrendada e obtida na cloud
+      - Avaliação do roteiro tecnológico de aceleradores
+    out_of_scope:
+      - Contratação de compras e negociação com fornecedores (abrangidas pela Gestão de aprovisionamento e pela Gestão de fornecedores)
+      - Orçamentação de capital corporativa (abrangida pelo Planeamento e análise financeira)
+      - Roteiro tecnológico de TI empresarial (abrangido pela Gestão de tecnologia de informação)
+  BC-5200.10.10:
+    name: Previsão da procura de computação
+    description: |
+      Previsão da procura de computação com aceleradores por tipo de carga
+      de trabalho e horizonte temporal.
+  BC-5200.10.20:
+    name: Estratégia do mix de fontes de computação
+    description: |
+      Escolha do equilíbrio entre capacidade de computação própria,
+      arrendada, em colocation e obtida na cloud.
+  BC-5200.10.30:
+    name: Avaliação do roteiro de aceleradores
+    description: |
+      Avaliação de gerações e arquiteturas de aceleradores face aos planos
+      de modelos e de custos do fornecedor.
+  BC-5200.10.40:
+    name: Planeamento de cenários de computação
+    description: |
+      Análise de cenários de défices, excedentes e riscos temporais de
+      computação ao longo do plano de capacidade.
+  BC-5200.20:
+    name: Gestão de capacidade de centros de dados de IA
+    description: |
+      Disponibilidade de instalações, energia e refrigeração capazes de
+      alojar clusters de aceleradores de alta densidade, juntamente com o
+      reporte de energia e eficiência a que essas instalações estão sujeitas.
+    in_scope:
+      - Capacidade de instalações e de ligação à rede elétrica para clusters de IA
+      - Capacidade de refrigeração de alta densidade
+      - Compromissos de capacidade em colocation
+      - Reporte de energia e eficiência de centros de dados
+    out_of_scope:
+      - Instalações do local de trabalho (abrangidas pela Gestão de instalações)
+      - Portefólio imobiliário corporativo (abrangido pela Gestão de imobiliário corporativo)
+      - Divulgação de sustentabilidade empresarial (abrangida pela Gestão da sustentabilidade)
+  BC-5200.20.10:
+    name: Planeamento de capacidade de instalações e energia
+    description: |
+      Garantia de instalações de centros de dados e de ligações à rede
+      elétrica dimensionadas para a procura energética dos clusters de
+      aceleradores.
+  BC-5200.20.20:
+    name: Capacidade de refrigeração de alta densidade
+    description: |
+      Disponibilização de capacidade de refrigeração adequada a racks de
+      aceleradores de alta densidade.
+  BC-5200.20.30:
+    name: Gestão de capacidade em colocation
+    description: |
+      Gestão de compromissos de colocation, opções de expansão e níveis de
+      serviço com os operadores das instalações.
+  BC-5200.20.40:
+    name: Reporte energético de centros de dados
+    description: |
+      Medição e reporte dos indicadores de energia, água e eficiência dos
+      centros de dados exigidos pela regulamentação.
+  BC-5200.30:
+    name: Engenharia de clusters de aceleradores
+    description: |
+      Conceção, construção e aceitação de clusters de aceleradores,
+      incluindo a sua interligação e armazenamento, para que a nova
+      capacidade entre em serviço com o desempenho especificado.
+    in_scope:
+      - Topologia e arquitetura de clusters
+      - Malha de interligação de elevada largura de banda
+      - Armazenamento para dados de treino e de checkpoints
+      - Aceitação e burn-in de clusters
+    out_of_scope:
+      - Computação, armazenamento e rede empresariais genéricos (abrangidos pela Gestão de tecnologia de informação)
+      - Operação corrente de clusters (abrangida pelas Operações e fiabilidade de clusters)
+  BC-5200.30.10:
+    name: Conceção da arquitetura de clusters
+    description: |
+      Conceção da topologia de clusters, da configuração de nós e dos
+      domínios de falha para as cargas de trabalho visadas.
+  BC-5200.30.20:
+    name: Malha de interligação de alta velocidade
+    description: |
+      Conceção e aprovisionamento da malha de elevada largura de banda que
+      liga aceleradores dentro de cada cluster e entre clusters.
+  BC-5200.30.30:
+    name: Infraestrutura de armazenamento para treino
+    description: |
+      Disponibilização de armazenamento capaz de alimentar dados de treino e
+      absorver checkpoints à escala do cluster.
+  BC-5200.30.40:
+    name: Aceitação e burn-in de clusters
+    description: |
+      Testes de aceitação e burn-in de nova capacidade antes de ser
+      libertada para cargas de trabalho.
+  BC-5200.40:
+    name: Operações e fiabilidade de clusters
+    description: |
+      Clusters de aceleradores saudáveis e disponíveis através de
+      monitorização contínua, remediação de avarias e manutenção planeada da
+      frota.
+    in_scope:
+      - Monitorização da saúde de aceleradores e nós
+      - Diagnóstico e substituição de avarias de hardware
+      - Atualização de firmware e drivers da frota
+      - Janelas de manutenção planeada
+    out_of_scope:
+      - Disponibilidade do serviço de inferência (abrangida pela Gestão de operações de inferência de modelos de IA)
+      - Fiabilidade dos serviços de aplicações SaaS (abrangida pela Gestão de operações da plataforma SaaS)
+  BC-5200.40.10:
+    name: Monitorização da saúde de aceleradores
+    description: |
+      Monitorização contínua da saúde de aceleradores, nós e malha de
+      interligação em toda a frota.
+  BC-5200.40.20:
+    name: Remediação de avarias de hardware
+    description: |
+      Diagnóstico, isolamento e substituição de hardware avariado ou
+      degradado.
+  BC-5200.40.30:
+    name: Gestão de firmware e drivers da frota
+    description: |
+      Qualificação e implementação de versões de firmware e drivers em toda
+      a frota.
+  BC-5200.40.40:
+    name: Calendarização da manutenção de clusters
+    description: |
+      Planeamento de janelas de manutenção que minimizem a perturbação das
+      cargas de trabalho em execução.
+  BC-5200.50:
+    name: Alocação e escalonamento de computação
+    description: |
+      Alocação justa, transparente e alinhada com a estratégia da computação
+      disponível entre investigação, treino, avaliação e disponibilização, e
+      escalonamento do trabalho nessa capacidade.
+    in_scope:
+      - Governação e prioridades de alocação de computação
+      - Colocação em fila e escalonamento de tarefas
+      - Quotas de computação para investigação
+      - Regras de preempção entre classes de carga de trabalho
+    out_of_scope:
+      - Execução de treinos individuais (abrangida pela Gestão de desenvolvimento de modelos de IA)
+      - Escalonamento automático da capacidade de disponibilização (abrangido pela Gestão de operações de inferência de modelos de IA)
+  BC-5200.50.10:
+    name: Governação da alocação de computação
+    description: |
+      Direitos de decisão e prioridades para repartir a computação entre
+      classes de carga de trabalho concorrentes.
+  BC-5200.50.20:
+    name: Escalonamento e filas de cargas de trabalho
+    description: |
+      Colocação e encaminhamento em fila de tarefas nos clusters de acordo
+      com as regras de alocação.
+  BC-5200.50.30:
+    name: Gestão de quotas de computação para investigação
+    description: |
+      Atribuição e acompanhamento de quotas de computação para equipas e
+      projetos de investigação.
+  BC-5200.50.40:
+    name: Política de preempção de computação
+    description: |
+      Regras que determinam quando cargas de trabalho de menor prioridade
+      cedem capacidade a cargas de maior prioridade.
+  BC-5200.60:
+    name: Gestão de utilização e custos de computação
+    description: |
+      Visibilidade e melhoria da eficiência com que a frota de computação é
+      utilizada e do custo de cada unidade de computação, imputados às linhas
+      de modelos e atividades que a consomem.
+    in_scope:
+      - Medição da utilização de aceleradores
+      - Custo unitário de computação
+      - Programas de melhoria de eficiência
+      - Imputação de custos de computação a linhas de modelos
+    out_of_scope:
+      - Imputação de custos de TI empresarial e FinOps de cloud (abrangidos pela Gestão de tecnologia de informação)
+      - Custo de disponibilização por token (abrangido pela Gestão de operações de inferência de modelos de IA)
+  BC-5200.60.10:
+    name: Medição da utilização de aceleradores
+    description: |
+      Medição da utilização efetiva de aceleradores por cluster, carga de
+      trabalho e equipa.
+  BC-5200.60.20:
+    name: Gestão do custo unitário de computação
+    description: |
+      Determinação e acompanhamento do custo total de uma hora de
+      acelerador.
+  BC-5200.60.30:
+    name: Melhoria da eficiência de computação
+    description: |
+      Identificação e concretização de melhorias que aumentam o trabalho
+      útil por unidade de computação.
+  BC-5200.60.40:
+    name: Imputação de custos de computação
+    description: |
+      Imputação do custo de computação a programas de investigação, linhas
+      de modelos e ofertas.

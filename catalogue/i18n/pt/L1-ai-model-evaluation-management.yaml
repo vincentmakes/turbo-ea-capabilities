@@ -1,0 +1,220 @@
+locale: pt
+source: L1-ai-model-evaluation-management.yaml
+entries:
+  BC-5230:
+    name: Gestão de avaliação de modelos de IA
+    description: |
+      Medição da capacidade, qualidade, fiabilidade e eficiência dos
+      modelos, fornecendo evidência comparável e reprodutível para decisões
+      de desenvolvimento, lançamento e posicionamento.
+  BC-5230.10:
+    name: Estratégia e normas de avaliação
+    description: |
+      Quadro comum sobre o que é avaliado e como, para que os resultados
+      sejam comparáveis entre modelos, equipas e ao longo do tempo.
+    in_scope:
+      - Taxonomia de avaliação
+      - Definições de métricas
+      - Normas metodológicas
+      - Planeamento da cobertura de avaliação
+    out_of_scope:
+      - Limiares de risco e critérios de capacidades perigosas (abrangidos pela Gestão de segurança e alinhamento de IA)
+      - Sistema de gestão da qualidade empresarial (abrangido pela Gestão da qualidade)
+  BC-5230.10.10:
+    name: Gestão da taxonomia de avaliação
+    description: |
+      Manutenção da taxonomia de capacidades e propriedades que o fornecedor
+      avalia.
+  BC-5230.10.20:
+    name: Definição de métricas de avaliação
+    description: |
+      Definição de métricas, regras de pontuação e critérios de aceitação.
+  BC-5230.10.30:
+    name: Normas metodológicas de avaliação
+    description: |
+      Normas de amostragem, significância estatística e reprodutibilidade
+      das avaliações.
+  BC-5230.10.40:
+    name: Planeamento da cobertura de avaliação
+    description: |
+      Planeamento das avaliações que cada modelo tem de superar em cada
+      fase.
+  BC-5230.20:
+    name: Gestão de benchmarks
+    description: |
+      Conjuntos de benchmarks curados e fiáveis que continuam a medir
+      diferenças significativas à medida que os modelos melhoram.
+    in_scope:
+      - Curadoria de benchmarks públicos
+      - Desenvolvimento de benchmarks proprietários
+      - Proteção de conjuntos de teste reservados
+      - Retirada de benchmarks saturados
+    out_of_scope:
+      - Filtragem do conteúdo de benchmarks dos dados de treino (abrangida pela Gestão de dados de treino de IA)
+  BC-5230.20.10:
+    name: Curadoria de benchmarks públicos
+    description: |
+      Seleção e validação dos benchmarks públicos utilizados para
+      comparação.
+  BC-5230.20.20:
+    name: Desenvolvimento de benchmarks proprietários
+    description: |
+      Criação de benchmarks internos para capacidades que os benchmarks
+      públicos não cobrem.
+  BC-5230.20.30:
+    name: Proteção de conjuntos de teste reservados
+    description: |
+      Controlo de acesso e prevenção de fugas para os dados de avaliação
+      reservados.
+  BC-5230.20.40:
+    name: Revisão da saturação de benchmarks
+    description: |
+      Revisão e retirada de benchmarks que já não distinguem entre modelos.
+  BC-5230.30:
+    name: Avaliação de capacidades
+    description: |
+      Medição do que os modelos conseguem fazer em conhecimento, raciocínio,
+      programação, línguas, modalidades e tarefas de vários passos.
+    in_scope:
+      - Raciocínio e conhecimento
+      - Programação
+      - Capacidade multilingue
+      - Capacidade multimodal
+      - Desempenho em tarefas agênticas
+    out_of_scope:
+      - Avaliação de capacidades perigosas (abrangida pela Gestão de segurança e alinhamento de IA)
+      - Medição de eficiência e custos (abrangida pelo Benchmarking de eficiência)
+  BC-5230.30.10:
+    name: Avaliação de raciocínio e conhecimento
+    description: |
+      Avaliação do conhecimento factual, do raciocínio e da resolução de
+      problemas.
+  BC-5230.30.20:
+    name: Avaliação da capacidade de programação
+    description: |
+      Avaliação da geração e compreensão de código e da conclusão de tarefas
+      de software.
+  BC-5230.30.30:
+    name: Avaliação da capacidade multilingue
+    description: |
+      Avaliação da capacidade em diferentes línguas e variantes regionais.
+  BC-5230.30.40:
+    name: Avaliação da capacidade multimodal
+    description: |
+      Avaliação da compreensão e geração de imagens, áudio e vídeo.
+  BC-5230.30.50:
+    name: Avaliação de tarefas agênticas
+    description: |
+      Avaliação da conclusão de tarefas de vários passos com ferramentas e
+      ambientes.
+  BC-5230.40:
+    name: Avaliação humana e por especialistas
+    description: |
+      Apreciação da qualidade dos modelos por pessoas, nos casos em que as
+      métricas automatizadas não captam o que é relevante.
+    in_scope:
+      - Estudos de preferência humana
+      - Classificação por especialistas de domínio
+      - Calibração de avaliadores
+    out_of_scope:
+      - Produção de anotações e preferências de treino (abrangida pela Gestão de dados de treino de IA)
+  BC-5230.40.10:
+    name: Estudos de preferência humana
+    description: |
+      Estudos comparativos às cegas de resultados de modelos apreciados por
+      pessoas.
+  BC-5230.40.20:
+    name: Classificação por especialistas de domínio
+    description: |
+      Classificação de resultados em domínios especializados por
+      especialistas qualificados.
+  BC-5230.40.30:
+    name: Calibração de avaliadores
+    description: |
+      Calibração dos avaliadores humanos para garantir consistência e
+      fiabilidade.
+  BC-5230.50:
+    name: Avaliação da fiabilidade
+    description: |
+      Medição do grau de robustez, equidade, factualidade e calibração dos
+      modelos em condições realistas e perturbadas.
+    in_scope:
+      - Robustez a perturbações e a mudanças de distribuição
+      - Enviesamento e equidade
+      - Factualidade e alucinação
+      - Calibração da incerteza
+    out_of_scope:
+      - Testes de ataques adversariais (abrangidos pela Gestão de cibersegurança de modelos de IA)
+      - Red teaming para danos graves (abrangido pela Gestão de segurança e alinhamento de IA)
+  BC-5230.50.10:
+    name: Avaliação da robustez
+    description: |
+      Medição da estabilidade do desempenho sob perturbações e mudanças de
+      distribuição.
+  BC-5230.50.20:
+    name: Avaliação de enviesamento e equidade
+    description: |
+      Medição de enviesamentos indesejados e de desempenho desigual entre
+      grupos.
+  BC-5230.50.30:
+    name: Avaliação da factualidade
+    description: |
+      Medição da exatidão factual e da taxa de afirmações sem fundamento.
+  BC-5230.50.40:
+    name: Avaliação da calibração da incerteza
+    description: |
+      Medição do grau em que a confiança expressa corresponde à correção
+      efetiva.
+  BC-5230.60:
+    name: Benchmarking de eficiência
+    description: |
+      Medição comparável da velocidade, do custo e da energia do treino e da
+      execução de modelos.
+    in_scope:
+      - Latência e débito de inferência
+      - Eficiência de treino
+      - Pegada energética por modelo
+    out_of_scope:
+      - Monitorização dos níveis de serviço em produção (abrangida pela Gestão de operações de inferência de modelos de IA)
+      - Reporte energético de centros de dados (abrangido pela Gestão de infraestrutura de computação de IA)
+  BC-5230.60.10:
+    name: Benchmarking da eficiência de inferência
+    description: |
+      Benchmarking da latência, do débito e do custo por tarefa dos modelos
+      candidatos.
+  BC-5230.60.20:
+    name: Benchmarking da eficiência de treino
+    description: |
+      Benchmarking da computação e do tempo necessários para atingir a
+      qualidade visada.
+  BC-5230.60.30:
+    name: Medição da pegada energética de modelos
+    description: |
+      Estimativa da energia consumida para treinar e disponibilizar cada
+      modelo.
+  BC-5230.70:
+    name: Gestão de resultados de avaliação
+    description: |
+      Infraestrutura e registos fiáveis que tornam os resultados de avaliação
+      reprodutíveis, comparáveis e disponíveis para os decisores.
+    in_scope:
+      - Infraestruturas de execução de avaliações
+      - Registo de resultados
+      - Relatórios comparativos de modelos
+    out_of_scope:
+      - Fichas de modelo e fichas de sistema públicas (abrangidas pela Gestão de conformidade regulatória e transparência de IA)
+  BC-5230.70.10:
+    name: Gestão de infraestruturas de execução de avaliações
+    description: |
+      Manutenção das infraestruturas que executam avaliações de forma
+      consistente e em escala.
+  BC-5230.70.20:
+    name: Registo de resultados de avaliação
+    description: |
+      Registo versionado dos resultados de avaliação por modelo, benchmark e
+      configuração.
+  BC-5230.70.30:
+    name: Relatórios comparativos de modelos
+    description: |
+      Relatórios que comparam modelos candidatos para decisões de lançamento
+      e de investimento.

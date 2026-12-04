@@ -1,0 +1,226 @@
+locale: pt
+source: L1-evaluated-derived-data-management.yaml
+entries:
+  BC-5440:
+    name: Gestão de dados avaliados e derivados
+    description: |
+      Dados publicados de valor acrescentado criados por metodologia ou modelo,
+      como preços avaliados, pontuações de crédito e de risco, notações ESG,
+      previsões, produtos geoespaciais derivados e estimativas estatísticas, com
+      governação das metodologias que lhes estão subjacentes.
+  BC-5440.10:
+    name: Gestão de preços avaliados
+    description: |
+      Preços defensáveis para instrumentos que não são negociados de forma
+      contínua, com transparência sobre os dados de entrada subjacentes a cada
+      avaliação.
+    in_scope:
+      - Avaliação de rendimento fixo e derivados
+      - Avaliação de ativos ilíquidos e privados
+      - Contestações de avaliações por clientes
+      - Transparência dos dados de entrada da avaliação
+    out_of_scope:
+      - Valores de índices e índices de referência (abrangidos em Gestão da administração de índices e índices de referência)
+      - Avaliação das posições da própria empresa (abrangida em Gestão financeira)
+  BC-5440.10.10:
+    name: Avaliação de preços de obrigações
+    description: |
+      Avaliação de preços de obrigações e de rendimento fixo a partir de dados de
+      entrada observados e modelados.
+  BC-5440.10.20:
+    name: Avaliação de ativos ilíquidos
+    description: |
+      Avaliação de ativos com reduzida negociação e de ativos privados.
+  BC-5440.10.30:
+    name: Análise de contestações de avaliações
+    description: |
+      Análise e resposta quando os clientes contestam um preço avaliado.
+  BC-5440.10.40:
+    name: Transparência dos dados de entrada da avaliação
+    description: |
+      Divulgação da qualidade e da observabilidade dos dados de entrada
+      subjacentes a cada avaliação.
+  BC-5440.20:
+    name: Pontuação de crédito e de risco
+    description: |
+      Pontuações preditivas e explicáveis do risco de crédito, de fraude e de
+      identidade para consumidores e empresas.
+    in_scope:
+      - Pontuações de crédito ao consumo
+      - Pontuações de crédito comercial e de falência
+      - Pontuações de risco de fraude e de identidade
+      - Códigos de motivo das pontuações
+    out_of_scope:
+      - Modelos internos de crédito dos mutuantes (abrangidos em Gestão de crédito e financiamento)
+      - Notações de risco de agências de notação registadas (fora do âmbito desta indústria)
+  BC-5440.20.10:
+    name: Pontuação de crédito ao consumo
+    description: |
+      Desenvolvimento e produção de pontuações de risco de crédito ao consumo.
+  BC-5440.20.20:
+    name: Pontuação de crédito comercial
+    description: |
+      Desenvolvimento e produção de pontuações de risco de crédito e de falência
+      de empresas.
+  BC-5440.20.30:
+    name: Pontuação de risco de fraude e de identidade
+    description: |
+      Desenvolvimento e produção de pontuações de risco de fraude e de
+      identidade.
+  BC-5440.20.40:
+    name: Gestão de códigos de motivo das pontuações
+    description: |
+      Manutenção dos códigos de motivo que explicam as pontuações individuais.
+  BC-5440.30:
+    name: Produção de notações e pontuações ESG
+    description: |
+      Notações, pontuações e indicadores ESG consistentes, baseados em
+      metodologias divulgadas e em evidências.
+    in_scope:
+      - Estimativa de indicadores ESG
+      - Avaliação para notação ESG
+      - Avaliação de controvérsias
+    out_of_scope:
+      - Obrigações regulatórias de conduta dos prestadores de notações ESG (abrangidas em Gestão da conformidade regulatória dos serviços de informação)
+      - Divulgação de sustentabilidade da própria empresa (abrangida em Gestão da sustentabilidade)
+  BC-5440.30.10:
+    name: Estimativa de indicadores ESG
+    description: |
+      Estimativa de indicadores ESG quando os emitentes não os divulgam.
+  BC-5440.30.20:
+    name: Avaliação para notação ESG
+    description: |
+      Avaliação dos emitentes face às metodologias de notação ESG.
+  BC-5440.30.30:
+    name: Avaliação de controvérsias
+    description: |
+      Avaliação de controvérsias e incidentes que afetam as notações ESG.
+  BC-5440.40:
+    name: Produtos de previsão e predição
+    description: |
+      Previsões, previsões imediatas (nowcasts) e projeções rigorosas das
+      condições meteorológicas, climáticas e ambientais para uso comercial e
+      público.
+    in_scope:
+      - Previsão numérica
+      - Previsão imediata (nowcasting)
+      - Calibração e redução de escala das previsões
+      - Produtos de projeção climática
+      - Verificação das previsões
+    out_of_scope:
+      - Previsões meteorológicas para a aviação (abrangidas em Gestão da meteorologia aeronáutica)
+      - Previsão financeira da empresa (abrangida em Planeamento e análise financeira)
+  BC-5440.40.10:
+    name: Operações de previsão numérica
+    description: |
+      Operação de modelos de previsão numérica que geram campos de previsão.
+  BC-5440.40.20:
+    name: Produção de previsões imediatas
+    description: |
+      Produção de previsões de muito curto prazo a partir das observações mais
+      recentes.
+  BC-5440.40.30:
+    name: Calibração e redução de escala das previsões
+    description: |
+      Calibração estatística e redução de escala dos resultados dos modelos para
+      as condições locais.
+  BC-5440.40.40:
+    name: Produtos de projeção climática
+    description: |
+      Produção de projeções climáticas e de conjuntos de dados de cenários.
+  BC-5440.40.50:
+    name: Verificação das previsões
+    description: |
+      Verificação da qualidade das previsões face aos resultados observados.
+  BC-5440.50:
+    name: Produtos geoespaciais derivados
+    description: |
+      Produtos geoespaciais derivados de dados capturados e obtidos de fontes,
+      como modelos de terreno, ocupação do solo, redes navegáveis e cartografia.
+    in_scope:
+      - Modelos de elevação e de terreno
+      - Classificação da ocupação e do uso do solo
+      - Dados de redes navegáveis
+      - Produtos cartográficos
+    out_of_scope:
+      - Captura primária de imagens e elementos (abrangida em Gestão da recolha de dados primários)
+      - Modelos de informação da construção (BIM) para ativos próprios (abrangidos em Gestão de Engenharia Digital e Informação de Ativos)
+  BC-5440.50.10:
+    name: Modelos de elevação e de terreno
+    description: |
+      Produção de modelos de elevação, de superfície e de terreno.
+  BC-5440.50.20:
+    name: Classificação da ocupação do solo
+    description: |
+      Classificação da ocupação e do uso do solo a partir de imagens.
+  BC-5440.50.30:
+    name: Dados de redes navegáveis
+    description: |
+      Produção de dados roteáveis de redes rodoviárias, de caminhos e de
+      transportes.
+  BC-5440.50.40:
+    name: Compilação de produtos cartográficos
+    description: |
+      Compilação de mapas e produtos cartográficos a escalas definidas.
+  BC-5440.60:
+    name: Estimativas e indicadores estatísticos
+    description: |
+      Estimativas, agregados e indicadores estatísticos fiáveis compilados a
+      partir de dados de inquéritos, administrativos e de mercado.
+    in_scope:
+      - Estimativas de consenso e de analistas
+      - Imputação e estimação
+      - Ajustamento sazonal
+      - Indicadores económicos e sociais
+    out_of_scope:
+      - Conceção e trabalho de campo dos inquéritos (abrangidos em Gestão da recolha de dados primários)
+      - Reporte interno de gestão (abrangido em Gestão de informação e dados)
+  BC-5440.60.10:
+    name: Compilação de estimativas de consenso
+    description: |
+      Compilação de previsões de consenso a partir de estimativas contribuídas
+      por analistas.
+  BC-5440.60.20:
+    name: Imputação estatística
+    description: |
+      Estimativa de valores em falta e de não respostas através de métodos
+      documentados.
+  BC-5440.60.30:
+    name: Ajustamento sazonal
+    description: |
+      Ajustamento sazonal e de calendário de séries temporais.
+  BC-5440.60.40:
+    name: Compilação de indicadores
+    description: |
+      Compilação de indicadores económicos, sociais e ambientais.
+  BC-5440.70:
+    name: Governação de metodologias e modelos de resultados
+    description: |
+      Metodologias e modelos subjacentes aos resultados publicados que são
+      documentados, validados, objeto de consulta e alterados sob controlo.
+    in_scope:
+      - Documentação e aprovação de metodologias
+      - Validação de modelos de resultados
+      - Consulta sobre alterações de metodologia
+    out_of_scope:
+      - Metodologia de índices e índices de referência (abrangida em Gestão da administração de índices e índices de referência)
+      - Governação de modelos de IA para uso próprio da empresa (abrangida em Gestão de informação e dados)
+  BC-5440.70.10:
+    name: Documentação e aprovação de metodologias
+    description: |
+      Documentação e aprovação formal das metodologias dos resultados
+      publicados.
+  BC-5440.70.20:
+    name: Validação de modelos de resultados
+    description: |
+      Validação independente dos modelos que geram os resultados publicados.
+  BC-5440.70.30:
+    name: Consulta sobre alterações de metodologia
+    description: |
+      Consulta de clientes e partes interessadas sobre alterações materiais de
+      metodologia.
+  BC-5440.70.40:
+    name: Análise do desempenho dos modelos de resultados
+    description: |
+      Análise periódica do desempenho dos modelos face aos resultados
+      observados.

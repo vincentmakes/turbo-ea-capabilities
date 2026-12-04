@@ -1,0 +1,233 @@
+locale: pt
+source: L1-ai-model-development-management.yaml
+entries:
+  BC-5220:
+    name: Gestão de desenvolvimento de modelos de IA
+    description: |
+      Investigação, conceção e treino dos modelos do fornecedor, desde a
+      investigação em arquiteturas e escalabilidade, passando pelo pré-treino
+      e pelo pós-treino, até um modelo candidato a lançamento que cumpra a
+      sua especificação de capacidades e comportamento.
+  BC-5220.10:
+    name: Investigação fundamental em modelos
+    description: |
+      Investigação que aumenta a capacidade do fornecedor para construir
+      modelos mais capazes e eficientes, desde arquiteturas e comportamento
+      de escalabilidade até algoritmos de treino.
+    in_scope:
+      - Investigação em arquiteturas de modelos
+      - Investigação em escalabilidade
+      - Investigação em algoritmos de treino
+      - Agenda de investigação e decisões de publicação
+    out_of_scope:
+      - Portefólio genérico de I&D, subsídios e créditos fiscais (abrangidos pela Gestão de investigação e desenvolvimento)
+      - Investigação em alinhamento e interpretabilidade (abrangida pela Gestão de segurança e alinhamento de IA)
+      - Pedidos de patente (abrangidos pela Gestão da propriedade intelectual)
+  BC-5220.10.10:
+    name: Investigação em arquiteturas de modelos
+    description: |
+      Investigação em arquiteturas, modalidades e componentes de modelos.
+  BC-5220.10.20:
+    name: Investigação em escalabilidade
+    description: |
+      Estudo da forma como a capacidade e a eficiência variam com os dados,
+      os parâmetros e a computação.
+  BC-5220.10.30:
+    name: Investigação em algoritmos de treino
+    description: |
+      Investigação em otimização, objetivos de aprendizagem e métodos de
+      treino.
+  BC-5220.10.40:
+    name: Agenda de investigação em modelos
+    description: |
+      Priorização das linhas de investigação face à estratégia de modelos do
+      fornecedor.
+  BC-5220.10.50:
+    name: Publicação da investigação em modelos
+    description: |
+      Decisões sobre a publicação externa de resultados de investigação e
+      respetiva preparação.
+  BC-5220.20:
+    name: Gestão da especificação de modelos
+    description: |
+      Definição do que cada modelo ou família de modelos se destina a ser,
+      abrangendo as capacidades visadas, o comportamento pretendido, as
+      variantes de dimensão e o plano de treino para os alcançar.
+    in_scope:
+      - Planeamento de famílias e dimensões de modelos
+      - Metas de capacidade
+      - Especificação de comportamento
+      - Planos de execuções de treino
+    out_of_scope:
+      - Conceção e posicionamento da oferta comercial (abrangidos pela Gestão da oferta de serviços de IA)
+      - Limiares de risco e salvaguardas exigidas (abrangidos pela Gestão de segurança e alinhamento de IA)
+  BC-5220.20.10:
+    name: Planeamento de famílias de modelos
+    description: |
+      Planeamento de famílias de modelos, variantes de dimensão e
+      modalidades ao longo de uma geração.
+  BC-5220.20.20:
+    name: Definição de metas de capacidade
+    description: |
+      Definição das metas de capacidade que um modelo em desenvolvimento tem
+      de atingir.
+  BC-5220.20.30:
+    name: Especificação do comportamento de modelos
+    description: |
+      Especificação escrita de como o modelo se deve comportar, incluindo os
+      seus valores, tom e prioridades.
+  BC-5220.20.40:
+    name: Planeamento de execuções de treino
+    description: |
+      Planeamento dos dados, da computação e do calendário de cada execução
+      de treino de grande dimensão.
+  BC-5220.30:
+    name: Pré-treino de modelos
+    description: |
+      Execuções de pré-treino em larga escala que transformam dados curados e
+      computação alocada em modelos de base, levadas até à conclusão apesar
+      de instabilidades e falhas.
+    in_scope:
+      - Execução de pré-treinos
+      - Monitorização de execuções
+      - Criação de checkpoints
+      - Recuperação de execuções
+    out_of_scope:
+      - Alocação e escalonamento de clusters (abrangidos pela Gestão de infraestrutura de computação de IA)
+      - Conceção de misturas de dados de treino (abrangida pela Gestão de dados de treino de IA)
+  BC-5220.30.10:
+    name: Execução de pré-treinos
+    description: |
+      Execução de pré-treinos conforme o plano, desde o lançamento até ao
+      checkpoint final.
+  BC-5220.30.20:
+    name: Monitorização de execuções de treino
+    description: |
+      Monitorização dos sinais de perda, estabilidade e débito durante as
+      execuções de treino.
+  BC-5220.30.30:
+    name: Gestão de checkpoints
+    description: |
+      Criação, retenção e seleção de checkpoints intermédios e finais.
+  BC-5220.30.40:
+    name: Recuperação de execuções de treino
+    description: |
+      Recuperação de execuções após falhas de hardware, divergência ou
+      problemas nos dados.
+  BC-5220.40:
+    name: Pós-treino de modelos
+    description: |
+      Transformação de modelos de base em modelos úteis e com bom
+      comportamento, através de ajuste por instruções, aprendizagem por
+      reforço e treino direcionado de capacidades.
+    in_scope:
+      - Ajuste fino supervisionado
+      - Aprendizagem por reforço a partir de feedback humano e automatizado
+      - Desenvolvimento de modelos de recompensa
+      - Treino em utilização de ferramentas e tarefas de vários passos
+    out_of_scope:
+      - Serviços de ajuste fino específicos para clientes (abrangidos pela Gestão da oferta de serviços de IA)
+      - Definição dos objetivos de treino de segurança (abrangida pela Gestão de segurança e alinhamento de IA)
+  BC-5220.40.10:
+    name: Ajuste fino supervisionado
+    description: |
+      Ajuste fino de modelos de base com demonstrações e instruções curadas.
+  BC-5220.40.20:
+    name: Treino por aprendizagem por reforço
+    description: |
+      Treino de modelos com aprendizagem por reforço a partir de feedback
+      humano, de modelos ou do ambiente.
+  BC-5220.40.30:
+    name: Desenvolvimento de modelos de recompensa
+    description: |
+      Desenvolvimento de modelos de recompensa e avaliadores automáticos que
+      pontuam os resultados dos modelos.
+  BC-5220.40.40:
+    name: Treino em utilização de ferramentas
+    description: |
+      Treino de modelos para utilizarem ferramentas e concluírem tarefas de
+      vários passos de forma fiável.
+  BC-5220.50:
+    name: Otimização e compressão de modelos
+    description: |
+      Variantes de modelos mais pequenas, rápidas e económicas que preservam
+      a capacidade exigida, produzidas por destilação, quantização e técnicas
+      afins.
+    in_scope:
+      - Destilação de modelos
+      - Quantização
+      - Esparsidade e poda
+      - Conceção orientada para a eficiência de inferência
+    out_of_scope:
+      - Otimização do runtime em tempo de disponibilização (abrangida pela Gestão de operações de inferência de modelos de IA)
+  BC-5220.50.10:
+    name: Destilação de modelos
+    description: |
+      Transferência de capacidade de modelos maiores para modelos aluno mais
+      pequenos.
+  BC-5220.50.20:
+    name: Quantização de modelos
+    description: |
+      Redução da precisão numérica preservando a qualidade do modelo.
+  BC-5220.50.30:
+    name: Esparsidade e poda de modelos
+    description: |
+      Remoção de parâmetros ou computação redundantes de modelos treinados.
+  BC-5220.50.40:
+    name: Codesenho para eficiência de inferência
+    description: |
+      Orientação das decisões de conceção do modelo em função das metas de
+      custo e latência de disponibilização.
+  BC-5220.60:
+    name: Ferramentas de desenvolvimento de modelos
+    description: |
+      Software e ambientes partilhados que tornam a investigação e o treino de
+      modelos produtivos, reprodutíveis e escaláveis.
+    in_scope:
+      - Frameworks de treino distribuído
+      - Rastreio de experiências
+      - Ambientes de investigação
+    out_of_scope:
+      - Ferramentas genéricas de CI e entrega de software (abrangidas pela Gestão de lançamento e implementação de software)
+      - Infraestruturas de execução de avaliações (abrangidas pela Gestão de avaliação de modelos de IA)
+  BC-5220.60.10:
+    name: Frameworks de treino distribuído
+    description: |
+      Frameworks que paralelizam o treino em milhares de aceleradores.
+  BC-5220.60.20:
+    name: Rastreio de experiências de treino
+    description: |
+      Registo das configurações, métricas e resultados das experiências de
+      treino.
+  BC-5220.60.30:
+    name: Gestão de ambientes de investigação
+    description: |
+      Disponibilização de ambientes interativos para os investigadores
+      desenvolverem e depurarem modelos.
+  BC-5220.70:
+    name: Gestão de candidatos a lançamento de modelos
+    description: |
+      Controlo de versões e seleção dos artefactos de modelos treinados, para
+      que um único candidato bem identificado seja encaminhado para
+      avaliação, revisão de segurança e lançamento.
+    in_scope:
+      - Registo de artefactos de modelos
+      - Linhagem de versões
+      - Seleção do candidato a lançamento
+    out_of_scope:
+      - Decisões de segurança para implementação (abrangidas pela Gestão de segurança e alinhamento de IA)
+      - Disponibilidade pública e descontinuação de modelos (abrangidas pela Gestão da oferta de serviços de IA)
+  BC-5220.70.10:
+    name: Registo de artefactos de modelos
+    description: |
+      Registo dos artefactos de modelos treinados com identidade, metadados
+      e controlo de acesso.
+  BC-5220.70.20:
+    name: Linhagem de versões de modelos
+    description: |
+      Registo dos dados, do código e dos checkpoints de origem por detrás de
+      cada versão do modelo.
+  BC-5220.70.30:
+    name: Seleção do candidato a lançamento
+    description: |
+      Seleção da versão do modelo a submeter à revisão de lançamento.

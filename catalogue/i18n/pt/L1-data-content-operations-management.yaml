@@ -1,0 +1,181 @@
+locale: pt
+source: L1-data-content-operations-management.yaml
+entries:
+  BC-5420:
+    name: Gestão das operações de conteúdo de dados
+    description: |
+      Produção de conteúdo de produto validado, consistente e atempado a partir
+      de dados de entrada em bruto, incluindo ingestão, normalização, controlo de
+      qualidade, correção, calendarização da produção e linhagem do conteúdo.
+  BC-5420.10:
+    name: Gestão da ingestão de conteúdo
+    description: |
+      Integração completa e atempada dos dados de fontes e dos dados recolhidos
+      no ambiente de produção.
+    in_scope:
+      - Monitorização da ingestão de feeds e ficheiros
+      - Carregamento em massa de fontes
+      - Resolução de exceções de ingestão
+    out_of_scope:
+      - Contratação de fontes (abrangida em Gestão de fontes de dados e contribuidores)
+      - Plataformas de integração para os sistemas da própria empresa (abrangidas em Gestão de tecnologia de informação)
+  BC-5420.10.10:
+    name: Monitorização da ingestão de feeds
+    description: |
+      Monitorização dos feeds de entrada quanto à completude, a falhas de
+      sequência e à latência.
+  BC-5420.10.20:
+    name: Carregamento em massa de fontes
+    description: |
+      Carregamento de ficheiros de fontes periódicos e históricos na produção.
+  BC-5420.10.30:
+    name: Resolução de exceções de ingestão
+    description: |
+      Resolução de entregas de fontes rejeitadas, atrasadas ou mal formadas.
+  BC-5420.20:
+    name: Normalização e mapeamento de conteúdo
+    description: |
+      Conteúdo de produto consistente a partir de fontes heterogéneas, através de
+      esquemas, unidades, convenções e referenciais comuns.
+    in_scope:
+      - Mapeamento de esquemas das fontes para os produtos
+      - Harmonização de unidades, moedas e convenções
+      - Transformação de sistemas de referência de coordenadas
+    out_of_scope:
+      - Referenciação cruzada de identificadores (abrangida em Gestão de identificadores e entidades de referência)
+      - Modelação de dados da empresa (abrangida em Gestão de informação e dados)
+  BC-5420.20.10:
+    name: Gestão do mapeamento de esquemas
+    description: |
+      Manutenção dos mapeamentos de cada esquema de fonte para os esquemas dos
+      produtos.
+  BC-5420.20.20:
+    name: Harmonização de unidades e convenções
+    description: |
+      Harmonização de unidades, moedas, fusos horários e convenções de
+      calendário.
+  BC-5420.20.30:
+    name: Transformação de sistemas de referência de coordenadas
+    description: |
+      Transformação de conteúdo geoespacial entre sistemas de referência de
+      coordenadas.
+  BC-5420.20.40:
+    name: Mapeamento de listas de códigos das fontes
+    description: |
+      Mapeamento dos códigos específicos de cada fonte para as listas de códigos
+      dos produtos.
+  BC-5420.30:
+    name: Controlo de qualidade do conteúdo
+    description: |
+      Conteúdo de produto que cumpre, antes da publicação, os objetivos de
+      qualidade publicados quanto a exatidão, completude, consistência e
+      plausibilidade.
+    in_scope:
+      - Regras de validação automatizadas
+      - Deteção de anomalias e valores atípicos
+      - Revisão especializada do conteúdo
+      - Medição da qualidade do conteúdo
+    out_of_scope:
+      - Qualidade dos dados internos da empresa (abrangida em Gestão de informação e dados)
+      - Validação dos resultados de modelos e metodologias (abrangida em Gestão de dados avaliados e derivados)
+  BC-5420.30.10:
+    name: Regras de validação de conteúdo
+    description: |
+      Definição e execução de regras que verificam o conteúdo face aos valores e
+      relações esperados.
+  BC-5420.30.20:
+    name: Deteção de anomalias e valores atípicos
+    description: |
+      Deteção de valores improváveis e de alterações inesperadas no conteúdo.
+  BC-5420.30.30:
+    name: Revisão especializada do conteúdo
+    description: |
+      Revisão do conteúdo sinalizado por especialistas do domínio antes da
+      publicação.
+  BC-5420.30.40:
+    name: Medição da qualidade do conteúdo
+    description: |
+      Medição do conteúdo face às dimensões e objetivos de qualidade publicados.
+  BC-5420.40:
+    name: Correção e reexpressão de conteúdo
+    description: |
+      Correção rápida e transparente de erros publicados e reexpressão do
+      histórico quando os factos ou as fontes mudam.
+    in_scope:
+      - Correção de erros
+      - Reexpressão do histórico
+      - Avisos de correção aos clientes
+      - Pedidos de esclarecimento de clientes sobre conteúdo
+    out_of_scope:
+      - Reclamações sobre ficheiros de crédito de consumidores (abrangidas em Gestão da conformidade regulatória dos serviços de informação)
+      - Contestações de preços avaliados (abrangidas em Gestão de dados avaliados e derivados)
+  BC-5420.40.10:
+    name: Gestão da correção de erros
+    description: |
+      Correção de erros de conteúdo confirmados em todos os produtos e entregas
+      afetados.
+  BC-5420.40.20:
+    name: Gestão da reexpressão do histórico
+    description: |
+      Reexpressão controlada do conteúdo histórico após alterações de fontes ou
+      de metodologia.
+  BC-5420.40.30:
+    name: Publicação de avisos de correção
+    description: |
+      Notificação dos clientes sobre as correções e o respetivo âmbito.
+  BC-5420.40.40:
+    name: Resolução de pedidos de clientes sobre conteúdo
+    description: |
+      Investigação e resposta a questões de clientes sobre conteúdo específico.
+  BC-5420.50:
+    name: Calendarização da produção de conteúdo
+    description: |
+      Conteúdo produzido e publicado dentro do calendário, com ciclos de produção
+      e horas de corte que cumprem os compromissos de atualidade.
+    in_scope:
+      - Calendarização dos ciclos de produção e das horas de corte
+      - Monitorização da latência do conteúdo
+      - Recuperação de perturbações da produção
+    out_of_scope:
+      - Calendários de publicação e embargos (abrangidos em Gestão da entrega e distribuição de dados)
+      - Resposta a incidentes de infraestrutura (abrangida em Gestão de tecnologia de informação)
+  BC-5420.50.10:
+    name: Calendarização dos ciclos de produção
+    description: |
+      Calendarização das execuções de produção e das horas de corte entre fusos
+      horários e fontes.
+  BC-5420.50.20:
+    name: Monitorização da latência do conteúdo
+    description: |
+      Monitorização da latência ponta a ponta do conteúdo face aos compromissos
+      de atualidade.
+  BC-5420.50.30:
+    name: Recuperação de perturbações da produção
+    description: |
+      Recuperação da produção de conteúdo após perturbações nas fontes ou na
+      produção.
+  BC-5420.60:
+    name: Linhagem e versionamento do conteúdo
+    description: |
+      Capacidade de demonstrar, para qualquer valor publicado, as suas fontes, as
+      transformações e o que era conhecido num determinado momento.
+    in_scope:
+      - Linhagem ao nível do registo
+      - Versionamento para um ponto no tempo
+      - Trilho de auditoria da produção
+    out_of_scope:
+      - Direitos e proveniência das fontes (abrangidos em Gestão de fontes de dados e contribuidores)
+      - Versionamento de esquemas de produtos (abrangido em Gestão de produtos de dados comerciais)
+  BC-5420.60.10:
+    name: Captura da linhagem dos registos
+    description: |
+      Captura das fontes e transformações subjacentes a cada registo publicado.
+  BC-5420.60.20:
+    name: Versionamento para um ponto no tempo
+    description: |
+      Conservação do conteúdo tal como era conhecido em cada momento, separado
+      de correções posteriores.
+  BC-5420.60.30:
+    name: Trilho de auditoria da produção
+    description: |
+      Registo inviolável de quem alterou o conteúdo, quando e porquê.
