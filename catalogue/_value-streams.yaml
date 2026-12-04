@@ -86,6 +86,15 @@ value_streams:
           - BP-1090.10
         industry_variant: Utilities
         notes: RAB-aligned network investment plan and CBA
+      - id: VS-10.550
+        stage_order: 1
+        stage_name: Asset Need & Justification
+        capability_ids:
+          - BC-5200
+        process_ids:
+          - BP-1090.10
+        industry_variant: Artificial Intelligence Services
+        notes: Compute capacity strategy; accelerator and data-centre capacity need
       - id: VS-10.90
         stage_order: 2
         stage_name: Acquisition
@@ -318,6 +327,15 @@ value_streams:
           - BP-1090.40
         industry_variant: Utilities
         notes: Generation fleet operations and surveillance; Transmission grid operation, switching, and substation surveillance; Distribution network operation, vegetation, and inspection; Water treatment plant operation and process control; Water distribution network operation and mains repair; Sewer network and wastewater treatment plant operation
+      - id: VS-10.560
+        stage_order: 4
+        stage_name: Operate & Maintain
+        capability_ids:
+          - BC-5200
+        process_ids:
+          - BP-1090.40
+        industry_variant: Artificial Intelligence Services
+        notes: Cluster operations and reliability; fleet firmware and maintenance
       - id: VS-10.340
         stage_order: 5
         stage_name: Risk & Reliability
@@ -1846,6 +1864,15 @@ value_streams:
           - BP-1140.20
         industry_variant: Public Sector
         notes: Tabletop, functional, and full-scale exercises
+      - id: VS-140.310
+        stage_order: 2
+        stage_name: Resilience Testing
+        capability_ids:
+          - BC-5900
+        process_ids:
+          - BP-1140.20
+        industry_variant: Digital Assets & Blockchain
+        notes: Node and validator failover testing
       - id: VS-140.80
         stage_order: 3
         stage_name: Detection & Activation
@@ -1992,6 +2019,15 @@ value_streams:
           - BP-1140.50
         industry_variant: Public Sector
         notes: Individual and public assistance administration
+      - id: VS-140.300
+        stage_order: 5
+        stage_name: Disaster Recovery
+        capability_ids:
+          - BC-5260
+        process_ids:
+          - BP-1140.50
+        industry_variant: Artificial Intelligence Services
+        notes: Inference serving failover across clusters and regions
       - id: VS-140.240
         stage_order: 6
         stage_name: Restoration
@@ -2028,6 +2064,16 @@ value_streams:
           - BP-1140.60
         industry_variant: Utilities
         notes: Black start and bulk-system restoration coordination
+      - id: VS-140.320
+        stage_order: 6
+        stage_name: Restoration
+        capability_ids:
+          - BC-5900
+          - BC-5820
+        process_ids:
+          - BP-1140.60
+        industry_variant: Digital Assets & Blockchain
+        notes: Coordinated network recovery after consensus failure; venue outage recovery and order-book restoration
       - id: VS-140.280
         stage_order: 7
         stage_name: Post-Crisis Review
@@ -2581,6 +2627,15 @@ value_streams:
           - BP-1130.20
         industry_variant: Utilities
         notes: Generation emissions, CO2, and renewables share data; Storm-overflow event-duration monitoring data
+      - id: VS-200.250
+        stage_order: 2
+        stage_name: Data Collection
+        capability_ids:
+          - BC-5200
+        process_ids:
+          - BP-1130.20
+        industry_variant: Artificial Intelligence Services
+        notes: Data-centre energy, water and efficiency indicators
       - id: VS-200.120
         stage_order: 3
         stage_name: Data Collection
@@ -3464,6 +3519,15 @@ value_streams:
           - BP-1030.10
         industry_variant: Media & Entertainment
         notes: Concept and pitch intake
+      - id: VS-290.590
+        stage_order: 1
+        stage_name: Idea Capture
+        capability_ids:
+          - BC-5600
+        process_ids:
+          - BP-1030.10
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Game pitch intake and screening
       - id: VS-290.40
         stage_order: 2
         stage_name: Concept & Feasibility
@@ -3484,6 +3548,24 @@ value_streams:
           - BP-1030.20
         industry_variant: Media & Entertainment
         notes: Greenlight evaluation
+      - id: VS-290.540
+        stage_order: 2
+        stage_name: Concept & Feasibility
+        capability_ids:
+          - BC-5460
+        process_ids:
+          - BP-1030.20
+        industry_variant: Data & Information Services
+        notes: Client use case research and data product investment prioritisation
+      - id: VS-290.600
+        stage_order: 2
+        stage_name: Concept & Feasibility
+        capability_ids:
+          - BC-5600
+        process_ids:
+          - BP-1030.20
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Title business case and stage-gate investment decision
       - id: VS-290.60
         stage_order: 3
         stage_name: Research & Prototyping
@@ -3511,6 +3593,15 @@ value_streams:
           - BP-1030.30
         industry_variant: Pharma
         notes: Hit discovery
+      - id: VS-290.490
+        stage_order: 3
+        stage_name: Research & Prototyping
+        capability_ids:
+          - BC-5220
+        process_ids:
+          - BP-1030.30
+        industry_variant: Artificial Intelligence Services
+        notes: "Foundational model research: architecture, scaling, algorithms"
       - id: VS-290.90
         stage_order: 4
         stage_name: Portfolio Selection
@@ -3520,6 +3611,15 @@ value_streams:
         process_ids:
           - BP-1030.40
         notes: Innovation portfolio; R&D portfolio
+      - id: VS-290.610
+        stage_order: 4
+        stage_name: Portfolio Selection
+        capability_ids:
+          - BC-5600
+        process_ids:
+          - BP-1030.40
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Title portfolio mix, franchise roadmap, and release slate
       - id: VS-290.100
         stage_order: 5
         stage_name: Design & Development
@@ -3625,6 +3725,38 @@ value_streams:
           - BP-1030.50
         industry_variant: Telecommunications
         notes: Tariff, plan, and bundle design
+      - id: VS-290.500
+        stage_order: 5
+        stage_name: Design & Development
+        capability_ids:
+          - BC-5220
+          - BC-5210
+          - BC-5230
+        process_ids:
+          - BP-1030.50
+        industry_variant: Artificial Intelligence Services
+        notes: Pre- and post-training; training corpus sourcing and curation; capability and trustworthiness evaluation
+      - id: VS-290.550
+        stage_order: 5
+        stage_name: Design & Development
+        capability_ids:
+          - BC-5460
+          - BC-5440
+          - BC-5450
+        process_ids:
+          - BP-1030.50
+        industry_variant: Data & Information Services
+        notes: Product definition and schema; derived-output methodology; new index design and methodology consultation
+      - id: VS-290.620
+        stage_order: 5
+        stage_name: Design & Development
+        capability_ids:
+          - BC-5610
+          - BC-5600
+        process_ids:
+          - BP-1030.50
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Pre-production through gold-ready build, QA and playtesting; Milestone funding of external studios
       - id: VS-290.210
         stage_order: 6
         stage_name: IP Protection
@@ -3642,6 +3774,16 @@ value_streams:
           - BP-1030.60
         industry_variant: Media & Entertainment
         notes: Chain-of-title and rights documentation
+      - id: VS-290.560
+        stage_order: 6
+        stage_name: IP Protection
+        capability_ids:
+          - BC-5480
+          - BC-5400
+        process_ids:
+          - BP-1030.60
+        industry_variant: Data & Information Services
+        notes: Licence policy and database right for the new product; inbound source-rights clearance and flow-down
       - id: VS-290.230
         stage_order: 7
         stage_name: Launch Readiness
@@ -3726,6 +3868,36 @@ value_streams:
           - BP-1030.70
         industry_variant: Telecommunications
         notes: Multi-channel catalogue publication
+      - id: VS-290.510
+        stage_order: 7
+        stage_name: Launch Readiness
+        capability_ids:
+          - BC-5240
+          - BC-5270
+          - BC-5290
+        process_ids:
+          - BP-1030.70
+        industry_variant: Artificial Intelligence Services
+        notes: Deployment safety decision; commercial launch readiness; model card, technical documentation and registration
+      - id: VS-290.570
+        stage_order: 7
+        stage_name: Launch Readiness
+        capability_ids:
+          - BC-5470
+          - BC-5460
+        process_ids:
+          - BP-1030.70
+        industry_variant: Data & Information Services
+        notes: Delivery and redistribution channel set-up; product documentation and data dictionary
+      - id: VS-290.630
+        stage_order: 7
+        stage_name: Launch Readiness
+        capability_ids:
+          - BC-5620
+        process_ids:
+          - BP-1030.70
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Age rating, market-entry approval, platform certification, gold master
       - id: VS-290.320
         stage_order: 8
         stage_name: Market Introduction
@@ -3816,6 +3988,26 @@ value_streams:
           - BP-1030.80
         industry_variant: Telecommunications
         notes: Telecom offer launch and channel activation
+      - id: VS-290.520
+        stage_order: 8
+        stage_name: Market Introduction
+        capability_ids:
+          - BC-5270
+          - BC-5260
+        process_ids:
+          - BP-1030.80
+        industry_variant: Artificial Intelligence Services
+        notes: Model availability and channel distribution; progressive serving roll-out
+      - id: VS-290.640
+        stage_order: 8
+        stage_name: Market Introduction
+        capability_ids:
+          - BC-5620
+          - BC-5630
+        process_ids:
+          - BP-1030.80
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Physical and digital release and regional unlock; Storefront listing ingestion and featuring
       - id: VS-290.420
         stage_order: 9
         stage_name: Post-Launch Performance
@@ -3880,6 +4072,36 @@ value_streams:
           - BP-1030.90
         industry_variant: Telecommunications
         notes: Offer modification, retirement, and grandfathering
+      - id: VS-290.530
+        stage_order: 9
+        stage_name: Post-Launch Performance
+        capability_ids:
+          - BC-5260
+          - BC-5240
+        process_ids:
+          - BP-1030.90
+        industry_variant: Artificial Intelligence Services
+        notes: Production output quality monitoring; post-deployment safety monitoring
+      - id: VS-290.580
+        stage_order: 9
+        stage_name: Post-Launch Performance
+        capability_ids:
+          - BC-5460
+          - BC-5480
+        process_ids:
+          - BP-1030.90
+        industry_variant: Data & Information Services
+        notes: Usage-based product performance review; product retirement decisions
+      - id: VS-290.650
+        stage_order: 9
+        stage_name: Post-Launch Performance
+        capability_ids:
+          - BC-5650
+          - BC-5600
+        process_ids:
+          - BP-1030.90
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Live analytics, balance and content cadence; Post-launch title review against business case
   - id: VS-300
     name: Insight-to-Reuse
     industries:
@@ -4356,6 +4578,60 @@ value_streams:
           - BP-1070.10
         industry_variant: Utilities
         notes: Pollution incident and discharge non-compliance intake
+      - id: VS-310.1090
+        stage_order: 1
+        stage_name: Issue Capture (AI Safety Incident)
+        capability_ids:
+          - BC-5240
+        process_ids:
+          - BP-1070.10
+        industry_variant: Artificial Intelligence Services
+        notes: Detection of serious model-behaviour incidents and near misses
+      - id: VS-310.1130
+        stage_order: 1
+        stage_name: Issue Capture (AI Misuse)
+        capability_ids:
+          - BC-5280
+        process_ids:
+          - BP-1070.10
+        industry_variant: Artificial Intelligence Services
+        notes: Misuse signals, user harm reports, coordinated abuse detection
+      - id: VS-310.1160
+        stage_order: 1
+        stage_name: Issue Capture (Data Content)
+        capability_ids:
+          - BC-5420
+        process_ids:
+          - BP-1070.10
+        industry_variant: Data & Information Services
+        notes: Client content queries and reported data errors
+      - id: VS-310.1190
+        stage_order: 1
+        stage_name: Issue Capture (Consumer Credit Dispute)
+        capability_ids:
+          - BC-5490
+        process_ids:
+          - BP-1070.10
+        industry_variant: Data & Information Services
+        notes: Consumer dispute intake for credit and background reports
+      - id: VS-310.1220
+        stage_order: 1
+        stage_name: Issue Capture (Player Safety)
+        capability_ids:
+          - BC-5680
+        process_ids:
+          - BP-1070.10
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Player reports, chat-moderation flags, cheat and abuse detections
+      - id: VS-310.1250
+        stage_order: 1
+        stage_name: Issue Capture (Digital Asset Fin Crime)
+        capability_ids:
+          - BC-5920
+        process_ids:
+          - BP-1070.10
+        industry_variant: Digital Assets & Blockchain
+        notes: On-chain monitoring, address sanctions and Travel Rule alert intake
       - id: VS-310.490
         stage_order: 3
         stage_name: Investigation (Agri-Food Compliance)
@@ -4575,6 +4851,61 @@ value_streams:
         process_ids:
           - BP-1070.20
         notes: Statutory civil-rights investigation
+      - id: VS-310.1100
+        stage_order: 3
+        stage_name: Investigation (AI Safety Incident)
+        capability_ids:
+          - BC-5240
+        process_ids:
+          - BP-1070.20
+        industry_variant: Artificial Intelligence Services
+        notes: Root-cause investigation of safety incidents
+      - id: VS-310.1140
+        stage_order: 3
+        stage_name: Investigation (AI Misuse)
+        capability_ids:
+          - BC-5280
+        process_ids:
+          - BP-1070.20
+        industry_variant: Artificial Intelligence Services
+        notes: Misuse case investigation and industry threat sharing
+      - id: VS-310.1170
+        stage_order: 3
+        stage_name: Investigation (Data Content)
+        capability_ids:
+          - BC-5420
+        process_ids:
+          - BP-1070.20
+        industry_variant: Data & Information Services
+        notes: Error root cause through record lineage and source checks
+      - id: VS-310.1200
+        stage_order: 3
+        stage_name: Investigation (Consumer Credit Dispute)
+        capability_ids:
+          - BC-5490
+          - BC-5400
+        process_ids:
+          - BP-1070.20
+        industry_variant: Data & Information Services
+        notes: Statutory reinvestigation; furnisher verification of disputed data
+      - id: VS-310.1230
+        stage_order: 3
+        stage_name: Investigation (Player Safety)
+        capability_ids:
+          - BC-5680
+        process_ids:
+          - BP-1070.20
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Report investigation and evidence review
+      - id: VS-310.1260
+        stage_order: 3
+        stage_name: Investigation (Digital Asset Fin Crime)
+        capability_ids:
+          - BC-5920
+        process_ids:
+          - BP-1070.20
+        industry_variant: Digital Assets & Blockchain
+        notes: Cross-chain fund tracing and case investigation
       - id: VS-310.750
         stage_order: 4
         stage_name: Resolution (Audit)
@@ -4797,6 +5128,60 @@ value_streams:
           - BP-1070.30
         industry_variant: Media & Entertainment
         notes: Entitlement, billing, and playback remediation
+      - id: VS-310.1110
+        stage_order: 4
+        stage_name: Resolution (AI Safety Incident)
+        capability_ids:
+          - BC-5240
+        process_ids:
+          - BP-1070.30
+        industry_variant: Artificial Intelligence Services
+        notes: Safeguard fix; notification of critical incidents to authorities
+      - id: VS-310.1150
+        stage_order: 4
+        stage_name: Resolution (AI Misuse)
+        capability_ids:
+          - BC-5280
+        process_ids:
+          - BP-1070.30
+        industry_variant: Artificial Intelligence Services
+        notes: Enforcement action, appeals, mandatory harm reporting
+      - id: VS-310.1180
+        stage_order: 4
+        stage_name: Resolution (Data Content)
+        capability_ids:
+          - BC-5420
+        process_ids:
+          - BP-1070.30
+        industry_variant: Data & Information Services
+        notes: Correction, historical restatement and correction notices to clients
+      - id: VS-310.1210
+        stage_order: 4
+        stage_name: Resolution (Consumer Credit Dispute)
+        capability_ids:
+          - BC-5490
+        process_ids:
+          - BP-1070.30
+        industry_variant: Data & Information Services
+        notes: File update or deletion and consumer notification within statutory deadlines
+      - id: VS-310.1240
+        stage_order: 4
+        stage_name: Resolution (Player Safety)
+        capability_ids:
+          - BC-5680
+        process_ids:
+          - BP-1070.30
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Sanctions, appeals, and law-enforcement referral
+      - id: VS-310.1270
+        stage_order: 4
+        stage_name: Resolution (Digital Asset Fin Crime)
+        capability_ids:
+          - BC-5920
+        process_ids:
+          - BP-1070.30
+        industry_variant: Digital Assets & Blockchain
+        notes: Asset freezing, suspicious transaction reporting, law-enforcement response
       - id: VS-310.1010
         stage_order: 6
         stage_name: Lessons Learned (Aviation Safety)
@@ -4863,6 +5248,15 @@ value_streams:
           - BC-830
         process_ids:
           - BP-1070.40
+      - id: VS-310.1120
+        stage_order: 6
+        stage_name: Lessons Learned (AI Safety Incident)
+        capability_ids:
+          - BC-5240
+        process_ids:
+          - BP-1070.40
+        industry_variant: Artificial Intelligence Services
+        notes: Incident lessons fed back into framework, safeguards and training
   - id: VS-320
     name: Lead-to-Event
     industries:
@@ -5604,6 +5998,15 @@ value_streams:
           - BP-1060.20
         industry_variant: Telecommunications
         notes: Wholesale solution scoping for carrier and MVNO orders
+      - id: VS-380.270
+        stage_order: 2
+        stage_name: Solution Scoping
+        capability_ids:
+          - BC-5460
+        process_ids:
+          - BP-1060.20
+        industry_variant: Data & Information Services
+        notes: Sample datasets, product trials and custom extract specification
       - id: VS-380.110
         stage_order: 3
         stage_name: Quote & Configuration
@@ -5958,6 +6361,25 @@ value_streams:
           - BP-1000.30
         industry_variant: Transportation & Logistics
         notes: Booking acceptance against capacity
+      - id: VS-390.800
+        stage_order: 3
+        stage_name: Contract & Order Capture
+        capability_ids:
+          - BC-5480
+        process_ids:
+          - BP-1000.30
+        industry_variant: Data & Information Services
+        notes: Data licence agreement and order schedule capture; licensed use scope (display / non-display, redistribution, derived data)
+      - id: VS-390.830
+        stage_order: 3
+        stage_name: Contract & Order Capture
+        capability_ids:
+          - BC-5630
+          - BC-5660
+        process_ids:
+          - BP-1000.30
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Storefront checkout and digital licence issue; In-game store purchase and entitlement grant
       - id: VS-390.220
         stage_order: 4
         stage_name: Order Promising & Allocation
@@ -6143,6 +6565,34 @@ value_streams:
           - BP-1000.50
         industry_variant: Utilities
         notes: Electricity supply at customer point of use; Treated water supply at customer point of use
+      - id: VS-390.790
+        stage_order: 5
+        stage_name: Production / Service Delivery
+        capability_ids:
+          - BC-5260
+        process_ids:
+          - BP-1000.50
+        industry_variant: Artificial Intelligence Services
+        notes: Inference serving as delivery of the purchased AI service
+      - id: VS-390.810
+        stage_order: 5
+        stage_name: Production / Service Delivery
+        capability_ids:
+          - BC-5470
+          - BC-5480
+        process_ids:
+          - BP-1000.50
+        industry_variant: Data & Information Services
+        notes: Entitlement provisioning; Feed, file, on-demand and cloud-share delivery to the client
+      - id: VS-390.840
+        stage_order: 5
+        stage_name: Production / Service Delivery
+        capability_ids:
+          - BC-5640
+        process_ids:
+          - BP-1000.50
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Online play, game servers, and cloud game streaming
       - id: VS-390.420
         stage_order: 6
         stage_name: Outbound Logistics
@@ -6330,6 +6780,15 @@ value_streams:
           - BP-1000.70
         industry_variant: Utilities
         notes: Utility bill calculation, presentment, and prepayment top-up
+      - id: VS-390.820
+        stage_order: 7
+        stage_name: Customer Invoicing
+        capability_ids:
+          - BC-5480
+        process_ids:
+          - BP-1000.70
+        industry_variant: Data & Information Services
+        notes: Usage declarations and licensed-usage measurement as the basis for fees
       - id: VS-390.620
         stage_order: 8
         stage_name: Cash Collection & Application
@@ -6489,6 +6948,15 @@ value_streams:
           - BP-1000.90
         industry_variant: Utilities
         notes: Usage-based and standing-charge revenue recognition
+      - id: VS-390.850
+        stage_order: 9
+        stage_name: Revenue Recognition
+        capability_ids:
+          - BC-5660
+        process_ids:
+          - BP-1000.90
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Unspent virtual currency liability and breakage
   - id: VS-400
     name: Plan-to-Inventory
     industries:
@@ -6908,6 +7376,15 @@ value_streams:
           - BP-1010.20
         industry_variant: Public Sector
         notes: Solicitation drafting and publication under FAR / EU procurement directives
+      - id: VS-420.340
+        stage_order: 2
+        stage_name: Sourcing
+        capability_ids:
+          - BC-5400
+        process_ids:
+          - BP-1010.20
+        industry_variant: Data & Information Services
+        notes: Source coverage planning and data source selection
       - id: VS-420.120
         stage_order: 3
         stage_name: Supplier Selection & Onboarding
@@ -7005,6 +7482,15 @@ value_streams:
           - BP-1010.40
         industry_variant: Public Sector
         notes: Award, debriefing, contract formation, obligation of funds
+      - id: VS-420.350
+        stage_order: 4
+        stage_name: Contract & Purchase Order
+        capability_ids:
+          - BC-5400
+        process_ids:
+          - BP-1010.40
+        industry_variant: Data & Information Services
+        notes: Inbound data agreement contracting; inbound rights register
       - id: VS-420.230
         stage_order: 5
         stage_name: Goods/Services Receipt
@@ -7057,6 +7543,15 @@ value_streams:
           - BP-1010.60
         industry_variant: Media & Entertainment
         notes: Inbound royalty statement reconciliation
+      - id: VS-420.360
+        stage_order: 6
+        stage_name: Invoice Receipt & Verification
+        capability_ids:
+          - BC-5400
+        process_ids:
+          - BP-1010.60
+        industry_variant: Data & Information Services
+        notes: Source fee and royalty verification against upstream usage reporting
       - id: VS-420.290
         stage_order: 7
         stage_name: Payment Execution
@@ -7370,6 +7865,24 @@ value_streams:
           - BP-1050.60
         industry_variant: Travel & Hospitality
         notes: Guest profile creation, preference capture, and consent at first interaction; Loyalty enrolment and welcome programme activation
+      - id: VS-440.280
+        stage_order: 6
+        stage_name: Customer Onboarding
+        capability_ids:
+          - BC-5640
+        process_ids:
+          - BP-1050.60
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Player account registration, age capture, cross-platform linking
+      - id: VS-440.300
+        stage_order: 6
+        stage_name: Customer Onboarding
+        capability_ids:
+          - BC-5800
+        process_ids:
+          - BP-1050.60
+        industry_variant: Digital Assets & Blockchain
+        notes: Client onboarding and due diligence; self-hosted address verification; appropriateness checks
       - id: VS-440.230
         stage_order: 7
         stage_name: Retention & Advocacy
@@ -7417,6 +7930,16 @@ value_streams:
           - BP-1050.70
         industry_variant: Telecommunications
         notes: Customer experience following service events
+      - id: VS-440.290
+        stage_order: 7
+        stage_name: Retention & Advocacy
+        capability_ids:
+          - BC-5670
+          - BC-5650
+        process_ids:
+          - BP-1050.70
+        industry_variant: Gaming & Interactive Entertainment
+        notes: Community, creator programmes, player recognition; In-game events and segmented messaging
   - id: VS-450
     name: Quote-to-Bind
     industries:
@@ -7568,6 +8091,15 @@ value_streams:
         process_ids:
           - BP-1080.30
         notes: Account reconciliations; Bank reconciliation
+      - id: VS-460.200
+        stage_order: 3
+        stage_name: Reconciliation & Adjustments
+        capability_ids:
+          - BC-5850
+        process_ids:
+          - BP-1080.30
+        industry_variant: Digital Assets & Blockchain
+        notes: On-chain balance to client-entitlement ledger reconciliation
       - id: VS-460.90
         stage_order: 4
         stage_name: Consolidation
@@ -7654,6 +8186,25 @@ value_streams:
           - BP-1080.60
         industry_variant: Utilities
         notes: Utility regulatory accounts and price-control performance reporting
+      - id: VS-460.190
+        stage_order: 6
+        stage_name: Statutory & Regulatory Reporting
+        capability_ids:
+          - BC-5490
+        process_ids:
+          - BP-1080.60
+        industry_variant: Data & Information Services
+        notes: Supervisory reporting as benchmark administrator, ESG rating provider or consumer reporting agency
+      - id: VS-460.210
+        stage_order: 6
+        stage_name: Statutory & Regulatory Reporting
+        capability_ids:
+          - BC-5930
+          - BC-5890
+        process_ids:
+          - BP-1080.60
+        industry_variant: Digital Assets & Blockchain
+        notes: Crypto-asset tax reporting and regulatory returns; stablecoin reserve disclosure and attestation
       - id: VS-460.180
         stage_order: 7
         stage_name: Audit & Sign-Off
@@ -7975,6 +8526,24 @@ value_streams:
           - BP-1110.20
         industry_variant: Utilities
         notes: Energy market, credit, and operational risk taxonomy for trading
+      - id: VS-500.350
+        stage_order: 2
+        stage_name: Risk Identification
+        capability_ids:
+          - BC-5490
+        process_ids:
+          - BP-1110.20
+        industry_variant: Data & Information Services
+        notes: Regulatory perimeter for benchmarks, consumer reporting, ESG ratings and market-data terms
+      - id: VS-500.380
+        stage_order: 2
+        stage_name: Risk Identification
+        capability_ids:
+          - BC-5910
+        process_ids:
+          - BP-1110.20
+        industry_variant: Digital Assets & Blockchain
+        notes: Protocol, bridge, oracle and external-protocol risk register
       - id: VS-500.130
         stage_order: 3
         stage_name: Risk Assessment
@@ -8038,6 +8607,24 @@ value_streams:
           - BP-1110.30
         industry_variant: Utilities
         notes: VaR, earnings-at-risk, and stress-test analysis
+      - id: VS-500.330
+        stage_order: 3
+        stage_name: Risk Assessment
+        capability_ids:
+          - BC-5240
+        process_ids:
+          - BP-1110.30
+        industry_variant: Artificial Intelligence Services
+        notes: Systemic-risk and dangerous-capability assessment against thresholds
+      - id: VS-500.390
+        stage_order: 3
+        stage_name: Risk Assessment
+        capability_ids:
+          - BC-5910
+        process_ids:
+          - BP-1110.30
+        industry_variant: Digital Assets & Blockchain
+        notes: Consensus security and protocol maturity scoring; smart-contract assurance
       - id: VS-500.200
         stage_order: 4
         stage_name: Treatment & Control Design
@@ -8083,6 +8670,25 @@ value_streams:
           - BP-1110.40
         industry_variant: Professional Services
         notes: Information-barrier design and prohibited-service controls
+      - id: VS-500.340
+        stage_order: 4
+        stage_name: Treatment & Control Design
+        capability_ids:
+          - BC-5240
+        process_ids:
+          - BP-1110.40
+        industry_variant: Artificial Intelligence Services
+        notes: Safeguard requirements per capability threshold
+      - id: VS-500.360
+        stage_order: 4
+        stage_name: Treatment & Control Design
+        capability_ids:
+          - BC-5450
+          - BC-5490
+        process_ids:
+          - BP-1110.40
+        industry_variant: Data & Information Services
+        notes: Benchmark oversight and conflict controls; ESG rating independence and activity separation
       - id: VS-500.250
         stage_order: 5
         stage_name: Monitoring
@@ -8137,6 +8743,24 @@ value_streams:
           - BP-1110.50
         industry_variant: Utilities
         notes: Position, exposure, and limit-utilisation monitoring
+      - id: VS-500.370
+        stage_order: 5
+        stage_name: Monitoring
+        capability_ids:
+          - BC-5450
+        process_ids:
+          - BP-1110.50
+        industry_variant: Data & Information Services
+        notes: Benchmark input validation and submitter conduct monitoring
+      - id: VS-500.400
+        stage_order: 5
+        stage_name: Monitoring
+        capability_ids:
+          - BC-5840
+        process_ids:
+          - BP-1110.50
+        industry_variant: Digital Assets & Blockchain
+        notes: Liquidation-threshold, collateral and counterparty exposure monitoring
       - id: VS-500.310
         stage_order: 6
         stage_name: Reporting & Escalation
@@ -8155,6 +8779,15 @@ value_streams:
           - BP-1110.60
         industry_variant: Telecommunications
         notes: Telecom regulator filings and licence-conditions reporting
+      - id: VS-500.410
+        stage_order: 6
+        stage_name: Reporting & Escalation
+        capability_ids:
+          - BC-5930
+        process_ids:
+          - BP-1110.60
+        industry_variant: Digital Assets & Blockchain
+        notes: Digital-asset regulator returns and incident notifications
   - id: VS-510
     name: Settle-Inter-Operator
     industries:
@@ -8864,6 +9497,15 @@ value_streams:
           - BP-1150.20
         industry_variant: Electrical Components & Equipment
         notes: Product CVE feeds & supplier advisories
+      - id: VS-600.220
+        stage_order: 2
+        stage_name: Threat Intelligence
+        capability_ids:
+          - BC-5250
+        process_ids:
+          - BP-1150.20
+        industry_variant: Artificial Intelligence Services
+        notes: Threat actors targeting model weights and AI services
       - id: VS-600.60
         stage_order: 3
         stage_name: Vulnerability Discovery
@@ -8890,6 +9532,24 @@ value_streams:
           - BP-1150.30
         industry_variant: HVAC & Building Automation Systems
         notes: BAS product vulnerability disclosure
+      - id: VS-600.230
+        stage_order: 3
+        stage_name: Vulnerability Discovery
+        capability_ids:
+          - BC-5250
+        process_ids:
+          - BP-1150.30
+        industry_variant: Artificial Intelligence Services
+        notes: Adversarial ML testing; AI vulnerability disclosure
+      - id: VS-600.250
+        stage_order: 3
+        stage_name: Vulnerability Discovery
+        capability_ids:
+          - BC-5910
+        process_ids:
+          - BP-1150.30
+        industry_variant: Digital Assets & Blockchain
+        notes: Smart-contract audits, formal verification, bug bounty
       - id: VS-600.90
         stage_order: 4
         stage_name: Detection
@@ -8988,6 +9648,24 @@ value_streams:
           - BP-1150.50
         industry_variant: Utilities
         notes: Bulk-electric-system cyber incident response and CIP-008 reporting
+      - id: VS-600.240
+        stage_order: 5
+        stage_name: Incident Response
+        capability_ids:
+          - BC-5250
+        process_ids:
+          - BP-1150.50
+        industry_variant: Artificial Intelligence Services
+        notes: Weight-theft, poisoning and pipeline-compromise response
+      - id: VS-600.260
+        stage_order: 5
+        stage_name: Incident Response
+        capability_ids:
+          - BC-5910
+        process_ids:
+          - BP-1150.50
+        industry_variant: Digital Assets & Blockchain
+        notes: On-chain exploit containment and fund recovery
       - id: VS-600.200
         stage_order: 6
         stage_name: Identity & Access Hardening
