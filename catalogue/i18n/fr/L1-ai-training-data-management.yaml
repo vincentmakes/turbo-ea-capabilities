@@ -1,0 +1,193 @@
+locale: fr
+source: L1-ai-training-data-management.yaml
+entries:
+  BC-5210:
+    name: Gestion des données d'entraînement de l'IA
+    description: |
+      Approvisionnement, levée des droits, création, curation et documentation des données utilisées pour pré-entraîner, post-entraîner et évaluer les modèles du fournisseur, afin que chaque corpus d'entraînement soit adapté à son usage, obtenu licitement et traçable.
+  BC-5210.10:
+    name: Approvisionnement en données d'entraînement
+    description: |
+      Acquisition de contenus d'entraînement bruts par tous les canaux utilisés par le fournisseur, de la collecte sur le web public aux corpus sous licence, aux partenariats et aux données clients utilisées avec consentement.
+    in_scope:
+      - Collecte de contenus du web public
+      - Corpus sous licence et achetés
+      - Intégration de jeux de données ouverts
+      - Partenariats de données
+      - Utilisation des données clients avec consentement
+    out_of_scope:
+      - Vente de données en tant que produit (relève du secteur des services de données et d'information)
+      - Négociation des contrats (relève de la Gestion des achats et de la Gestion juridique)
+      - Données générées par des modèles (relève de la Gestion des données synthétiques)
+  BC-5210.10.10:
+    name: Collecte de contenus web
+    description: |
+      Collecte de contenus web publiquement accessibles pour l'entraînement, conformément à la politique d'exploration du fournisseur.
+  BC-5210.10.20:
+    name: Acquisition de corpus sous licence
+    description: |
+      Acquisition sous licence de corpus de textes, de code, d'images, d'audio et de vidéo.
+  BC-5210.10.30:
+    name: Intégration de jeux de données ouverts
+    description: |
+      Intégration de jeux de données sous licence ouverte, avec examen de la licence et de leur adéquation.
+  BC-5210.10.40:
+    name: Gestion des partenariats de données
+    description: |
+      Gestion des partenariats de partage de données avec les éditeurs, les institutions et les autres titulaires de droits.
+  BC-5210.10.50:
+    name: Consentement à l'utilisation des données clients
+    description: |
+      Gouvernance de la possibilité et des modalités d'utilisation des données des clients ou des utilisateurs pour l'entraînement.
+  BC-5210.20:
+    name: Gestion des droits sur les données d'entraînement
+    description: |
+      Assurance que les contenus d'entraînement sont utilisés dans les limites des droits accordés, que les réserves de droits et les refus (opt-out) sont respectés, et que les demandes de retrait et les obligations relatives aux données personnelles sont satisfaites.
+    in_scope:
+      - Réserves de droits relatives à la fouille de textes et de données et refus des robots d'exploration
+      - Suivi des conditions des licences d'entraînement
+      - Demandes de retrait émanant des titulaires de droits et des personnes
+      - Base légale des données personnelles utilisées pour l'entraînement
+    out_of_scope:
+      - Brevets et marques (relève de la Gestion de la propriété intellectuelle)
+      - Programme de protection de la vie privée de l'entreprise (relève de la Gestion de la conformité)
+      - Droits sur les sorties et indemnisations offerts aux clients (relève de la Gestion de l'offre de services d'IA)
+  BC-5210.20.10:
+    name: Respect des réserves de droits
+    description: |
+      Détection et respect des réserves de droits lisibles par machine et des exclusions visant les robots d'exploration.
+  BC-5210.20.20:
+    name: Suivi des conditions des licences d'entraînement
+    description: |
+      Suivi des usages autorisés, des restrictions et de l'expiration des licences de contenus d'entraînement.
+  BC-5210.20.30:
+    name: Demandes de retrait des données d'entraînement
+    description: |
+      Réception et traitement des demandes d'exclusion de contenus ou de données personnelles des entraînements futurs.
+  BC-5210.20.40:
+    name: Base légale des données personnelles
+    description: |
+      Détermination et justification de la base légale des données personnelles présentes dans les contenus d'entraînement.
+  BC-5210.30:
+    name: Gestion des données synthétiques
+    description: |
+      Création de données d'entraînement générées par des modèles ou simulées, qui comblent les lacunes des données collectées tout en préservant la qualité, la diversité et la fidélité.
+    in_scope:
+      - Conception et génération de données synthétiques
+      - Environnements simulés pour l'apprentissage par renforcement
+      - Contrôle qualité des données synthétiques
+    out_of_scope:
+      - Étiquettes et préférences produites par des humains (relève de l'Annotation et retours humains)
+      - Algorithmes d'entraînement qui consomment les données (relève de la Gestion du développement des modèles d'IA)
+  BC-5210.30.10:
+    name: Conception des données synthétiques
+    description: |
+      Spécification des types de données synthétiques, des cibles et des approches de génération pour les lacunes de capacité identifiées.
+  BC-5210.30.20:
+    name: Développement d'environnements de simulation
+    description: |
+      Mise à disposition d'environnements de tâches simulés qui génèrent de l'expérience pour l'apprentissage par renforcement.
+  BC-5210.30.30:
+    name: Contrôle qualité des données synthétiques
+    description: |
+      Contrôles vérifiant que les données synthétiques sont exactes, diversifiées et exemptes de motifs dégénérés.
+  BC-5210.40:
+    name: Annotation et retours humains
+    description: |
+      Étiquettes, notations, préférences et démonstrations produites par des humains qui enseignent aux modèles et les orientent, fournies par des annotateurs bien instruits, dont la qualité est assurée et qui sont protégés.
+    in_scope:
+      - Consignes d'annotation
+      - Données de préférences et de notation
+      - Données de démonstration d'experts
+      - Assurance qualité des annotateurs
+      - Mesures de protection du bien-être des annotateurs
+    out_of_scope:
+      - Emploi et paie des annotateurs salariés (relève de la Gestion du capital humain)
+      - Contractualisation et performance des prestataires d'annotation (relève de la Gestion des fournisseurs)
+      - Évaluation humaine des modèles finalisés (relève de la Gestion de l'évaluation des modèles d'IA)
+  BC-5210.40.10:
+    name: Gestion des consignes d'annotation
+    description: |
+      Rédaction et mise à jour des instructions définissant la manière dont les annotateurs étiquettent et notent les contenus.
+  BC-5210.40.20:
+    name: Données de préférences et de notation
+    description: |
+      Collecte de préférences comparatives et de notations des sorties des modèles pour le post-entraînement.
+  BC-5210.40.30:
+    name: Données de démonstration d'experts
+    description: |
+      Production de démonstrations rédigées par des experts dans des domaines spécialisés.
+  BC-5210.40.40:
+    name: Assurance qualité des annotateurs
+    description: |
+      Mesure de l'exactitude et de la concordance des annotateurs, avec retour d'information et calibrage.
+  BC-5210.40.50:
+    name: Protection du bien-être des annotateurs
+    description: |
+      Protection des annotateurs exposés à des contenus choquants ou préjudiciables.
+  BC-5210.50:
+    name: Curation des données d'entraînement
+    description: |
+      Transformation des contenus bruts en corpus prêts pour l'entraînement par filtrage, déduplication, suppression des contenus préjudiciables et des données personnelles, et conception délibérée des mélanges.
+    in_scope:
+      - Filtrage et notation de la qualité
+      - Déduplication
+      - Suppression des contenus préjudiciables
+      - Caviardage des données personnelles
+      - Conception des mélanges de données
+      - Séparation des données d'évaluation et des données d'entraînement
+    out_of_scope:
+      - Gestion de la qualité des données de l'entreprise (relève de la Gestion de l'information et des données)
+      - Protection des jeux de benchmark réservés (relève de la Gestion de l'évaluation des modèles d'IA)
+  BC-5210.50.10:
+    name: Filtrage de la qualité des données
+    description: |
+      Notation et filtrage des contenus selon des critères de qualité en vue de leur utilisation pour l'entraînement.
+  BC-5210.50.20:
+    name: Déduplication des données
+    description: |
+      Suppression des contenus identiques et quasi identiques au sein des corpus et entre eux.
+  BC-5210.50.30:
+    name: Suppression des contenus préjudiciables
+    description: |
+      Suppression des contenus illicites et gravement préjudiciables des corpus d'entraînement.
+  BC-5210.50.40:
+    name: Caviardage des données personnelles
+    description: |
+      Détection et caviardage des données personnelles non autorisées dans les corpus d'entraînement.
+  BC-5210.50.50:
+    name: Conception des mélanges de données
+    description: |
+      Détermination des proportions de sources, de domaines et de langues dans chaque mélange d'entraînement.
+  BC-5210.50.60:
+    name: Contrôle de la contamination par les évaluations
+    description: |
+      Prévention de la fuite de contenus d'évaluation et de benchmark dans les données d'entraînement.
+  BC-5210.60:
+    name: Provenance des données d'entraînement
+    description: |
+      Trace de l'origine de chaque jeu de données d'entraînement, des traitements qu'il a subis et des modèles qui l'ont consommé, à l'appui des obligations de documentation, de divulgation et de conservation.
+    in_scope:
+      - Lignée des jeux de données
+      - Documentation des jeux de données
+      - Nomenclatures de jeux de données
+      - Conservation des données d'entraînement
+    out_of_scope:
+      - Publication des résumés publics des contenus d'entraînement (relève de la Gestion de la conformité réglementaire et de la transparence de l'IA)
+      - Catalogage et lignée des données de l'entreprise (relève de la Gestion de l'information et des données)
+  BC-5210.60.10:
+    name: Suivi de la lignée des jeux de données
+    description: |
+      Enregistrement des sources, des transformations et des versions de chaque jeu de données d'entraînement.
+  BC-5210.60.20:
+    name: Documentation des jeux de données
+    description: |
+      Descriptions normalisées de l'origine, de la composition, de l'usage prévu et des limites connues de chaque jeu de données.
+  BC-5210.60.30:
+    name: Nomenclature des jeux de données
+    description: |
+      Inventaire lisible par machine des jeux de données et des sources composant un entraînement.
+  BC-5210.60.40:
+    name: Conservation des données d'entraînement
+    description: |
+      Conservation et suppression des jeux de données d'entraînement conformément aux exigences légales et contractuelles.

@@ -1,0 +1,147 @@
+locale: fr
+source: L1-digital-asset-brokerage-management.yaml
+entries:
+  BC-5830:
+    name: Gestion du courtage d'actifs numériques
+    description: |
+      Négociation d'actifs numériques pour le compte des clients — échange contre de la monnaie fiduciaire ou d'autres actifs numériques, exécution et transmission des ordres des clients sur les plateformes, et négociation sur demande de cotation et de gré à gré, sous contrôles de meilleure exécution et de conflits d'intérêts.
+  BC-5830.10:
+    name: Exécution des ordres sur actifs numériques
+    description: |
+      Exécution des ordres des clients aux meilleures conditions disponibles sur les plateformes propres de l'entreprise et celles de tiers.
+    in_scope:
+      - Acceptation des ordres des clients
+      - Routage entre plateformes
+      - Politique de meilleure exécution
+      - Revue de la qualité d'exécution
+    out_of_scope:
+      - Appariement des ordres sur la plateforme de l'entreprise (Gestion des plateformes de négociation d'actifs numériques)
+      - Gestion des ordres du front-office bancaire (Gestion du trading sur les marchés des capitaux)
+  BC-5830.10.10:
+    name: Acceptation des ordres des clients
+    description: |
+      Acceptation et validation des ordres et instructions des clients.
+  BC-5830.10.20:
+    name: Routage multiplateforme des ordres
+    description: |
+      Routage des ordres des clients vers la plateforme offrant le meilleur résultat.
+  BC-5830.10.30:
+    name: Politique de meilleure exécution
+    description: |
+      Politique définissant les facteurs d'exécution et la sélection des plateformes pour les ordres des clients.
+  BC-5830.10.40:
+    name: Revue de la qualité d'exécution
+    description: |
+      Revue périodique des résultats d'exécution au regard de la politique de meilleure exécution.
+  BC-5830.20:
+    name: Conversion entre monnaie fiduciaire et crypto-actifs
+    description: |
+      Échange d'actifs numériques contre de la monnaie fiduciaire ou d'autres actifs numériques pour les clients, à des prix cotés.
+    in_scope:
+      - Achat et vente contre monnaie fiduciaire
+      - Conversion entre crypto-actifs
+      - Écarts de conversion cotés
+      - Plans d'achat récurrents
+    out_of_scope:
+      - Rails de paiement en monnaie fiduciaire (Gestion des paiements et des cartes)
+      - Risque de change de l'entreprise (Gestion de la trésorerie)
+  BC-5830.20.10:
+    name: Cotation de conversion instantanée
+    description: |
+      Cotations fermes aux clients pour une conversion immédiate.
+  BC-5830.20.20:
+    name: Gestion des écarts de conversion
+    description: |
+      Fixation et suivi des écarts appliqués aux conversions.
+  BC-5830.20.30:
+    name: Conversion entre crypto-actifs
+    description: |
+      Échange direct entre deux actifs numériques pour les clients.
+  BC-5830.20.40:
+    name: Plans d'achat récurrents
+    description: |
+      Achats programmés d'actifs numériques par les clients.
+  BC-5830.30:
+    name: Négociation de gré à gré
+    description: |
+      Négociation bilatérale avec des clients institutionnels et fortunés en dehors du carnet d'ordres.
+    in_scope:
+      - Négociation sur demande de cotation
+      - Transactions de bloc
+      - Couverture par le desk institutionnel
+      - Conditions de règlement bilatérales
+    out_of_scope:
+      - Carnets d'ordres des plateformes (Gestion des plateformes de négociation d'actifs numériques)
+      - Règlement des transactions de gré à gré conclues (Gestion des transferts et du règlement d'actifs numériques)
+  BC-5830.30.10:
+    name: Négociation sur demande de cotation
+    description: |
+      Fourniture de prix fermes à l'achat et à la vente en réponse aux demandes des clients.
+  BC-5830.30.20:
+    name: Négociation des transactions de bloc
+    description: |
+      Négociation de transactions de grande taille avec un impact de marché minimal.
+  BC-5830.30.30:
+    name: Couverture par le desk institutionnel
+    description: |
+      Suivi relationnel des clients institutionnels de négociation.
+  BC-5830.30.40:
+    name: Conditions de règlement bilatérales
+    description: |
+      Calendrier de règlement, préfinancement et conditions de crédit convenus pour les transactions de gré à gré.
+  BC-5830.40:
+    name: Liquidité et inventaire pour compte propre
+    description: |
+      Gestion de l'inventaire de négociation de l'entreprise et des sources de liquidité utilisées pour servir les transactions des clients.
+    in_scope:
+      - Inventaire de négociation
+      - Couverture des flux clients
+      - Fournisseurs de liquidité externes
+      - Limites de risque d'inventaire
+    out_of_scope:
+      - Avoirs de trésorerie de l'entreprise (Gestion de la trésorerie)
+      - Programmes de teneurs de marché des plateformes (Gestion des plateformes de négociation d'actifs numériques)
+  BC-5830.40.10:
+    name: Gestion de l'inventaire du négociant
+    description: |
+      Détention et rééquilibrage de l'inventaire d'actifs numériques destiné à faciliter les opérations des clients.
+  BC-5830.40.20:
+    name: Couverture des flux clients
+    description: |
+      Couverture des expositions générées par les transactions des clients.
+  BC-5830.40.30:
+    name: Relations avec les fournisseurs de liquidité
+    description: |
+      Sélection et supervision des fournisseurs de liquidité externes.
+  BC-5830.40.40:
+    name: Limites de risque d'inventaire
+    description: |
+      Limites sur les positions de négociation et leur suivi.
+  BC-5830.50:
+    name: Contrôles de conduite du courtage
+    description: |
+      Contrôles garantissant l'équité des opérations avec les clients lorsque l'entreprise agit en plusieurs qualités.
+    in_scope:
+      - Contrôles des conflits d'intérêts
+      - Traitement équitable et priorité des ordres
+      - Contrôles des incitations
+      - Enregistrements de reconstitution des transactions
+    out_of_scope:
+      - Programme d'éthique et de conduite de l'entreprise (Gestion de la conformité)
+      - Surveillance des abus de marché (Gestion des plateformes de négociation d'actifs numériques)
+  BC-5830.50.10:
+    name: Contrôles des conflits de négociation
+    description: |
+      Gestion des conflits entre la négociation pour compte propre et les ordres des clients.
+  BC-5830.50.20:
+    name: Priorité équitable des ordres
+    description: |
+      Séquencement équitable des ordres des clients entre eux et vis-à-vis de l'entreprise.
+  BC-5830.50.30:
+    name: Contrôles des incitations
+    description: |
+      Restrictions sur les paiements et avantages reçus pour le routage des ordres des clients.
+  BC-5830.50.40:
+    name: Enregistrements de reconstitution des transactions
+    description: |
+      Enregistrements suffisants pour reconstituer chaque ordre client et son exécution.

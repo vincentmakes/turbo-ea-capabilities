@@ -1,0 +1,182 @@
+locale: fr
+source: L1-digital-asset-client-management.yaml
+entries:
+  BC-5800:
+    name: Gestion de la clientèle d'actifs numériques
+    description: |
+      Entrée en relation, vigilance, évaluation du caractère approprié, information et service des clients des services sur actifs numériques, y compris la preuve du contrôle des adresses externes détenues par les clients.
+  BC-5800.10:
+    name: Entrée en relation des clients d'actifs numériques
+    description: |
+      Admission des clients particuliers et institutionnels aux services sur actifs numériques, avec identité vérifiée et éligibilité juridictionnelle confirmée.
+    in_scope:
+      - Ouverture de comptes particuliers et institutionnels
+      - Vérification d'identité à l'entrée en relation
+      - Décisions d'éligibilité juridictionnelle et de restriction géographique
+    out_of_scope:
+      - Entrée en relation pour les comptes bancaires (Gestion de la clientèle bancaire)
+      - Surveillance continue des transactions (Gestion de la criminalité financière liée aux actifs numériques)
+  BC-5800.10.10:
+    name: Réception des demandes des clients
+    description: |
+      Saisie et validation des demandes des clients pour les services sur actifs numériques.
+  BC-5800.10.20:
+    name: Vérification de l'identité des clients
+    description: |
+      Vérification de l'identité des personnes physiques et morales clientes de services sur actifs numériques.
+  BC-5800.10.30:
+    name: Filtrage de l'éligibilité juridictionnelle
+    description: |
+      Détermination de la possibilité de servir un client compte tenu de sa résidence et du périmètre des agréments.
+  BC-5800.10.40:
+    name: Entrée en relation des clients institutionnels
+    description: |
+      Entrée en relation des fonds, entreprises et autres institutions, y compris la mise en place des signataires autorisés.
+  BC-5800.20:
+    name: Vigilance et profilage de risque des clients
+    description: |
+      Évaluation du risque de blanchiment et d'intégrité des clients, y compris l'origine du patrimoine en actifs numériques, à l'entrée en relation et tout au long de la relation.
+    in_scope:
+      - Notation du risque client
+      - Origine des fonds et du patrimoine, y compris l'origine des actifs numériques
+      - Filtrage des noms par rapport aux listes de sanctions et de personnes politiquement exposées
+      - Revue périodique et événementielle
+    out_of_scope:
+      - Filtrage des adresses et des transactions (Gestion de la criminalité financière liée aux actifs numériques)
+      - KYC et vigilance à l'égard de la clientèle bancaire (Gestion de la clientèle bancaire)
+  BC-5800.20.10:
+    name: Notation du risque des clients d'actifs numériques
+    description: |
+      Attribution et maintien d'une notation du risque de blanchiment pour chaque client.
+  BC-5800.20.20:
+    name: Vérification de l'origine des fonds et du patrimoine
+    description: |
+      Preuve que les fonds et avoirs en actifs numériques des clients proviennent de sources légitimes.
+  BC-5800.20.30:
+    name: Filtrage sanctions et PPE des clients
+    description: |
+      Filtrage des clients et des parties liées par rapport aux listes de sanctions et de personnes politiquement exposées.
+  BC-5800.20.40:
+    name: Vigilance renforcée à l'égard des clients
+    description: |
+      Mesures de vigilance supplémentaires appliquées aux clients et relations présentant un risque plus élevé.
+  BC-5800.20.50:
+    name: Revue périodique des clients
+    description: |
+      Actualisation planifiée et déclenchée par événement des informations de vigilance relatives aux clients.
+  BC-5800.30:
+    name: Vérification des adresses auto-hébergées
+    description: |
+      Confirmation que les adresses externes utilisées par les clients sont bien contrôlées par eux, afin que les dépôts et retraits parviennent au propriétaire visé.
+    in_scope:
+      - Preuve de propriété des adresses auto-hébergées
+      - Listes d'autorisation des adresses de retrait
+      - Registre des adresses externes vérifiées par client
+    out_of_scope:
+      - Échange de données Travel Rule avec d'autres prestataires (Gestion de la criminalité financière liée aux actifs numériques)
+      - Portefeuilles exploités par l'entreprise (Gestion de la conservation d'actifs numériques)
+  BC-5800.30.10:
+    name: Preuve de propriété des adresses
+    description: |
+      Preuve qu'un client contrôle une adresse auto-hébergée déclarée.
+  BC-5800.30.20:
+    name: Liste d'autorisation des adresses de retrait
+    description: |
+      Limitation des retraits aux adresses clientes préalablement approuvées.
+  BC-5800.30.30:
+    name: Registre des adresses externes
+    description: |
+      Registre de référence des adresses externes vérifiées rattachées à chaque client.
+  BC-5800.40:
+    name: Gestion du caractère approprié pour les clients
+    description: |
+      Assurance que les clients n'accèdent qu'aux produits sur actifs numériques dont ils comprennent les risques et qui conviennent à leur statut.
+    in_scope:
+      - Évaluation des connaissances et de l'expérience
+      - Restrictions d'accès pour la clientèle de détail
+      - Éligibilité aux produits à effet de levier
+      - Prise de connaissance des avertissements sur les risques des produits
+    out_of_scope:
+      - Adéquation pour le conseil en investissement traditionnel (Gestion des opérations de gestion de patrimoine)
+      - Limites de levier et modèles de marge (Gestion des marges et des prêts d'actifs numériques)
+  BC-5800.40.10:
+    name: Évaluation des connaissances en crypto-actifs
+    description: |
+      Évaluation des connaissances et de l'expérience du client en matière d'actifs numériques avant l'octroi de l'accès.
+  BC-5800.40.20:
+    name: Restriction d'accès pour la clientèle de détail
+    description: |
+      Restriction des produits complexes ou à haut risque pour les clients de détail.
+  BC-5800.40.30:
+    name: Évaluation de l'éligibilité au levier
+    description: |
+      Détermination de la possibilité pour un client d'accéder à des produits à effet de levier ou sur marge.
+  BC-5800.40.40:
+    name: Prise de connaissance des avertissements sur les risques
+    description: |
+      Prise de connaissance, enregistrée, par le client des avertissements sur les risques propres à chaque produit.
+  BC-5800.50:
+    name: Information et communication aux clients
+    description: |
+      Fourniture des informations dues aux clients sur les services sur actifs numériques, les coûts, les avoirs et les incidents.
+    in_scope:
+      - Avertissements sur les risques des crypto-actifs
+      - Information sur les frais et les coûts
+      - Relevés des avoirs et de l'activité des clients
+      - Notification des incidents de service affectant les clients
+    out_of_scope:
+      - Campagnes marketing (Gestion du marketing)
+      - Rédaction des livres blancs de jetons (Gestion de l'émission et du cycle de vie des jetons)
+  BC-5800.50.10:
+    name: Information sur les risques des services
+    description: |
+      Information sur les risques des services sur actifs numériques et de la détention d'actifs numériques.
+  BC-5800.50.20:
+    name: Information sur les frais et les coûts
+    description: |
+      Information sur les frais et coûts de négociation, de conversion, de réseau et de conservation.
+  BC-5800.50.30:
+    name: Fourniture des relevés clients
+    description: |
+      Relevés périodiques des avoirs et transactions en actifs numériques des clients.
+  BC-5800.50.40:
+    name: Notification des incidents aux clients
+    description: |
+      Information des clients en temps utile sur les incidents, interruptions et pertes affectant leurs actifs.
+  BC-5800.60:
+    name: Service des comptes clients
+    description: |
+      Tenue des comptes clients d'actifs numériques tout au long de leur cycle de vie, y compris les demandes de service et réclamations propres aux actifs numériques.
+    in_scope:
+      - Tenue des comptes et classement par niveaux
+      - Réclamations pour dépôts mal acheminés ou non pris en charge
+      - Restriction et clôture des comptes
+      - Avoirs dormants et successions de clients décédés
+      - Réclamations et réparation
+    out_of_scope:
+      - Opérations génériques de centre de contact (Gestion du service client)
+      - Récupération technique des actifs mal acheminés (Gestion de la conservation d'actifs numériques)
+  BC-5800.60.10:
+    name: Tenue des profils de compte
+    description: |
+      Tenue des coordonnées, préférences et utilisateurs autorisés des comptes clients.
+  BC-5800.60.20:
+    name: Gestion des limites et des niveaux de compte
+    description: |
+      Attribution des niveaux de compte et des limites applicables à chacun.
+  BC-5800.60.30:
+    name: Réclamations pour dépôts mal acheminés
+    description: |
+      Réception et résolution des réclamations des clients pour des dépôts envoyés sur des réseaux erronés ou non pris en charge.
+  BC-5800.60.40:
+    name: Restriction et clôture des comptes
+    description: |
+      Restriction, sortie de relation et clôture des comptes clients avec restitution des actifs restants.
+  BC-5800.60.50:
+    name: Actifs dormants et successions
+    description: |
+      Protection et restitution des actifs numériques des comptes dormants et des successions de clients décédés.
+  BC-5800.60.60:
+    name: Traitement des réclamations clients
+    description: |
+      Enregistrement, instruction et réparation des réclamations des clients concernant les services sur actifs numériques.

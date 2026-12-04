@@ -1,0 +1,194 @@
+# Gestione della clientela di asset digitali (it) — translations for L1-digital-asset-client-management.yaml
+locale: it
+source: L1-digital-asset-client-management.yaml
+entries:
+  BC-5800:
+    name: Gestione della clientela di asset digitali
+    description: |
+      Onboarding, due diligence, adeguatezza, informativa e servicing della clientela dei servizi
+      su asset digitali, inclusa la prova del controllo degli indirizzi esterni detenuti dalla clientela.
+  BC-5800.10:
+    name: Onboarding della clientela di asset digitali
+    description: |
+      Accettazione della clientela retail e istituzionale nei servizi su asset digitali con identità
+      verificata e idoneità giurisdizionale confermata.
+    in_scope:
+      - Apertura di conti retail e istituzionali
+      - Verifica dell'identità in fase di onboarding
+      - Decisioni di idoneità giurisdizionale e di restrizione geografica
+    out_of_scope:
+      - Onboarding dei conti bancari (Gestione della clientela bancaria)
+      - Monitoraggio continuo delle transazioni (Gestione della criminalità finanziaria negli asset digitali)
+  BC-5800.10.10:
+    name: Raccolta delle domande della clientela
+    description: |
+      Acquisizione e validazione delle domande della clientela per i servizi su asset digitali.
+  BC-5800.10.20:
+    name: Verifica dell'identità della clientela
+    description: |
+      Verifica dell'identità di persone fisiche e giuridiche clienti di asset digitali.
+  BC-5800.10.30:
+    name: Screening dell'idoneità giurisdizionale
+    description: |
+      Determinazione della possibilità di servire un cliente in base alla residenza e al perimetro
+      autorizzativo.
+  BC-5800.10.40:
+    name: Onboarding della clientela istituzionale
+    description: |
+      Onboarding di fondi, imprese e altre istituzioni, inclusa la configurazione dei firmatari autorizzati.
+  BC-5800.20:
+    name: Due diligence e profilazione del rischio della clientela
+    description: |
+      Valutazione del rischio di riciclaggio e di integrità della clientela, inclusa l'origine del
+      patrimonio in asset digitali, in fase di onboarding e nel corso del rapporto.
+    in_scope:
+      - Classificazione del rischio del cliente
+      - Origine dei fondi e del patrimonio, inclusa l'origine degli asset digitali
+      - Screening nominativo rispetto alle liste delle sanzioni e delle persone politicamente esposte
+      - Revisione periodica e su evento
+    out_of_scope:
+      - Screening degli indirizzi e delle transazioni (Gestione della criminalità finanziaria negli asset digitali)
+      - KYC bancario e customer due diligence (Gestione della clientela bancaria)
+  BC-5800.20.10:
+    name: Classificazione del rischio della clientela di asset digitali
+    description: |
+      Attribuzione e mantenimento di una classe di rischio di riciclaggio per ciascun cliente.
+  BC-5800.20.20:
+    name: Verifica dell'origine dei fondi e del patrimonio
+    description: |
+      Evidenza che i fondi e le disponibilità in asset digitali della clientela derivano da fonti lecite.
+  BC-5800.20.30:
+    name: Screening delle sanzioni e delle PEP sulla clientela
+    description: |
+      Screening della clientela e delle parti correlate rispetto alle liste delle sanzioni e delle
+      persone politicamente esposte.
+  BC-5800.20.40:
+    name: Due diligence rafforzata sulla clientela
+    description: |
+      Due diligence aggiuntiva applicata a clienti e rapporti a rischio più elevato.
+  BC-5800.20.50:
+    name: Revisione periodica della clientela
+    description: |
+      Aggiornamento programmato e su evento delle informazioni di due diligence sulla clientela.
+  BC-5800.30:
+    name: Verifica degli indirizzi self-hosted
+    description: |
+      Conferma che gli indirizzi esterni utilizzati dalla clientela siano da essa controllati, affinché
+      depositi e prelievi raggiungano il titolare previsto.
+    in_scope:
+      - Prova della titolarità degli indirizzi self-hosted
+      - Allow-list degli indirizzi di prelievo
+      - Registro degli indirizzi esterni verificati per cliente
+    out_of_scope:
+      - Scambio di dati Travel Rule con altri prestatori (Gestione della criminalità finanziaria negli asset digitali)
+      - Wallet gestiti dall'impresa (Gestione della custodia di asset digitali)
+  BC-5800.30.10:
+    name: Prova della titolarità degli indirizzi
+    description: |
+      Evidenza che un cliente controlla un indirizzo self-hosted dichiarato.
+  BC-5800.30.20:
+    name: Allow-list degli indirizzi di prelievo
+    description: |
+      Limitazione dei prelievi agli indirizzi della clientela preventivamente approvati.
+  BC-5800.30.30:
+    name: Registro degli indirizzi esterni
+    description: |
+      Registro autorevole degli indirizzi esterni verificati collegati a ciascun cliente.
+  BC-5800.40:
+    name: Gestione dell'adeguatezza della clientela
+    description: |
+      Garanzia che la clientela acceda solo a prodotti su asset digitali di cui comprende i rischi
+      e che siano adatti al suo status.
+    in_scope:
+      - Valutazione di conoscenze ed esperienza
+      - Restrizioni di accesso per la clientela retail
+      - Idoneità ai prodotti con leva
+      - Presa d'atto delle avvertenze sui rischi dei prodotti
+    out_of_scope:
+      - Adeguatezza per la consulenza in materia di investimenti tradizionali (Gestione delle operazioni di gestione patrimoniale)
+      - Limiti di leva e modelli di marginazione (Gestione della marginazione e del prestito di asset digitali)
+  BC-5800.40.10:
+    name: Valutazione delle conoscenze in materia di cripto-attività
+    description: |
+      Valutazione delle conoscenze e dell'esperienza del cliente in materia di asset digitali prima
+      della concessione dell'accesso.
+  BC-5800.40.20:
+    name: Restrizione dell'accesso per la clientela retail
+    description: |
+      Limitazione dei prodotti complessi o ad alto rischio per la clientela retail.
+  BC-5800.40.30:
+    name: Valutazione dell'idoneità alla leva
+    description: |
+      Determinazione della possibilità per un cliente di accedere a prodotti con leva o a margine.
+  BC-5800.40.40:
+    name: Presa d'atto delle avvertenze sui rischi
+    description: |
+      Registrazione della presa d'atto, da parte del cliente, delle avvertenze sui rischi specifici del prodotto.
+  BC-5800.50:
+    name: Informativa e comunicazione alla clientela
+    description: |
+      Messa a disposizione delle informazioni dovute alla clientela su servizi, costi, disponibilità
+      e incidenti relativi agli asset digitali.
+    in_scope:
+      - Avvertenze sui rischi delle cripto-attività
+      - Informativa su commissioni e costi
+      - Rendiconti alla clientela su disponibilità e operatività
+      - Notifica degli incidenti di servizio che interessano la clientela
+    out_of_scope:
+      - Campagne di marketing (Gestione del marketing)
+      - Redazione dei white paper dei token (Gestione dell'emissione e del ciclo di vita dei token)
+  BC-5800.50.10:
+    name: Informativa sui rischi dei servizi
+    description: |
+      Informativa sui rischi dei servizi su asset digitali e della detenzione di asset digitali.
+  BC-5800.50.20:
+    name: Informativa su commissioni e costi
+    description: |
+      Informativa su commissioni e costi di negoziazione, conversione, rete e custodia.
+  BC-5800.50.30:
+    name: Fornitura dei rendiconti alla clientela
+    description: |
+      Rendiconti periodici delle disponibilità e delle transazioni in asset digitali della clientela.
+  BC-5800.50.40:
+    name: Notifica degli incidenti alla clientela
+    description: |
+      Comunicazione tempestiva alla clientela di incidenti, interruzioni e perdite che interessano i suoi asset.
+  BC-5800.60:
+    name: Servicing dei conti della clientela
+    description: |
+      Manutenzione dei conti della clientela di asset digitali lungo tutto il ciclo di vita, incluse
+      le richieste di servizio e i reclami specifici degli asset digitali.
+    in_scope:
+      - Manutenzione e classificazione per livelli dei conti
+      - Richieste relative a depositi inviati erroneamente o non supportati
+      - Restrizione e chiusura dei conti
+      - Disponibilità dormienti e successioni ereditarie
+      - Reclami e rimedi
+    out_of_scope:
+      - Operatività generica del contact center (Gestione dell'assistenza clienti)
+      - Recupero tecnico di asset inviati erroneamente (Gestione della custodia di asset digitali)
+  BC-5800.60.10:
+    name: Manutenzione del profilo del conto
+    description: |
+      Manutenzione dei dati del conto del cliente, delle preferenze e degli utenti autorizzati.
+  BC-5800.60.20:
+    name: Gestione dei limiti e dei livelli dei conti
+    description: |
+      Attribuzione dei livelli dei conti e dei limiti applicabili a ciascuno.
+  BC-5800.60.30:
+    name: Richieste per depositi inviati erroneamente
+    description: |
+      Acquisizione e risoluzione delle richieste della clientela per depositi inviati a reti errate
+      o non supportate.
+  BC-5800.60.40:
+    name: Restrizione e chiusura dei conti
+    description: |
+      Restrizione, uscita e chiusura dei conti della clientela con restituzione degli asset residui.
+  BC-5800.60.50:
+    name: Asset di conti dormienti e successioni
+    description: |
+      Tutela e svincolo degli asset digitali presenti in conti dormienti e nelle successioni di clienti deceduti.
+  BC-5800.60.60:
+    name: Risoluzione dei reclami della clientela
+    description: |
+      Registrazione, indagine e rimedio dei reclami della clientela sui servizi su asset digitali.

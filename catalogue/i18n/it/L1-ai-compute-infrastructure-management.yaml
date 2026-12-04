@@ -1,0 +1,200 @@
+# Gestione dell'infrastruttura di calcolo AI (it) — translations for L1-ai-compute-infrastructure-management.yaml
+locale: it
+source: L1-ai-compute-infrastructure-management.yaml
+entries:
+  BC-5200:
+    name: Gestione dell'infrastruttura di calcolo AI
+    description: |
+      Pianificazione, approvvigionamento, esercizio e allocazione del parco di calcolo ad acceleratori
+      che addestra ed eroga i modelli del fornitore, dalla strategia di capacità ed energia di lungo periodo
+      fino alla schedulazione e all'utilizzo quotidiani dei cluster.
+  BC-5200.10:
+    name: Strategia della capacità di calcolo
+    description: |
+      Visione di lungo periodo su quanta capacità di calcolo ad acceleratori serve al fornitore,
+      quando e da quali fonti, affinché le ambizioni di ricerca, addestramento ed erogazione
+      siano sostenute da capacità garantita.
+    in_scope:
+      - Previsione pluriennale della domanda di calcolo per ricerca, addestramento e inferenza
+      - Decisioni sul mix di capacità di proprietà, in locazione e in cloud
+      - Valutazione della roadmap tecnologica degli acceleratori
+    out_of_scope:
+      - Contrattualizzazione degli acquisti e negoziazione con i fornitori (coperte da Gestione dell'approvvigionamento e Gestione dei fornitori)
+      - Budget degli investimenti aziendali (coperto da Pianificazione e analisi finanziaria)
+      - Roadmap tecnologica dell'IT aziendale (coperta da Gestione della tecnologia informatica)
+  BC-5200.10.10:
+    name: Previsione della domanda di calcolo
+    description: |
+      Previsione della domanda di calcolo ad acceleratori per tipo di carico di lavoro
+      e orizzonte temporale.
+  BC-5200.10.20:
+    name: Strategia del mix di approvvigionamento del calcolo
+    description: |
+      Scelta dell'equilibrio tra capacità di calcolo di proprietà, in locazione, in colocation
+      e in cloud.
+  BC-5200.10.30:
+    name: Valutazione della roadmap degli acceleratori
+    description: |
+      Valutazione delle generazioni e architetture di acceleratori rispetto ai piani
+      di modelli e di costo del fornitore.
+  BC-5200.10.40:
+    name: Pianificazione degli scenari di calcolo
+    description: |
+      Analisi di scenario di carenze, eccedenze e rischi di tempistica del calcolo
+      nell'ambito del piano di capacità.
+  BC-5200.20:
+    name: Gestione della capacità dei data center AI
+    description: |
+      Disponibilità di siti, energia e raffreddamento in grado di ospitare cluster di acceleratori
+      ad alta densità, insieme alla rendicontazione energetica e di efficienza che tali strutture richiedono.
+    in_scope:
+      - Capacità dei siti e di potenza di rete per i cluster AI
+      - Capacità di raffreddamento ad alta densità
+      - Impegni di capacità in colocation
+      - Rendicontazione energetica e di efficienza dei data center
+    out_of_scope:
+      - Strutture per gli spazi di lavoro (coperte da Gestione delle strutture e servizi generali)
+      - Portafoglio immobiliare aziendale (coperto da Gestione del patrimonio immobiliare aziendale)
+      - Rendicontazione di sostenibilità aziendale (coperta da Gestione della sostenibilità)
+  BC-5200.20.10:
+    name: Pianificazione della capacità di siti ed energia
+    description: |
+      Acquisizione di siti di data center e connessioni alla rete elettrica dimensionati
+      per la domanda di potenza dei cluster di acceleratori.
+  BC-5200.20.20:
+    name: Capacità di raffreddamento ad alta densità
+    description: |
+      Messa a disposizione di capacità di raffreddamento adatta a rack di acceleratori ad alta densità.
+  BC-5200.20.30:
+    name: Gestione della capacità in colocation
+    description: |
+      Gestione degli impegni di colocation, delle opzioni di espansione e dei livelli di servizio
+      con gli operatori delle strutture.
+  BC-5200.20.40:
+    name: Rendicontazione energetica dei data center
+    description: |
+      Misurazione e rendicontazione degli indicatori di energia, acqua ed efficienza
+      dei data center richiesti dalla normativa.
+  BC-5200.30:
+    name: Ingegneria dei cluster di acceleratori
+    description: |
+      Progettazione, realizzazione e collaudo dei cluster di acceleratori, incluse interconnessione
+      e storage, affinché la nuova capacità entri in servizio con le prestazioni previste dalle specifiche.
+    in_scope:
+      - Topologia e architettura dei cluster
+      - Fabric di interconnessione ad alta larghezza di banda
+      - Storage per dati di addestramento e checkpoint
+      - Collaudo e burn-in dei cluster
+    out_of_scope:
+      - Calcolo, storage e rete aziendali generici (coperti da Gestione della tecnologia informatica)
+      - Esercizio continuativo dei cluster (coperto da Esercizio e affidabilità dei cluster)
+  BC-5200.30.10:
+    name: Progettazione dell'architettura dei cluster
+    description: |
+      Progettazione della topologia dei cluster, della configurazione dei nodi e dei domini di guasto
+      per i carichi di lavoro di riferimento.
+  BC-5200.30.20:
+    name: Fabric di interconnessione ad alta velocità
+    description: |
+      Progettazione e predisposizione del fabric ad alta larghezza di banda che collega gli acceleratori
+      all'interno dei cluster e tra cluster diversi.
+  BC-5200.30.30:
+    name: Infrastruttura di storage per l'addestramento
+    description: |
+      Messa a disposizione di storage in grado di alimentare i dati di addestramento e di assorbire
+      i checkpoint su scala di cluster.
+  BC-5200.30.40:
+    name: Collaudo e burn-in dei cluster
+    description: |
+      Test di accettazione e burn-in della nuova capacità prima del suo rilascio ai carichi di lavoro.
+  BC-5200.40:
+    name: Esercizio e affidabilità dei cluster
+    description: |
+      Cluster di acceleratori sani e disponibili grazie a monitoraggio continuo, risoluzione dei guasti
+      e manutenzione pianificata del parco.
+    in_scope:
+      - Monitoraggio dello stato di acceleratori e nodi
+      - Diagnosi e sostituzione dei guasti hardware
+      - Aggiornamento di firmware e driver del parco
+      - Finestre di manutenzione pianificata
+    out_of_scope:
+      - Disponibilità del servizio di inferenza (coperta da Gestione dell'esercizio dell'inferenza dei modelli AI)
+      - Affidabilità dei servizi applicativi SaaS (coperta da Gestione operativa della piattaforma SaaS)
+  BC-5200.40.10:
+    name: Monitoraggio dello stato degli acceleratori
+    description: |
+      Monitoraggio continuo dello stato di acceleratori, nodi e fabric in tutto il parco.
+  BC-5200.40.20:
+    name: Risoluzione dei guasti hardware
+    description: |
+      Diagnosi, isolamento e sostituzione dell'hardware guasto o degradato.
+  BC-5200.40.30:
+    name: Gestione di firmware e driver del parco
+    description: |
+      Qualifica e distribuzione delle versioni di firmware e driver in tutto il parco.
+  BC-5200.40.40:
+    name: Pianificazione della manutenzione dei cluster
+    description: |
+      Pianificazione di finestre di manutenzione che riducano al minimo l'impatto
+      sui carichi di lavoro in esecuzione.
+  BC-5200.50:
+    name: Allocazione e schedulazione del calcolo
+    description: |
+      Allocazione equa, trasparente e allineata alla strategia del calcolo disponibile tra ricerca,
+      addestramento, valutazione ed erogazione, e schedulazione del lavoro su di esso.
+    in_scope:
+      - Governance e priorità dell'allocazione del calcolo
+      - Accodamento e schedulazione dei job
+      - Quote di calcolo per la ricerca
+      - Regole di prelazione tra classi di carico di lavoro
+    out_of_scope:
+      - Esecuzione dei singoli cicli di addestramento (coperta da Gestione dello sviluppo dei modelli AI)
+      - Autoscaling della capacità di erogazione (coperto da Gestione dell'esercizio dell'inferenza dei modelli AI)
+  BC-5200.50.10:
+    name: Governance dell'allocazione del calcolo
+    description: |
+      Diritti decisionali e priorità per la ripartizione del calcolo tra classi
+      di carico di lavoro concorrenti.
+  BC-5200.50.20:
+    name: Schedulazione e accodamento dei carichi di lavoro
+    description: |
+      Collocamento e accodamento dei job sui cluster secondo le regole di allocazione.
+  BC-5200.50.30:
+    name: Gestione delle quote di calcolo per la ricerca
+    description: |
+      Assegnazione e monitoraggio delle quote di calcolo per i team e i progetti di ricerca.
+  BC-5200.50.40:
+    name: Policy di prelazione del calcolo
+    description: |
+      Regole che stabiliscono quando i carichi di lavoro a priorità inferiore cedono capacità
+      a quelli a priorità superiore.
+  BC-5200.60:
+    name: Gestione dell'utilizzo e dei costi del calcolo
+    description: |
+      Visibilità e miglioramento dell'efficienza con cui il parco di calcolo viene utilizzato e del costo
+      di ogni unità di calcolo, attribuiti alle linee di modelli e alle attività che lo consumano.
+    in_scope:
+      - Misurazione dell'utilizzo degli acceleratori
+      - Costo unitario del calcolo
+      - Programmi di miglioramento dell'efficienza
+      - Attribuzione dei costi di calcolo alle linee di modelli
+    out_of_scope:
+      - Chargeback IT aziendale e FinOps del cloud (coperti da Gestione della tecnologia informatica)
+      - Costo di erogazione per token (coperto da Gestione dell'esercizio dell'inferenza dei modelli AI)
+  BC-5200.60.10:
+    name: Misurazione dell'utilizzo degli acceleratori
+    description: |
+      Misurazione dell'utilizzo effettivo degli acceleratori per cluster, carico di lavoro e team.
+  BC-5200.60.20:
+    name: Gestione del costo unitario del calcolo
+    description: |
+      Determinazione e monitoraggio del costo pienamente caricato di un'ora-acceleratore.
+  BC-5200.60.30:
+    name: Miglioramento dell'efficienza del calcolo
+    description: |
+      Individuazione e realizzazione di miglioramenti che aumentano il lavoro utile
+      per unità di calcolo.
+  BC-5200.60.40:
+    name: Attribuzione dei costi di calcolo
+    description: |
+      Attribuzione dei costi di calcolo ai programmi di ricerca, alle linee di modelli e alle offerte.

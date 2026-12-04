@@ -1,0 +1,213 @@
+# Gestione dei dati di addestramento AI (it) — translations for L1-ai-training-data-management.yaml
+locale: it
+source: L1-ai-training-data-management.yaml
+entries:
+  BC-5210:
+    name: Gestione dei dati di addestramento AI
+    description: |
+      Reperimento, verifica dei diritti, creazione, curatela e documentazione dei dati utilizzati
+      per il pre-addestramento, il post-addestramento e la valutazione dei modelli del fornitore,
+      affinché ogni corpus di addestramento sia adeguato allo scopo, ottenuto lecitamente e tracciabile.
+  BC-5210.10:
+    name: Reperimento dei dati di addestramento
+    description: |
+      Acquisizione di contenuti grezzi per l'addestramento attraverso tutti i canali utilizzati dal fornitore,
+      dalla raccolta sul web pubblico ai corpora in licenza, alle partnership e ai dati dei clienti forniti con consenso.
+    in_scope:
+      - Raccolta di contenuti dal web pubblico
+      - Corpora in licenza e acquistati
+      - Acquisizione di dataset aperti
+      - Partnership sui dati
+      - Uso dei dati dei clienti sulla base del consenso
+    out_of_scope:
+      - Vendita di dati come prodotto (coperta dal settore Servizi di dati e informazioni)
+      - Negoziazione dei contratti (coperta da Gestione dell'approvvigionamento e Gestione legale)
+      - Dati generati da modelli (coperti da Gestione dei dati sintetici)
+  BC-5210.10.10:
+    name: Raccolta di contenuti web
+    description: |
+      Raccolta di contenuti web pubblicamente accessibili per l'addestramento, secondo la policy
+      di crawling del fornitore.
+  BC-5210.10.20:
+    name: Acquisizione di corpora in licenza
+    description: |
+      Acquisizione in licenza di corpora di testo, codice, immagini, audio e video.
+  BC-5210.10.30:
+    name: Acquisizione di dataset aperti
+    description: |
+      Acquisizione di dataset con licenza aperta, previa verifica della licenza e dell'idoneità.
+  BC-5210.10.40:
+    name: Gestione delle partnership sui dati
+    description: |
+      Gestione delle partnership di condivisione dei dati con editori, istituzioni
+      e altri titolari dei diritti.
+  BC-5210.10.50:
+    name: Consenso all'uso dei dati dei clienti
+    description: |
+      Governance del se e del come i dati di clienti o utenti possano essere utilizzati per l'addestramento.
+  BC-5210.20:
+    name: Gestione dei diritti sui dati di addestramento
+    description: |
+      Garanzia che i contenuti di addestramento siano usati nei limiti dei diritti concessi, che le riserve
+      dei diritti e gli opt-out siano rispettati e che le richieste di rimozione e gli obblighi
+      sui dati personali siano soddisfatti.
+    in_scope:
+      - Riserve dei diritti di estrazione di testo e di dati (TDM) e opt-out dei crawler
+      - Monitoraggio delle condizioni delle licenze di addestramento
+      - Richieste di rimozione da parte di titolari dei diritti e persone fisiche
+      - Base giuridica per i dati personali nell'addestramento
+    out_of_scope:
+      - Brevetti e marchi (coperti da Gestione della proprietà intellettuale)
+      - Programma aziendale di privacy (coperto da Gestione della conformità)
+      - Diritti sugli output e manleve offerti ai clienti (coperti da Gestione dell'offerta di servizi AI)
+  BC-5210.20.10:
+    name: Conformità alle riserve dei diritti
+    description: |
+      Rilevamento e rispetto delle riserve dei diritti leggibili da macchina e delle esclusioni dei crawler.
+  BC-5210.20.20:
+    name: Monitoraggio delle condizioni delle licenze di addestramento
+    description: |
+      Monitoraggio degli usi consentiti, delle restrizioni e delle scadenze delle licenze
+      sui contenuti di addestramento.
+  BC-5210.20.30:
+    name: Richieste di rimozione dai dati di addestramento
+    description: |
+      Ricezione ed evasione delle richieste di escludere contenuti o dati personali
+      dagli addestramenti futuri.
+  BC-5210.20.40:
+    name: Base giuridica dei dati personali
+    description: |
+      Determinazione e documentazione della base giuridica per i dati personali presenti
+      nei contenuti di addestramento.
+  BC-5210.30:
+    name: Gestione dei dati sintetici
+    description: |
+      Creazione di dati di addestramento generati da modelli e simulati che colmano le lacune dei dati raccolti,
+      preservandone qualità, diversità e fedeltà.
+    in_scope:
+      - Progettazione e generazione di dati sintetici
+      - Ambienti simulati per l'apprendimento per rinforzo
+      - Controllo qualità dei dati sintetici
+    out_of_scope:
+      - Etichette e preferenze prodotte da persone (coperte da Annotazione e feedback umani)
+      - Algoritmi di addestramento che consumano i dati (coperti da Gestione dello sviluppo dei modelli AI)
+  BC-5210.30.10:
+    name: Progettazione dei dati sintetici
+    description: |
+      Specifica dei tipi di dati sintetici, degli obiettivi e degli approcci di generazione
+      per le lacune di capacità individuate.
+  BC-5210.30.20:
+    name: Sviluppo di ambienti di simulazione
+    description: |
+      Messa a disposizione di ambienti di task simulati che generano esperienza
+      per l'apprendimento per rinforzo.
+  BC-5210.30.30:
+    name: Controllo qualità dei dati sintetici
+    description: |
+      Verifiche che i dati sintetici siano accurati, diversificati e privi di pattern degenerati.
+  BC-5210.40:
+    name: Annotazione e feedback umani
+    description: |
+      Etichette, valutazioni, preferenze e dimostrazioni prodotte da persone che istruiscono e orientano i modelli,
+      fornite da una forza lavoro di annotatori ben istruita, con qualità garantita e tutelata.
+    in_scope:
+      - Linee guida di annotazione
+      - Dati di preferenza e di valutazione
+      - Dati di dimostrazione di esperti
+      - Garanzia della qualità degli annotatori
+      - Tutele per il benessere degli annotatori
+    out_of_scope:
+      - Assunzione e paghe degli annotatori dipendenti (coperte da Gestione del capitale umano)
+      - Contrattualizzazione e performance dei fornitori di annotazione (coperte da Gestione dei fornitori)
+      - Valutazione umana dei modelli finiti (coperta da Gestione della valutazione dei modelli AI)
+  BC-5210.40.10:
+    name: Gestione delle linee guida di annotazione
+    description: |
+      Redazione e aggiornamento delle istruzioni che definiscono come gli annotatori etichettano
+      e valutano i contenuti.
+  BC-5210.40.20:
+    name: Dati di preferenza e di valutazione
+    description: |
+      Raccolta di preferenze comparative e valutazioni degli output dei modelli per il post-addestramento.
+  BC-5210.40.30:
+    name: Dati di dimostrazione di esperti
+    description: |
+      Produzione di dimostrazioni redatte da esperti in domini specialistici.
+  BC-5210.40.40:
+    name: Garanzia della qualità degli annotatori
+    description: |
+      Misurazione dell'accuratezza e della concordanza degli annotatori, con feedback e calibrazione.
+  BC-5210.40.50:
+    name: Tutele per il benessere degli annotatori
+    description: |
+      Protezione degli annotatori esposti a contenuti disturbanti o dannosi.
+  BC-5210.50:
+    name: Curatela dei dati di addestramento
+    description: |
+      Trasformazione dei contenuti grezzi in corpora pronti per l'addestramento mediante filtraggio,
+      deduplicazione, rimozione di dati dannosi e personali e progettazione deliberata del mix di dati.
+    in_scope:
+      - Filtraggio e punteggio di qualità
+      - Deduplicazione
+      - Rimozione dei contenuti dannosi
+      - Oscuramento dei dati personali
+      - Progettazione del mix di dati
+      - Separazione dei dati di valutazione dai dati di addestramento
+    out_of_scope:
+      - Gestione della qualità dei dati aziendali (coperta da Gestione delle informazioni e dei dati)
+      - Protezione dei set di benchmark riservati (coperta da Gestione della valutazione dei modelli AI)
+  BC-5210.50.10:
+    name: Filtraggio di qualità dei dati
+    description: |
+      Attribuzione di punteggi e filtraggio dei contenuti rispetto a criteri di qualità
+      per l'uso nell'addestramento.
+  BC-5210.50.20:
+    name: Deduplicazione dei dati
+    description: |
+      Rimozione dei contenuti duplicati esatti e quasi duplicati all'interno dei corpora e tra corpora diversi.
+  BC-5210.50.30:
+    name: Rimozione dei contenuti dannosi
+    description: |
+      Rimozione di materiale illecito e gravemente dannoso dai corpora di addestramento.
+  BC-5210.50.40:
+    name: Oscuramento dei dati personali
+    description: |
+      Rilevamento e oscuramento dei dati personali non ammessi nei corpora di addestramento.
+  BC-5210.50.50:
+    name: Progettazione del mix di dati
+    description: |
+      Determinazione delle proporzioni di fonti, domini e lingue in ciascun mix di addestramento.
+  BC-5210.50.60:
+    name: Controllo della contaminazione delle valutazioni
+    description: |
+      Prevenzione della fuoriuscita di contenuti di valutazione e di benchmark nei dati di addestramento.
+  BC-5210.60:
+    name: Provenienza dei dati di addestramento
+    description: |
+      Registrazione tracciabile dell'origine di ogni dataset di addestramento, delle trasformazioni subite
+      e dei modelli che lo hanno utilizzato, a supporto degli obblighi di documentazione, divulgazione e conservazione.
+    in_scope:
+      - Lineage dei dataset
+      - Documentazione dei dataset
+      - Distinte dei componenti dei dataset
+      - Conservazione dei dati di addestramento
+    out_of_scope:
+      - Pubblicazione delle sintesi pubbliche dei contenuti di addestramento (coperta da Gestione della conformità normativa e della trasparenza dell'AI)
+      - Catalogazione e lineage dei dati aziendali (coperte da Gestione delle informazioni e dei dati)
+  BC-5210.60.10:
+    name: Tracciamento della lineage dei dataset
+    description: |
+      Registrazione di fonti, trasformazioni e versioni di ciascun dataset di addestramento.
+  BC-5210.60.20:
+    name: Documentazione dei dataset
+    description: |
+      Descrizioni standardizzate dell'origine, della composizione, dell'uso previsto
+      e dei limiti noti di ciascun dataset.
+  BC-5210.60.30:
+    name: Distinta dei componenti dei dataset
+    description: |
+      Inventario leggibile da macchina dei dataset e delle fonti che compongono un ciclo di addestramento.
+  BC-5210.60.40:
+    name: Conservazione dei dati di addestramento
+    description: |
+      Conservazione e cancellazione dei dataset di addestramento secondo i requisiti legali e contrattuali.

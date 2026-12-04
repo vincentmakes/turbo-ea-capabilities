@@ -1,0 +1,234 @@
+locale: de
+source: L1-ai-training-data-management.yaml
+entries:
+  BC-5210:
+    name: KI-Trainingsdaten-Management
+    description: |
+      Beschaffung, Rechteklärung, Erzeugung, Kuratierung und Dokumentation der
+      Daten, mit denen die Modelle des Anbieters vortrainiert, nachtrainiert und
+      evaluiert werden, sodass jedes Trainingskorpus zweckgeeignet, rechtmäßig
+      erlangt und nachvollziehbar ist.
+  BC-5210.10:
+    name: Trainingsdatenbeschaffung
+    description: |
+      Erwerb von Rohinhalten für das Training über alle Kanäle des Anbieters –
+      von der Erhebung öffentlicher Webinhalte über lizenzierte Korpora und
+      Partnerschaften bis zu Kundendaten mit Einwilligung.
+    in_scope:
+      - Erhebung öffentlicher Webinhalte
+      - Lizenzierte und gekaufte Korpora
+      - Übernahme offener Datensätze
+      - Datenpartnerschaften
+      - Nutzung von Kundendaten auf Basis von Einwilligungen
+    out_of_scope:
+      - Verkauf von Daten als Produkt (abgedeckt durch die Branche Daten- und Informationsdienste)
+      - Vertragsverhandlungen (abgedeckt durch Beschaffungsmanagement und Rechtsmanagement)
+      - Modellgenerierte Daten (abgedeckt durch Synthetische-Daten-Management)
+  BC-5210.10.10:
+    name: Erhebung von Webinhalten
+    description: |
+      Erhebung öffentlich zugänglicher Webinhalte für das Training gemäß der
+      Crawling-Richtlinie des Anbieters.
+  BC-5210.10.20:
+    name: Erwerb lizenzierter Korpora
+    description: |
+      Erwerb von Text-, Code-, Bild-, Audio- und Videokorpora unter Lizenz.
+  BC-5210.10.30:
+    name: Übernahme offener Datensätze
+    description: |
+      Übernahme offen lizenzierter Datensätze mit Prüfung von Lizenz und
+      Eignung.
+  BC-5210.10.40:
+    name: Datenpartnerschafts-Management
+    description: |
+      Management von Datenaustauschpartnerschaften mit Verlagen, Institutionen
+      und anderen Rechteinhabern.
+  BC-5210.10.50:
+    name: Einwilligung zur Kundendatennutzung
+    description: |
+      Steuerung, ob und wie Kunden- oder Nutzerdaten für das Training verwendet
+      werden dürfen.
+  BC-5210.20:
+    name: Trainingsdaten-Rechtemanagement
+    description: |
+      Sicherstellung, dass Trainingsinhalte im Rahmen der eingeräumten Rechte
+      genutzt, Rechtevorbehalte und Opt-outs beachtet sowie Löschanfragen und
+      Pflichten zu personenbezogenen Daten erfüllt werden.
+    in_scope:
+      - Rechtevorbehalte für Text- und Data-Mining und Crawler-Opt-outs
+      - Nachverfolgung von Lizenzbedingungen für Trainingsinhalte
+      - Löschanfragen von Rechteinhabern und Einzelpersonen
+      - Rechtsgrundlage für personenbezogene Daten im Training
+    out_of_scope:
+      - Patente und Marken (abgedeckt durch Schutzrechtsmanagement)
+      - Unternehmensweites Datenschutzprogramm (abgedeckt durch Compliance-Management)
+      - Kunden angebotene Rechte an Ausgaben und Freistellungen (abgedeckt durch KI-Serviceangebots-Management)
+  BC-5210.20.10:
+    name: Einhaltung von Rechtevorbehalten
+    description: |
+      Erkennung und Beachtung maschinenlesbarer Rechtevorbehalte und
+      Crawler-Ausschlüsse.
+  BC-5210.20.20:
+    name: Nachverfolgung von Trainingslizenzbedingungen
+    description: |
+      Nachverfolgung zulässiger Nutzungen, Einschränkungen und Laufzeiten von
+      Lizenzen für Trainingsinhalte.
+  BC-5210.20.30:
+    name: Löschanfragen zu Trainingsdaten
+    description: |
+      Entgegennahme und Erfüllung von Anfragen, Inhalte oder personenbezogene
+      Daten von künftigem Training auszuschließen.
+  BC-5210.20.40:
+    name: Rechtsgrundlage für personenbezogene Daten
+    description: |
+      Bestimmung und Nachweis der Rechtsgrundlage für personenbezogene Daten in
+      Trainingsinhalten.
+  BC-5210.30:
+    name: Synthetische-Daten-Management
+    description: |
+      Erzeugung modellgenerierter und simulierter Trainingsdaten, die Lücken in
+      erhobenen Daten schließen und dabei Qualität, Vielfalt und Wiedergabetreue
+      wahren.
+    in_scope:
+      - Design und Generierung synthetischer Daten
+      - Simulierte Umgebungen für Reinforcement Learning
+      - Qualitätskontrolle synthetischer Daten
+    out_of_scope:
+      - Von Menschen erstellte Labels und Präferenzen (abgedeckt durch Menschliche Annotation und Feedback)
+      - Trainingsalgorithmen, die die Daten verwenden (abgedeckt durch KI-Modellentwicklungs-Management)
+  BC-5210.30.10:
+    name: Design synthetischer Daten
+    description: |
+      Spezifikation von Typen, Zielen und Generierungsansätzen synthetischer
+      Daten für identifizierte Fähigkeitslücken.
+  BC-5210.30.20:
+    name: Entwicklung von Simulationsumgebungen
+    description: |
+      Bereitstellung simulierter Aufgabenumgebungen, die Erfahrungsdaten für
+      Reinforcement Learning erzeugen.
+  BC-5210.30.30:
+    name: Qualitätskontrolle synthetischer Daten
+    description: |
+      Prüfungen, dass synthetische Daten korrekt, vielfältig und frei von
+      degenerierten Mustern sind.
+  BC-5210.40:
+    name: Menschliche Annotation und Feedback
+    description: |
+      Von Menschen erstellte Labels, Bewertungen, Präferenzen und
+      Demonstrationen, die Modelle anlernen und steuern, geliefert von gut
+      instruierten, qualitätsgesicherten und geschützten Annotatoren.
+    in_scope:
+      - Annotationsrichtlinien
+      - Präferenz- und Bewertungsdaten
+      - Demonstrationsdaten von Fachexperten
+      - Qualitätssicherung der Annotatoren
+      - Schutzmaßnahmen für das Wohlergehen der Annotatoren
+    out_of_scope:
+      - Beschäftigung und Entgeltabrechnung angestellter Annotatoren (abgedeckt durch Humankapitalmanagement)
+      - Verträge und Leistung von Annotationsdienstleistern (abgedeckt durch Lieferantenmanagement)
+      - Menschliche Evaluierung fertiger Modelle (abgedeckt durch KI-Modellevaluierungs-Management)
+  BC-5210.40.10:
+    name: Annotationsrichtlinien-Management
+    description: |
+      Erstellung und Pflege der Anweisungen, die festlegen, wie Annotatoren
+      Inhalte labeln und bewerten.
+  BC-5210.40.20:
+    name: Präferenz- und Bewertungsdaten
+    description: |
+      Erhebung vergleichender Präferenzen und Bewertungen von Modellausgaben
+      für das Post-Training.
+  BC-5210.40.30:
+    name: Demonstrationsdaten von Fachexperten
+    description: |
+      Erstellung von Demonstrationen durch Fachexperten in spezialisierten
+      Domänen.
+  BC-5210.40.40:
+    name: Qualitätssicherung der Annotatoren
+    description: |
+      Messung von Genauigkeit und Übereinstimmung der Annotatoren mit Feedback
+      und Kalibrierung.
+  BC-5210.40.50:
+    name: Schutz des Wohlergehens der Annotatoren
+    description: |
+      Schutz von Annotatoren, die verstörenden oder schädlichen Inhalten
+      ausgesetzt sind.
+  BC-5210.50:
+    name: Trainingsdatenkuratierung
+    description: |
+      Umwandlung von Rohinhalten in trainingsfertige Korpora durch Filterung,
+      Deduplizierung, Entfernung schädlicher und personenbezogener Daten sowie
+      gezieltes Design der Datenmischung.
+    in_scope:
+      - Qualitätsfilterung und -bewertung
+      - Deduplizierung
+      - Entfernung schädlicher Inhalte
+      - Schwärzung personenbezogener Daten
+      - Design der Datenmischung
+      - Trennung von Evaluierungs- und Trainingsdaten
+    out_of_scope:
+      - Unternehmensweites Datenqualitätsmanagement (abgedeckt durch Informations- und Datenmanagement)
+      - Schutz zurückgehaltener Benchmark-Datensätze (abgedeckt durch KI-Modellevaluierungs-Management)
+  BC-5210.50.10:
+    name: Datenqualitätsfilterung
+    description: |
+      Bewertung und Filterung von Inhalten anhand von Qualitätskriterien für
+      die Trainingsnutzung.
+  BC-5210.50.20:
+    name: Datendeduplizierung
+    description: |
+      Entfernung exakter und nahezu identischer Duplikate innerhalb von und
+      zwischen Korpora.
+  BC-5210.50.30:
+    name: Entfernung schädlicher Inhalte
+    description: |
+      Entfernung illegalen und schwerwiegend schädlichen Materials aus
+      Trainingskorpora.
+  BC-5210.50.40:
+    name: Schwärzung personenbezogener Daten
+    description: |
+      Erkennung und Schwärzung personenbezogener Daten, die in Trainingskorpora
+      nicht zulässig sind.
+  BC-5210.50.50:
+    name: Design der Datenmischung
+    description: |
+      Festlegung der Anteile von Quellen, Domänen und Sprachen in jeder
+      Trainingsmischung.
+  BC-5210.50.60:
+    name: Kontrolle der Evaluierungskontamination
+    description: |
+      Verhinderung, dass Evaluierungs- und Benchmark-Inhalte in Trainingsdaten
+      gelangen.
+  BC-5210.60:
+    name: Trainingsdaten-Herkunftsnachweis
+    description: |
+      Nachvollziehbare Aufzeichnung, woher jeder Trainingsdatensatz stammt, was
+      mit ihm geschah und welche Modelle ihn verwendet haben, zur Unterstützung
+      von Dokumentations-, Offenlegungs- und Aufbewahrungspflichten.
+    in_scope:
+      - Datensatz-Lineage
+      - Datensatzdokumentation
+      - Datensatz-Stücklisten
+      - Aufbewahrung von Trainingsdaten
+    out_of_scope:
+      - Veröffentlichung öffentlicher Zusammenfassungen der Trainingsinhalte (abgedeckt durch KI-Regulierungs-Compliance- und Transparenz-Management)
+      - Unternehmensweite Datenkatalogisierung und Lineage (abgedeckt durch Informations- und Datenmanagement)
+  BC-5210.60.10:
+    name: Nachverfolgung der Datensatz-Lineage
+    description: |
+      Aufzeichnung von Quellen, Transformationen und Versionen jedes
+      Trainingsdatensatzes.
+  BC-5210.60.20:
+    name: Datensatzdokumentation
+    description: |
+      Standardisierte Beschreibungen von Herkunft, Zusammensetzung,
+      vorgesehener Nutzung und bekannten Einschränkungen jedes Datensatzes.
+  BC-5210.60.30:
+    name: Datensatz-Stückliste
+    description: |
+      Maschinenlesbares Verzeichnis der Datensätze und Quellen, aus denen sich
+      ein Trainingslauf zusammensetzt.
+  BC-5210.60.40:
+    name: Aufbewahrung von Trainingsdaten
+    description: |
+      Aufbewahrung und Löschung von Trainingsdatensätzen gemäß gesetzlichen und
+      vertraglichen Anforderungen.

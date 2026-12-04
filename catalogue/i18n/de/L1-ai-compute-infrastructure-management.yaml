@@ -1,0 +1,213 @@
+locale: de
+source: L1-ai-compute-infrastructure-management.yaml
+entries:
+  BC-5200:
+    name: KI-Recheninfrastruktur-Management
+    description: |
+      Planung, Sicherung, Betrieb und Zuteilung der Beschleuniger-Rechenflotte,
+      mit der die Modelle des Anbieters trainiert und bereitgestellt werden – von
+      der langfristigen Kapazitäts- und Energiestrategie bis zur täglichen
+      Cluster-Planung und -Auslastung.
+  BC-5200.10:
+    name: Rechenkapazitätsstrategie
+    description: |
+      Langfristige Sicht darauf, wie viel Beschleuniger-Rechenkapazität der
+      Anbieter wann und aus welchen Quellen benötigt, sodass die Ambitionen in
+      Forschung, Training und Serving durch gesicherte Kapazität gedeckt sind.
+    in_scope:
+      - Mehrjährige Prognose des Rechenbedarfs für Forschung, Training und Inferenz
+      - Entscheidungen zum Mix aus eigener, geleaster und cloudbezogener Kapazität
+      - Bewertung der Beschleuniger-Technologie-Roadmap
+    out_of_scope:
+      - Einkaufsverträge und Lieferantenverhandlungen (abgedeckt durch Beschaffungsmanagement und Lieferantenmanagement)
+      - Unternehmensweite Investitionsbudgetierung (abgedeckt durch Finanzplanung und -analyse)
+      - Unternehmensweite IT-Technologie-Roadmap (abgedeckt durch Informationstechnologiemanagement)
+  BC-5200.10.10:
+    name: Rechenbedarfsprognose
+    description: |
+      Prognose des Bedarfs an Beschleuniger-Rechenkapazität nach Workload-Typ
+      und Zeithorizont.
+  BC-5200.10.20:
+    name: Strategie für den Rechenkapazitäts-Beschaffungsmix
+    description: |
+      Festlegung des Verhältnisses zwischen eigener, geleaster, in Colocation
+      betriebener und aus der Cloud bezogener Rechenkapazität.
+  BC-5200.10.30:
+    name: Bewertung der Beschleuniger-Roadmap
+    description: |
+      Bewertung von Beschleunigergenerationen und -architekturen anhand der
+      Modell- und Kostenpläne des Anbieters.
+  BC-5200.10.40:
+    name: Rechenkapazitäts-Szenarioplanung
+    description: |
+      Szenarioanalyse von Kapazitätsengpässen, -überschüssen und zeitlichen
+      Risiken im gesamten Kapazitätsplan.
+  BC-5200.20:
+    name: KI-Rechenzentrumskapazitäts-Management
+    description: |
+      Verfügbarkeit von Standorten, Strom und Kühlung für hochdichte
+      Beschleuniger-Cluster sowie das Energie- und Effizienzreporting, das
+      solche Anlagen erfordern.
+    in_scope:
+      - Standort- und Netzanschlusskapazität für KI-Cluster
+      - Hochdichte Kühlkapazität
+      - Colocation-Kapazitätszusagen
+      - Energie- und Effizienzreporting von Rechenzentren
+    out_of_scope:
+      - Arbeitsplatz-Facilities (abgedeckt durch Facilitymanagement)
+      - Unternehmensimmobilienportfolio (abgedeckt durch Unternehmensimmobilienmanagement)
+      - Unternehmensweite Nachhaltigkeitsberichterstattung (abgedeckt durch Nachhaltigkeitsmanagement)
+  BC-5200.20.10:
+    name: Standort- und Stromkapazitätsplanung
+    description: |
+      Sicherung von Rechenzentrumsstandorten und Netzanschlüssen, die auf den
+      Strombedarf von Beschleuniger-Clustern ausgelegt sind.
+  BC-5200.20.20:
+    name: Hochdichte Kühlkapazität
+    description: |
+      Bereitstellung von Kühlkapazität, die für hochdichte Beschleuniger-Racks
+      geeignet ist.
+  BC-5200.20.30:
+    name: Colocation-Kapazitäts-Management
+    description: |
+      Management von Colocation-Zusagen, Erweiterungsoptionen und Service-Levels
+      mit Rechenzentrumsbetreibern.
+  BC-5200.20.40:
+    name: Rechenzentrums-Energiereporting
+    description: |
+      Messung und Berichterstattung der regulatorisch geforderten Energie-,
+      Wasser- und Effizienzkennzahlen von Rechenzentren.
+  BC-5200.30:
+    name: Beschleuniger-Cluster-Engineering
+    description: |
+      Design, Aufbau und Abnahme von Beschleuniger-Clustern einschließlich ihres
+      Interconnects und Speichers, sodass neue Kapazität spezifikationsgemäß in
+      Betrieb geht.
+    in_scope:
+      - Cluster-Topologie und -Architektur
+      - Interconnect-Fabric mit hoher Bandbreite
+      - Speicher für Trainings- und Checkpoint-Daten
+      - Cluster-Abnahme und Burn-in
+    out_of_scope:
+      - Allgemeine Unternehmens-Rechen-, Speicher- und Netzwerkinfrastruktur (abgedeckt durch Informationstechnologiemanagement)
+      - Laufender Cluster-Betrieb (abgedeckt durch Cluster-Betrieb und -Zuverlässigkeit)
+  BC-5200.30.10:
+    name: Cluster-Architekturdesign
+    description: |
+      Design von Cluster-Topologie, Knotenkonfiguration und Fehlerdomänen für
+      die Ziel-Workloads.
+  BC-5200.30.20:
+    name: Hochgeschwindigkeits-Interconnect-Fabric
+    description: |
+      Design und Bereitstellung der Fabric mit hoher Bandbreite, die
+      Beschleuniger innerhalb von und zwischen Clustern verbindet.
+  BC-5200.30.30:
+    name: Trainingsspeicher-Infrastruktur
+    description: |
+      Bereitstellung von Speicher, der Trainingsdaten im Cluster-Maßstab
+      liefern und Checkpoints aufnehmen kann.
+  BC-5200.30.40:
+    name: Cluster-Abnahme und Burn-in
+    description: |
+      Abnahmetests und Burn-in neuer Kapazität, bevor sie für Workloads
+      freigegeben wird.
+  BC-5200.40:
+    name: Cluster-Betrieb und -Zuverlässigkeit
+    description: |
+      Funktionsfähige, verfügbare Beschleuniger-Cluster durch kontinuierliches
+      Monitoring, Fehlerbehebung und geplante Wartung der Flotte.
+    in_scope:
+      - Zustandsüberwachung von Beschleunigern und Knoten
+      - Diagnose und Austausch fehlerhafter Hardware
+      - Aktualität von Firmware und Treibern in der Flotte
+      - Geplante Wartungsfenster
+    out_of_scope:
+      - Verfügbarkeit des Inferenzdienstes (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+      - Zuverlässigkeit von SaaS-Anwendungsdiensten (abgedeckt durch SaaS-Plattformbetrieb Management)
+  BC-5200.40.10:
+    name: Beschleuniger-Zustandsüberwachung
+    description: |
+      Kontinuierliche Überwachung des Zustands von Beschleunigern, Knoten und
+      Fabric in der gesamten Flotte.
+  BC-5200.40.20:
+    name: Hardware-Fehlerbehebung
+    description: |
+      Diagnose, Isolierung und Austausch ausgefallener oder beeinträchtigter
+      Hardware.
+  BC-5200.40.30:
+    name: Flotten-Firmware- und Treibermanagement
+    description: |
+      Qualifizierung und Rollout von Firmware- und Treiberversionen in der
+      gesamten Flotte.
+  BC-5200.40.40:
+    name: Cluster-Wartungsplanung
+    description: |
+      Planung von Wartungsfenstern, die Störungen laufender Workloads
+      minimieren.
+  BC-5200.50:
+    name: Rechenkapazitätszuteilung und -Scheduling
+    description: |
+      Faire, transparente und strategiekonforme Zuteilung der verfügbaren
+      Rechenkapazität auf Forschung, Training, Evaluierung und Serving sowie die
+      Einplanung von Arbeitslasten darauf.
+    in_scope:
+      - Governance und Prioritäten der Rechenkapazitätszuteilung
+      - Job-Warteschlangen und Scheduling
+      - Rechenkontingente für die Forschung
+      - Verdrängungsregeln zwischen Workload-Klassen
+    out_of_scope:
+      - Durchführung einzelner Trainingsläufe (abgedeckt durch KI-Modellentwicklungs-Management)
+      - Autoscaling der Serving-Kapazität (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+  BC-5200.50.10:
+    name: Governance der Rechenkapazitätszuteilung
+    description: |
+      Entscheidungsrechte und Prioritäten für die Aufteilung der
+      Rechenkapazität auf konkurrierende Workload-Klassen.
+  BC-5200.50.20:
+    name: Workload-Scheduling und Warteschlangen
+    description: |
+      Platzierung und Einreihung von Jobs auf Clustern gemäß den
+      Zuteilungsregeln.
+  BC-5200.50.30:
+    name: Forschungs-Rechenkontingent-Management
+    description: |
+      Zuweisung und Nachverfolgung von Rechenkontingenten für Forschungsteams
+      und -projekte.
+  BC-5200.50.40:
+    name: Richtlinie zur Rechenkapazitäts-Verdrängung
+    description: |
+      Regeln dafür, wann Workloads mit niedrigerer Priorität Kapazität an
+      höher priorisierte abgeben.
+  BC-5200.60:
+    name: Rechenkapazitäts-Auslastungs- und Kostenmanagement
+    description: |
+      Transparenz und Verbesserung darüber, wie effizient die Rechenflotte
+      genutzt wird und was jede Recheneinheit kostet, zugeordnet zu den
+      Modelllinien und Aktivitäten, die sie verbrauchen.
+    in_scope:
+      - Messung der Beschleunigerauslastung
+      - Stückkosten der Rechenkapazität
+      - Programme zur Effizienzsteigerung
+      - Zuordnung der Rechenkosten zu Modelllinien
+    out_of_scope:
+      - Unternehmensweite IT-Leistungsverrechnung und Cloud-FinOps (abgedeckt durch Informationstechnologiemanagement)
+      - Serving-Kosten pro Token (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+  BC-5200.60.10:
+    name: Messung der Beschleunigerauslastung
+    description: |
+      Messung der effektiven Beschleunigerauslastung nach Cluster, Workload
+      und Team.
+  BC-5200.60.20:
+    name: Rechenstückkosten-Management
+    description: |
+      Ermittlung und Nachverfolgung der Vollkosten einer Beschleunigerstunde.
+  BC-5200.60.30:
+    name: Steigerung der Recheneffizienz
+    description: |
+      Identifikation und Umsetzung von Verbesserungen, die die nutzbare
+      Arbeit pro Recheneinheit erhöhen.
+  BC-5200.60.40:
+    name: Rechenkostenzuordnung
+    description: |
+      Zuordnung der Rechenkosten zu Forschungsprogrammen, Modelllinien und
+      Angeboten.

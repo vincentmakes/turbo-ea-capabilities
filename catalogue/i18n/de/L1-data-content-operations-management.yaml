@@ -1,0 +1,189 @@
+locale: de
+source: L1-data-content-operations-management.yaml
+entries:
+  BC-5420:
+    name: Dateninhalts-Betriebsmanagement
+    description: |
+      Produktion validierter, konsistenter und zeitnaher Produktinhalte
+      aus Rohinputs, einschließlich Übernahme, Normalisierung,
+      Qualitätskontrolle, Korrektur, Produktionsplanung und
+      Inhaltsherkunft.
+  BC-5420.10:
+    name: Inhaltsübernahme-Management
+    description: |
+      Vollständige und zeitnahe Übernahme von Quell- und erhobenen Daten
+      in die Produktionsumgebung.
+    in_scope:
+      - Überwachung der Feed- und Dateiübernahme
+      - Massenladen von Quelldaten
+      - Klärung von Übernahmeausnahmen
+    out_of_scope:
+      - Vertragsgestaltung mit Quellen (abgedeckt durch Datenbeschaffung und Kontributorenmanagement)
+      - Integrationsplattformen für die eigenen Systeme des Unternehmens (abgedeckt durch Informationstechnologiemanagement)
+  BC-5420.10.10:
+    name: Feed-Übernahmeüberwachung
+    description: |
+      Überwachung eingehender Feeds auf Vollständigkeit,
+      Sequenzlücken und Latenz.
+  BC-5420.10.20:
+    name: Massenladen von Quelldaten
+    description: |
+      Laden periodischer und historischer Quelldateien in die
+      Produktion.
+  BC-5420.10.30:
+    name: Klärung von Übernahmeausnahmen
+    description: |
+      Klärung abgelehnter, verspäteter oder fehlerhafter
+      Quelllieferungen.
+  BC-5420.20:
+    name: Inhaltsnormalisierung und -mapping
+    description: |
+      Konsistente Produktinhalte aus heterogenen Quellen durch
+      gemeinsame Schemata, Einheiten, Konventionen und Bezugssysteme.
+    in_scope:
+      - Mapping von Quell- auf Produktschemata
+      - Harmonisierung von Einheiten, Währungen und Konventionen
+      - Koordinatenreferenztransformation
+    out_of_scope:
+      - Querverweise zwischen Kennungen (abgedeckt durch Kennungs- und Referenzentitäten-Management)
+      - Unternehmensdatenmodellierung (abgedeckt durch Informations- und Datenmanagement)
+  BC-5420.20.10:
+    name: Schema-Mapping-Management
+    description: |
+      Pflege der Mappings von jedem Quellschema auf die Produktschemata.
+  BC-5420.20.20:
+    name: Einheiten- und Konventionsharmonisierung
+    description: |
+      Harmonisierung von Einheiten, Währungen, Zeitzonen und
+      Kalenderkonventionen.
+  BC-5420.20.30:
+    name: Koordinatenreferenztransformation
+    description: |
+      Transformation von Geodateninhalten zwischen
+      Koordinatenreferenzsystemen.
+  BC-5420.20.40:
+    name: Mapping von Quellcodelisten
+    description: |
+      Zuordnung quellspezifischer Codes zu Produktcodelisten.
+  BC-5420.30:
+    name: Inhaltsqualitätskontrolle
+    description: |
+      Produktinhalte, die vor der Freigabe die veröffentlichten
+      Qualitätsziele für Genauigkeit, Vollständigkeit, Konsistenz und
+      Plausibilität erfüllen.
+    in_scope:
+      - Automatisierte Validierungsregeln
+      - Anomalie- und Ausreißererkennung
+      - Fachliche Inhaltsprüfung
+      - Messung der Inhaltsqualität
+    out_of_scope:
+      - Qualität der internen Daten des Unternehmens (abgedeckt durch Informations- und Datenmanagement)
+      - Validierung von Modell- und Methodikergebnissen (abgedeckt durch Management bewerteter und abgeleiteter Daten)
+  BC-5420.30.10:
+    name: Inhaltsvalidierungsregeln
+    description: |
+      Definition und Ausführung von Regeln, die Inhalte gegen erwartete
+      Werte und Beziehungen prüfen.
+  BC-5420.30.20:
+    name: Anomalie- und Ausreißererkennung
+    description: |
+      Erkennung unwahrscheinlicher Werte und unerwarteter Veränderungen
+      in Inhalten.
+  BC-5420.30.30:
+    name: Fachliche Inhaltsprüfung
+    description: |
+      Prüfung markierter Inhalte durch Fachspezialisten vor der
+      Freigabe.
+  BC-5420.30.40:
+    name: Messung der Inhaltsqualität
+    description: |
+      Messung von Inhalten gegen veröffentlichte Qualitätsdimensionen
+      und -ziele.
+  BC-5420.40:
+    name: Inhaltskorrektur und Neuausweis
+    description: |
+      Zeitnahe, transparente Korrektur veröffentlichter Fehler und
+      Neuausweis der Historie, wenn sich Fakten oder Quellen ändern.
+    in_scope:
+      - Fehlerkorrektur
+      - Historischer Neuausweis
+      - Korrekturmitteilungen an Kunden
+      - Inhaltliche Kundenanfragen
+    out_of_scope:
+      - Beanstandungen von Verbraucherkreditakten (abgedeckt durch Regulatorisches Compliance-Management für Informationsdienste)
+      - Anfechtungen bewerteter Preise (abgedeckt durch Management bewerteter und abgeleiteter Daten)
+  BC-5420.40.10:
+    name: Fehlerkorrektur-Management
+    description: |
+      Korrektur bestätigter Inhaltsfehler in allen betroffenen Produkten
+      und Lieferungen.
+  BC-5420.40.20:
+    name: Management historischer Neuausweise
+    description: |
+      Kontrollierter Neuausweis historischer Inhalte nach Quell- oder
+      Methodikänderungen.
+  BC-5420.40.30:
+    name: Veröffentlichung von Korrekturmitteilungen
+    description: |
+      Benachrichtigung von Kunden über Korrekturen und deren Umfang.
+  BC-5420.40.40:
+    name: Klärung inhaltlicher Kundenanfragen
+    description: |
+      Untersuchung und Beantwortung von Kundenfragen zu bestimmten
+      Inhalten.
+  BC-5420.50:
+    name: Inhaltsproduktionsplanung
+    description: |
+      Termingerecht produzierte und freigegebene Inhalte mit
+      Produktionszyklen und Stichzeiten, die die Aktualitätszusagen
+      erfüllen.
+    in_scope:
+      - Planung von Produktionszyklen und Stichzeiten
+      - Überwachung der Inhaltslatenz
+      - Wiederherstellung nach Produktionsstörungen
+    out_of_scope:
+      - Veröffentlichungskalender und Sperrfristen (abgedeckt durch Datenauslieferungs- und Distributionsmanagement)
+      - Reaktion auf Infrastrukturvorfälle (abgedeckt durch Informationstechnologiemanagement)
+  BC-5420.50.10:
+    name: Produktionszyklusplanung
+    description: |
+      Planung von Produktionsläufen und Stichzeiten über Zeitzonen und
+      Quellen hinweg.
+  BC-5420.50.20:
+    name: Überwachung der Inhaltslatenz
+    description: |
+      Überwachung der End-to-End-Inhaltslatenz gegenüber den
+      Aktualitätszusagen.
+  BC-5420.50.30:
+    name: Wiederherstellung nach Produktionsstörungen
+    description: |
+      Wiederherstellung der Inhaltsproduktion nach Quell- oder
+      Produktionsstörungen.
+  BC-5420.60:
+    name: Inhaltsherkunft und Versionierung
+    description: |
+      Fähigkeit, für jeden veröffentlichten Wert seine Quellen,
+      Transformationen und den Wissensstand zu einem bestimmten
+      Zeitpunkt nachzuweisen.
+    in_scope:
+      - Datensatzbezogene Datenherkunft
+      - Stichtagsbezogene Versionierung
+      - Prüfpfad der Produktion
+    out_of_scope:
+      - Quellrechte und Provenienz (abgedeckt durch Datenbeschaffung und Kontributorenmanagement)
+      - Versionierung von Produktschemata (abgedeckt durch Kommerzielles Datenproduktmanagement)
+  BC-5420.60.10:
+    name: Erfassung der Datensatzherkunft
+    description: |
+      Erfassung der Quellen und Transformationen hinter jedem
+      veröffentlichten Datensatz.
+  BC-5420.60.20:
+    name: Stichtagsbezogene Versionierung
+    description: |
+      Aufbewahrung von Inhalten im jeweils zu einem Zeitpunkt bekannten
+      Stand, getrennt von späteren Korrekturen.
+  BC-5420.60.30:
+    name: Prüfpfad der Produktion
+    description: |
+      Manipulationssichere Aufzeichnung, wer Inhalte wann und warum
+      geändert hat.

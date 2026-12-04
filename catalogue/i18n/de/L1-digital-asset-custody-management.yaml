@@ -1,0 +1,175 @@
+locale: de
+source: L1-digital-asset-custody-management.yaml
+entries:
+  BC-5850:
+    name: Digital-Asset-Verwahrungs-Management
+    description: |
+      Verwahrung und Verwaltung digitaler Vermögenswerte für Kunden und das Unternehmen: Kontrolle der Signaturschlüssel, Wallet-Struktur, Trennung, Kundenvermögensaufzeichnungen, Abstimmung und Reservennachweise sowie Asset-Servicing.
+  BC-5850.10:
+    name: Schlüssel-Lebenszyklusmanagement
+    description: |
+      Sichere Erzeugung, Speicherung, Sicherung, Rotation und Vernichtung der Schlüssel, die digitale Vermögenswerte von Kunden und Unternehmen kontrollieren.
+    in_scope:
+      - Zeremonien zur Schlüsselerzeugung
+      - Schlüsselsicherung und -speicherung
+      - Verwahrer von Schlüsselanteilen
+      - Schlüsselrotation und -vernichtung
+    out_of_scope:
+      - Unternehmenskryptografie und PKI (Cybersicherheitsmanagement)
+      - Signaturschlüssel von Validatoren (Blockchain-Netzwerkbetriebs-Management)
+  BC-5850.10.10:
+    name: Schlüsselerzeugungszeremonie
+    description: |
+      Kontrollierte, bezeugte Erzeugung von Verwahrungsschlüsseln.
+  BC-5850.10.20:
+    name: Schlüsselsicherung und -speicherung
+    description: |
+      Geografisch resiliente Sicherung und sichere Speicherung von Schlüsselmaterial.
+  BC-5850.10.30:
+    name: Verwahrung von Schlüsselanteilen
+    description: |
+      Bestellung und Überwachung der Personen, die Schlüsselanteile halten.
+  BC-5850.10.40:
+    name: Schlüsselrotation und -vernichtung
+    description: |
+      Rotation und sichere Vernichtung von außer Dienst gestelltem Schlüsselmaterial.
+  BC-5850.20:
+    name: Signaturberechtigungs-Governance
+    description: |
+      Regeln dazu, wer Bewegungen verwahrter Vermögenswerte autorisieren darf und unter welchen Bedingungen.
+    in_scope:
+      - Signaturquoren
+      - Richtlinien zur Transaktionsfreigabe
+      - Notfall-Signaturregelungen
+      - Rezertifizierung von Signaturberechtigungen
+    out_of_scope:
+      - Auszahlungslimits und -warteschlangen (Digital-Asset-Transfer- und Abwicklungs-Management)
+      - Unternehmensweites Zugriffsmanagement (Cybersicherheitsmanagement)
+  BC-5850.20.10:
+    name: Signaturquorum-Richtlinie
+    description: |
+      Anzahl und Rollen der Genehmigenden, die zum Signieren von Transfers erforderlich sind.
+  BC-5850.20.20:
+    name: Transaktionsfreigabe-Richtlinie
+    description: |
+      Regeln zu Beträgen, Zielen und Zeitpunkten, die eine zusätzliche Freigabe erfordern.
+  BC-5850.20.30:
+    name: Notfall-Signaturregelungen
+    description: |
+      Vorab vereinbarte Regelungen für das Signieren, wenn die regulären Genehmigenden nicht verfügbar sind.
+  BC-5850.20.40:
+    name: Rezertifizierung von Signaturberechtigungen
+    description: |
+      Regelmäßige Überprüfung, wer Signaturbefugnisse innehat.
+  BC-5850.30:
+    name: Wallet-Struktur und -Stufen
+    description: |
+      Gestaltung und Betrieb des Wallet-Bestands des Unternehmens über Online- und Offline-Stufen hinweg.
+    in_scope:
+      - Richtlinie für Hot-, Warm- und Cold-Stufen
+      - Umschichtung zwischen Stufen
+      - Erzeugung von Einzahlungsadressen
+      - Wallet-Bestand
+    out_of_scope:
+      - Externe Kundenadressen (Digital-Asset-Kundenmanagement)
+      - Erstellung und Übertragung von Transfers (Digital-Asset-Transfer- und Abwicklungs-Management)
+  BC-5850.30.10:
+    name: Wallet-Stufenrichtlinie
+    description: |
+      Anteil der in jeder Stufe gehaltenen Vermögenswerte und die jeweils geltenden Kontrollen.
+  BC-5850.30.20:
+    name: Wallet-Umschichtungsschwellen
+    description: |
+      Schwellenwerte und Freigaben für die Verschiebung von Vermögenswerten zwischen Stufen.
+  BC-5850.30.30:
+    name: Erzeugung von Einzahlungsadressen
+    description: |
+      Ausgabe von Einzahlungsadressen an Kunden.
+  BC-5850.30.40:
+    name: Wallet-Bestandsregister
+    description: |
+      Register aller Wallets mit Zweck, Eigentümer und Kontrollen.
+  BC-5850.40:
+    name: Kundenvermögenstrennung und -aufzeichnungen
+    description: |
+      Rechtliche Regelungen und Aufzeichnungen, die digitale Vermögenswerte von Kunden identifizierbar halten und vor den Gläubigern des Unternehmens schützen.
+    in_scope:
+      - Omnibus- und Einzelverwahrungsmodelle
+      - Kundenanspruchsbuch
+      - Regelungen zum Insolvenzschutz
+      - Überwachung von Unterverwahrern
+    out_of_scope:
+      - Wertpapierverwahrung über Zentralverwahrer (Kapitalmarktabwicklungs-Management)
+      - Trennung von Stablecoin-Reserven (Stablecoin-Reserve- und Rücktausch-Management)
+  BC-5850.40.10:
+    name: Gestaltung des Trennungsmodells
+    description: |
+      Wahl zwischen Omnibus- und einzeln getrennten Verwahrstrukturen.
+  BC-5850.40.20:
+    name: Kundenanspruchsbuch
+    description: |
+      Bücher und Aufzeichnungen über die Ansprüche jedes Kunden auf digitale Vermögenswerte.
+  BC-5850.40.30:
+    name: Regelungen zum Schutz von Kundenvermögen
+    description: |
+      Treuhänderische, insolvenzferne und vertragliche Schutzmechanismen für Kundenvermögen.
+  BC-5850.40.40:
+    name: Überwachung von Unterverwahrern
+    description: |
+      Due Diligence und Überwachung externer Verwahrer.
+  BC-5850.50:
+    name: Verwahrungsabstimmung und Reserven
+    description: |
+      Nachweis, dass die Bestände auf dem Ledger den Kundenansprüchen und Verbindlichkeiten des Unternehmens entsprechen.
+    in_scope:
+      - Abstimmung zwischen On-Chain-Beständen und internem Buch
+      - Klärung von Abstimmungsdifferenzen
+      - Reservennachweis (Proof of Reserves)
+      - Vollständigkeit der Kundenverbindlichkeiten
+    out_of_scope:
+      - Testat der Stablecoin-Reserven (Stablecoin-Reserve- und Rücktausch-Management)
+      - Hauptbuchabstimmung (Finanzmanagement)
+  BC-5850.50.10:
+    name: On-Chain-Saldenabstimmung
+    description: |
+      Abstimmung der On-Chain-Salden mit den Aufzeichnungen von Kunden und Unternehmen.
+  BC-5850.50.20:
+    name: Klärung von Abstimmungsdifferenzen
+    description: |
+      Untersuchung und Klärung von Abstimmungsdifferenzen.
+  BC-5850.50.30:
+    name: Proof-of-Reserves-Testat
+    description: |
+      Unabhängiger Nachweis, dass die gehaltenen Vermögenswerte die Kundenverbindlichkeiten decken.
+  BC-5850.50.40:
+    name: Prüfung der Verbindlichkeitsvollständigkeit
+    description: |
+      Prüfung, dass alle Kundenverbindlichkeiten im Reservennachweis enthalten sind.
+  BC-5850.60:
+    name: Verwahrungs-Asset-Servicing
+    description: |
+      Verwaltung von Ereignissen, die verwahrte Vermögenswerte betreffen, im Namen ihrer Eigentümer.
+    in_scope:
+      - Ansprüche aus Forks und Airdrops
+      - Token-Migrationen
+      - Governance-Abstimmungen für Kunden
+      - Technische Rückholung fehlgeleiteter Vermögenswerte
+    out_of_scope:
+      - Unterstützungsentscheidungen zu Netzwerkereignissen (Digital-Asset-Listing-Management)
+      - Staking-Erträge (Digital-Asset-Staking-Management)
+  BC-5850.60.10:
+    name: Fork- und Airdrop-Ansprüche
+    description: |
+      Berechnung und Gutschrift von Kundenansprüchen aus Forks und Airdrops.
+  BC-5850.60.20:
+    name: Token-Migrations-Servicing
+    description: |
+      Umstellung von Kundenbeständen bei Vertrags- oder Netzwerkmigrationen.
+  BC-5850.60.30:
+    name: Governance-Abstimmungen für Kunden
+    description: |
+      Ausübung von On-Chain-Governance-Stimmrechten nach Weisung der Kunden.
+  BC-5850.60.40:
+    name: Rückholung fehlgeleiteter Vermögenswerte
+    description: |
+      Technische Rückholung von Vermögenswerten, die an nicht unterstützte Adressen oder Netzwerke gesendet wurden.

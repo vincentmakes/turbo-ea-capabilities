@@ -1,0 +1,186 @@
+locale: fr
+source: L1-data-content-operations-management.yaml
+entries:
+  BC-5420:
+    name: Gestion des opérations de contenu de données
+    description: |
+      Production, à partir de données brutes, d'un contenu produit validé,
+      cohérent et ponctuel, y compris l'ingestion, la normalisation, le contrôle
+      qualité, la correction, l'ordonnancement de la production et la traçabilité
+      du contenu.
+  BC-5420.10:
+    name: Gestion de l'ingestion du contenu
+    description: |
+      Intégration complète et ponctuelle des données sources et collectées dans
+      l'environnement de production.
+    in_scope:
+      - Surveillance de l'ingestion des flux et des fichiers
+      - Chargement en masse des sources
+      - Résolution des anomalies d'ingestion
+    out_of_scope:
+      - Contractualisation des sources (couverte par la gestion de l'approvisionnement en données et des contributeurs)
+      - Plateformes d'intégration des systèmes propres à l'entreprise (couvertes par la gestion des technologies de l'information)
+  BC-5420.10.10:
+    name: Surveillance de l'ingestion des flux
+    description: |
+      Surveillance des flux entrants pour en vérifier l'exhaustivité, les ruptures
+      de séquence et la latence.
+  BC-5420.10.20:
+    name: Chargement en masse des sources
+    description: |
+      Chargement en production des fichiers sources périodiques et historiques.
+  BC-5420.10.30:
+    name: Résolution des anomalies d'ingestion
+    description: |
+      Résolution des livraisons de sources rejetées, tardives ou mal formées.
+  BC-5420.20:
+    name: Normalisation et mise en correspondance du contenu
+    description: |
+      Contenu produit cohérent à partir de sources hétérogènes grâce à des
+      schémas, unités, conventions et référentiels communs.
+    in_scope:
+      - Mise en correspondance des schémas sources avec les schémas produits
+      - Harmonisation des unités, des devises et des conventions
+      - Transformation des systèmes de coordonnées de référence
+    out_of_scope:
+      - Correspondance des identifiants (couverte par la gestion des identifiants et des entités de référence)
+      - Modélisation des données de l'entreprise (couverte par la gestion de l'information et des données)
+  BC-5420.20.10:
+    name: Gestion de la mise en correspondance des schémas
+    description: |
+      Maintenance des correspondances entre chaque schéma source et les schémas
+      produits.
+  BC-5420.20.20:
+    name: Harmonisation des unités et des conventions
+    description: |
+      Harmonisation des unités, des devises, des fuseaux horaires et des
+      conventions calendaires.
+  BC-5420.20.30:
+    name: Transformation des systèmes de coordonnées de référence
+    description: |
+      Transformation du contenu géospatial entre systèmes de coordonnées de
+      référence.
+  BC-5420.20.40:
+    name: Mise en correspondance des listes de codes sources
+    description: |
+      Mise en correspondance des codes propres à chaque source avec les listes de
+      codes des produits.
+  BC-5420.30:
+    name: Contrôle qualité du contenu
+    description: |
+      Contenu produit qui atteint, avant sa publication, les objectifs de qualité
+      publiés en matière d'exactitude, d'exhaustivité, de cohérence et de
+      plausibilité.
+    in_scope:
+      - Règles de validation automatisées
+      - Détection des anomalies et des valeurs aberrantes
+      - Revue experte du contenu
+      - Mesure de la qualité du contenu
+    out_of_scope:
+      - Qualité des données internes de l'entreprise (couverte par la gestion de l'information et des données)
+      - Validation des résultats des modèles et des méthodologies (couverte par la gestion des données évaluées et dérivées)
+  BC-5420.30.10:
+    name: Règles de validation du contenu
+    description: |
+      Définition et exécution de règles qui vérifient le contenu par rapport aux
+      valeurs et aux relations attendues.
+  BC-5420.30.20:
+    name: Détection des anomalies et des valeurs aberrantes
+    description: |
+      Détection des valeurs improbables et des variations inattendues du contenu.
+  BC-5420.30.30:
+    name: Revue experte du contenu
+    description: |
+      Revue du contenu signalé par des spécialistes du domaine avant sa
+      publication.
+  BC-5420.30.40:
+    name: Mesure de la qualité du contenu
+    description: |
+      Mesure du contenu au regard des dimensions et des objectifs de qualité
+      publiés.
+  BC-5420.40:
+    name: Correction et retraitement du contenu
+    description: |
+      Correction rapide et transparente des erreurs publiées et retraitement de
+      l'historique lorsque les faits ou les sources changent.
+    in_scope:
+      - Correction des erreurs
+      - Retraitement de l'historique
+      - Avis de correction aux clients
+      - Questions des clients sur le contenu
+    out_of_scope:
+      - Contestations des dossiers de crédit des consommateurs (couvertes par la gestion de la conformité réglementaire des services d'information)
+      - Contestations des prix évalués (couvertes par la gestion des données évaluées et dérivées)
+  BC-5420.40.10:
+    name: Gestion de la correction des erreurs
+    description: |
+      Correction des erreurs de contenu confirmées dans l'ensemble des produits et
+      des livraisons concernés.
+  BC-5420.40.20:
+    name: Gestion du retraitement de l'historique
+    description: |
+      Retraitement contrôlé du contenu historique à la suite de changements de
+      sources ou de méthodologie.
+  BC-5420.40.30:
+    name: Publication des avis de correction
+    description: |
+      Information des clients sur les corrections et leur portée.
+  BC-5420.40.40:
+    name: Résolution des questions des clients sur le contenu
+    description: |
+      Analyse des questions des clients portant sur un contenu précis et réponse
+      à celles-ci.
+  BC-5420.50:
+    name: Ordonnancement de la production du contenu
+    description: |
+      Contenu produit et publié dans les délais, avec des cycles de production et
+      des heures limites qui respectent les engagements de fraîcheur.
+    in_scope:
+      - Ordonnancement des cycles de production et des heures limites
+      - Surveillance de la latence du contenu
+      - Reprise après perturbation de la production
+    out_of_scope:
+      - Calendriers de publication et embargos (couverts par la gestion de la livraison et de la distribution des données)
+      - Réponse aux incidents d'infrastructure (couverte par la gestion des technologies de l'information)
+  BC-5420.50.10:
+    name: Ordonnancement des cycles de production
+    description: |
+      Ordonnancement des cycles de production et des heures limites à travers les
+      fuseaux horaires et les sources.
+  BC-5420.50.20:
+    name: Surveillance de la latence du contenu
+    description: |
+      Surveillance de la latence de bout en bout du contenu au regard des
+      engagements de fraîcheur.
+  BC-5420.50.30:
+    name: Reprise après perturbation de la production
+    description: |
+      Rétablissement de la production du contenu après une perturbation des
+      sources ou de la production.
+  BC-5420.60:
+    name: Traçabilité et versionnage du contenu
+    description: |
+      Capacité à présenter, pour toute valeur publiée, ses sources, ses
+      transformations et l'état des connaissances à un instant donné.
+    in_scope:
+      - Traçabilité au niveau de l'enregistrement
+      - Versionnage à un instant donné
+      - Piste d'audit de la production
+    out_of_scope:
+      - Droits et provenance des sources (couverts par la gestion de l'approvisionnement en données et des contributeurs)
+      - Versionnage des schémas produits (couvert par la gestion des produits de données commerciaux)
+  BC-5420.60.10:
+    name: Capture de la traçabilité des enregistrements
+    description: |
+      Capture des sources et des transformations à l'origine de chaque
+      enregistrement publié.
+  BC-5420.60.20:
+    name: Versionnage à un instant donné
+    description: |
+      Conservation du contenu tel qu'il était connu à chaque instant, distinct des
+      corrections ultérieures.
+  BC-5420.60.30:
+    name: Piste d'audit de la production
+    description: |
+      Enregistrement infalsifiable indiquant qui a modifié le contenu, quand et
+      pourquoi.

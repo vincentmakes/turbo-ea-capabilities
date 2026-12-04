@@ -1,0 +1,213 @@
+locale: es
+source: L1-ai-compute-infrastructure-management.yaml
+entries:
+  BC-5200:
+    name: Gestión de la infraestructura de cómputo de IA
+    description: |
+      Planificación, aseguramiento, operación y asignación de la flota de cómputo
+      de aceleradores que entrena y sirve los modelos del proveedor, desde la
+      estrategia de capacidad y energía a largo plazo hasta la planificación y la
+      utilización diarias de los clústeres.
+  BC-5200.10:
+    name: Estrategia de capacidad de cómputo
+    description: |
+      Visión a largo plazo de cuánto cómputo de aceleradores necesita el proveedor,
+      cuándo y de qué fuentes, para que las ambiciones de investigación,
+      entrenamiento y servicio de inferencia cuenten con capacidad asegurada.
+    in_scope:
+      - Perspectiva plurianual de la demanda de cómputo para investigación, entrenamiento e inferencia
+      - Decisiones sobre la combinación de capacidad propia, arrendada y en la nube
+      - Evaluación de la hoja de ruta tecnológica de aceleradores
+    out_of_scope:
+      - Contratación de compras y negociación con proveedores (cubiertas por Gestión de adquisiciones y Gestión de proveedores)
+      - Presupuestación corporativa de capital (cubierta por Planificación financiera y análisis)
+      - Hoja de ruta tecnológica de TI empresarial (cubierta por Gestión de tecnología de la información)
+  BC-5200.10.10:
+    name: Previsión de la demanda de cómputo
+    description: |
+      Previsión de la demanda de cómputo de aceleradores por tipo de carga de
+      trabajo y horizonte temporal.
+  BC-5200.10.20:
+    name: Estrategia de combinación de fuentes de cómputo
+    description: |
+      Elección del equilibrio entre capacidad de cómputo propia, arrendada, en
+      coubicación y en la nube.
+  BC-5200.10.30:
+    name: Evaluación de la hoja de ruta de aceleradores
+    description: |
+      Evaluación de generaciones y arquitecturas de aceleradores frente a los
+      planes de modelos y de costes del proveedor.
+  BC-5200.10.40:
+    name: Planificación de escenarios de cómputo
+    description: |
+      Análisis de escenarios de déficits, excedentes y riesgos de calendario de
+      cómputo en todo el plan de capacidad.
+  BC-5200.20:
+    name: Gestión de la capacidad de centros de datos de IA
+    description: |
+      Disponibilidad de emplazamientos, energía y refrigeración capaces de alojar
+      clústeres de aceleradores de alta densidad, junto con los informes de
+      energía y eficiencia que dichas instalaciones exigen.
+    in_scope:
+      - Capacidad de emplazamientos y de potencia de red eléctrica para clústeres de IA
+      - Capacidad de refrigeración de alta densidad
+      - Compromisos de capacidad en coubicación
+      - Informes de energía y eficiencia de los centros de datos
+    out_of_scope:
+      - Instalaciones de los lugares de trabajo (cubiertas por Gestión de instalaciones)
+      - Cartera inmobiliaria corporativa (cubierta por Gestión de inmuebles corporativos)
+      - Divulgación de sostenibilidad empresarial (cubierta por Gestión de la sostenibilidad)
+  BC-5200.20.10:
+    name: Planificación de la capacidad de emplazamientos y energía
+    description: |
+      Aseguramiento de emplazamientos de centros de datos y conexiones a la red
+      eléctrica dimensionados para la demanda de potencia de los clústeres de
+      aceleradores.
+  BC-5200.20.20:
+    name: Capacidad de refrigeración de alta densidad
+    description: |
+      Provisión de capacidad de refrigeración adecuada para bastidores de
+      aceleradores de alta densidad.
+  BC-5200.20.30:
+    name: Gestión de la capacidad en coubicación
+    description: |
+      Gestión de los compromisos de coubicación, las opciones de ampliación y
+      los niveles de servicio con los operadores de instalaciones.
+  BC-5200.20.40:
+    name: Informes de energía de centros de datos
+    description: |
+      Medición y comunicación de los indicadores de energía, agua y eficiencia
+      de los centros de datos exigidos por la normativa.
+  BC-5200.30:
+    name: Ingeniería de clústeres de aceleradores
+    description: |
+      Diseño, construcción y aceptación de clústeres de aceleradores, incluidos
+      su interconexión y almacenamiento, para que la nueva capacidad entre en
+      servicio con el rendimiento especificado.
+    in_scope:
+      - Topología y arquitectura de clústeres
+      - Red de interconexión de gran ancho de banda
+      - Almacenamiento para datos de entrenamiento y puntos de control
+      - Aceptación y prueba de quemado de clústeres
+    out_of_scope:
+      - Cómputo, almacenamiento y red empresariales generales (cubiertos por Gestión de tecnología de la información)
+      - Operación continua de clústeres (cubierta por Operaciones y confiabilidad de clústeres)
+  BC-5200.30.10:
+    name: Diseño de la arquitectura de clústeres
+    description: |
+      Diseño de la topología de clústeres, la configuración de nodos y los
+      dominios de fallo para las cargas de trabajo objetivo.
+  BC-5200.30.20:
+    name: Red de interconexión de alta velocidad
+    description: |
+      Diseño y aprovisionamiento de la red de gran ancho de banda que une los
+      aceleradores dentro de los clústeres y entre ellos.
+  BC-5200.30.30:
+    name: Infraestructura de almacenamiento para entrenamiento
+    description: |
+      Provisión de almacenamiento capaz de suministrar datos de entrenamiento y
+      absorber puntos de control a escala de clúster.
+  BC-5200.30.40:
+    name: Aceptación y prueba de quemado de clústeres
+    description: |
+      Pruebas de aceptación y de quemado (burn-in) de la nueva capacidad antes
+      de liberarla para cargas de trabajo.
+  BC-5200.40:
+    name: Operaciones y confiabilidad de clústeres
+    description: |
+      Clústeres de aceleradores sanos y disponibles mediante monitoreo continuo,
+      corrección de fallos y mantenimiento planificado de la flota.
+    in_scope:
+      - Monitoreo de la salud de aceleradores y nodos
+      - Diagnóstico y sustitución de fallos de hardware
+      - Actualización del firmware y los controladores de la flota
+      - Ventanas de mantenimiento planificado
+    out_of_scope:
+      - Disponibilidad del servicio de inferencia (cubierta por Gestión de operaciones de inferencia de modelos de IA)
+      - Confiabilidad de los servicios de aplicaciones SaaS (cubierta por Gestión de operaciones de plataforma SaaS)
+  BC-5200.40.10:
+    name: Monitoreo de la salud de aceleradores
+    description: |
+      Monitoreo continuo de la salud de aceleradores, nodos y red de
+      interconexión en toda la flota.
+  BC-5200.40.20:
+    name: Corrección de fallos de hardware
+    description: |
+      Diagnóstico, aislamiento y sustitución de hardware averiado o degradado.
+  BC-5200.40.30:
+    name: Gestión de firmware y controladores de la flota
+    description: |
+      Calificación y despliegue de versiones de firmware y controladores en
+      toda la flota.
+  BC-5200.40.40:
+    name: Programación del mantenimiento de clústeres
+    description: |
+      Planificación de ventanas de mantenimiento que minimicen las
+      interrupciones de las cargas de trabajo en ejecución.
+  BC-5200.50:
+    name: Asignación y planificación de cómputo
+    description: |
+      Asignación justa, transparente y alineada con la estrategia del cómputo
+      disponible entre investigación, entrenamiento, evaluación y servicio de
+      inferencia, y planificación del trabajo sobre él.
+    in_scope:
+      - Gobierno y prioridades de la asignación de cómputo
+      - Encolado y planificación de trabajos
+      - Cuotas de cómputo para investigación
+      - Reglas de desalojo entre clases de cargas de trabajo
+    out_of_scope:
+      - Realización de ejecuciones de entrenamiento individuales (cubierta por Gestión del desarrollo de modelos de IA)
+      - Escalado automático de la capacidad de servicio de inferencia (cubierto por Gestión de operaciones de inferencia de modelos de IA)
+  BC-5200.50.10:
+    name: Gobierno de la asignación de cómputo
+    description: |
+      Derechos de decisión y prioridades para repartir el cómputo entre clases
+      de cargas de trabajo en competencia.
+  BC-5200.50.20:
+    name: Planificación y encolado de cargas de trabajo
+    description: |
+      Colocación y encolado de trabajos en los clústeres según las reglas de
+      asignación.
+  BC-5200.50.30:
+    name: Gestión de cuotas de cómputo para investigación
+    description: |
+      Asignación y seguimiento de cuotas de cómputo para equipos y proyectos de
+      investigación.
+  BC-5200.50.40:
+    name: Política de desalojo de cómputo
+    description: |
+      Reglas que determinan cuándo las cargas de trabajo de menor prioridad
+      ceden capacidad a las de mayor prioridad.
+  BC-5200.60:
+    name: Gestión de la utilización y el coste del cómputo
+    description: |
+      Visibilidad y mejora de la eficiencia con que se utiliza la flota de
+      cómputo y de lo que cuesta cada unidad de cómputo, imputado a las líneas
+      de modelos y actividades que lo consumen.
+    in_scope:
+      - Medición de la utilización de aceleradores
+      - Coste unitario del cómputo
+      - Programas de mejora de la eficiencia
+      - Imputación del coste de cómputo a las líneas de modelos
+    out_of_scope:
+      - Repercusión de costes de TI empresarial y FinOps en la nube (cubiertos por Gestión de tecnología de la información)
+      - Coste de servicio por token (cubierto por Gestión de operaciones de inferencia de modelos de IA)
+  BC-5200.60.10:
+    name: Medición de la utilización de aceleradores
+    description: |
+      Medición de la utilización efectiva de los aceleradores por clúster, carga
+      de trabajo y equipo.
+  BC-5200.60.20:
+    name: Gestión del coste unitario del cómputo
+    description: |
+      Determinación y seguimiento del coste total de una hora de acelerador.
+  BC-5200.60.30:
+    name: Mejora de la eficiencia del cómputo
+    description: |
+      Identificación y entrega de mejoras que aumentan el trabajo útil por
+      unidad de cómputo.
+  BC-5200.60.40:
+    name: Imputación del coste de cómputo
+    description: |
+      Imputación del coste de cómputo a programas de investigación, líneas de
+      modelos y ofertas.
