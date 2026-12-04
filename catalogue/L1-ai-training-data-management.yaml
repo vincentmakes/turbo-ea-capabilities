@@ -1,0 +1,339 @@
+# AI Training Data Management
+id: BC-5210
+name: AI Training Data Management
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Sourcing, rights clearance, creation, curation, and documentation of the
+  data used to pre-train, post-train, and evaluate the provider's models, so
+  that every training corpus is fit for purpose, lawfully obtained, and
+  traceable.
+references:
+  - https://www.iso.org/standard/81088.html
+  - https://www.iso.org/standard/83002.html
+  - https://eur-lex.europa.eu/eli/dir/2019/790/oj
+  - https://www.rfc-editor.org/rfc/rfc9309
+  - https://digital-strategy.ec.europa.eu/en/news/commission-presents-template-general-purpose-ai-model-providers-summarise-data-used-train-their
+  - https://spdx.dev/use/specifications/
+children:
+  - id: BC-5210.10
+    name: Training Data Sourcing
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Acquisition of raw training content through every channel the provider
+      uses, from public web collection to licensed corpora, partnerships, and
+      consented customer data.
+    in_scope:
+      - Public web content collection
+      - Licensed and purchased corpora
+      - Open dataset intake
+      - Data partnerships
+      - Customer data usage under consent
+    out_of_scope:
+      - Selling data as a product (covered by the Data & Information Services industry)
+      - Contract negotiation (covered by Procurement Management and Legal Management)
+      - Model-generated data (covered by Synthetic Data Management)
+    children:
+      - id: BC-5210.10.10
+        name: Web Content Collection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Collection of publicly accessible web content for training under the
+          provider's crawling policy.
+        children: []
+      - id: BC-5210.10.20
+        name: Licensed Corpus Acquisition
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Acquisition of text, code, image, audio, and video corpora under
+          licence.
+        children: []
+      - id: BC-5210.10.30
+        name: Open Dataset Intake
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Intake of openly licensed datasets with licence and suitability
+          review.
+        children: []
+      - id: BC-5210.10.40
+        name: Data Partnership Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Management of data-sharing partnerships with publishers,
+          institutions, and other rights holders.
+        children: []
+      - id: BC-5210.10.50
+        name: Customer Data Usage Consent
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Governance of whether and how customer or user data may be used for
+          training.
+        children: []
+  - id: BC-5210.20
+    name: Training Data Rights Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Assurance that training content is used within the rights granted, that
+      rights reservations and opt-outs are honoured, and that removal requests
+      and personal-data obligations are met.
+    in_scope:
+      - Text-and-data-mining rights reservations and crawler opt-outs
+      - Tracking of training licence terms
+      - Removal requests from rights holders and individuals
+      - Lawful basis for personal data in training
+    out_of_scope:
+      - Patents and trademarks (covered by Intellectual Property Management)
+      - Enterprise privacy programme (covered by Compliance Management)
+      - Output rights and indemnities offered to customers (covered by AI Service Offering Management)
+    children:
+      - id: BC-5210.20.10
+        name: Rights Reservation Compliance
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Detection and honouring of machine-readable rights reservations and
+          crawler exclusions.
+        children: []
+      - id: BC-5210.20.20
+        name: Training Licence Term Tracking
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Tracking of permitted uses, restrictions, and expiry of training
+          content licences.
+        children: []
+      - id: BC-5210.20.30
+        name: Training Data Removal Requests
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Intake and fulfilment of requests to exclude content or personal
+          data from future training.
+        children: []
+      - id: BC-5210.20.40
+        name: Personal Data Lawful Basis
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Determination and evidence of the lawful basis for personal data
+          present in training content.
+        children: []
+  - id: BC-5210.30
+    name: Synthetic Data Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Creation of model-generated and simulated training data that fills gaps
+      in collected data while preserving quality, diversity, and fidelity.
+    in_scope:
+      - Synthetic data design and generation
+      - Simulated environments for reinforcement learning
+      - Synthetic data quality control
+    out_of_scope:
+      - Human-produced labels and preferences (covered by Human Annotation & Feedback)
+      - Training algorithms that consume the data (covered by AI Model Development Management)
+    children:
+      - id: BC-5210.30.10
+        name: Synthetic Data Design
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Specification of synthetic data types, targets, and generation
+          approaches for identified capability gaps.
+        children: []
+      - id: BC-5210.30.20
+        name: Simulation Environment Development
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Provision of simulated task environments that generate experience
+          for reinforcement learning.
+        children: []
+      - id: BC-5210.30.30
+        name: Synthetic Data Quality Control
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Checks that synthetic data is accurate, diverse, and free of
+          degenerate patterns.
+        children: []
+  - id: BC-5210.40
+    name: "Human Annotation & Feedback"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Human-produced labels, ratings, preferences, and demonstrations that
+      teach and steer models, delivered by a well-instructed, quality-assured,
+      and protected annotator workforce.
+    in_scope:
+      - Annotation guidelines
+      - Preference and rating data
+      - Expert demonstration data
+      - Annotator quality assurance
+      - Annotator wellbeing safeguards
+    out_of_scope:
+      - Employment and payroll of staff annotators (covered by Human Capital Management)
+      - Annotation vendor contracting and performance (covered by Supplier Management)
+      - Human evaluation of finished models (covered by AI Model Evaluation Management)
+    children:
+      - id: BC-5210.40.10
+        name: Annotation Guideline Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Authoring and maintenance of instructions that define how annotators
+          label and rate content.
+        children: []
+      - id: BC-5210.40.20
+        name: "Preference & Rating Data"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Collection of comparative preferences and ratings of model outputs
+          for post-training.
+        children: []
+      - id: BC-5210.40.30
+        name: Expert Demonstration Data
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Production of expert-written demonstrations in specialist domains.
+        children: []
+      - id: BC-5210.40.40
+        name: Annotator Quality Assurance
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Measurement of annotator accuracy and agreement, with feedback and
+          calibration.
+        children: []
+      - id: BC-5210.40.50
+        name: Annotator Wellbeing Safeguards
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Protection of annotators exposed to disturbing or harmful content.
+        children: []
+  - id: BC-5210.50
+    name: Training Data Curation
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Transformation of raw content into training-ready corpora through
+      filtering, de-duplication, removal of harmful and personal data, and
+      deliberate mixture design.
+    in_scope:
+      - Quality filtering and scoring
+      - De-duplication
+      - Harmful content removal
+      - Personal data redaction
+      - Data mixture design
+      - Separation of evaluation data from training data
+    out_of_scope:
+      - Enterprise data quality management (covered by Information & Data Management)
+      - Protection of held-out benchmark sets (covered by AI Model Evaluation Management)
+    children:
+      - id: BC-5210.50.10
+        name: Data Quality Filtering
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Scoring and filtering of content against quality criteria for
+          training use.
+        children: []
+      - id: BC-5210.50.20
+        name: Data De-Duplication
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Removal of exact and near-duplicate content within and across
+          corpora.
+        children: []
+      - id: BC-5210.50.30
+        name: Harmful Content Removal
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Removal of illegal and severely harmful material from training
+          corpora.
+        children: []
+      - id: BC-5210.50.40
+        name: Personal Data Redaction
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Detection and redaction of personal data not permitted in training
+          corpora.
+        children: []
+      - id: BC-5210.50.50
+        name: Data Mixture Design
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Determination of the proportions of sources, domains, and languages
+          in each training mixture.
+        children: []
+      - id: BC-5210.50.60
+        name: Evaluation Contamination Control
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Prevention of evaluation and benchmark content leaking into training
+          data.
+        children: []
+  - id: BC-5210.60
+    name: Training Data Provenance
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Traceable record of where every training dataset came from, what was
+      done to it, and which models consumed it, supporting documentation,
+      disclosure, and retention obligations.
+    in_scope:
+      - Dataset lineage
+      - Dataset documentation
+      - Dataset bills of materials
+      - Training data retention
+    out_of_scope:
+      - Publication of public training-content summaries (covered by AI Regulatory Compliance & Transparency Management)
+      - Enterprise data cataloguing and lineage (covered by Information & Data Management)
+    children:
+      - id: BC-5210.60.10
+        name: Dataset Lineage Tracking
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Recording of sources, transformations, and versions for each
+          training dataset.
+        children: []
+      - id: BC-5210.60.20
+        name: Dataset Documentation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Standardised descriptions of each dataset's origin, composition,
+          intended use, and known limitations.
+        children: []
+      - id: BC-5210.60.30
+        name: Dataset Bill of Materials
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Machine-readable inventory of the datasets and sources composing a
+          training run.
+        children: []
+      - id: BC-5210.60.40
+        name: Training Data Retention
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Retention and deletion of training datasets according to legal and
+          contractual requirements.
+        children: []

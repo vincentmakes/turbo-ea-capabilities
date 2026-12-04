@@ -1,0 +1,288 @@
+# AI Usage Policy & Misuse Management
+id: BC-5280
+name: "AI Usage Policy & Misuse Management"
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Definition and enforcement of how customers and end users may use the
+  provider's AI services, detecting, investigating, and acting on misuse so
+  that the services are not used to cause harm.
+references:
+  - https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+  - https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm
+  - https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+  - https://mlcommons.org/ailuminate/
+children:
+  - id: BC-5280.10
+    name: Usage Policy Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Clear, current rules on permitted and prohibited uses of the provider's
+      AI services.
+    in_scope:
+      - Acceptable use policy
+      - Sensitive use-case policies
+      - Permitted use exceptions
+      - Policy communication
+    out_of_scope:
+      - Model refusal behaviour (covered by AI Safety & Alignment Management)
+      - Terms of service drafting (covered by Legal Management)
+    children:
+      - id: BC-5280.10.10
+        name: Acceptable Use Policy Definition
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Definition of permitted and prohibited uses of the services.
+        children: []
+      - id: BC-5280.10.20
+        name: Sensitive Use Case Policies
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Specific rules for high-risk domains such as health, elections, and
+          minors.
+        children: []
+      - id: BC-5280.10.30
+        name: Permitted Use Exceptions
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Approval of otherwise restricted uses for vetted customers and
+          purposes.
+        children: []
+      - id: BC-5280.10.40
+        name: Usage Policy Communication
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Communication of usage policies and changes to customers and users.
+        children: []
+  - id: BC-5280.20
+    name: Customer Use Case Vetting
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Assurance that customers seeking access, especially to high-risk uses,
+      are who they claim to be and intend legitimate use.
+    in_scope:
+      - Customer identity verification
+      - High-risk use case review
+      - Ongoing customer risk review
+    out_of_scope:
+      - Third-party integrity due diligence (covered by Compliance Management)
+      - Customer identity and access for applications (covered by Cybersecurity Management)
+    children:
+      - id: BC-5280.20.10
+        name: Customer Identity Verification
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Verification of customer identity for access to the services.
+        children: []
+      - id: BC-5280.20.20
+        name: High-Risk Use Case Review
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Review and approval of customer applications in high-risk domains.
+        children: []
+      - id: BC-5280.20.30
+        name: Ongoing Customer Risk Review
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Periodic reassessment of customer risk as use evolves.
+        children: []
+  - id: BC-5280.30
+    name: Misuse Detection
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Timely detection of misuse of the services across accounts,
+      applications, and coordinated campaigns.
+    in_scope:
+      - Misuse signal monitoring
+      - Coordinated abuse detection
+      - Fraudulent account detection
+      - Misuse threat intelligence
+    out_of_scope:
+      - Attacks on the provider's models and systems (covered by AI Model Security Management)
+      - Production output quality monitoring (covered by AI Model Inference Operations Management)
+    children:
+      - id: BC-5280.30.10
+        name: Misuse Signal Monitoring
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Monitoring of usage signals that indicate policy violations.
+        children: []
+      - id: BC-5280.30.20
+        name: Coordinated Abuse Detection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Detection of coordinated campaigns such as influence operations and
+          scams.
+        children: []
+      - id: BC-5280.30.30
+        name: Fraudulent Account Detection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Detection of fraudulent, evasive, or repeat-offender accounts.
+        children: []
+      - id: BC-5280.30.40
+        name: Misuse Threat Intelligence
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Intelligence on actors and methods seeking to misuse AI services.
+        children: []
+  - id: BC-5280.40
+    name: Misuse Investigation
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Evidence-based investigation of suspected misuse and sharing of findings
+      with industry peers.
+    in_scope:
+      - Misuse case management
+      - Investigation analysis
+      - Industry threat sharing
+    out_of_scope:
+      - Conduct investigations of employees (covered by Compliance Management)
+      - Litigation (covered by Legal Management)
+    children:
+      - id: BC-5280.40.10
+        name: Misuse Case Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Management of misuse cases from triage through closure.
+        children: []
+      - id: BC-5280.40.20
+        name: Misuse Investigation Analysis
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Analysis of account activity and content to establish misuse.
+        children: []
+      - id: BC-5280.40.30
+        name: Industry Threat Sharing
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Exchange of misuse indicators with other providers and platforms.
+        children: []
+  - id: BC-5280.50
+    name: "Usage Enforcement & Appeals"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Proportionate, consistent action against policy violations, with a fair
+      route to appeal.
+    in_scope:
+      - Enforcement actions
+      - Appeals
+      - Enforcement on downstream platforms
+    out_of_scope:
+      - Contract termination and disputes (covered by Legal Management)
+    children:
+      - id: BC-5280.50.10
+        name: Enforcement Action Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Application of warnings, restrictions, suspensions, and
+          terminations.
+        children: []
+      - id: BC-5280.50.20
+        name: Enforcement Appeals
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Review of customer and user appeals against enforcement decisions.
+        children: []
+      - id: BC-5280.50.30
+        name: Downstream Platform Enforcement
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Enforcement against violations occurring in customer-built
+          applications.
+        children: []
+  - id: BC-5280.60
+    name: Harmful Output Reporting
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Intake of reports of harmful outputs and fulfilment of mandatory
+      reporting to authorities.
+    in_scope:
+      - User harm reports
+      - Child safety reporting
+      - Non-consensual intimate imagery response
+    out_of_scope:
+      - Serious safety incidents and their notification (covered by AI Safety & Alignment Management)
+    children:
+      - id: BC-5280.60.10
+        name: User Harm Report Intake
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Intake and triage of user and third-party reports of harmful
+          outputs.
+        children: []
+      - id: BC-5280.60.20
+        name: Child Safety Reporting
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Reporting of child sexual abuse material and exploitation to the
+          competent bodies.
+        children: []
+      - id: BC-5280.60.30
+        name: Non-Consensual Imagery Response
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Response to reports of non-consensual intimate or sexual imagery.
+        children: []
+  - id: BC-5280.70
+    name: Lawful Request Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Lawful and consistent response to requests from authorities for data
+      about users of the services.
+    in_scope:
+      - Law enforcement requests
+      - Emergency disclosure requests
+      - Government data requests
+    out_of_scope:
+      - Supervisory and regulatory inquiries (covered by AI Regulatory Compliance & Transparency Management)
+      - Litigation discovery (covered by Legal Management)
+    children:
+      - id: BC-5280.70.10
+        name: AI Service Law Enforcement Requests
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Review of and response to law enforcement requests for user data.
+        children: []
+      - id: BC-5280.70.20
+        name: Emergency Disclosure Requests
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Response to emergency requests involving imminent risk to life.
+        children: []
+      - id: BC-5280.70.30
+        name: Government Data Requests
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Review of national security and other government data requests.
+        children: []

@@ -1,0 +1,275 @@
+# Data Licensing & Entitlement Management
+id: BC-5480
+name: "Data Licensing & Entitlement Management"
+level: 1
+industry: Data & Information Services
+description: |
+  Clear, enforceable terms on which clients may use data products, with
+  entitlements provisioned to match, usage declared and measured, compliance
+  audited, and data rights protected against misuse.
+references:
+  - https://fisd.net/best-practices-recommendations/
+  - https://www.w3.org/TR/odrl-model/
+  - https://eur-lex.europa.eu/eli/dir/1996/9/oj
+children:
+  - id: BC-5480.10
+    name: Licence Policy Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Consistent licence policies that define permitted uses and how usage is
+      counted across products.
+    in_scope:
+      - Display and non-display use policy
+      - Derived data policy
+      - Redistribution policy
+      - Machine learning and training use policy
+      - Units of count
+    out_of_scope:
+      - Price setting (covered under Pricing Management)
+      - Patent and trademark licensing (covered under Intellectual Property Management)
+    children:
+      - id: BC-5480.10.10
+        name: "Display & Non-Display Policy"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Policy on display and automated non-display uses of data.
+        children: []
+      - id: BC-5480.10.20
+        name: Derived Data Policy
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Policy on creating and distributing works derived from licensed
+          data.
+        children: []
+      - id: BC-5480.10.30
+        name: Redistribution Policy
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Policy on onward distribution of data to third parties.
+        children: []
+      - id: BC-5480.10.40
+        name: Machine Learning Use Policy
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Policy on use of data to train and operate machine learning models.
+        children: []
+      - id: BC-5480.10.50
+        name: Unit of Count Definition
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Definition of the users, devices, or applications counted for fees.
+        children: []
+  - id: BC-5480.20
+    name: Client Licence Contracting
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Licence agreements that grant exactly the rights clients need,
+      consistent with policy and upstream source rights.
+    in_scope:
+      - Licence agreement authoring
+      - Order schedules and amendments
+      - Open licence assignment
+      - Index licensing for financial products
+    out_of_scope:
+      - Audiovisual content licensing (covered under Content Rights & Licensing Management)
+      - Software subscription contracting (covered under Subscription Lifecycle Management)
+    children:
+      - id: BC-5480.20.10
+        name: Licence Agreement Authoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Authoring and negotiation of data licence agreements.
+        children: []
+      - id: BC-5480.20.20
+        name: Licence Schedule Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Management of order schedules, amendments, and renewals under
+          licences.
+        children: []
+      - id: BC-5480.20.30
+        name: Open Licence Assignment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assignment of standard open licences to openly published datasets.
+        children: []
+      - id: BC-5480.20.40
+        name: Index Product Licensing
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Licensing of indices for use in funds, derivatives, and other
+          financial products.
+        children: []
+  - id: BC-5480.30
+    name: "Entitlement Provisioning & Control"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Users and applications able to access exactly the data they are licensed
+      for, and no more.
+    in_scope:
+      - Entitlement provisioning
+      - Access entitlement control
+      - User permissioning
+      - Entitlement reconciliation
+    out_of_scope:
+      - Workforce identity and access management (covered under Cybersecurity Management)
+      - Plan entitlements for software products (covered under Subscription Lifecycle Management)
+    children:
+      - id: BC-5480.30.10
+        name: Entitlement Provisioning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Provisioning of data entitlements from licence terms.
+        children: []
+      - id: BC-5480.30.20
+        name: Access Entitlement Control
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Control of access to content according to entitlements at delivery.
+        children: []
+      - id: BC-5480.30.30
+        name: User Permissioning Administration
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Administration of user and application permissions on client
+          request.
+        children: []
+      - id: BC-5480.30.40
+        name: Entitlement Reconciliation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Reconciliation of entitlements against licences and declared usage.
+        children: []
+  - id: BC-5480.40
+    name: "Usage Declaration & Measurement"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Accurate, timely knowledge of how licensed data is used, as the basis
+      for fees and compliance.
+    in_scope:
+      - Usage declarations from clients and redistributors
+      - Licensed usage measurement
+      - Usage reporting to clients
+    out_of_scope:
+      - Invoicing and collection (covered under Financial Management)
+      - Usage reporting owed to upstream sources (covered under Data Sourcing & Contributor Management)
+    children:
+      - id: BC-5480.40.10
+        name: Usage Declaration Collection
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Collection and validation of periodic usage declarations.
+        children: []
+      - id: BC-5480.40.20
+        name: Licensed Usage Measurement
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Measurement of licensed usage from delivery and entitlement records.
+        children: []
+      - id: BC-5480.40.30
+        name: Client Usage Reporting
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Reporting of measured usage to clients for review.
+        children: []
+  - id: BC-5480.50
+    name: Licence Compliance Audit
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Licensed use that matches licence terms, verified through audit and
+      resolved fairly when it does not.
+    in_scope:
+      - Client usage audits
+      - Client self-assessment
+      - Audit claim settlement
+      - Unlicensed use detection
+    out_of_scope:
+      - Internal audit of the enterprise (covered under Internal Audit Management)
+      - Scraping and misappropriation by non-clients (covered under Data Rights Enforcement)
+    children:
+      - id: BC-5480.50.10
+        name: Client Usage Audit
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Audit of client use of data against licence terms.
+        children: []
+      - id: BC-5480.50.20
+        name: Client Self-Assessment Programme
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Periodic client self-assessment of licence compliance.
+        children: []
+      - id: BC-5480.50.30
+        name: Audit Claim Settlement
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Settlement of fees and remediation arising from audit findings.
+        children: []
+      - id: BC-5480.50.40
+        name: Unlicensed Use Detection
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Detection of use beyond licensed scope by clients.
+        children: []
+  - id: BC-5480.60
+    name: Data Rights Enforcement
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Data assets protected against copying, scraping, and misappropriation by
+      parties without a licence.
+    in_scope:
+      - Scraping and misappropriation defence
+      - Database right enforcement
+      - Seeded record tracing
+    out_of_scope:
+      - Patent, trademark, and copyright enforcement generally (covered under Intellectual Property Management)
+      - Cyber attack defence (covered under Cybersecurity Management)
+    children:
+      - id: BC-5480.60.10
+        name: Misappropriation Defence
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Detection and response to scraping and misappropriation of data.
+        children: []
+      - id: BC-5480.60.20
+        name: Database Right Enforcement
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Enforcement of database and related rights against infringers.
+        children: []
+      - id: BC-5480.60.30
+        name: Seeded Record Tracing
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Use of seeded and fingerprinted records to trace unauthorised
+          copies.
+        children: []

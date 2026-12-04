@@ -1,0 +1,270 @@
+# Protocol & Smart Contract Risk Management
+id: BC-5910
+name: "Protocol & Smart Contract Risk Management"
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Identification, assessment and control of risks native to distributed-ledger
+  technology: protocol and consensus risk, smart-contract defects, privileged-
+  role and upgrade risk, bridge and oracle risk, exposure to external
+  protocols, and response to on-chain exploits.
+references:
+  - https://entethalliance.org/specs/ethtrust-sl/
+  - https://eur-lex.europa.eu/eli/reg/2022/2554/oj
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf
+  - https://www.fsb.org/work-of-the-fsb/policy-development/additional-policy-areas/crypto-assets-and-global-stablecoins/
+  - https://www.iso.org/standard/75093.html
+children:
+  - id: BC-5910.10
+    name: Protocol Risk Assessment
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Assessment of the security and resilience of the networks the firm uses.
+    in_scope:
+      - Consensus security
+      - Validator and hash-power concentration
+      - Protocol maturity scoring
+      - Protocol risk register
+    out_of_scope:
+      - Token market integrity (Digital Asset Listing Management)
+      - Enterprise risk framework (Enterprise Risk Management)
+    children:
+      - id: BC-5910.10.10
+        name: Consensus Security Assessment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assessment of the cost and likelihood of attacks on consensus.
+        children: []
+      - id: BC-5910.10.20
+        name: Network Concentration Analysis
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Analysis of concentration of validators, mining or client software.
+        children: []
+      - id: BC-5910.10.30
+        name: Protocol Maturity Scoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Scoring of protocol maturity, governance and incident history.
+        children: []
+      - id: BC-5910.10.40
+        name: Protocol Risk Register
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Register of protocol risks and their treatments.
+        children: []
+  - id: BC-5910.20
+    name: Smart Contract Assurance
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Assurance that smart contracts the firm deploys or relies on are secure
+      and behave as intended.
+    in_scope:
+      - Contract security standards
+      - Independent audits
+      - Formal verification
+      - Bug bounties
+      - Certification tracking
+    out_of_scope:
+      - Contract development (Software Product Engineering Management)
+      - Application security of off-chain systems (Cybersecurity Management)
+    children:
+      - id: BC-5910.20.10
+        name: Contract Security Standards
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Security requirements applied to smart contracts.
+        children: []
+      - id: BC-5910.20.20
+        name: Independent Contract Audit
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Third-party security audits before and after deployment.
+        children: []
+      - id: BC-5910.20.30
+        name: Formal Verification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Mathematical verification of critical contract properties.
+        children: []
+      - id: BC-5910.20.40
+        name: Bug Bounty Programme
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Rewards for responsible disclosure of contract vulnerabilities.
+        children: []
+      - id: BC-5910.20.50
+        name: Contract Certification Tracking
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Tracking of security certification levels achieved by contracts.
+        children: []
+  - id: BC-5910.30
+    name: "Contract Upgrade & Privileged Access"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Control of who can change deployed contracts or exercise privileged
+      roles.
+    in_scope:
+      - Upgradeability policy
+      - Privileged role governance
+      - Timelocks
+      - Deployment approval
+    out_of_scope:
+      - "Business decisions to mint, burn or pause (Token Issuance & Lifecycle Management)"
+      - Custody signing quorums (Digital Asset Custody Management)
+    children:
+      - id: BC-5910.30.10
+        name: Upgradeability Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Policy on whether and how deployed contracts may be upgraded.
+        children: []
+      - id: BC-5910.30.20
+        name: Privileged Role Governance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assignment and multi-party control of administrative contract roles.
+        children: []
+      - id: BC-5910.30.30
+        name: Upgrade Timelock Controls
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Mandatory delays and notice before contract changes take effect.
+        children: []
+      - id: BC-5910.30.40
+        name: Contract Deployment Approval
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Approval gate before contracts are deployed to production networks.
+        children: []
+  - id: BC-5910.40
+    name: "Bridge & Oracle Risk"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Assessment and limitation of dependencies on cross-chain bridges and
+      external data feeds.
+    in_scope:
+      - Bridge security assessment
+      - Oracle dependency assessment
+      - Cross-chain exposure limits
+    out_of_scope:
+      - "Operational cross-chain transfers (Digital Asset Transfer & Settlement Management)"
+    children:
+      - id: BC-5910.40.10
+        name: Bridge Security Assessment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assessment of bridge design, custody and validator security.
+        children: []
+      - id: BC-5910.40.20
+        name: Oracle Dependency Assessment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assessment of reliance on external price and data feeds.
+        children: []
+      - id: BC-5910.40.30
+        name: Cross-Chain Exposure Limits
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Limits on assets held in or reliant on bridges.
+        children: []
+  - id: BC-5910.50
+    name: External Protocol Exposure
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Control of exposure arising when the firm or client assets interact with
+      third-party protocols.
+    in_scope:
+      - External protocol due diligence
+      - Protocol exposure limits
+      - Review of wrapped-asset backing
+    out_of_scope:
+      - "Credit exposure to legal counterparties (Digital Asset Margin & Lending Management)"
+    children:
+      - id: BC-5910.50.10
+        name: External Protocol Due Diligence
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Due diligence on third-party protocols before use.
+        children: []
+      - id: BC-5910.50.20
+        name: Protocol Exposure Limits
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Limits on assets deployed into third-party protocols.
+        children: []
+      - id: BC-5910.50.30
+        name: Wrapped Asset Backing Review
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Review of the backing of wrapped and bridged assets held.
+        children: []
+  - id: BC-5910.60
+    name: On-Chain Exploit Response
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Detection, containment and recovery from exploits of contracts or
+      protocols the firm depends on.
+    in_scope:
+      - Contract activity monitoring
+      - Exploit containment
+      - Recovery of exploited funds
+      - Post-exploit review
+    out_of_scope:
+      - Enterprise cyber incident response (Cybersecurity Management)
+      - Fund tracing for investigations (Digital Asset Financial Crime Management)
+    children:
+      - id: BC-5910.60.10
+        name: Contract Activity Monitoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Real-time monitoring of contracts for anomalous activity.
+        children: []
+      - id: BC-5910.60.20
+        name: Exploit Containment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Pausing, limiting or isolating affected contracts and assets.
+        children: []
+      - id: BC-5910.60.30
+        name: Exploit Fund Recovery
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Coordination to recover or freeze exploited funds.
+        children: []
+      - id: BC-5910.60.40
+        name: Post-Exploit Review
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Root-cause review and remediation after an exploit.
+        children: []

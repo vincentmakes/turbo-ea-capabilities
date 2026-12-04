@@ -1,0 +1,404 @@
+# Game Monetisation & Virtual Economy Management
+id: BC-5660
+name: "Game Monetisation & Virtual Economy Management"
+level: 1
+industry: Gaming & Interactive Entertainment
+description: |
+  Monetisation design, in-game stores, virtual currencies, virtual items and
+  entitlements, season passes, randomised rewards, economy balance, and
+  purchase protection that let a game earn revenue fairly and lawfully.
+references:
+  - https://commission.europa.eu/news-and-media/news/european-commission-hosts-stakeholders-talks-application-cpc-networks-key-principles-games-virtual-2025-06-03_en
+  - https://eur-lex.europa.eu/eli/dir/2005/29/oj
+  - https://eur-lex.europa.eu/eli/dir/2011/83/oj
+  - https://eur-lex.europa.eu/eli/dir/2019/770/oj
+  - https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en
+  - https://www.japaneselawtranslation.go.jp/en/laws/view/4477/en
+  - https://www.caa.go.jp/en/
+  - https://www.mcst.go.kr/english/policy/pressView.jsp?pSeq=407
+  - https://www.gov.uk/guidance/loot-boxes-in-video-games-update-on-improvements-to-industry-led-protections
+  - https://www.legislation.gov.au/F2023L01424/latest/text
+  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+  - https://www.pcisecuritystandards.org/
+children:
+  - id: BC-5660.10
+    name: "Monetisation Strategy & Design"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Choice of business model and design of how a game earns revenue from
+      players.
+    in_scope:
+      - Monetisation model
+      - Price point architecture
+      - Offer and bundle design
+      - Monetisation fairness review
+    out_of_scope:
+      - Enterprise pricing strategy (Pricing Management, BC-440)
+      - Storefront prices for whole titles (Storefront Regional Pricing, BC-5630.50.50)
+    children:
+      - id: BC-5660.10.10
+        name: Monetisation Model Design
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Selection of premium, free-to-play, subscription, or hybrid business
+          models.
+        children: []
+      - id: BC-5660.10.20
+        name: Price Point Architecture
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Structure of price points and currency pack sizes across markets.
+        children: []
+      - id: BC-5660.10.30
+        name: "Offer & Bundle Design"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Design of offers, bundles, and starter packs.
+        children: []
+      - id: BC-5660.10.40
+        name: Monetisation Fairness Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Review of monetisation designs for transparency, pressure tactics,
+          and effects on minors.
+        children: []
+  - id: BC-5660.20
+    name: In-Game Store Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Operation of the store inside a game where players buy items, currency,
+      and offers.
+    in_scope:
+      - In-game catalogue
+      - Store rotation
+      - Personalised offers
+      - Purchase confirmation controls
+    out_of_scope:
+      - "Platform storefront (Storefront Catalogue & Merchandising, BC-5630.40)"
+      - Payment processing (Storefront Transaction Management, BC-5630.50)
+    children:
+      - id: BC-5660.20.10
+        name: In-Game Catalogue Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Products, prices, and availability in the in-game store.
+        children: []
+      - id: BC-5660.20.20
+        name: "Store Rotation & Featuring"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Rotation and featuring of store items over time.
+        children: []
+      - id: BC-5660.20.30
+        name: Personalised Offer Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Offers tailored to player segments, within fairness rules.
+        children: []
+      - id: BC-5660.20.40
+        name: Purchase Confirmation Controls
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Clear real-money pricing and confirmation steps before purchase.
+        children: []
+  - id: BC-5660.30
+    name: Virtual Currency Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Issue and stewardship of purchasable in-game currencies as a form of
+      stored value owed to players.
+    in_scope:
+      - Currency issue and pricing
+      - Currency balance ledger
+      - Unspent currency liability
+      - Breakage
+      - Prepaid instrument notifications
+    out_of_scope:
+      - Platform wallets (Platform Wallet Management, BC-5630.50.30)
+      - "Tokenised or blockchain-based assets (Digital Assets & Blockchain industry)"
+      - Revenue recognition policy (Financial Management, BC-200)
+    children:
+      - id: BC-5660.30.10
+        name: Virtual Currency Issuance
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Definition and sale of currency packs, including bonus currency.
+        children: []
+      - id: BC-5660.30.20
+        name: Currency Balance Ledger
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Authoritative record of each player's paid and earned currency
+          balances.
+        children: []
+      - id: BC-5660.30.30
+        name: Unspent Currency Liability
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Measurement of outstanding currency balances owed to players for
+          accounting and regulatory purposes.
+        children: []
+      - id: BC-5660.30.40
+        name: Currency Breakage Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Treatment of currency expected never to be redeemed.
+        children: []
+      - id: BC-5660.30.50
+        name: Prepaid Instrument Notification
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Regulatory notifications and safeguarding where in-game currency
+          counts as a prepaid payment instrument.
+        children: []
+  - id: BC-5660.40
+    name: "Virtual Item & Entitlement Management"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Definition of virtual items and the record of what each player owns.
+    in_scope:
+      - Virtual item catalogue
+      - Player inventory ledger
+      - Entitlement grants and revocations
+      - Trading and gifting controls
+    out_of_scope:
+      - "Cross-platform sync (Cross-Play & Cross-Progression Services, BC-5640.40)"
+      - "Abuse of trading (Game Account & Economy Abuse Prevention, BC-5680.50)"
+    children:
+      - id: BC-5660.40.10
+        name: Virtual Item Catalogue
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Definition of items, rarities, and attributes.
+        children: []
+      - id: BC-5660.40.20
+        name: Player Inventory Ledger
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Authoritative record of items each player owns.
+        children: []
+      - id: BC-5660.40.30
+        name: "Item Entitlement Grant & Revocation"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Grant of purchased or earned entitlements and their revocation after
+          refunds or sanctions.
+        children: []
+      - id: BC-5660.40.40
+        name: "Item Trading & Gifting Controls"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Rules for trading and gifting items between players.
+        children: []
+  - id: BC-5660.50
+    name: "Season Pass & Progression Offers"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Design and operation of time-bound reward tracks and paid progression
+      offers that reward continued play while remaining fair to non-paying
+      players.
+    in_scope:
+      - Pass reward tracks
+      - Premium tiers
+      - Paid progression boosts
+      - Pass completion monitoring
+    out_of_scope:
+      - Platform-wide subscriptions (Platform Subscription Service Management, BC-5630.60)
+      - SaaS subscription lifecycle (Subscription Lifecycle Management, BC-4240)
+    children:
+      - id: BC-5660.50.10
+        name: Pass Reward Track Design
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Design of free and premium reward tracks for each season.
+        children: []
+      - id: BC-5660.50.20
+        name: Premium Pass Tier Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Pricing and contents of premium pass tiers.
+        children: []
+      - id: BC-5660.50.30
+        name: Paid Progression Boosts
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Offers that accelerate progression for payment, within fairness
+          rules.
+        children: []
+      - id: BC-5660.50.40
+        name: Pass Completion Monitoring
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Monitoring that pass completion is achievable with reasonable play.
+        children: []
+  - id: BC-5660.60
+    name: Randomised Reward Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Design, disclosure, and control of paid random rewards such as loot
+      boxes.
+    in_scope:
+      - Drop rate configuration
+      - Probability disclosure
+      - Guarantee mechanics
+      - Access restrictions
+      - Odds audit
+    out_of_scope:
+      - Real-money gambling (out of scope for this industry)
+      - Rating descriptors for random items (Content Descriptor Management, BC-5620.10.30)
+    children:
+      - id: BC-5660.60.10
+        name: Drop Rate Configuration
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Configuration and change control of item probabilities.
+        children: []
+      - id: BC-5660.60.20
+        name: Probability Disclosure Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Publication of item probabilities to players where required or
+          committed.
+        children: []
+      - id: BC-5660.60.30
+        name: Guarantee Mechanic Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Pity timers and guaranteed outcomes that cap player spend for a
+          result.
+        children: []
+      - id: BC-5660.60.40
+        name: Randomised Reward Access Restrictions
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Age and jurisdiction restrictions on paid random rewards.
+        children: []
+      - id: BC-5660.60.50
+        name: Odds Disclosure Audit
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Verification that actual outcomes match disclosed probabilities.
+        children: []
+  - id: BC-5660.70
+    name: Virtual Economy Balance Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Keeping the in-game economy stable and fair as currencies and items flow
+      in and out.
+    in_scope:
+      - Sources and sinks
+      - Inflation monitoring
+      - Economy modelling
+      - Economy interventions
+    out_of_scope:
+      - "Gameplay balance (Game Balance & Tuning, BC-5650.30)"
+      - Analytics infrastructure (Live Game Analytics, BC-5650.50)
+    children:
+      - id: BC-5660.70.10
+        name: "Economy Source & Sink Balance"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Balance between currency and item inflows and outflows.
+        children: []
+      - id: BC-5660.70.20
+        name: Economy Inflation Monitoring
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Monitoring of prices and balances for inflation or deflation.
+        children: []
+      - id: BC-5660.70.30
+        name: "Economy Simulation & Modelling"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Modelling the effect of changes before release.
+        children: []
+      - id: BC-5660.70.40
+        name: Economy Intervention Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Corrective changes when the economy goes out of balance.
+        children: []
+  - id: BC-5660.80
+    name: "Purchase Protection & Refund Management"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Protection of players who buy in-game content, including refunds and
+      spend controls.
+    in_scope:
+      - Withdrawal rights
+      - In-game refunds
+      - Player spend controls
+      - Unauthorised purchase remediation
+    out_of_scope:
+      - "Platform-level parental spend controls (Platform Parental & Family Controls, BC-5630.90)"
+      - "Payment fraud detection (Game Account & Economy Abuse Prevention, BC-5680.50)"
+      - General complaints (Customer Service Management, BC-430)
+    children:
+      - id: BC-5660.80.10
+        name: Purchase Withdrawal Rights
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Honouring of statutory withdrawal and cancellation rights on digital
+          purchases.
+        children: []
+      - id: BC-5660.80.20
+        name: In-Game Refund Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Refunds of in-game purchases and related entitlement reversal.
+        children: []
+      - id: BC-5660.80.30
+        name: Player Spend Controls
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Spend limits and alerts within a title.
+        children: []
+      - id: BC-5660.80.40
+        name: Unauthorised Purchase Remediation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Remedies for purchases made without the account holder's consent,
+          including by minors.
+        children: []

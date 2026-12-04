@@ -1,0 +1,452 @@
+# Game Platform & Storefront Management
+id: BC-5630
+name: "Game Platform & Storefront Management"
+level: 1
+industry: Gaming & Interactive Entertainment
+description: |
+  The platform operator's management of its third-party developer programme,
+  platform policy and certification authority, consumer storefront, platform
+  subscriptions, revenue settlement with publishers and creators, user-
+  generated game programmes, and family controls.
+references:
+  - https://globalratings.com/
+  - https://learn.microsoft.com/en-us/gaming/gdk/docs/store/policies/xr/xr017
+  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+  - https://www.pcisecuritystandards.org/
+  - https://eur-lex.europa.eu/eli/reg/2022/2065/oj
+children:
+  - id: BC-5630.10
+    name: Third-Party Developer Programme
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Enabling external publishers and studios to build and release titles on
+      the platform.
+    in_scope:
+      - Developer onboarding and agreements
+      - Development kit provisioning
+      - Developer technical support
+    out_of_scope:
+      - "Public APIs and SDKs of SaaS products (Developer Platform & API Ecosystem Management, BC-4270)"
+      - Publisher-side certification submissions (Platform Certification Management, BC-5620.30)
+    children:
+      - id: BC-5630.10.10
+        name: Developer Partner Onboarding
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Vetting and onboarding of publishers and studios into the platform
+          programme.
+        children: []
+      - id: BC-5630.10.20
+        name: Developer Programme Terms Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Management of platform licence agreements and programme tiers.
+        children: []
+      - id: BC-5630.10.30
+        name: Development Kit Provisioning
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Allocation, tracking, and return of development hardware and
+          software kits.
+        children: []
+      - id: BC-5630.10.40
+        name: Developer Technical Support
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Technical support and documentation for developers building for the
+          platform.
+        children: []
+  - id: BC-5630.20
+    name: "Platform Policy & Requirement Management"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Definition and enforcement of the technical, content, and commercial
+      rules titles must meet on the platform.
+    in_scope:
+      - Certification criteria
+      - Platform content and commerce policy
+      - Policy enforcement and change publication
+    out_of_scope:
+      - Meeting other platforms' requirements as a publisher (Platform Certification Management, BC-5620.30)
+      - Corporate policy management (Compliance Management, BC-130)
+    children:
+      - id: BC-5630.20.10
+        name: Certification Criteria Ownership
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Authoring and versioning of the technical requirements titles must
+          pass.
+        children: []
+      - id: BC-5630.20.20
+        name: Platform Content Policy
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Rules on permitted content, monetisation, and data practices for
+          titles on the platform.
+        children: []
+      - id: BC-5630.20.30
+        name: Platform Policy Enforcement
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Action against titles or partners that breach platform policy after
+          release.
+        children: []
+      - id: BC-5630.20.40
+        name: Requirement Change Publication
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Communication of new and changed requirements to developers with
+          transition periods.
+        children: []
+  - id: BC-5630.30
+    name: Title Certification Authority
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Review of submitted titles and updates against platform requirements and
+      issue of certification decisions.
+    in_scope:
+      - Submission intake
+      - Conformance review
+      - Certification decisions
+      - Certification capacity
+    out_of_scope:
+      - Developer-side certification preparation (Platform Certification Management, BC-5620.30)
+    children:
+      - id: BC-5630.30.10
+        name: Certification Submission Intake
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Receipt, validation, and queueing of title and update submissions.
+        children: []
+      - id: BC-5630.30.20
+        name: Certification Conformance Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Review of submitted builds against the applicable requirement set.
+        children: []
+      - id: BC-5630.30.30
+        name: Certification Verdict Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Issue of pass, fail, or conditional decisions with findings to
+          submitters.
+        children: []
+      - id: BC-5630.30.40
+        name: Certification Capacity Planning
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Planning of review capacity against forecast submission volumes and
+          launch peaks.
+        children: []
+  - id: BC-5630.40
+    name: "Storefront Catalogue & Merchandising"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Operation of the consumer storefront's product catalogue and the
+      discovery and promotion of titles.
+    in_scope:
+      - Catalogue ingestion
+      - Curation and featuring
+      - Search and discovery
+      - Store-wide promotions
+      - Product page governance
+    out_of_scope:
+      - Publisher listing of its own titles (Digital Release Management, BC-5620.60)
+      - In-game stores inside a title (In-Game Store Management, BC-5660.20)
+    children:
+      - id: BC-5630.40.10
+        name: Catalogue Product Ingestion
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Ingestion and validation of product metadata, media, and ratings
+          from publishers.
+        children: []
+      - id: BC-5630.40.20
+        name: "Storefront Curation & Featuring"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Editorial selection and featuring of titles across storefront
+          surfaces.
+        children: []
+      - id: BC-5630.40.30
+        name: "Storefront Search & Discovery"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Search, browse, and recommendation of titles to consumers.
+        children: []
+      - id: BC-5630.40.40
+        name: Storefront Sale Events
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Planning and operation of store-wide sales and promotional events.
+        children: []
+      - id: BC-5630.40.50
+        name: Product Page Governance
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Accuracy and compliance of product page content, including ratings
+          and purchase disclosures.
+        children: []
+  - id: BC-5630.50
+    name: Storefront Transaction Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Completion of consumer purchases on the storefront and issue of the
+      resulting digital licences.
+    in_scope:
+      - Checkout
+      - Digital licence issue
+      - Platform wallet and stored value
+      - Refunds and chargebacks
+      - Regional pricing
+    out_of_scope:
+      - Payment processing and settlement accounting (Financial Management, BC-200)
+      - Indirect tax determination (Tax Management, BC-220)
+      - Title-level virtual currency (Virtual Currency Management, BC-5660.30)
+    children:
+      - id: BC-5630.50.10
+        name: Storefront Checkout Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Purchase flow, payment method acceptance, and order confirmation on
+          the storefront.
+        children: []
+      - id: BC-5630.50.20
+        name: Digital Licence Issuance
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Issue, verification, and revocation of licences that entitle
+          consumers to play purchased content.
+        children: []
+      - id: BC-5630.50.30
+        name: Platform Wallet Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Stored-value wallet balances, top-ups, and gift cards on the
+          platform.
+        children: []
+      - id: BC-5630.50.40
+        name: "Storefront Refund & Chargeback Management"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Consumer refunds and resolution of payment chargebacks.
+        children: []
+      - id: BC-5630.50.50
+        name: Storefront Regional Pricing
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Regional price setting and currency conversion for catalogue
+          products.
+        children: []
+  - id: BC-5630.60
+    name: Platform Subscription Service Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Operation of game subscription services that give members access to a
+      rotating library of titles and benefits.
+    in_scope:
+      - Subscription title library
+      - Subscription title agreements
+      - Member benefits
+      - Library rotation
+    out_of_scope:
+      - "Generic subscription lifecycle and billing (Subscription Lifecycle Management, BC-4240; Subscription Billing & Revenue Management, BC-4250)"
+      - "Title-level season passes (Season Pass & Progression Offers, BC-5660.50)"
+    children:
+      - id: BC-5630.60.10
+        name: Subscription Title Library
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Curation of the titles available to subscription members.
+        children: []
+      - id: BC-5630.60.20
+        name: Subscription Title Agreements
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Commercial agreements with publishers for titles included in the
+          subscription.
+        children: []
+      - id: BC-5630.60.30
+        name: Subscriber Benefit Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Member benefits such as online play entitlement, discounts, and
+          bonus content.
+        children: []
+      - id: BC-5630.60.40
+        name: Library Rotation Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Scheduling of titles entering and leaving the subscription library.
+        children: []
+  - id: BC-5630.70
+    name: "Publisher & Creator Revenue Settlement"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Calculation, reporting, and payout of revenue shares owed to publishers
+      and creators selling through the platform.
+    in_scope:
+      - Revenue share calculation
+      - Partner payouts
+      - Partner sales reporting
+      - Settlement queries
+    out_of_scope:
+      - "Publisher royalties to its own developers (Developer Royalty & Recoupment Management, BC-5600.60)"
+      - Accounts payable and treasury (Financial Management, BC-200; Treasury Management, BC-210)
+    children:
+      - id: BC-5630.70.10
+        name: Revenue Share Calculation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Calculation of partner revenue shares by product, region, and sales
+          channel.
+        children: []
+      - id: BC-5630.70.20
+        name: Partner Payout Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Scheduling and approval of payouts to publishers and creators.
+        children: []
+      - id: BC-5630.70.30
+        name: Partner Sales Reporting
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Provision of sales and settlement reports to publishers and
+          creators.
+        children: []
+      - id: BC-5630.70.40
+        name: Settlement Query Resolution
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Resolution of partner questions and disputes about settlements.
+        children: []
+  - id: BC-5630.80
+    name: "Creator & User-Generated Game Programmes"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Programmes that let players and independent creators build and publish
+      games or experiences inside the platform.
+    in_scope:
+      - Creator tools access
+      - Creator content review
+      - Creator monetisation
+      - Creator eligibility and verification
+    out_of_scope:
+      - "Mods for a single title (Modding & Fan Content Programme, BC-5670.50)"
+      - Moderation of player conduct (Real-Time Communication Moderation, BC-5680.30)
+      - "Creator payouts (Publisher & Creator Revenue Settlement, BC-5630.70)"
+    children:
+      - id: BC-5630.80.10
+        name: Creator Toolset Provision
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Provision of creation tools, templates, and documentation to
+          creators.
+        children: []
+      - id: BC-5630.80.20
+        name: Creator Content Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Review of creator-published experiences against platform content and
+          safety rules.
+        children: []
+      - id: BC-5630.80.30
+        name: Creator Monetisation Programme
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Rules under which creators may sell content or earn from engagement.
+        children: []
+      - id: BC-5630.80.40
+        name: "Creator Eligibility & Verification"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Age, identity, and standing checks for creators who publish or earn.
+        children: []
+  - id: BC-5630.90
+    name: "Platform Parental & Family Controls"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Platform-wide controls that let parents and guardians manage children's
+      play, spending, and communication.
+    in_scope:
+      - Family accounts
+      - Spend and purchase controls
+      - Play-time limits
+      - Content and communication restrictions
+    out_of_scope:
+      - Protections built into individual titles (Minor Protection Management, BC-5680.60)
+      - "Parental controls on video services (Audience & Viewer Management, BC-3750)"
+    children:
+      - id: BC-5630.90.10
+        name: Family Account Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Linking of child accounts to parent or guardian accounts and their
+          permissions.
+        children: []
+      - id: BC-5630.90.20
+        name: Family Spend Controls
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Parental approval and limits on purchases by child accounts.
+        children: []
+      - id: BC-5630.90.30
+        name: Family Play-Time Controls
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Parent-set limits and schedules for play time across titles.
+        children: []
+      - id: BC-5630.90.40
+        name: "Content & Communication Restrictions"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Age-based restrictions on titles, online communication, and user-
+          generated content.
+        children: []

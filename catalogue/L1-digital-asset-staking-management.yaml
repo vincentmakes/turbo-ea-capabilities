@@ -1,0 +1,231 @@
+# Digital Asset Staking Management
+id: BC-5870
+name: Digital Asset Staking Management
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Client staking programmes: programme terms, delegation of client assets,
+  reward calculation and distribution, unbonding, and allocation of slashing
+  losses.
+references:
+  - https://www.fsb.org/work-of-the-fsb/policy-development/additional-policy-areas/crypto-assets-and-global-stablecoins/
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+children:
+  - id: BC-5870.10
+    name: Staking Programme Governance
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Terms, eligible networks and provider arrangements under which clients
+      can stake.
+    in_scope:
+      - Programme terms
+      - Eligible networks
+      - Commission
+      - Choice of own or third-party validators
+    out_of_scope:
+      - Running validators (Blockchain Network Operations Management)
+      - "Lending of client assets (Digital Asset Margin & Lending Management)"
+    children:
+      - id: BC-5870.10.10
+        name: Staking Programme Terms
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Contractual terms and risk disclosures of staking programmes.
+        children: []
+      - id: BC-5870.10.20
+        name: Staking Network Eligibility
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Selection of networks offered for staking.
+        children: []
+      - id: BC-5870.10.30
+        name: Staking Commission Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Commission retained by the firm on staking rewards.
+        children: []
+      - id: BC-5870.10.40
+        name: Validator Provider Selection
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Selection and oversight of validators used for client stake.
+        children: []
+  - id: BC-5870.20
+    name: Client Stake Delegation
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Commitment of client assets to staking with consent and allocation
+      across validators.
+    in_scope:
+      - Client consent
+      - Stake allocation
+      - Staking receipt tokens
+      - Redelegation
+    out_of_scope:
+      - Custody of the underlying assets (Digital Asset Custody Management)
+    children:
+      - id: BC-5870.20.10
+        name: Client Staking Consent
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Recorded client consent to stake specific assets.
+        children: []
+      - id: BC-5870.20.20
+        name: Stake Allocation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Allocation of client stake across validators and networks.
+        children: []
+      - id: BC-5870.20.30
+        name: Staking Receipt Tokens
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Tokens representing staked positions issued to clients.
+        children: []
+      - id: BC-5870.20.40
+        name: Redelegation Management
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Moving stake between validators.
+        children: []
+  - id: BC-5870.30
+    name: Staking Reward Administration
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Calculation, distribution and reporting of rewards earned on staked
+      assets.
+    in_scope:
+      - Reward accrual
+      - Reward distribution
+      - Reward statements
+      - Reward data for tax reporting
+    out_of_scope:
+      - Crypto-asset tax reporting to authorities (Digital Asset Regulatory Compliance Management)
+    children:
+      - id: BC-5870.30.10
+        name: Reward Accrual Calculation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Calculation of rewards attributable to each client.
+        children: []
+      - id: BC-5870.30.20
+        name: Reward Distribution
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Crediting of rewards to client balances.
+        children: []
+      - id: BC-5870.30.30
+        name: Reward Statement Provision
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Statements of rewards earned and commission charged.
+        children: []
+      - id: BC-5870.30.40
+        name: Reward Tax Data
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Reward data prepared for client and authority tax reporting.
+        children: []
+  - id: BC-5870.40
+    name: "Unbonding & Exit"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Return of staked assets to clients, including waiting periods and early-
+      exit options.
+    in_scope:
+      - Unstaking requests
+      - Unbonding period tracking
+      - Early-exit liquidity
+      - Return of staked assets
+    out_of_scope:
+      - "Withdrawal release to external addresses (Digital Asset Transfer & Settlement Management)"
+    children:
+      - id: BC-5870.40.10
+        name: Unstaking Request Intake
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Acceptance of client requests to stop staking.
+        children: []
+      - id: BC-5870.40.20
+        name: Unbonding Period Tracking
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Tracking of network unbonding periods and client notification.
+        children: []
+      - id: BC-5870.40.30
+        name: Early Exit Liquidity
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Liquidity offered to clients exiting before unbonding completes.
+        children: []
+      - id: BC-5870.40.40
+        name: Staked Asset Return
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Return of unbonded assets to client balances.
+        children: []
+  - id: BC-5870.50
+    name: "Slashing & Penalty Allocation"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Assessment and fair allocation of losses from network penalties on
+      staked assets.
+    in_scope:
+      - Slashing event assessment
+      - Loss allocation
+      - Coverage arrangements
+      - Client disclosure of penalty events
+    out_of_scope:
+      - Prevention of slashing in validator operation (Blockchain Network Operations Management)
+    children:
+      - id: BC-5870.50.10
+        name: Slashing Event Assessment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Determination of cause and size of penalty events.
+        children: []
+      - id: BC-5870.50.20
+        name: Slashing Loss Allocation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Allocation of penalty losses between clients, the firm and
+          providers.
+        children: []
+      - id: BC-5870.50.30
+        name: Slashing Coverage Arrangements
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Guarantees or insurance covering penalty losses.
+        children: []
+      - id: BC-5870.50.40
+        name: Penalty Event Disclosure
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Disclosure of penalty events to affected clients.
+        children: []

@@ -1,0 +1,313 @@
+# Digital Asset Client Management
+id: BC-5800
+name: Digital Asset Client Management
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Onboarding, due diligence, appropriateness, disclosure and servicing of
+  clients of digital-asset services, including proof of control over client-
+  held external addresses.
+references:
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+  - https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-rba-virtual-assets-2021.html
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf
+children:
+  - id: BC-5800.10
+    name: Digital Asset Client Onboarding
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Acceptance of retail and institutional clients into digital-asset
+      services with verified identity and confirmed jurisdictional
+      eligibility.
+    in_scope:
+      - Retail and institutional account opening
+      - Identity verification at onboarding
+      - Jurisdictional eligibility and geo-restriction decisions
+    out_of_scope:
+      - Bank account onboarding (Banking Customer Management)
+      - Ongoing transaction monitoring (Digital Asset Financial Crime Management)
+    children:
+      - id: BC-5800.10.10
+        name: Client Application Intake
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Capture and validation of client applications for digital-asset
+          services.
+        children: []
+      - id: BC-5800.10.20
+        name: Client Identity Verification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Verification of natural-person and legal-entity identity for
+          digital-asset clients.
+        children: []
+      - id: BC-5800.10.30
+        name: Jurisdictional Eligibility Screening
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Determination of whether a client may be served given residence and
+          licensing perimeter.
+        children: []
+      - id: BC-5800.10.40
+        name: Institutional Client Onboarding
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Onboarding of funds, corporates and other institutions, including
+          authorised-signatory set-up.
+        children: []
+  - id: BC-5800.20
+    name: "Client Due Diligence & Risk Profiling"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Assessment of client money-laundering and integrity risk, including the
+      origin of digital-asset wealth, at onboarding and over the relationship.
+    in_scope:
+      - Client risk rating
+      - Source of funds and wealth, including digital-asset origin
+      - Name screening against sanctions and politically exposed person lists
+      - Periodic and event-driven review
+    out_of_scope:
+      - Address and transaction screening (Digital Asset Financial Crime Management)
+      - Bank KYC and customer due diligence (Banking Customer Management)
+    children:
+      - id: BC-5800.20.10
+        name: Digital Asset Client Risk Rating
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assignment and maintenance of a money-laundering risk rating for
+          each client.
+        children: []
+      - id: BC-5800.20.20
+        name: "Source of Funds & Wealth Verification"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Evidence that client funds and digital-asset holdings derive from
+          legitimate sources.
+        children: []
+      - id: BC-5800.20.30
+        name: "Client Sanctions & PEP Screening"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Screening of clients and related parties against sanctions and
+          politically exposed person lists.
+        children: []
+      - id: BC-5800.20.40
+        name: Heightened Client Due Diligence
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Additional due diligence applied to higher-risk clients and
+          relationships.
+        children: []
+      - id: BC-5800.20.50
+        name: Periodic Client Review
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Scheduled and trigger-based refresh of client due-diligence
+          information.
+        children: []
+  - id: BC-5800.30
+    name: Self-Hosted Address Verification
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Confirmation that external addresses used by clients are controlled by
+      them, so deposits and withdrawals reach the intended owner.
+    in_scope:
+      - Proof of ownership of self-hosted addresses
+      - Withdrawal address allow-lists
+      - Register of verified external addresses per client
+    out_of_scope:
+      - Travel Rule data exchange with other providers (Digital Asset Financial Crime Management)
+      - Wallets operated by the firm (Digital Asset Custody Management)
+    children:
+      - id: BC-5800.30.10
+        name: Address Ownership Proof
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Evidence that a client controls a declared self-hosted address.
+        children: []
+      - id: BC-5800.30.20
+        name: Withdrawal Address Allow-Listing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Restriction of withdrawals to pre-approved client addresses.
+        children: []
+      - id: BC-5800.30.30
+        name: External Address Registry
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Authoritative record of verified external addresses linked to each
+          client.
+        children: []
+  - id: BC-5800.40
+    name: Client Appropriateness Management
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Assurance that clients only access digital-asset products whose risks
+      they understand and that suit their status.
+    in_scope:
+      - Knowledge and experience assessment
+      - Retail access restrictions
+      - Eligibility for leveraged products
+      - Acknowledgement of product risk warnings
+    out_of_scope:
+      - Suitability for traditional investment advice (Wealth Management Operations Management)
+      - "Leverage limits and margin models (Digital Asset Margin & Lending Management)"
+    children:
+      - id: BC-5800.40.10
+        name: Crypto Knowledge Assessment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assessment of client knowledge and experience of digital assets
+          before access is granted.
+        children: []
+      - id: BC-5800.40.20
+        name: Retail Access Restriction
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Restriction of complex or high-risk products for retail clients.
+        children: []
+      - id: BC-5800.40.30
+        name: Leverage Eligibility Assessment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Determination of whether a client may access leveraged or margin
+          products.
+        children: []
+      - id: BC-5800.40.40
+        name: Risk Warning Acknowledgement
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Recorded client acknowledgement of product-specific risk warnings.
+        children: []
+  - id: BC-5800.50
+    name: "Client Disclosure & Communication"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Provision of the information clients are owed about digital-asset
+      services, costs, holdings and incidents.
+    in_scope:
+      - Crypto-asset risk warnings
+      - Fee and cost disclosure
+      - Client statements of holdings and activity
+      - Notification of service incidents affecting clients
+    out_of_scope:
+      - Marketing campaigns (Marketing Management)
+      - "Authoring of token white papers (Token Issuance & Lifecycle Management)"
+    children:
+      - id: BC-5800.50.10
+        name: Service Risk Disclosure
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Disclosure of the risks of digital-asset services and of holding
+          digital assets.
+        children: []
+      - id: BC-5800.50.20
+        name: "Fee & Cost Disclosure"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Disclosure of trading, conversion, network and custody fees and
+          costs.
+        children: []
+      - id: BC-5800.50.30
+        name: Client Statement Provision
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Periodic statements of client digital-asset holdings and
+          transactions.
+        children: []
+      - id: BC-5800.50.40
+        name: Client Incident Notification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Timely notice to clients of incidents, outages and losses affecting
+          their assets.
+        children: []
+  - id: BC-5800.60
+    name: Client Account Servicing
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Maintenance of digital-asset client accounts through their lifecycle,
+      including digital-asset-specific service requests and complaints.
+    in_scope:
+      - Account maintenance and tiering
+      - Claims for misdirected or unsupported deposits
+      - Account restrictions and closure
+      - Dormant and deceased-estate holdings
+      - Complaints and redress
+    out_of_scope:
+      - Generic contact-centre operations (Customer Service Management)
+      - Technical recovery of misdirected assets (Digital Asset Custody Management)
+    children:
+      - id: BC-5800.60.10
+        name: Account Profile Maintenance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Maintenance of client account details, preferences and authorised
+          users.
+        children: []
+      - id: BC-5800.60.20
+        name: "Account Limit & Tier Management"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assignment of account tiers and the limits that apply to each.
+        children: []
+      - id: BC-5800.60.30
+        name: Misdirected Deposit Claims
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Intake and resolution of client claims for deposits sent to wrong or
+          unsupported networks.
+        children: []
+      - id: BC-5800.60.40
+        name: "Account Restriction & Closure"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Restriction, offboarding and closure of client accounts with return
+          of remaining assets.
+        children: []
+      - id: BC-5800.60.50
+        name: "Dormant & Deceased Estate Assets"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Protection and release of digital assets in dormant accounts and
+          deceased clients' estates.
+        children: []
+      - id: BC-5800.60.60
+        name: Client Complaint Resolution
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Recording, investigation and redress of client complaints about
+          digital-asset services.
+        children: []

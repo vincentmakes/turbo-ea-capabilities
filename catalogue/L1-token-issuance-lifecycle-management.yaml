@@ -1,0 +1,296 @@
+# Token Issuance & Lifecycle Management
+id: BC-5880
+name: "Token Issuance & Lifecycle Management"
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Design, launch and stewardship of tokens issued by the firm or for issuer
+  clients, including tokenised real-world assets at issuance level: token
+  economics, offering documents, primary distribution, supply controls and
+  holder lifecycle events.
+references:
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+  - https://www.iso.org/standard/85546.html
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf
+children:
+  - id: BC-5880.10
+    name: "Token Design & Economics"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Definition of the rights, supply and allocation of a token before
+      issuance.
+    in_scope:
+      - Holder rights
+      - Supply schedule
+      - Vesting and allocation
+      - Issuer-side classification opinion
+    out_of_scope:
+      - Classification of third-party tokens for listing (Digital Asset Listing Management)
+      - Smart-contract engineering (Software Product Engineering Management)
+    children:
+      - id: BC-5880.10.10
+        name: Token Rights Definition
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Rights and obligations attached to holding the token.
+        children: []
+      - id: BC-5880.10.20
+        name: Token Supply Design
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Initial supply, emission schedule and caps.
+        children: []
+      - id: BC-5880.10.30
+        name: "Vesting & Allocation Schedule"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Allocation of tokens to stakeholders and their vesting terms.
+        children: []
+      - id: BC-5880.10.40
+        name: Issuer Token Classification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Issuer's legal classification of its own token.
+        children: []
+  - id: BC-5880.20
+    name: Offering Documentation
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Preparation, notification and maintenance of white papers and offering
+      communications.
+    in_scope:
+      - White paper authoring
+      - Notification to authorities
+      - Review of offering communications
+      - White paper updates
+    out_of_scope:
+      - Review of third-party white papers (Digital Asset Listing Management)
+      - General marketing (Marketing Management)
+    children:
+      - id: BC-5880.20.10
+        name: White Paper Authoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Drafting of the token white paper with mandatory disclosures.
+        children: []
+      - id: BC-5880.20.20
+        name: White Paper Notification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Notification or approval of the white paper with competent
+          authorities.
+        children: []
+      - id: BC-5880.20.30
+        name: Offering Communication Review
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Review of marketing communications relating to the offer.
+        children: []
+      - id: BC-5880.20.40
+        name: White Paper Maintenance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Updates to the white paper after material changes.
+        children: []
+  - id: BC-5880.30
+    name: Primary Token Distribution
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Offer, placement and allocation of newly issued tokens to their first
+      holders.
+    in_scope:
+      - Public offers and sales
+      - Placement
+      - Safeguarding of subscription funds
+      - Allocation records
+      - Requests for admission to trading
+    out_of_scope:
+      - Corporate debt issuance (Treasury Management)
+      - Admission decisions by the venue (Digital Asset Listing Management)
+    children:
+      - id: BC-5880.30.10
+        name: Token Sale Administration
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Administration of public offers and sales of tokens.
+        children: []
+      - id: BC-5880.30.20
+        name: Token Placement
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Placement of tokens with investors through intermediaries.
+        children: []
+      - id: BC-5880.30.30
+        name: Subscription Fund Safeguarding
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Safeguarding of funds received before the offer completes.
+        children: []
+      - id: BC-5880.30.40
+        name: "Allocation & Distribution Records"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Records of tokens allocated and delivered to each holder.
+        children: []
+      - id: BC-5880.30.50
+        name: Trading Admission Request
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Applications for admission of the token to trading venues.
+        children: []
+  - id: BC-5880.40
+    name: Token Supply Control
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Governance of the issuer's ability to create, destroy, pause or reserve
+      tokens.
+    in_scope:
+      - Mint and burn authority
+      - Supply caps
+      - Pause and freeze capability governance
+      - Issuer token reserve
+    out_of_scope:
+      - "Minting against fiat for stablecoins (Stablecoin Reserve & Redemption Management)"
+      - "Security of privileged contract roles (Protocol & Smart Contract Risk Management)"
+      - Freezing for law-enforcement purposes (Digital Asset Financial Crime Management)
+    children:
+      - id: BC-5880.40.10
+        name: "Mint & Burn Authority"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Rules for who may create and destroy tokens and when.
+        children: []
+      - id: BC-5880.40.20
+        name: Supply Cap Enforcement
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assurance that circulating supply stays within defined limits.
+        children: []
+      - id: BC-5880.40.30
+        name: Token Pause Governance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Criteria and approvals for pausing token transfers.
+        children: []
+      - id: BC-5880.40.40
+        name: Issuer Token Reserve
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Management of tokens held back by the issuer.
+        children: []
+  - id: BC-5880.50
+    name: Token Holder Lifecycle
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Events and obligations owed to token holders after issuance.
+    in_scope:
+      - Holder register
+      - Distributions to holders
+      - Transfer restrictions
+      - Maturity and redemption of tokenised instruments
+      - Holder communications
+    out_of_scope:
+      - Post-trade servicing of tokenised securities by custodians (Capital Markets Operations Management)
+      - Custodian servicing of client entitlements (Digital Asset Custody Management)
+    children:
+      - id: BC-5880.50.10
+        name: Token Holder Register
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Register of holders where required by the token's legal nature.
+        children: []
+      - id: BC-5880.50.20
+        name: Holder Distribution Events
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Payment of income or other distributions to holders.
+        children: []
+      - id: BC-5880.50.30
+        name: Transfer Restriction Rules
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Eligibility and transfer restrictions embedded in the token.
+        children: []
+      - id: BC-5880.50.40
+        name: "Token Maturity & Redemption"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Redemption of tokens at maturity or on holder request.
+        children: []
+      - id: BC-5880.50.50
+        name: Holder Communications
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Notices and reports to token holders.
+        children: []
+  - id: BC-5880.60
+    name: Tokenised Asset Structuring
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Structuring of tokens that represent real-world assets so that the token
+      reliably reflects the underlying.
+    in_scope:
+      - Link between token and underlying asset
+      - Legal structure of tokenisation
+      - Off-chain asset verification
+      - Registration of tokenised instruments
+    out_of_scope:
+      - Management of the underlying real estate, funds or securities (respective industry L1s)
+      - "Stablecoins (Stablecoin Reserve & Redemption Management)"
+    children:
+      - id: BC-5880.60.10
+        name: Underlying Asset Linkage
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Mechanisms tying each token to its underlying asset.
+        children: []
+      - id: BC-5880.60.20
+        name: Tokenisation Legal Structure
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Legal vehicle and documentation that give tokens their claim.
+        children: []
+      - id: BC-5880.60.30
+        name: Off-Chain Asset Verification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Independent verification of the existence of underlying assets.
+        children: []
+      - id: BC-5880.60.40
+        name: Tokenised Instrument Registration
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Registration and identification of tokenised instruments.
+        children: []

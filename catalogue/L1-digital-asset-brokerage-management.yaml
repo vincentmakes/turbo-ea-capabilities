@@ -1,0 +1,240 @@
+# Digital Asset Brokerage Management
+id: BC-5830
+name: Digital Asset Brokerage Management
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Client-facing dealing in digital assets: exchange against fiat or other
+  digital assets, execution and transmission of client orders across venues,
+  and request-for-quote and over-the-counter trading, under best-execution and
+  conflict-of-interest controls.
+references:
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf
+children:
+  - id: BC-5830.10
+    name: Digital Asset Order Execution
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Execution of client orders on the best available terms across the firm's
+      own and third-party venues.
+    in_scope:
+      - Client order acceptance
+      - Routing across venues
+      - Best-execution policy
+      - Execution quality review
+    out_of_scope:
+      - Order matching on the firm's venue (Digital Asset Trading Platform Management)
+      - Bank front-office order management (Capital Markets Trading Management)
+    children:
+      - id: BC-5830.10.10
+        name: Client Order Acceptance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Acceptance and validation of client orders and instructions.
+        children: []
+      - id: BC-5830.10.20
+        name: Multi-Venue Order Routing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Routing of client orders to the venue offering the best outcome.
+        children: []
+      - id: BC-5830.10.30
+        name: Best Execution Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Policy defining execution factors and venue selection for client
+          orders.
+        children: []
+      - id: BC-5830.10.40
+        name: Execution Quality Review
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Periodic review of execution outcomes against the best-execution
+          policy.
+        children: []
+  - id: BC-5830.20
+    name: "Fiat & Crypto Conversion"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Exchange of digital assets against fiat currency or other digital assets
+      for clients at quoted prices.
+    in_scope:
+      - Buy and sell against fiat
+      - Crypto-to-crypto conversion
+      - Quoted conversion spreads
+      - Recurring purchase plans
+    out_of_scope:
+      - "Fiat payment rails (Payments & Card Management)"
+      - Corporate foreign-exchange risk (Treasury Management)
+    children:
+      - id: BC-5830.20.10
+        name: Instant Conversion Quoting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Firm quotes to clients for immediate conversion.
+        children: []
+      - id: BC-5830.20.20
+        name: Conversion Spread Management
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Setting and monitoring of spreads applied to conversions.
+        children: []
+      - id: BC-5830.20.30
+        name: Crypto-to-Crypto Conversion
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Direct exchange between two digital assets for clients.
+        children: []
+      - id: BC-5830.20.40
+        name: Recurring Purchase Plans
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Scheduled client purchases of digital assets.
+        children: []
+  - id: BC-5830.30
+    name: Over-the-Counter Trading
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Bilateral trading with institutional and high-net-worth clients outside
+      the order book.
+    in_scope:
+      - Request-for-quote trading
+      - Block trades
+      - Institutional desk coverage
+      - Bilateral settlement terms
+    out_of_scope:
+      - Venue order books (Digital Asset Trading Platform Management)
+      - "Settlement of agreed OTC trades (Digital Asset Transfer & Settlement Management)"
+    children:
+      - id: BC-5830.30.10
+        name: Request-for-Quote Trading
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Provision of firm two-way prices in response to client requests.
+        children: []
+      - id: BC-5830.30.20
+        name: Block Trade Negotiation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Negotiation of large trades with minimal market impact.
+        children: []
+      - id: BC-5830.30.30
+        name: Institutional Desk Coverage
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Relationship coverage of institutional trading clients.
+        children: []
+      - id: BC-5830.30.40
+        name: Bilateral Settlement Terms
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Agreed settlement timing, pre-funding and credit terms for OTC
+          trades.
+        children: []
+  - id: BC-5830.40
+    name: "Principal Liquidity & Inventory"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Management of the firm's dealing inventory and liquidity sources used to
+      fill client trades.
+    in_scope:
+      - Dealing inventory
+      - Hedging of client flow
+      - External liquidity providers
+      - Inventory risk limits
+    out_of_scope:
+      - Firm treasury holdings (Treasury Management)
+      - Venue market-maker programmes (Digital Asset Trading Platform Management)
+    children:
+      - id: BC-5830.40.10
+        name: Dealer Inventory Management
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Holding and rebalancing of digital-asset inventory for client
+          facilitation.
+        children: []
+      - id: BC-5830.40.20
+        name: Client Flow Hedging
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Hedging of exposures created by client trades.
+        children: []
+      - id: BC-5830.40.30
+        name: Liquidity Provider Relationships
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Selection and oversight of external liquidity providers.
+        children: []
+      - id: BC-5830.40.40
+        name: Inventory Risk Limits
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Limits on dealing positions and their monitoring.
+        children: []
+  - id: BC-5830.50
+    name: Brokerage Conduct Controls
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Controls that keep client dealing fair where the firm acts in several
+      capacities.
+    in_scope:
+      - Conflict-of-interest controls
+      - Fair order handling and priority
+      - Inducement controls
+      - Trade reconstruction records
+    out_of_scope:
+      - Enterprise ethics and conduct programme (Compliance Management)
+      - Market-abuse surveillance (Digital Asset Trading Platform Management)
+    children:
+      - id: BC-5830.50.10
+        name: Dealing Conflict Controls
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Management of conflicts between principal dealing and client orders.
+        children: []
+      - id: BC-5830.50.20
+        name: Fair Order Priority
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Fair sequencing of client orders against each other and the firm.
+        children: []
+      - id: BC-5830.50.30
+        name: Inducement Controls
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Restrictions on payments and benefits received for routing client
+          orders.
+        children: []
+      - id: BC-5830.50.40
+        name: Trade Reconstruction Records
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Records sufficient to reconstruct each client order and its
+          execution.
+        children: []

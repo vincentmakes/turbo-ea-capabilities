@@ -1,0 +1,313 @@
+# AI Service Offering Management
+id: BC-5270
+name: AI Service Offering Management
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Definition, packaging, and lifecycle of the provider's AI offerings,
+  covering model families and versions, access tiers, customisation and
+  deployment options, licensing terms, and distribution channels from launch
+  through deprecation and retirement.
+references:
+  - https://www.iso.org/standard/42001
+  - https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+  - https://digital-strategy.ec.europa.eu/en/policies/ai-code-practice
+  - https://oecd.ai/en/ai-principles
+children:
+  - id: BC-5270.10
+    name: AI Offering Portfolio Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Coherent portfolio of AI offerings positioned against customer needs and
+      the market.
+    in_scope:
+      - Offering portfolio strategy
+      - Model line positioning
+      - Offering roadmap
+      - Market positioning analysis
+    out_of_scope:
+      - Corporate strategy (covered by Strategic Management)
+      - Price setting (covered by Pricing Management)
+      - Model capability targets (covered by AI Model Development Management)
+    children:
+      - id: BC-5270.10.10
+        name: Offering Portfolio Strategy
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Strategy for the mix of models, tiers, and deployment options
+          offered.
+        children: []
+      - id: BC-5270.10.20
+        name: Model Line Positioning
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Positioning of each model line by capability, speed, and cost.
+        children: []
+      - id: BC-5270.10.30
+        name: Offering Roadmap Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Roadmap of planned launches, upgrades, and retirements.
+        children: []
+      - id: BC-5270.10.40
+        name: Market Positioning Analysis
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Analysis of the provider's offerings against market alternatives.
+        children: []
+  - id: BC-5270.20
+    name: Model Availability Lifecycle
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Predictable availability of each model version to customers from launch
+      to retirement, with orderly migration when models are superseded.
+    in_scope:
+      - Launch readiness
+      - Version availability and aliases
+      - Deprecation schedules
+      - Retirement and customer migration
+    out_of_scope:
+      - Deployment safety decisions (covered by AI Safety & Alignment Management)
+      - Serving roll-out mechanics (covered by AI Model Inference Operations Management)
+    children:
+      - id: BC-5270.20.10
+        name: Model Launch Readiness
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Commercial readiness checks before a model becomes available to
+          customers.
+        children: []
+      - id: BC-5270.20.20
+        name: Model Version Availability
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Management of which versions and aliases are available on which
+          channels.
+        children: []
+      - id: BC-5270.20.30
+        name: Model Deprecation Scheduling
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Announcement and scheduling of model deprecations with required
+          notice.
+        children: []
+      - id: BC-5270.20.40
+        name: "Model Retirement & Migration"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Retirement of models and support for customers migrating to
+          successors.
+        children: []
+  - id: BC-5270.30
+    name: "Access Tier & Entitlement Design"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Definition of the access tiers through which customers use models and
+      what each tier entitles them to.
+    in_scope:
+      - Access tier definition
+      - Usage limit design
+      - Model feature entitlements
+    out_of_scope:
+      - Subscription contracting and runtime entitlement enforcement (covered by Subscription Lifecycle Management)
+      - Usage metering and invoicing (covered by Subscription Billing & Revenue Management)
+    children:
+      - id: BC-5270.30.10
+        name: Access Tier Definition
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Definition of consumer, developer, and enterprise access tiers.
+        children: []
+      - id: BC-5270.30.20
+        name: Usage Limit Design
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Design of usage limits and allowances per tier.
+        children: []
+      - id: BC-5270.30.30
+        name: Model Feature Entitlements
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Definition of which models and model features each tier includes.
+        children: []
+  - id: BC-5270.40
+    name: Model Customisation Services
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Offerings that adapt the provider's models to a customer's domain, data,
+      and tasks.
+    in_scope:
+      - Customer fine-tuning
+      - Custom model programmes
+      - Grounding in customer knowledge
+      - Evaluation support for customers
+    out_of_scope:
+      - The provider's own post-training (covered by AI Model Development Management)
+      - Customer adoption and health (covered by Customer Success Management)
+    children:
+      - id: BC-5270.40.10
+        name: Customer Fine-Tuning Service
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Offering through which customers fine-tune models on their own data.
+        children: []
+      - id: BC-5270.40.20
+        name: Custom Model Programme
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Bespoke model development engagements for strategic customers.
+        children: []
+      - id: BC-5270.40.30
+        name: Enterprise Knowledge Grounding
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Offerings that ground model responses in customer content.
+        children: []
+      - id: BC-5270.40.40
+        name: Customer Evaluation Support
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Support for customers to evaluate models on their own tasks.
+        children: []
+  - id: BC-5270.50
+    name: "Private & Sovereign Deployment"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Deployment offerings for customers who need dedicated, isolated, or
+      jurisdiction-bound use of the provider's models.
+    in_scope:
+      - Dedicated deployment offerings
+      - Sovereign and government deployment offerings
+      - Data retention commitment options
+    out_of_scope:
+      - Operation of these environments (covered by AI Model Inference Operations Management)
+      - Tenant isolation in SaaS applications (covered by SaaS Tenant Management)
+    children:
+      - id: BC-5270.50.10
+        name: Dedicated Deployment Offering
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Offerings that provide customers with isolated, dedicated model
+          capacity.
+        children: []
+      - id: BC-5270.50.20
+        name: Sovereign Deployment Offering
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Offerings that meet national sovereignty and government security
+          requirements.
+        children: []
+      - id: BC-5270.50.30
+        name: Data Retention Commitment Options
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Contractual options limiting retention and use of customer inputs
+          and outputs.
+        children: []
+  - id: BC-5270.60
+    name: Model Licensing Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Licence terms under which models and their outputs may be used, and
+      assurance that licensees respect them.
+    in_scope:
+      - Open-weight licence design
+      - Commercial weight licensing
+      - Output rights and indemnity terms
+      - Licensee compliance
+    out_of_scope:
+      - Patents and trademarks (covered by Intellectual Property Management)
+      - Inbound training content licences (covered by AI Training Data Management)
+    children:
+      - id: BC-5270.60.10
+        name: Open-Weight Licence Design
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Design of the licence and use restrictions attached to openly
+          released weights.
+        children: []
+      - id: BC-5270.60.20
+        name: Commercial Weight Licensing
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Licensing of model weights to partners for on-premise or embedded
+          use.
+        children: []
+      - id: BC-5270.60.30
+        name: "Output Rights & Indemnity Terms"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Terms governing ownership of outputs and indemnities offered to
+          customers.
+        children: []
+      - id: BC-5270.60.40
+        name: Licensee Compliance Monitoring
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Monitoring that licensees use models within licence terms.
+        children: []
+  - id: BC-5270.70
+    name: AI Distribution Channel Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Availability of the provider's models through partner platforms and
+      embedded arrangements.
+    in_scope:
+      - Cloud platform distribution
+      - Embedded model partnerships
+      - Channel partner enablement
+    out_of_scope:
+      - Developer portal, SDKs, and software marketplace listings (covered by Developer Platform & API Ecosystem Management)
+      - Direct sales (covered by Sales Management)
+    children:
+      - id: BC-5270.70.10
+        name: Cloud Platform Distribution
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Availability of models through third-party cloud platforms.
+        children: []
+      - id: BC-5270.70.20
+        name: Embedded Model Partnerships
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Partnerships that embed the provider's models in partner products
+          and devices.
+        children: []
+      - id: BC-5270.70.30
+        name: AI Channel Partner Enablement
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Enablement of channel partners to sell and support the offerings.
+        children: []

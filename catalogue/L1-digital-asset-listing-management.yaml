@@ -1,0 +1,256 @@
+# Digital Asset Listing Management
+id: BC-5810
+name: Digital Asset Listing Management
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Governance of which tokens and networks the firm supports for trading,
+  conversion or custody, so that clients are exposed only to assets that meet
+  legal, technical and market-integrity criteria, and of their orderly
+  removal.
+references:
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf
+  - https://www.iso.org/standard/85546.html
+children:
+  - id: BC-5810.10
+    name: Listing Governance
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Policy, criteria and decision forum for supporting digital assets, with
+      conflicts of interest managed and disclosed.
+    in_scope:
+      - Listing policy and admission criteria
+      - Listing committee
+      - Listing-fee and conflict-of-interest controls
+    out_of_scope:
+      - New fiat product approval (Banking Product Management)
+      - Venue operating rules (Digital Asset Trading Platform Management)
+    children:
+      - id: BC-5810.10.10
+        name: "Listing Policy & Criteria"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Published policy and criteria for supporting a digital asset.
+        children: []
+      - id: BC-5810.10.20
+        name: Listing Committee Governance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Composition, mandate and records of the body that approves and
+          removes assets.
+        children: []
+      - id: BC-5810.10.30
+        name: Listing Conflict Controls
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Identification and mitigation of conflicts when the firm or
+          affiliates hold or issue an asset.
+        children: []
+      - id: BC-5810.10.40
+        name: Listing Fee Governance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Policy on fees received from issuers and their disclosure.
+        children: []
+  - id: BC-5810.20
+    name: Token Due Diligence
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Assessment of a candidate token's legal nature, issuer, economics,
+      documentation and integrity risks before support.
+    in_scope:
+      - Legal and regulatory classification
+      - Issuer and project assessment
+      - Token economics review
+      - White paper review
+      - Market-integrity assessment
+    out_of_scope:
+      - "Smart-contract audit and protocol security assessment (Protocol & Smart Contract Risk Management)"
+      - Financial-crime exposure of the asset's flows (Digital Asset Financial Crime Management)
+    children:
+      - id: BC-5810.20.10
+        name: Token Legal Classification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Determination of whether a token is a financial instrument, e-money,
+          asset-referenced or other crypto-asset.
+        children: []
+      - id: BC-5810.20.20
+        name: "Issuer & Project Assessment"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assessment of the issuer, team, governance and track record behind a
+          token.
+        children: []
+      - id: BC-5810.20.30
+        name: Token Economics Assessment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Review of supply, distribution, concentration and incentive design.
+        children: []
+      - id: BC-5810.20.40
+        name: White Paper Review
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Review of the offering document for completeness, accuracy and
+          required disclosures.
+        children: []
+      - id: BC-5810.20.50
+        name: Market Integrity Assessment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assessment of manipulation, liquidity and concentration risks in a
+          token's markets.
+        children: []
+  - id: BC-5810.30
+    name: "Asset Admission & Integration"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Decision to admit a token and the readiness checks that let trading,
+      transfer and custody support it from day one.
+    in_scope:
+      - Formal admission decision
+      - Network integration readiness
+      - Token reference data and identifiers
+      - Launch readiness sign-off
+    out_of_scope:
+      - Trading pair and order book set-up (Digital Asset Trading Platform Management)
+      - Wallet provisioning (Digital Asset Custody Management)
+    children:
+      - id: BC-5810.30.10
+        name: Admission Decision Record
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Documented decision and conditions for admitting a token.
+        children: []
+      - id: BC-5810.30.20
+        name: Network Integration Readiness
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Confirmation that the token's network is supported by transfer,
+          custody and monitoring capabilities.
+        children: []
+      - id: BC-5810.30.30
+        name: Token Reference Data
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Authoritative identifiers, contract references and attributes of
+          each supported token.
+        children: []
+      - id: BC-5810.30.40
+        name: Asset Launch Readiness
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Cross-functional sign-off that an admitted asset can be offered to
+          clients.
+        children: []
+  - id: BC-5810.40
+    name: Listed Asset Monitoring
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Ongoing review of supported assets so that changes in risk, network
+      events or legal status lead to timely decisions.
+    in_scope:
+      - Periodic asset review
+      - Support decisions for forks, airdrops and migrations
+      - Regulatory status changes
+      - Asset health indicators
+    out_of_scope:
+      - Distribution of fork and airdrop entitlements to clients (Digital Asset Custody Management)
+      - Venue surveillance (Digital Asset Trading Platform Management)
+    children:
+      - id: BC-5810.40.10
+        name: Periodic Asset Review
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Scheduled re-assessment of each supported asset against listing
+          criteria.
+        children: []
+      - id: BC-5810.40.20
+        name: Network Event Support Decisions
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Decisions on whether to support forks, airdrops and token
+          migrations.
+        children: []
+      - id: BC-5810.40.30
+        name: Regulatory Status Tracking
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Tracking of changes in an asset's legal classification or
+          authorisation.
+        children: []
+      - id: BC-5810.40.40
+        name: Asset Health Indicators
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Indicators of liquidity, development activity and security incidents
+          per asset.
+        children: []
+  - id: BC-5810.50
+    name: "Asset Delisting & Wind-Down"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Orderly removal of support for an asset with fair notice and a path for
+      clients to exit their holdings.
+    in_scope:
+      - Delisting decisions
+      - Client notice periods
+      - Withdrawal-only transition
+      - Resolution of residual balances
+    out_of_scope:
+      - Account closure (Digital Asset Client Management)
+      - Halts for market disorder (Digital Asset Trading Platform Management)
+    children:
+      - id: BC-5810.50.10
+        name: Delisting Decision Governance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Criteria and approval for removing support for an asset.
+        children: []
+      - id: BC-5810.50.20
+        name: Delisting Client Notice
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Advance notice to clients of delisting and of the options available
+          to them.
+        children: []
+      - id: BC-5810.50.30
+        name: Withdrawal-Only Transition
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Transition of a delisted asset to withdrawal-only support.
+        children: []
+      - id: BC-5810.50.40
+        name: Residual Balance Resolution
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Conversion or return of balances remaining after the exit period.
+        children: []

@@ -1,0 +1,369 @@
+# AI Safety & Alignment Management
+id: BC-5240
+name: "AI Safety & Alignment Management"
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Identification, assessment, and mitigation of severe and systemic risks from
+  the provider's models, and assurance that model behaviour stays aligned with
+  intended values, through risk frameworks, dangerous-capability assessment,
+  safeguards, deployment safety decisions, and incident response.
+references:
+  - https://www.nist.gov/itl/ai-risk-management-framework
+  - https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+  - https://www.iso.org/standard/77304.html
+  - https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+  - https://digital-strategy.ec.europa.eu/en/policies/ai-code-practice
+  - https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53
+  - https://digital-strategy.ec.europa.eu/en/library/hiroshima-process-international-code-conduct-advanced-ai-systems
+children:
+  - id: BC-5240.10
+    name: Frontier Safety Framework
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      The provider's governing framework for severe model risk: which risks
+      matter, at what capability levels they become material, and what
+      safeguards each level requires.
+    in_scope:
+      - Systemic risk taxonomy
+      - Capability thresholds
+      - Safeguard requirements per threshold
+      - Framework governance and review
+    out_of_scope:
+      - Enterprise risk aggregation (covered by Enterprise Risk Management)
+      - Publication of the framework (covered by AI Regulatory Compliance & Transparency Management)
+    children:
+      - id: BC-5240.10.10
+        name: Systemic Risk Taxonomy
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Catalogue of severe and systemic risk categories the provider
+          manages.
+        children: []
+      - id: BC-5240.10.20
+        name: Capability Threshold Definition
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Definition of capability levels at which each risk becomes material.
+        children: []
+      - id: BC-5240.10.30
+        name: Safeguard Level Requirements
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Specification of the safeguards required before a model at each
+          threshold is deployed.
+        children: []
+      - id: BC-5240.10.40
+        name: Safety Framework Governance
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Ownership, review cycle, and decision rights for the safety
+          framework.
+        children: []
+  - id: BC-5240.20
+    name: Dangerous Capability Assessment
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Evidence on whether a model reaches capability thresholds in the
+      highest-severity risk domains.
+    in_scope:
+      - Chemical, biological, radiological, and nuclear uplift
+      - Offensive cyber capability
+      - Autonomy and self-proliferation
+      - Manipulation and persuasion
+      - Human uplift studies
+    out_of_scope:
+      - General capability benchmarks (covered by AI Model Evaluation Management)
+    children:
+      - id: BC-5240.20.10
+        name: "Chemical & Biological Risk Assessment"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Assessment of uplift a model could provide towards chemical,
+          biological, radiological, or nuclear harm.
+        children: []
+      - id: BC-5240.20.20
+        name: Cyber Offence Capability Assessment
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Assessment of model capability to enable or automate cyber attacks.
+        children: []
+      - id: BC-5240.20.30
+        name: Autonomous Capability Assessment
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Assessment of autonomous replication, resource acquisition, and
+          research acceleration.
+        children: []
+      - id: BC-5240.20.40
+        name: Manipulation Risk Assessment
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Assessment of capability for deception, persuasion, and manipulation
+          at scale.
+        children: []
+      - id: BC-5240.20.50
+        name: Uplift Study Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Controlled studies measuring how much a model increases human
+          ability to cause harm.
+        children: []
+  - id: BC-5240.30
+    name: Red Teaming Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Adversarial probing of models and their safeguards by internal,
+      external, and government testers to discover harmful behaviour before
+      and after release.
+    in_scope:
+      - Internal red team operations
+      - External red team programme
+      - Testing collaboration with government safety institutes
+      - Remediation of red-team findings
+    out_of_scope:
+      - Penetration testing of infrastructure (covered by Cybersecurity Management)
+      - Attacks on model weights and pipelines (covered by AI Model Security Management)
+    children:
+      - id: BC-5240.30.10
+        name: Internal Red Team Operations
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Standing internal teams that adversarially probe models for harmful
+          behaviour.
+        children: []
+      - id: BC-5240.30.20
+        name: External Red Team Programme
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Engagement and management of external domain experts as red teamers.
+        children: []
+      - id: BC-5240.30.30
+        name: Government Safety Testing Collaboration
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Pre-deployment testing arrangements with government AI safety and
+          security institutes.
+        children: []
+      - id: BC-5240.30.40
+        name: Red Team Findings Remediation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Tracking of red-team findings through to mitigation and re-test.
+        children: []
+  - id: BC-5240.40
+    name: Alignment Science
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Research and training objectives that make models reliably pursue
+      intended goals, be honest, and remain overseeable, including the ability
+      to inspect why models behave as they do.
+    in_scope:
+      - Interpretability research
+      - Scalable oversight research
+      - Alignment training objectives
+      - Audits for misaligned behaviour
+    out_of_scope:
+      - Capability research (covered by AI Model Development Management)
+      - Execution of post-training runs (covered by AI Model Development Management)
+    children:
+      - id: BC-5240.40.10
+        name: Interpretability Research
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Research into the internal mechanisms that produce model behaviour.
+        children: []
+      - id: BC-5240.40.20
+        name: Scalable Oversight Research
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Methods that let people supervise models on tasks beyond direct
+          human evaluation.
+        children: []
+      - id: BC-5240.40.30
+        name: Alignment Training Objectives
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Specification of the objectives and data that train models toward
+          intended values.
+        children: []
+      - id: BC-5240.40.40
+        name: Misalignment Behaviour Auditing
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Audits that test models for deception, sabotage, and other
+          misaligned behaviour.
+        children: []
+  - id: BC-5240.50
+    name: Model Safeguards Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Technical safeguards in the model and around it that prevent harmful
+      outputs, with evidence that they work.
+    in_scope:
+      - Model refusal behaviour
+      - Safety classifiers
+      - Output filtering
+      - Safeguard effectiveness testing
+    out_of_scope:
+      - Account-level misuse enforcement (covered by AI Usage Policy & Misuse Management)
+      - Defence against prompt injection and extraction attacks (covered by AI Model Security Management)
+    children:
+      - id: BC-5240.50.10
+        name: Refusal Behaviour Policy
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Specification of which requests a model must decline and how.
+        children: []
+      - id: BC-5240.50.20
+        name: Safety Classifier Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Development and tuning of classifiers that detect harmful inputs and
+          outputs.
+        children: []
+      - id: BC-5240.50.30
+        name: Output Filtering Safeguards
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          System-level filters that block or modify harmful model outputs.
+        children: []
+      - id: BC-5240.50.40
+        name: Safeguard Effectiveness Testing
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Measurement of how reliably safeguards prevent the harms they
+          target.
+        children: []
+  - id: BC-5240.60
+    name: Deployment Safety Decisions
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Evidence-based decisions on whether, how, and to whom a model may be
+      deployed, and continued monitoring that the decision remains sound after
+      release.
+    in_scope:
+      - Safety cases
+      - Pre-deployment risk review
+      - Staged and gated access decisions
+      - Open-weight release risk assessment
+      - Post-deployment safety monitoring
+    out_of_scope:
+      - Commercial launch timing and packaging (covered by AI Service Offering Management)
+      - Serving roll-out mechanics (covered by AI Model Inference Operations Management)
+    children:
+      - id: BC-5240.60.10
+        name: Model Safety Case Development
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Structured arguments and evidence that a model is acceptably safe to
+          deploy.
+        children: []
+      - id: BC-5240.60.20
+        name: Pre-Deployment Risk Review
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Formal review and decision on deployment against the safety
+          framework.
+        children: []
+      - id: BC-5240.60.30
+        name: Staged Access Decisions
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Decisions on restricted, trusted-tester, and general availability
+          stages.
+        children: []
+      - id: BC-5240.60.40
+        name: Open-Weight Release Assessment
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Assessment of the irreversible risks of releasing model weights
+          publicly.
+        children: []
+      - id: BC-5240.60.50
+        name: Post-Deployment Safety Monitoring
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Monitoring of deployed models for emerging risks that change the
+          deployment decision.
+        children: []
+  - id: BC-5240.70
+    name: Safety Incident Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Detection, investigation, notification, and learning from incidents in
+      which a model causes or nearly causes serious harm.
+    in_scope:
+      - Safety incident detection
+      - Incident investigation
+      - Notification of critical incidents to authorities
+      - Lessons learned
+    out_of_scope:
+      - Service outages (covered by AI Model Inference Operations Management)
+      - Cyber incidents (covered by Cybersecurity Management and AI Model Security Management)
+      - Regulatory obligation inventory (covered by AI Regulatory Compliance & Transparency Management)
+    children:
+      - id: BC-5240.70.10
+        name: Safety Incident Detection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Identification of events in which model behaviour causes or risks
+          serious harm.
+        children: []
+      - id: BC-5240.70.20
+        name: Safety Incident Investigation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Root-cause investigation of safety incidents and near misses.
+        children: []
+      - id: BC-5240.70.30
+        name: Critical Incident Notification
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Notification of serious or critical safety incidents to authorities
+          within required timelines.
+        children: []
+      - id: BC-5240.70.40
+        name: Safety Incident Learning
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Feeding of incident lessons into the framework, safeguards, and
+          training.
+        children: []

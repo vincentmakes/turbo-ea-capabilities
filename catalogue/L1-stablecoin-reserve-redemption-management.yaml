@@ -1,0 +1,281 @@
+# Stablecoin Reserve & Redemption Management
+id: BC-5890
+name: "Stablecoin Reserve & Redemption Management"
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Maintenance of stablecoin holders' claim at par: primary issuance and
+  redemption, reserve asset composition and custody, peg stability, reserve
+  disclosure and attestation, and recovery and orderly wind-down.
+references:
+  - https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm
+  - https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+  - https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/stablecoin-issuers
+  - https://www.aicpa-cima.com/news/article/aicpa-publishes-comprehensive-criteria-for-reporting-on-stablecoins
+  - https://www.bis.org/cpmi/publ/d206.htm
+  - https://www.fsb.org/work-of-the-fsb/policy-development/additional-policy-areas/crypto-assets-and-global-stablecoins/
+children:
+  - id: BC-5890.10
+    name: "Primary Issuance & Redemption"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Issuance of stablecoins against received funds and their redemption at
+      par.
+    in_scope:
+      - Holder redemption rights
+      - Minting against fiat
+      - Par redemption settlement
+      - Redemption fees
+      - Direct holder eligibility
+    out_of_scope:
+      - "Token supply governance in general (Token Issuance & Lifecycle Management)"
+      - "Fiat payment rails (Payments & Card Management)"
+    children:
+      - id: BC-5890.10.10
+        name: Redemption Rights Administration
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Administration of holders' contractual and statutory redemption
+          rights.
+        children: []
+      - id: BC-5890.10.20
+        name: Fiat-Backed Minting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Issuance of new stablecoins only against received reserve funds.
+        children: []
+      - id: BC-5890.10.30
+        name: Par Redemption Settlement
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Timely payment of par value on redemption.
+        children: []
+      - id: BC-5890.10.40
+        name: Redemption Fee Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Fees, if any, charged on issuance and redemption.
+        children: []
+      - id: BC-5890.10.50
+        name: Direct Holder Eligibility
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Onboarding and eligibility of holders who mint and redeem directly.
+        children: []
+  - id: BC-5890.20
+    name: Reserve Asset Management
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Composition, quality and investment of the assets backing outstanding
+      stablecoins.
+    in_scope:
+      - Eligible reserve assets
+      - Composition and maturity limits
+      - Reserve investment
+      - Reserve income
+    out_of_scope:
+      - Corporate cash and investments (Treasury Management)
+      - "Bank liquid asset buffers (Treasury & Asset-Liability Management)"
+    children:
+      - id: BC-5890.20.10
+        name: Eligible Reserve Asset Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assets permitted in the reserve and their quality criteria.
+        children: []
+      - id: BC-5890.20.20
+        name: Reserve Composition Limits
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Concentration and maturity limits on reserve holdings.
+        children: []
+      - id: BC-5890.20.30
+        name: Reserve Investment Operations
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Investment and rollover of reserve assets within policy.
+        children: []
+      - id: BC-5890.20.40
+        name: Reserve Income Allocation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Allocation of income earned on reserve assets.
+        children: []
+  - id: BC-5890.30
+    name: "Reserve Custody & Segregation"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Safekeeping of reserve assets apart from the issuer's own assets.
+    in_scope:
+      - Segregated reserve accounts
+      - Reserve custodians
+      - Bankruptcy remoteness
+      - Banking partner diversification
+    out_of_scope:
+      - Client digital-asset segregation (Digital Asset Custody Management)
+      - Bank relationship management (Treasury Management)
+    children:
+      - id: BC-5890.30.10
+        name: Segregated Reserve Accounts
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Accounts holding reserve assets separately from issuer funds.
+        children: []
+      - id: BC-5890.30.20
+        name: Reserve Custodian Oversight
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Selection and monitoring of custodians holding reserve assets.
+        children: []
+      - id: BC-5890.30.30
+        name: Reserve Bankruptcy Remoteness
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Legal protection of reserves for holders on issuer insolvency.
+        children: []
+      - id: BC-5890.30.40
+        name: Reserve Bank Diversification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Diversification of reserve deposits across banking partners.
+        children: []
+  - id: BC-5890.40
+    name: "Peg Stability & Liquidity"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Preservation of the stablecoin's value and the issuer's ability to meet
+      redemptions under stress.
+    in_scope:
+      - Peg deviation monitoring
+      - Liquidity buffers
+      - Redemption stress testing
+      - De-peg response
+    out_of_scope:
+      - Enterprise liquidity forecasting (Treasury Management)
+      - Market controls on trading venues (Digital Asset Trading Platform Management)
+    children:
+      - id: BC-5890.40.10
+        name: Peg Deviation Monitoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Monitoring of secondary-market prices against par.
+        children: []
+      - id: BC-5890.40.20
+        name: Redemption Liquidity Buffer
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Liquid reserves held to meet same-day redemptions.
+        children: []
+      - id: BC-5890.40.30
+        name: Redemption Stress Testing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Stress scenarios for mass redemptions.
+        children: []
+      - id: BC-5890.40.40
+        name: De-Peg Response Plan
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Pre-agreed actions when the stablecoin trades away from par.
+        children: []
+  - id: BC-5890.50
+    name: "Reserve Disclosure & Attestation"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Public and supervisory evidence of tokens outstanding, reserve
+      composition and issuer controls.
+    in_scope:
+      - Reserve composition reports
+      - Tokens outstanding reports
+      - Independent reserve attestations
+      - Attestation of token-operation controls
+    out_of_scope:
+      - Proof of reserves for custodied client assets (Digital Asset Custody Management)
+      - Statutory financial statements (Financial Management)
+    children:
+      - id: BC-5890.50.10
+        name: Reserve Composition Reporting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Periodic publication of reserve composition.
+        children: []
+      - id: BC-5890.50.20
+        name: Tokens Outstanding Reporting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Periodic publication of stablecoins in circulation.
+        children: []
+      - id: BC-5890.50.30
+        name: Independent Reserve Attestation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Accountant's attestation of reserves against tokens outstanding.
+        children: []
+      - id: BC-5890.50.40
+        name: Token Operations Controls Attestation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Independent attestation of controls over minting, redemption and
+          keys.
+        children: []
+  - id: BC-5890.60
+    name: "Stablecoin Recovery & Wind-Down"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Plans that protect holders if the issuer is stressed or exits.
+    in_scope:
+      - Recovery plans
+      - Orderly redemption plans
+      - Holder claim prioritisation
+    out_of_scope:
+      - Enterprise business continuity (Business Continuity Management)
+    children:
+      - id: BC-5890.60.10
+        name: Stablecoin Recovery Plan
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Measures to restore reserves or liquidity under stress.
+        children: []
+      - id: BC-5890.60.20
+        name: Orderly Redemption Plan
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Plan for redeeming all holders on wind-down.
+        children: []
+      - id: BC-5890.60.30
+        name: Holder Claim Prioritisation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Priority of holder claims over reserve assets.
+        children: []

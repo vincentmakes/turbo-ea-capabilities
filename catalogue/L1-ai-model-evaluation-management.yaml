@@ -1,0 +1,320 @@
+# AI Model Evaluation Management
+id: BC-5230
+name: AI Model Evaluation Management
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Measurement of model capability, quality, trustworthiness, and efficiency,
+  giving comparable and reproducible evidence for development, release, and
+  positioning decisions.
+references:
+  - https://www.iso.org/standard/80655.html
+  - https://www.iso.org/standard/79799.html
+  - https://www.iso.org/standard/77607.html
+  - https://www.iso.org/standard/79804.html
+  - https://www.nist.gov/itl/ai-risk-management-framework
+  - https://mlcommons.org/benchmarks/
+children:
+  - id: BC-5230.10
+    name: "Evaluation Strategy & Standards"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Common framework for what is evaluated and how, so that results are
+      comparable across models, teams, and time.
+    in_scope:
+      - Evaluation taxonomy
+      - Metric definitions
+      - Methodology standards
+      - Evaluation coverage planning
+    out_of_scope:
+      - Risk thresholds and dangerous-capability criteria (covered by AI Safety & Alignment Management)
+      - Enterprise quality management system (covered by Quality Management)
+    children:
+      - id: BC-5230.10.10
+        name: Evaluation Taxonomy Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Maintenance of the taxonomy of capabilities and properties the
+          provider evaluates.
+        children: []
+      - id: BC-5230.10.20
+        name: Evaluation Metric Definition
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Definition of metrics, scoring rules, and acceptance criteria.
+        children: []
+      - id: BC-5230.10.30
+        name: Evaluation Methodology Standards
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Standards for sampling, statistical significance, and
+          reproducibility of evaluations.
+        children: []
+      - id: BC-5230.10.40
+        name: Evaluation Coverage Planning
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Planning of which evaluations each model must pass at each stage.
+        children: []
+  - id: BC-5230.20
+    name: Benchmark Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Curated, trustworthy benchmark suites that keep measuring meaningful
+      differences as models improve.
+    in_scope:
+      - Public benchmark curation
+      - Proprietary benchmark development
+      - Protection of held-out test sets
+      - Retirement of saturated benchmarks
+    out_of_scope:
+      - Filtering benchmark content out of training data (covered by AI Training Data Management)
+    children:
+      - id: BC-5230.20.10
+        name: Public Benchmark Curation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Selection and validation of public benchmarks used for comparison.
+        children: []
+      - id: BC-5230.20.20
+        name: Proprietary Benchmark Development
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Creation of internal benchmarks for capabilities that public
+          benchmarks miss.
+        children: []
+      - id: BC-5230.20.30
+        name: Held-Out Test Set Protection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Access control and leakage prevention for held-out evaluation data.
+        children: []
+      - id: BC-5230.20.40
+        name: Benchmark Saturation Review
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Review and retirement of benchmarks that no longer discriminate
+          between models.
+        children: []
+  - id: BC-5230.30
+    name: Capability Evaluation
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Measurement of what models can do across knowledge, reasoning, coding,
+      languages, modalities, and multi-step tasks.
+    in_scope:
+      - Reasoning and knowledge
+      - Coding
+      - Multilingual capability
+      - Multimodal capability
+      - Agentic task performance
+    out_of_scope:
+      - Dangerous-capability assessment (covered by AI Safety & Alignment Management)
+      - Efficiency and cost measurement (covered by Efficiency Benchmarking)
+    children:
+      - id: BC-5230.30.10
+        name: "Reasoning & Knowledge Evaluation"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Evaluation of factual knowledge, reasoning, and problem solving.
+        children: []
+      - id: BC-5230.30.20
+        name: Coding Capability Evaluation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Evaluation of code generation, understanding, and software task
+          completion.
+        children: []
+      - id: BC-5230.30.30
+        name: Multilingual Capability Evaluation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Evaluation of capability across languages and locales.
+        children: []
+      - id: BC-5230.30.40
+        name: Multimodal Capability Evaluation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Evaluation of understanding and generation across images, audio, and
+          video.
+        children: []
+      - id: BC-5230.30.50
+        name: Agentic Task Evaluation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Evaluation of multi-step task completion with tools and
+          environments.
+        children: []
+  - id: BC-5230.40
+    name: "Human & Expert Evaluation"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Judgement of model quality by people, where automated metrics cannot
+      capture what matters.
+    in_scope:
+      - Human preference studies
+      - Domain expert grading
+      - Evaluator calibration
+    out_of_scope:
+      - Production of training annotations and preferences (covered by AI Training Data Management)
+    children:
+      - id: BC-5230.40.10
+        name: Human Preference Studies
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Blind comparative studies of model outputs judged by people.
+        children: []
+      - id: BC-5230.40.20
+        name: Domain Expert Grading
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Grading of outputs in specialist domains by qualified experts.
+        children: []
+      - id: BC-5230.40.30
+        name: Evaluator Calibration
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Calibration of human evaluators for consistency and reliability.
+        children: []
+  - id: BC-5230.50
+    name: Trustworthiness Evaluation
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Measurement of how robust, fair, factual, and well-calibrated models are
+      under realistic and perturbed conditions.
+    in_scope:
+      - Robustness to perturbation and distribution shift
+      - Bias and fairness
+      - Factuality and hallucination
+      - Uncertainty calibration
+    out_of_scope:
+      - Adversarial attack testing (covered by AI Model Security Management)
+      - Red teaming for severe harms (covered by AI Safety & Alignment Management)
+    children:
+      - id: BC-5230.50.10
+        name: Robustness Evaluation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Measurement of performance stability under perturbations and
+          distribution shift.
+        children: []
+      - id: BC-5230.50.20
+        name: "Bias & Fairness Evaluation"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Measurement of unwanted bias and disparate performance across
+          groups.
+        children: []
+      - id: BC-5230.50.30
+        name: Factuality Evaluation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Measurement of factual accuracy and the rate of unsupported claims.
+        children: []
+      - id: BC-5230.50.40
+        name: Uncertainty Calibration Evaluation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Measurement of how well expressed confidence matches actual
+          correctness.
+        children: []
+  - id: BC-5230.60
+    name: Efficiency Benchmarking
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Comparable measurement of the speed, cost, and energy of training and
+      running models.
+    in_scope:
+      - Inference latency and throughput
+      - Training efficiency
+      - Energy footprint per model
+    out_of_scope:
+      - Production service-level monitoring (covered by AI Model Inference Operations Management)
+      - Data-centre energy reporting (covered by AI Compute Infrastructure Management)
+    children:
+      - id: BC-5230.60.10
+        name: Inference Efficiency Benchmarking
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Benchmarking of latency, throughput, and cost per task for candidate
+          models.
+        children: []
+      - id: BC-5230.60.20
+        name: Training Efficiency Benchmarking
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Benchmarking of compute and time required to reach target quality.
+        children: []
+      - id: BC-5230.60.30
+        name: Model Energy Footprint Measurement
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Estimation of the energy consumed to train and serve each model.
+        children: []
+  - id: BC-5230.70
+    name: Evaluation Results Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Reliable infrastructure and records that make evaluation results
+      reproducible, comparable, and available to decision makers.
+    in_scope:
+      - Evaluation harnesses
+      - Results registry
+      - Model comparison reporting
+    out_of_scope:
+      - Public model cards and system cards (covered by AI Regulatory Compliance & Transparency Management)
+    children:
+      - id: BC-5230.70.10
+        name: Evaluation Harness Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Maintenance of the harnesses that run evaluations consistently at
+          scale.
+        children: []
+      - id: BC-5230.70.20
+        name: Evaluation Results Registry
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Versioned record of evaluation results per model, benchmark, and
+          configuration.
+        children: []
+      - id: BC-5230.70.30
+        name: Model Comparison Reporting
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Reporting that compares candidate models for release and investment
+          decisions.
+        children: []

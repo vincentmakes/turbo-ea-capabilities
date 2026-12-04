@@ -1,0 +1,275 @@
+# Primary Data Collection Management
+id: BC-5410
+name: Primary Data Collection Management
+level: 1
+industry: Data & Information Services
+description: |
+  Provider-owned capture of raw observations and facts at network scale,
+  through observing networks, remote sensing, field survey, business research,
+  statistical surveys, and community contribution.
+references:
+  - https://wmo.int/activities/wmo-integrated-global-observing-system-wigos/wmo-integrated-global-observing-system
+  - https://ggim.un.org/UN-IGIF/documents/un-igif-Decision-Maker-brochure.pdf
+  - https://www.iso.org/standard/53798.html
+  - https://unstats.un.org/fpos/
+  - https://ec.europa.eu/eurostat/web/products-catalogues/-/ks-02-18-142
+children:
+  - id: BC-5410.10
+    name: Observing Network Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Reliable, well-described networks of weather, environmental, and other
+      sensors that produce observations fit for products and exchange.
+    in_scope:
+      - Observing network design and siting
+      - Instrument calibration and traceability
+      - Station and observation metadata
+    out_of_scope:
+      - Aviation meteorological observation services (covered under Aeronautical Meteorology Management)
+      - Maintenance of general plant and equipment (covered under Physical Asset Management)
+    children:
+      - id: BC-5410.10.10
+        name: Observing Network Design
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Design of network density, siting, and instrument mix to meet
+          product and exchange requirements.
+        children: []
+      - id: BC-5410.10.20
+        name: Instrument Calibration Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Calibration of observing instruments with traceability to recognised
+          measurement standards.
+        children: []
+      - id: BC-5410.10.30
+        name: Observing Station Upkeep
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Inspection and upkeep of observing stations to keep observation
+          availability within target.
+        children: []
+      - id: BC-5410.10.40
+        name: Observation Metadata Registration
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Registration of station and observation metadata in the formats
+          required for exchange.
+        children: []
+  - id: BC-5410.20
+    name: Remote Sensing Acquisition
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Capture of satellite, aerial, and airborne sensor data that the provider
+      plans and controls itself.
+    in_scope:
+      - Satellite tasking and acquisition planning
+      - Aerial and airborne survey campaigns
+      - Ground reception of earth-observation data
+    out_of_scope:
+      - Purchase of third-party imagery (covered under Data Sourcing & Contributor Management)
+      - Derived elevation and land-cover products (covered under Evaluated & Derived Data Management)
+    children:
+      - id: BC-5410.20.10
+        name: Satellite Tasking Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Planning and prioritisation of satellite collection requests against
+          product demand.
+        children: []
+      - id: BC-5410.20.20
+        name: Aerial Survey Campaigns
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Planning and execution oversight of aerial imagery and airborne
+          sensor campaigns.
+        children: []
+      - id: BC-5410.20.30
+        name: Earth Observation Reception
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Reception, cataloguing, and first-level checks of downlinked earth-
+          observation data.
+        children: []
+  - id: BC-5410.30
+    name: "Field Survey & Mapping Capture"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Ground-truth capture of geographic features, addresses, and points of
+      interest that keeps mapping and location data current.
+    in_scope:
+      - Ground and mobile mapping survey
+      - Address and point-of-interest verification
+      - Change detection follow-up
+    out_of_scope:
+      - Survey of the enterprise's own infrastructure assets (covered under Digital Engineering & Asset Information Management)
+      - Cadastral survey by public registries (covered under Civil Records & Identity Registration Management)
+    children:
+      - id: BC-5410.30.10
+        name: Ground Survey Operations
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Field survey of geographic features to agreed positional accuracy.
+        children: []
+      - id: BC-5410.30.20
+        name: Mobile Mapping Capture
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Vehicle- and device-based capture of street-level imagery and
+          features.
+        children: []
+      - id: BC-5410.30.30
+        name: Field Attribute Verification
+        level: 3
+        industry: Data & Information Services
+        description: |
+          On-site verification of addresses, points of interest, and feature
+          attributes.
+        children: []
+      - id: BC-5410.30.40
+        name: Change Detection Follow-Up
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Targeted field follow-up of real-world changes flagged by other
+          sources.
+        children: []
+  - id: BC-5410.40
+    name: Business Research Collection
+    level: 2
+    industry: Data & Information Services
+    description: |
+      First-hand gathering of company and commercial facts through analyst
+      research, interviews, and trade references.
+    in_scope:
+      - Company interview and questionnaire research
+      - Trade reference collection
+      - Client-requested investigations
+    out_of_scope:
+      - Bespoke consulting research engagements (covered under Professional Services Delivery Management)
+      - Analysis of the enterprise's own markets (covered under Marketing Management)
+    children:
+      - id: BC-5410.40.10
+        name: Company Interview Research
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Collection of company facts directly from the businesses concerned.
+        children: []
+      - id: BC-5410.40.20
+        name: Trade Reference Collection
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Collection of payment-experience references from trading partners.
+        children: []
+      - id: BC-5410.40.30
+        name: Client-Requested Investigations
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Fresh research into specific entities on client request.
+        children: []
+      - id: BC-5410.40.40
+        name: Research Source Documentation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Recording of the sources and dates behind each researched fact.
+        children: []
+  - id: BC-5410.50
+    name: Statistical Survey Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Statistically sound surveys of businesses, households, or markets that
+      produce inputs for official and commercial statistics.
+    in_scope:
+      - Sampling frame and sample design
+      - Questionnaire design and testing
+      - Survey fieldwork and response management
+    out_of_scope:
+      - Audience measurement panels (covered under Audience Measurement & Insights Management)
+      - Customer satisfaction surveys (covered under Customer Service Management)
+    children:
+      - id: BC-5410.50.10
+        name: Sampling Frame Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of the registers and frames from which survey samples
+          are drawn.
+        children: []
+      - id: BC-5410.50.20
+        name: Questionnaire Design
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Design and testing of survey instruments for validity and respondent
+          clarity.
+        children: []
+      - id: BC-5410.50.30
+        name: Survey Fieldwork Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Running of survey collection waves across modes to achieve target
+          response.
+        children: []
+      - id: BC-5410.50.40
+        name: Respondent Burden Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Measurement and reduction of the burden that surveys place on
+          respondents.
+        children: []
+  - id: BC-5410.60
+    name: Community Contribution Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Useful, trustworthy data from volunteer observers, user edits, and crowd
+      contributions.
+    in_scope:
+      - Volunteer observer programmes
+      - Community edit review
+      - Contributor engagement and recognition
+    out_of_scope:
+      - Organisational data contributors under agreement (covered under Data Sourcing & Contributor Management)
+      - User-generated media content moderation (covered under Content Compliance & Standards Management)
+    children:
+      - id: BC-5410.60.10
+        name: Volunteer Observer Programme
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Recruitment, guidance, and support of volunteer observers.
+        children: []
+      - id: BC-5410.60.20
+        name: Community Edit Review
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Review and acceptance of community-submitted edits to provider
+          datasets.
+        children: []
+      - id: BC-5410.60.30
+        name: Crowd Contributor Engagement
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Engagement, recognition, and retention of crowd contributors.
+        children: []

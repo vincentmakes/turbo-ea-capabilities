@@ -1,0 +1,289 @@
+# Blockchain Network Operations Management
+id: BC-5900
+name: Blockchain Network Operations Management
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Operation of the firm's participation in distributed-ledger networks: nodes,
+  validators and sequencers, ledger data access services, client software and
+  network upgrades, protocol governance participation, and network-level
+  resilience.
+references:
+  - https://www.iso.org/standard/82208.html
+  - https://www.iso.org/standard/75093.html
+  - https://www.iso.org/standard/76480.html
+  - https://eur-lex.europa.eu/eli/reg/2022/2554/oj
+  - https://www.fsb.org/work-of-the-fsb/policy-development/additional-policy-areas/crypto-assets-and-global-stablecoins/
+children:
+  - id: BC-5900.10
+    name: Node Infrastructure Operations
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Operation of full and archive nodes that give the firm an independent
+      view of each supported ledger.
+    in_scope:
+      - Node provisioning
+      - Node health
+      - Ledger synchronisation
+      - Node diversity across locations and providers
+    out_of_scope:
+      - General hosting and cloud operations (Information Technology Management)
+      - SaaS service reliability (SaaS Platform Operations Management)
+    children:
+      - id: BC-5900.10.10
+        name: Node Fleet Provisioning
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Provisioning and configuration of nodes per supported network.
+        children: []
+      - id: BC-5900.10.20
+        name: Node Health Monitoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Monitoring of node availability, synchronisation and performance.
+        children: []
+      - id: BC-5900.10.30
+        name: Ledger Data Synchronisation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Initial and ongoing synchronisation of ledger state.
+        children: []
+      - id: BC-5900.10.40
+        name: Node Diversity Management
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Diversity of hosting locations and providers for nodes.
+        children: []
+  - id: BC-5900.20
+    name: "Validator & Sequencer Operations"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Participation in block production and ordering for the firm's own and
+      delegated stake.
+    in_scope:
+      - Validator signing operations
+      - Block production participation
+      - Slashing prevention
+      - Sequencer operation
+      - Validator performance
+    out_of_scope:
+      - Client staking terms and rewards (Digital Asset Staking Management)
+      - Custody signing keys (Digital Asset Custody Management)
+    children:
+      - id: BC-5900.20.10
+        name: Validator Key Operations
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Secure operation of validator signing keys.
+        children: []
+      - id: BC-5900.20.20
+        name: Block Production Participation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Proposal and attestation of blocks.
+        children: []
+      - id: BC-5900.20.30
+        name: Slashing Prevention Controls
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Controls preventing double-signing and other penalised behaviour.
+        children: []
+      - id: BC-5900.20.40
+        name: Sequencer Operations
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Ordering of transactions for networks operated by the firm.
+        children: []
+      - id: BC-5900.20.50
+        name: Validator Performance Monitoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Monitoring of uptime, missed duties and rewards.
+        children: []
+  - id: BC-5900.30
+    name: Network Data Access Services
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Provision of reliable access to ledger data for internal systems and
+      external consumers.
+    in_scope:
+      - Remote procedure call endpoints
+      - Ledger data indexing
+      - Historical archives
+      - Data access service levels
+    out_of_scope:
+      - "Commercial analytics and data products (Data & Information Services industry)"
+      - "Public API programmes (Developer Platform & API Ecosystem Management)"
+    children:
+      - id: BC-5900.30.10
+        name: Remote Procedure Call Endpoints
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Endpoints for reading ledger state and submitting transactions.
+        children: []
+      - id: BC-5900.30.20
+        name: Ledger Data Indexing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Indexing of ledger data for efficient queries.
+        children: []
+      - id: BC-5900.30.30
+        name: Historical Ledger Archive
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Retention of full historical ledger data.
+        children: []
+      - id: BC-5900.30.40
+        name: Data Access Service Levels
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Service levels for ledger data access.
+        children: []
+  - id: BC-5900.40
+    name: "Client Software & Network Upgrades"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Selection and timely upgrade of node client software, including
+      scheduled network upgrades.
+    in_scope:
+      - Client software diversity
+      - Version management
+      - Hard-fork readiness
+      - Test network participation
+    out_of_scope:
+      - Firm's own software release (Information Technology Management)
+      - Support decisions for contentious forks (Digital Asset Listing Management)
+    children:
+      - id: BC-5900.40.10
+        name: Client Software Diversity
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Use of multiple independent client implementations.
+        children: []
+      - id: BC-5900.40.20
+        name: Client Version Management
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Tracking and upgrading of client software versions.
+        children: []
+      - id: BC-5900.40.30
+        name: Hard Fork Readiness
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Readiness for scheduled protocol upgrades.
+        children: []
+      - id: BC-5900.40.40
+        name: Testnet Participation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Participation in test networks ahead of upgrades.
+        children: []
+  - id: BC-5900.50
+    name: Protocol Governance Participation
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      The firm's own voice in the evolution of protocols it depends on.
+    in_scope:
+      - Tracking of improvement proposals
+      - Voting with the firm's own holdings
+      - Protocol community engagement
+      - Ecosystem grant programmes
+    out_of_scope:
+      - Voting on behalf of clients (Digital Asset Custody Management)
+      - Industry association lobbying (Corporate Communications Management)
+    children:
+      - id: BC-5900.50.10
+        name: Improvement Proposal Tracking
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Tracking and impact assessment of protocol change proposals.
+        children: []
+      - id: BC-5900.50.20
+        name: Proprietary Governance Voting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Voting with the firm's own tokens on protocol decisions.
+        children: []
+      - id: BC-5900.50.30
+        name: Protocol Community Engagement
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Participation in developer and validator communities.
+        children: []
+      - id: BC-5900.50.40
+        name: Ecosystem Grant Programmes
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Grants funding development of protocols the firm relies on.
+        children: []
+  - id: BC-5900.60
+    name: "Network Incident & Resilience"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Detection of, and coordinated response to, network-level failures
+      affecting the firm.
+    in_scope:
+      - Network health surveillance
+      - Consensus failure response
+      - Coordinated network recovery
+      - Node resilience testing
+    out_of_scope:
+      - Enterprise cyber incident response (Cybersecurity Management)
+      - "Smart-contract exploits (Protocol & Smart Contract Risk Management)"
+    children:
+      - id: BC-5900.60.10
+        name: Network Health Surveillance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Monitoring of network-wide indicators such as finality delays and
+          halts.
+        children: []
+      - id: BC-5900.60.20
+        name: Consensus Failure Response
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Response to halts, forks and consensus failures.
+        children: []
+      - id: BC-5900.60.30
+        name: Coordinated Network Recovery
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Coordination with other operators to restore a network.
+        children: []
+      - id: BC-5900.60.40
+        name: Node Resilience Testing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Testing of failover and recovery of node infrastructure.
+        children: []

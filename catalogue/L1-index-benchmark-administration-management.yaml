@@ -1,0 +1,276 @@
+# Index & Benchmark Administration Management
+id: BC-5450
+name: "Index & Benchmark Administration Management"
+level: 1
+industry: Data & Information Services
+description: |
+  Design, calculation, maintenance, oversight, and orderly cessation of
+  indices and benchmarks by an administrator, so that their values are
+  representative, robust, and governed under benchmark regulation.
+references:
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD415.pdf
+  - https://eur-lex.europa.eu/eli/reg/2016/1011/oj
+  - https://eur-lex.europa.eu/eli/reg/2025/914/oj
+  - https://www.fca.org.uk/markets/benchmarks/regulation
+children:
+  - id: BC-5450.10
+    name: "Index Design & Methodology"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Indices whose objectives, construction rules, and methodologies
+      represent the market or economic reality they claim to measure.
+    in_scope:
+      - Index construction rules
+      - Climate and ESG index design
+      - Methodology consultation and review
+    out_of_scope:
+      - Methodologies for non-index derived outputs (covered under Evaluated & Derived Data Management)
+      - Index product commercial packaging (covered under Commercial Data Product Management)
+    children:
+      - id: BC-5450.10.10
+        name: Index Construction Rules
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Definition of eligibility, weighting, and calculation rules for an
+          index.
+        children: []
+      - id: BC-5450.10.20
+        name: "Climate & ESG Index Design"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Design of indices that pursue climate or ESG objectives and disclose
+          how.
+        children: []
+      - id: BC-5450.10.30
+        name: Index Methodology Consultation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Consultation of users before material index methodology changes.
+        children: []
+      - id: BC-5450.10.40
+        name: Index Methodology Review
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Periodic review of whether methodologies still meet their
+          objectives.
+        children: []
+  - id: BC-5450.20
+    name: "Index Calculation & Publication"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Accurate index values calculated and published on time, with errors
+      detected and handled under a published policy.
+    in_scope:
+      - Real-time and end-of-day calculation
+      - Index value publication
+      - Calculation error policy
+    out_of_scope:
+      - General feed and file delivery (covered under Data Delivery & Distribution Management)
+    children:
+      - id: BC-5450.20.10
+        name: Real-Time Index Calculation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Continuous calculation of index values during trading hours.
+        children: []
+      - id: BC-5450.20.20
+        name: End-of-Day Index Calculation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Calculation of closing and settlement index values.
+        children: []
+      - id: BC-5450.20.30
+        name: Index Value Publication
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Publication of official index values and levels.
+        children: []
+      - id: BC-5450.20.40
+        name: Calculation Error Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Detection, assessment, and restatement of index calculation errors
+          under a published policy.
+        children: []
+  - id: BC-5450.30
+    name: "Index Maintenance & Rebalancing"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Indices kept true to their rules as constituents, weights, and corporate
+      events change.
+    in_scope:
+      - Constituent selection and review
+      - Periodic rebalancing
+      - Corporate event adjustment
+      - Index change announcements
+    out_of_scope:
+      - Corporate action reference data (covered under Identifier & Reference Entity Management)
+    children:
+      - id: BC-5450.30.10
+        name: Constituent Selection Review
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Periodic selection and review of index constituents.
+        children: []
+      - id: BC-5450.30.20
+        name: Index Rebalancing
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Scheduled reweighting and reconstitution of indices.
+        children: []
+      - id: BC-5450.30.30
+        name: Corporate Event Index Adjustment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Adjustment of indices for corporate events affecting constituents.
+        children: []
+      - id: BC-5450.30.40
+        name: Index Change Announcement
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Advance announcement of constituent and methodology changes to
+          users.
+        children: []
+  - id: BC-5450.40
+    name: Benchmark Input Data Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Benchmark inputs that are sufficient, verifiable, and protected from
+      manipulation, including contributed submissions.
+    in_scope:
+      - Benchmark submission collection
+      - Input validation and hierarchy
+      - Expert judgement oversight
+      - Submitter conduct monitoring
+    out_of_scope:
+      - General data contributor programmes (covered under Data Sourcing & Contributor Management)
+      - Trading surveillance by market participants (covered under Capital Markets Trading Management)
+    children:
+      - id: BC-5450.40.10
+        name: Benchmark Submission Collection
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Collection of contributed submissions used to determine a benchmark.
+        children: []
+      - id: BC-5450.40.20
+        name: Benchmark Input Validation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Validation of inputs against the input hierarchy and data
+          sufficiency rules.
+        children: []
+      - id: BC-5450.40.30
+        name: Expert Judgement Oversight
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Recording and review of discretion applied in benchmark
+          determinations.
+        children: []
+      - id: BC-5450.40.40
+        name: Submitter Conduct Monitoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Monitoring of benchmark submitters against the applicable code of
+          conduct.
+        children: []
+  - id: BC-5450.50
+    name: "Benchmark Oversight & Governance"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Independent oversight, conflict-of-interest control, and accountability
+      for every benchmark the administrator provides.
+    in_scope:
+      - Oversight function
+      - Conflict of interest controls
+      - Benchmark statements
+      - Benchmark complaints
+    out_of_scope:
+      - Authorisation and supervisory relationship (covered under Information Services Regulatory Compliance Management)
+      - Enterprise-wide board governance (covered under Corporate Governance)
+    children:
+      - id: BC-5450.50.10
+        name: Benchmark Oversight Function
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Operation of an independent oversight function for benchmarks.
+        children: []
+      - id: BC-5450.50.20
+        name: Benchmark Conflict Controls
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Identification and control of conflicts of interest in benchmark
+          provision.
+        children: []
+      - id: BC-5450.50.30
+        name: Benchmark Statement Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Publication and maintenance of benchmark statements for users.
+        children: []
+      - id: BC-5450.50.40
+        name: Benchmark Complaint Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Receipt, investigation, and resolution of complaints about
+          benchmarks.
+        children: []
+  - id: BC-5450.60
+    name: "Benchmark Transition & Cessation"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Orderly change or cessation of benchmarks with minimum disruption to
+      contracts and products that reference them.
+    in_scope:
+      - Cessation planning
+      - Fallback arrangements
+      - User transition support
+    out_of_scope:
+      - Product retirement for non-benchmark data products (covered under Commercial Data Product Management)
+    children:
+      - id: BC-5450.60.10
+        name: Benchmark Cessation Planning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Planning and announcement of benchmark changes and cessation.
+        children: []
+      - id: BC-5450.60.20
+        name: Fallback Rate Provision
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Provision of fallback rates and spread adjustments where required.
+        children: []
+      - id: BC-5450.60.30
+        name: Benchmark User Transition
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Support for users moving to replacement benchmarks.
+        children: []

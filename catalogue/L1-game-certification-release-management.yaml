@@ -1,0 +1,406 @@
+# Game Certification & Release Management
+id: BC-5620
+name: "Game Certification & Release Management"
+level: 1
+industry: Gaming & Interactive Entertainment
+description: |
+  Age and content rating, market-entry licensing, platform certification,
+  release candidate and SKU management, physical and digital release, title
+  updates, and title retirement that move a finished game into players' hands
+  lawfully and to platform standards.
+references:
+  - https://globalratings.com/
+  - https://pegi.info/
+  - https://www.esrb.org/
+  - https://usk.de/en/
+  - https://www.cero.gr.jp/en/
+  - https://www.legislation.gov.au/F2023L01424/latest/text
+  - https://www.nppa.gov.cn/
+  - https://english.www.gov.cn/statecouncil/ministries/202108/30/content_WS612ce08fc6d0df57f98df640.html
+  - https://learn.microsoft.com/en-us/gaming/gdk/docs/store/policies/xr/xr017
+children:
+  - id: BC-5620.10
+    name: Game Age Rating Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Obtaining and maintaining age and content ratings for each title in
+      every market where it is offered.
+    in_scope:
+      - Rating questionnaires and rating board submissions
+      - Content descriptors including in-game purchase and random-item notices
+      - Reclassification after content changes
+      - Rating display on packaging and store pages
+    out_of_scope:
+      - "Classification of film, television, and other audiovisual content (Content Classification & Rating Management, BC-3780.10)"
+      - "Platform-level parental controls (Platform Parental & Family Controls, BC-5630.90)"
+    children:
+      - id: BC-5620.10.10
+        name: Rating Questionnaire Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Completion and maintenance of self-assessment rating questionnaires
+          used by digital storefronts.
+        children: []
+      - id: BC-5620.10.20
+        name: Rating Board Submission
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Submission of titles and evidence to national rating boards that
+          review games directly.
+        children: []
+      - id: BC-5620.10.30
+        name: Content Descriptor Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Management of content descriptors and notices for interactive
+          elements, in-game purchases, and paid random items.
+        children: []
+      - id: BC-5620.10.40
+        name: Reclassification Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Reassessment of ratings when updates or added content change a
+          title's rated content.
+        children: []
+      - id: BC-5620.10.50
+        name: Rating Display Conformance
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Correct display of ratings and descriptors on packaging, store
+          pages, and marketing.
+        children: []
+  - id: BC-5620.20
+    name: Market Entry Licensing
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Securing government approval or licences required before a game may be
+      published or operated in a market.
+    in_scope:
+      - Game publication approvals
+      - Local publishing partner arrangements
+      - Market-specific content restrictions
+      - Register of market licences
+    out_of_scope:
+      - Age rating (Game Age Rating Management, BC-5620.10)
+      - General regulatory monitoring (Compliance Management, BC-130)
+      - Foreign investment and corporate licensing (Legal Management, BC-150)
+    children:
+      - id: BC-5620.20.10
+        name: Game Publication Approval
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Applications for government approval to publish or operate a title
+          in markets that require it.
+        children: []
+      - id: BC-5620.20.20
+        name: Local Publisher Arrangements
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Arrangements with licensed local publishers or operators where
+          foreign publishers cannot publish directly.
+        children: []
+      - id: BC-5620.20.30
+        name: Market Content Restriction Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Assessment of content against market-specific prohibitions before
+          submission.
+        children: []
+      - id: BC-5620.20.40
+        name: Market Licence Register
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Record of approvals, licence numbers, conditions, and renewal dates
+          by title and market.
+        children: []
+  - id: BC-5620.30
+    name: Platform Certification Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Meeting the technical and policy requirements that platform holders set
+      before a title or update may be released on their platform.
+    in_scope:
+      - Tracking of platform requirements
+      - Pre-certification compliance testing
+      - Certification submissions, waivers, and failure remediation
+    out_of_scope:
+      - "Authoring of certification criteria by a platform operator (Platform Policy & Requirement Management, BC-5630.20)"
+      - General functional testing (Game Quality Assurance, BC-5610.80)
+    children:
+      - id: BC-5620.30.10
+        name: Platform Requirement Tracking
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Tracking of current certification requirements for every target
+          platform.
+        children: []
+      - id: BC-5620.30.20
+        name: Pre-Certification Compliance Testing
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Testing of builds against platform requirements before formal
+          submission.
+        children: []
+      - id: BC-5620.30.30
+        name: Platform Certification Submission
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Preparation, submission, and status tracking of builds sent for
+          platform certification.
+        children: []
+      - id: BC-5620.30.40
+        name: Certification Waiver Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Requests for and tracking of agreed exceptions to platform
+          requirements.
+        children: []
+      - id: BC-5620.30.50
+        name: Certification Failure Remediation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Resolution and resubmission after a build fails certification.
+        children: []
+  - id: BC-5620.40
+    name: "Release Candidate & SKU Management"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Definition of the products to be released and approval of the final
+      builds for each product.
+    in_scope:
+      - Editions, bundles, and regional SKUs
+      - Gold master approval
+      - Release package preparation
+    out_of_scope:
+      - "Internal build production (Game Build & Version Management, BC-5610.50)"
+      - Product master data outside games (Product Lifecycle Management, BC-820)
+    children:
+      - id: BC-5620.40.10
+        name: "SKU & Edition Definition"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Definition of editions, bundles, and stock-keeping units by platform
+          and region.
+        children: []
+      - id: BC-5620.40.20
+        name: Regional Variant Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Management of region-specific builds, content variants, and language
+          sets.
+        children: []
+      - id: BC-5620.40.30
+        name: Gold Master Approval
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Formal sign-off of the final build for manufacture or digital
+          release.
+        children: []
+      - id: BC-5620.40.40
+        name: Release Package Preparation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Assembly of builds, metadata, artwork, and legal text required for
+          release.
+        children: []
+  - id: BC-5620.50
+    name: Physical Game Production
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Manufacture and allocation of physical game media and packaging for
+      retail release.
+    in_scope:
+      - Disc and cartridge manufacturing orders
+      - Packaging artwork
+      - Retail allocation
+    out_of_scope:
+      - Warehousing and logistics (Supply Chain Management, BC-520)
+      - Retail sales and trade terms (Sales Management, BC-410)
+    children:
+      - id: BC-5620.50.10
+        name: Physical Media Manufacturing
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Ordering and quality control of discs, cartridges, and physical
+          codes.
+        children: []
+      - id: BC-5620.50.20
+        name: "Packaging & Insert Artwork"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Production and approval of packaging, inserts, and legally required
+          markings.
+        children: []
+      - id: BC-5620.50.30
+        name: Physical Retail Allocation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Allocation of manufactured units to retail channels and territories.
+        children: []
+  - id: BC-5620.60
+    name: Digital Release Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Publication of titles and add-on content on digital storefronts and
+      their unlock for players at launch.
+    in_scope:
+      - Storefront product listings
+      - Pre-orders and pre-loads
+      - Regional release timing
+      - Launch readiness
+    out_of_scope:
+      - "Operation of the storefront itself (Storefront Catalogue & Merchandising, BC-5630.40)"
+      - Launch marketing campaigns (Marketing Management, BC-400)
+    children:
+      - id: BC-5620.60.10
+        name: Storefront Product Listing
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Creation and maintenance of title and add-on listings on each
+          storefront.
+        children: []
+      - id: BC-5620.60.20
+        name: "Pre-Order & Pre-Load Management"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Configuration of pre-orders, pre-load windows, and pre-order
+          entitlements.
+        children: []
+      - id: BC-5620.60.30
+        name: Regional Release Timing
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Coordination of release dates and unlock times across regions and
+          platforms.
+        children: []
+      - id: BC-5620.60.40
+        name: Launch Readiness Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Cross-functional go or no-go review before a title goes live.
+        children: []
+  - id: BC-5620.70
+    name: "Title Update & Patch Release"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Release of post-launch client updates, downloadable content, and
+      hotfixes to players.
+    in_scope:
+      - Patch scheduling
+      - Downloadable content release
+      - Client hotfixes
+      - Release notes
+    out_of_scope:
+      - Server-side configuration changes (Live Configuration Management, BC-5650.40)
+      - Recertification of updates (Platform Certification Management, BC-5620.30)
+    children:
+      - id: BC-5620.70.10
+        name: Patch Release Scheduling
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Scheduling of client updates around certification lead times and
+          live events.
+        children: []
+      - id: BC-5620.70.20
+        name: Downloadable Content Release
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Release of paid and free add-on content packages.
+        children: []
+      - id: BC-5620.70.30
+        name: Client Hotfix Release
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Expedited release of urgent client fixes.
+        children: []
+      - id: BC-5620.70.40
+        name: Release Notes Publication
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Publication of player-facing notes describing update content and
+          changes.
+        children: []
+  - id: BC-5620.80
+    name: "Title Retirement & Delisting"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Orderly end of sale and end of service for titles, with fair treatment
+      of players who own them.
+    in_scope:
+      - Delisting decisions
+      - End-of-service notices
+      - Licence-expiry delisting
+      - Title preservation
+    out_of_scope:
+      - Decommissioning of game servers (Game Server Hosting Management, BC-5640.30)
+      - "Records retention policy (Information & Data Management, BC-610)"
+    children:
+      - id: BC-5620.80.10
+        name: Delisting Authorisation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Decisions to remove titles or add-ons from sale and the associated
+          commercial treatment.
+        children: []
+      - id: BC-5620.80.20
+        name: End-of-Service Player Notice
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Advance notice to players of the end of online services and its
+          effect on purchases.
+        children: []
+      - id: BC-5620.80.30
+        name: Licence Expiry Delisting
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Removal or modification of titles when licensed content rights
+          expire.
+        children: []
+      - id: BC-5620.80.40
+        name: "Title Preservation & Archive"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Archiving of final builds, source, and assets for preservation and
+          future re-release.
+        children: []

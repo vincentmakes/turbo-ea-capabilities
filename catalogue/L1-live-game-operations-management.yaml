@@ -1,0 +1,330 @@
+# Live Game Operations Management
+id: BC-5650
+name: Live Game Operations Management
+level: 1
+industry: Gaming & Interactive Entertainment
+description: |
+  Planning and running of a game after launch as a live service: content
+  roadmap, in-game events, balance tuning, live configuration, live analytics,
+  player-impacting incident coordination, and in-game player messaging.
+references:
+  - https://sre.google/sre-book/table-of-contents/
+  - https://dora.dev/
+  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
+children:
+  - id: BC-5650.10
+    name: Live Content Roadmap Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Planning of the post-launch stream of seasons, events, and content drops
+      that keep a live game fresh.
+    in_scope:
+      - Season and content calendar
+      - In-game event planning
+      - Content drop scheduling
+      - Live roadmap prioritisation
+    out_of_scope:
+      - Pre-launch production planning (Game Pre-Production Management, BC-5610.10)
+      - "Franchise planning (Game Portfolio & Franchise Strategy, BC-5600.20)"
+    children:
+      - id: BC-5650.10.10
+        name: "Season & Content Calendar"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Calendar of seasons, updates, and content beats across the live
+          year.
+        children: []
+      - id: BC-5650.10.20
+        name: In-Game Event Planning
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Planning of time-limited events, collaborations, and celebrations.
+        children: []
+      - id: BC-5650.10.30
+        name: Content Drop Scheduling
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Scheduling of new content releases against production and
+          certification lead times.
+        children: []
+      - id: BC-5650.10.40
+        name: Live Roadmap Prioritisation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Prioritisation of live content and features using player and
+          commercial evidence.
+        children: []
+  - id: BC-5650.20
+    name: In-Game Event Operations
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Running of time-limited events and modes once they are live.
+    in_scope:
+      - Event configuration
+      - Event rewards
+      - Limited-time modes
+      - Event performance review
+    out_of_scope:
+      - "Esports tournaments (League & Tournament Operations, BC-5690.20)"
+      - "Physical fan events (Events & Group Operations Management, BC-4110)"
+    children:
+      - id: BC-5650.20.10
+        name: Event Configuration
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Set-up of event rules, timings, and content in the live game.
+        children: []
+      - id: BC-5650.20.20
+        name: Event Reward Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Definition and grant of event rewards and completion tracking.
+        children: []
+      - id: BC-5650.20.30
+        name: Limited-Time Mode Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Introduction and retirement of temporary game modes.
+        children: []
+      - id: BC-5650.20.40
+        name: Event Performance Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Review of participation and outcomes after each event.
+        children: []
+  - id: BC-5650.30
+    name: "Game Balance & Tuning"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Ongoing adjustment of gameplay balance after launch to keep the game
+      fair and engaging.
+    in_scope:
+      - Balance monitoring
+      - Balance changes
+      - Difficulty and progression tuning
+      - Competitive meta assessment
+    out_of_scope:
+      - Pre-launch balance (Game Design Management, BC-5610.20)
+      - Economy balance (Virtual Economy Balance Management, BC-5660.70)
+      - "Esports rulesets (Competitive Rules & Officiating, BC-5690.50)"
+    children:
+      - id: BC-5650.30.10
+        name: Gameplay Balance Monitoring
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Monitoring of win rates, usage, and outcome data for balance issues.
+        children: []
+      - id: BC-5650.30.20
+        name: Balance Change Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Decision, testing, and communication of balance changes.
+        children: []
+      - id: BC-5650.30.30
+        name: "Difficulty & Progression Tuning"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Adjustment of difficulty curves and progression pacing.
+        children: []
+      - id: BC-5650.30.40
+        name: Competitive Meta Assessment
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Assessment of dominant strategies and their effect on competitive
+          play.
+        children: []
+  - id: BC-5650.40
+    name: Live Configuration Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Control of server-side parameters and content that change the live game
+      without a client release.
+    in_scope:
+      - Live parameters
+      - Server-side hotfixes
+      - Configuration rollback
+    out_of_scope:
+      - "Client patches (Title Update & Patch Release, BC-5620.70)"
+      - "SaaS feature flags (Software Release & Deployment Management, BC-4210)"
+    children:
+      - id: BC-5650.40.10
+        name: Live Parameter Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Change control of server-side gameplay, store, and event parameters.
+        children: []
+      - id: BC-5650.40.20
+        name: Server-Side Hotfix Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Urgent server-side fixes to gameplay or content issues.
+        children: []
+      - id: BC-5650.40.30
+        name: Configuration Rollback Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Rollback of live changes that cause player-impacting problems.
+        children: []
+  - id: BC-5650.50
+    name: Live Game Analytics
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Measurement of player engagement, retention, and behaviour in the live
+      game to inform operating decisions.
+    in_scope:
+      - Engagement and retention metrics
+      - Player segmentation
+      - Live content performance
+      - Live experiments
+      - Churn prediction
+    out_of_scope:
+      - "Collection of gameplay events (Player Data & Save Services, BC-5640.60)"
+      - "SaaS product telemetry (Product Telemetry & Experimentation Management, BC-4280)"
+      - Title profit and loss (Title Financial Performance Management, BC-5600.70)
+    children:
+      - id: BC-5650.50.10
+        name: "Engagement & Retention Metrics"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Daily, weekly, and cohort measures of player activity and retention.
+        children: []
+      - id: BC-5650.50.20
+        name: Player Segmentation Analytics
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Segmentation of players by behaviour, spend, and lifecycle stage.
+        children: []
+      - id: BC-5650.50.30
+        name: Live Content Performance Analysis
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Analysis of how new content, events, and modes perform with players.
+        children: []
+      - id: BC-5650.50.40
+        name: Live Experiment Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Controlled experiments on live game features and parameters.
+        children: []
+      - id: BC-5650.50.50
+        name: Player Churn Prediction
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Prediction of players at risk of lapsing to inform retention
+          actions.
+        children: []
+  - id: BC-5650.60
+    name: Live Service Incident Coordination
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Player-facing coordination when outages or defects disrupt the live
+      game.
+    in_scope:
+      - Player impact assessment
+      - Service status communication
+      - Make-good compensation
+      - Incident learning reviews
+    out_of_scope:
+      - Technical incident response and postmortems (SaaS Platform Operations Management, BC-4220)
+      - Enterprise crisis management (Business Continuity Management, BC-160)
+    children:
+      - id: BC-5650.60.10
+        name: Player Impact Assessment
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Assessment of how many players and which purchases or progress an
+          incident affects.
+        children: []
+      - id: BC-5650.60.20
+        name: Service Status Communication
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Timely status updates to players during disruptions.
+        children: []
+      - id: BC-5650.60.30
+        name: Incident Compensation Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Decisions on and grant of make-good compensation to affected
+          players.
+        children: []
+      - id: BC-5650.60.40
+        name: Incident Learning Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Player-impact review after incidents to prevent recurrence.
+        children: []
+  - id: BC-5650.70
+    name: In-Game Player Messaging
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Communication with players inside the game client that keeps them
+      informed without overwhelming or pressuring them.
+    in_scope:
+      - In-game announcements
+      - Segmented messaging
+      - Message frequency governance
+      - In-game surveys
+    out_of_scope:
+      - Communications outside the game (Player Communications Management, BC-5670.30)
+      - Marketing campaigns (Marketing Management, BC-400)
+    children:
+      - id: BC-5650.70.10
+        name: In-Game Announcement Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Announcements, news panels, and notices shown in the game client.
+        children: []
+      - id: BC-5650.70.20
+        name: Segmented Player Messaging
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Messages targeted to player segments and lifecycle stages.
+        children: []
+      - id: BC-5650.70.30
+        name: Message Frequency Governance
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Limits that prevent excessive or manipulative in-game messaging.
+        children: []
+      - id: BC-5650.70.40
+        name: In-Game Survey Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Surveys presented to players inside the game.
+        children: []

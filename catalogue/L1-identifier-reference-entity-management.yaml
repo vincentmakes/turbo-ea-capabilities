@@ -1,0 +1,277 @@
+# Identifier & Reference Entity Management
+id: BC-5430
+name: "Identifier & Reference Entity Management"
+level: 1
+industry: Data & Information Services
+description: |
+  Authoritative identification of the things data describes, including
+  financial instruments, legal entities, places, and classification schemes,
+  whether the provider issues the identifiers or maintains reference entities
+  and cross-references for the market.
+references:
+  - https://www.gleif.org/en/about-lei/iso-17442-the-lei-code-structure
+  - https://anna-web.org/identifiers/
+  - https://www.omg.org/spec/FIGI/
+  - https://www.iso.org/committee/6534796/x/catalogue/
+children:
+  - id: BC-5430.10
+    name: Identifier Issuance Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Fair, unique, and persistent identifiers issued to the market by the
+      provider as numbering agency, issuing organisation, or registration
+      authority.
+    in_scope:
+      - Identifier allocation rules
+      - Identifier assignment and registration
+      - Identifier lifecycle and status maintenance
+      - Registration authority obligations
+    out_of_scope:
+      - Consumption of identifiers within the enterprise (covered under Information & Data Management)
+      - Identifiers for audiovisual works (covered under Media Asset Management)
+    children:
+      - id: BC-5430.10.10
+        name: Identifier Allocation Rules
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Rules governing eligibility, uniqueness, and structure of issued
+          identifiers.
+        children: []
+      - id: BC-5430.10.20
+        name: Identifier Assignment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assignment and registration of identifiers on request or on issuance
+          events.
+        children: []
+      - id: BC-5430.10.30
+        name: Identifier Lifecycle Maintenance
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Renewal, lapse, merger, and retirement status of issued identifiers.
+        children: []
+      - id: BC-5430.10.40
+        name: Registration Authority Compliance
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Fulfilment of obligations owed to standards bodies and oversight
+          committees as an issuer.
+        children: []
+  - id: BC-5430.20
+    name: Financial Instrument Reference Data
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Complete and accurate terms, classification, and event data for
+      financial instruments supplied to the market.
+    in_scope:
+      - Instrument terms and conditions
+      - Instrument classification
+      - Corporate action event data
+      - Trading venue reference data
+    out_of_scope:
+      - Processing of corporate actions by custodians (covered under Capital Markets Operations Management)
+      - Evaluated prices (covered under Evaluated & Derived Data Management)
+    children:
+      - id: BC-5430.20.10
+        name: "Instrument Terms & Conditions"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Capture and maintenance of the descriptive terms of issued
+          instruments.
+        children: []
+      - id: BC-5430.20.20
+        name: Instrument Classification Assignment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assignment of standard classification codes and short names to
+          instruments.
+        children: []
+      - id: BC-5430.20.30
+        name: Corporate Action Event Data
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Announcement capture and maintenance of corporate action event
+          details.
+        children: []
+      - id: BC-5430.20.40
+        name: Trading Venue Reference Data
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Reference data on exchanges, trading platforms, and their listings.
+        children: []
+  - id: BC-5430.30
+    name: "Legal Entity & Corporate Linkage"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      A single, verified identity for each organisation and its family tree of
+      parents, subsidiaries, and beneficial owners.
+    in_scope:
+      - Entity identity resolution
+      - Corporate hierarchy linkage
+      - Beneficial ownership data
+      - Entity status monitoring
+    out_of_scope:
+      - The enterprise's own customer and supplier master data (covered under Information & Data Management)
+      - Know-your-customer checks by banks (covered under Banking Customer Management)
+    children:
+      - id: BC-5430.30.10
+        name: Entity Identity Resolution
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Matching of records from many sources to one verified legal entity.
+        children: []
+      - id: BC-5430.30.20
+        name: Corporate Hierarchy Linkage
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of parent, subsidiary, and branch relationships between
+          entities.
+        children: []
+      - id: BC-5430.30.30
+        name: Beneficial Ownership Data
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Capture and maintenance of ultimate beneficial ownership
+          information.
+        children: []
+      - id: BC-5430.30.40
+        name: Entity Status Monitoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Tracking of incorporation, dissolution, insolvency, and name
+          changes.
+        children: []
+  - id: BC-5430.40
+    name: "Place & Location Reference"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Authoritative reference data for places, addresses, administrative
+      areas, and observation sites.
+    in_scope:
+      - Gazetteers and place names
+      - Address reference data
+      - Administrative boundaries
+      - Observing station registry
+    out_of_scope:
+      - Map feature capture (covered under Primary Data Collection Management)
+      - Aeronautical data sets (covered under Aeronautical Information Management)
+    children:
+      - id: BC-5430.40.10
+        name: Gazetteer Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of authoritative place names and their locations.
+        children: []
+      - id: BC-5430.40.20
+        name: Address Reference Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of authoritative address records and their geocodes.
+        children: []
+      - id: BC-5430.40.30
+        name: Administrative Boundary Data
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of administrative and statistical boundary data over
+          time.
+        children: []
+      - id: BC-5430.40.40
+        name: Observing Station Registry
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Registry of observing stations and their identifiers and
+          characteristics.
+        children: []
+  - id: BC-5430.50
+    name: "Cross-Reference & Symbology Mapping"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Reliable translation between the many identifiers and symbols used for
+      the same instrument, entity, or place.
+    in_scope:
+      - Identifier cross-reference tables
+      - Ticker and symbol mapping
+      - Link confidence scoring
+    out_of_scope:
+      - Source schema mapping (covered under Data Content Operations Management)
+    children:
+      - id: BC-5430.50.10
+        name: Identifier Cross-Reference Maintenance
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of mappings between issued, public, and proprietary
+          identifiers.
+        children: []
+      - id: BC-5430.50.20
+        name: Ticker Symbology Mapping
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Mapping of venue tickers and display symbols to stable identifiers.
+        children: []
+      - id: BC-5430.50.30
+        name: Link Confidence Scoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Scoring of the confidence of each cross-reference link.
+        children: []
+  - id: BC-5430.60
+    name: Classification Scheme Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Stable, versioned classification schemes for industries, products, and
+      sectors, and their consistent assignment to entities and instruments.
+    in_scope:
+      - Industry and sector classification
+      - Classification versioning
+      - Concordance between schemes
+    out_of_scope:
+      - Enterprise taxonomies for knowledge content (covered under Knowledge Management)
+      - Retail product classification (covered under Product Information Management)
+    children:
+      - id: BC-5430.60.10
+        name: Industry Classification Assignment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assignment of industry and sector codes to entities.
+        children: []
+      - id: BC-5430.60.20
+        name: Classification Version Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Versioning and change control of classification schemes.
+        children: []
+      - id: BC-5430.60.30
+        name: Classification Concordance Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of correspondences between classification schemes and
+          versions.
+        children: []

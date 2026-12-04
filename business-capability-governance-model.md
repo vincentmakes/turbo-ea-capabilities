@@ -447,6 +447,26 @@ Where an industry reference framework exists, anchor the upper levels (L1 / L2) 
 - **PBN (RNAV/RNP), SWIM, AIXM** — performance-based navigation, system-wide information management, AIM data.
 - **COSPAS-SARSAT** — emergency beacon coordination.
 
+**Artificial Intelligence Services**
+
+- **ISO/IEC 22989:2022, ISO/IEC 23053:2022, ISO/IEC 5338:2023** — AI concepts and terminology, framework for AI systems using machine learning, and AI system life-cycle processes (capability and process anchor).
+- **ISO/IEC 42001:2023** — AI management system requirements for organisations that develop, provide, or use AI systems.
+- **ISO/IEC 42005:2025, ISO/IEC 42006:2025** — AI system impact assessment; requirements for bodies auditing and certifying AI management systems.
+- **ISO/IEC 23894:2023, NIST AI RMF 1.0 (NIST AI 100-1), NIST AI 600-1 Generative AI Profile** — AI risk management.
+- **ISO/IEC 5259 series, ISO/IEC 8183:2023** — data quality for analytics and machine learning; data life-cycle framework for AI.
+- **ISO/IEC 25059:2023, ISO/IEC TS 4213:2022, ISO/IEC TR 24027:2021, ISO/IEC 24029-2:2023** — AI system quality model, machine-learning classification performance, bias in AI systems, and robustness of neural networks.
+- **ISO/IEC 12792:2025** — transparency taxonomy of AI systems.
+- **ISO/IEC 27090, NIST AI 100-2 E2025, MITRE ATLAS, OWASP Top 10 for LLM Applications (2025), CSA AI Controls Matrix (AICM), NIST SP 800-218A** — AI-specific security threats, adversarial machine learning, AI controls, and secure development of generative and dual-use foundation models.
+- **EU AI Act (Regulation (EU) 2024/1689) as amended by the Digital Omnibus on AI (Regulation (EU) 2026/1744); General-Purpose AI Code of Practice (2025); Commission template for the public summary of training content** — principal AI regulatory regime, including general-purpose AI model obligations, transparency obligations, and high-risk AI system requirements.
+- **California SB 53 (Transparency in Frontier Artificial Intelligence Act), New York RAISE Act** — frontier-developer safety frameworks, transparency reporting, and critical safety-incident reporting.
+- **Republic of Korea AI Basic Act (in force 22 January 2026); China Interim Measures for the Administration of Generative AI Services, Measures for Labelling AI-Generated Synthetic Content, and GB 45438-2025** — national AI-provider regimes outside the EU and US.
+- **Council of Europe Framework Convention on AI (CETS No. 225), OECD AI Principles, G7 Hiroshima Process International Code of Conduct for Organizations Developing Advanced AI Systems, OECD Hiroshima AI Process Reporting Framework** — international principles and voluntary provider reporting.
+- **EU DSM Copyright Directive (EU) 2019/790 Article 4, RFC 9309 (Robots Exclusion Protocol)** — text-and-data-mining rights reservation and crawler opt-out for training content.
+- **C2PA Content Credentials technical specification** — provenance and disclosure of AI-generated media.
+- **SPDX 3.0 AI and Dataset profiles, CycloneDX (ECMA-424) machine-learning BOM, ONNX** — AI and dataset bills of materials and model interchange format.
+- **MLCommons benchmarks (MLPerf, AILuminate)** — standard performance and AI safety benchmarks.
+- **ISO/IEC 22237 series, Commission Delegated Regulation (EU) 2024/1364 under the Energy Efficiency Directive (EU) 2023/1791** — data-centre facilities and infrastructure; data-centre energy-performance reporting for AI compute.
+
 **Automotive & Mobility**
 
 - **IATF 16949 (with ISO 9001)** — automotive QMS for OEMs and tier suppliers.
@@ -508,6 +528,29 @@ Where an industry reference framework exists, anchor the upper levels (L1 / L2) 
 - **CIDX / Chem eStandards, GS1 EPCIS for chemical traceability** — chemical industry data interchange and event-based traceability.
 - **ADR / RID / IMDG Code / IATA DGR / 49 CFR 100-185** — dangerous goods transport regulation.
 - **GHG Protocol, ISCC PLUS (mass balance), ISO 14067 (product carbon footprint), TfS PCF Guideline** — GHG accounting and chemicals-specific product carbon footprint.
+
+**Data & Information Services**
+
+- **FISD (Financial Information Services Division of SIIA) Best Practice Recommendations** — voluntary market-data industry practice on non-display and derived-data use, internal administrative use, units of count and delay intervals, service levels, billing, and audit.
+- **W3C ODRL Information Model 2.2** — machine-readable expression of data licence permissions, prohibitions, and duties.
+- **ICCR / World Bank General Principles for Credit Reporting (2011) and Assessment Methodology (2013)** — international framework for credit registries, credit bureaus, and commercial credit-reporting companies.
+- **US Fair Credit Reporting Act (15 USC 1681 et seq.) and Regulation V (12 CFR 1022); Metro 2 Format (CDIA)** — consumer-reporting accuracy, permissible purpose, consumer disclosure and disputes; standard furnisher data-reporting format.
+- **IOSCO Principles for Financial Benchmarks (2013), EU Benchmarks Regulation (EU) 2016/1011 as amended by Regulation (EU) 2025/914, UK Benchmarks Regulation** — benchmark governance, methodology, input data, oversight, and administrator authorisation.
+- **MiFID II / MiFIR market-data obligations — ESMA Guidelines on market data (ESMA70-156-4263) and MiFIR review Regulation (EU) 2024/791** — reasonable-commercial-basis pricing, disaggregation, and free delayed data for trading data; consolidated tape providers.
+- **Regulation (EU) 2024/3005 on ESG rating activities** — authorisation, independence, transparency, and conduct of ESG rating providers.
+- **EU Data Act (Regulation (EU) 2023/2854) and Data Governance Act (Regulation (EU) 2022/868)** — statutory data access, sharing, and switching obligations; data-intermediation services and re-use of protected public-sector data.
+- **Open Data Directive (EU) 2019/1024, High-Value Datasets Implementing Regulation (EU) 2023/138, INSPIRE Directive 2007/2/EC** — re-use of public-sector information, mandatory high-value datasets, and spatial data infrastructure.
+- **Database Directive 96/9/EC** — copyright and sui generis protection of databases against unauthorised extraction and re-use.
+- **ISO 8000 series and ISO/IEC 25012** — data quality concepts, measurement, and data quality model.
+- **ISO 19115-1 and ISO 19157-1 (ISO/TC 211); OGC standards (WMS, WFS, OGC API, GeoPackage)** — geographic metadata, geographic data quality, and geospatial service and encoding interfaces.
+- **UN-GGIM Integrated Geospatial Information Framework (UN-IGIF)** — governance, policy, data, standards, and partnership pathways for geospatial information ecosystems.
+- **WMO Unified Data Policy (Resolution 1 (Cg-Ext(2021))), Manual on WIGOS (WMO-No. 1160), WMO Information System 2.0** — international exchange of core and recommended earth-system data, the integrated observing system, and the publish-subscribe information system.
+- **WMO Manual on Codes (WMO-No. 306) — GRIB edition 2 (FM 92) and BUFR edition 4 (FM 94); NetCDF Climate and Forecast (CF) Metadata Conventions** — meteorological, climate, and gridded environmental data formats.
+- **ISO 17442 (LEI) and the Global LEI System (GLEIF), ISO 6166 (ISIN), ISO 10383 (MIC), ISO 10962 (CFI), ISO 18774 (FISN), FIGI (OMG; ANSI X9.145)** — legal-entity and financial-instrument identification and classification.
+- **FIX Trading Community standards (FIX, FAST, Simple Binary Encoding) and ISO 20022** — financial market-data and reference-data messaging.
+- **SDMX (ISO 17369), W3C DCAT Version 3, W3C PROV** — statistical data and metadata exchange, dataset catalogue metadata, and provenance.
+- **FAIR Guiding Principles** — findable, accessible, interoperable, and reusable data stewardship.
+- **UN Fundamental Principles of Official Statistics (GA resolution 68/261) and European Statistics Code of Practice** — impartiality, professional standards, release practice, and quality of official statistics.
 
 **Oil & Gas**
 
@@ -579,6 +622,29 @@ Where an industry reference framework exists, anchor the upper levels (L1 / L2) 
 - **E.O. 13587, ICD 203** — insider threat and analytic tradecraft standards.
 - **Shipley capture management** — bid/proposal practice.
 
+**Digital Assets & Blockchain**
+
+- **MiCA — Markets in Crypto-Assets Regulation (EU) 2023/1114** — EU authorisation of crypto-asset service providers (Art. 3(1)(16) service taxonomy), issuer regimes for asset-referenced, e-money and other crypto-assets, and crypto-asset market-abuse rules.
+- **EU Transfer of Funds Regulation (EU) 2023/1113** — originator and beneficiary information accompanying transfers of funds and crypto-assets, including transfers involving self-hosted addresses.
+- **FATF Recommendations 15 and 16 and Updated Guidance for a Risk-Based Approach to Virtual Assets and Virtual Asset Service Providers (2021)** — AML/CFT obligations and the Travel Rule for virtual-asset service providers (Recommendation 16 revised June 2025).
+- **FSB Global Regulatory Framework for Crypto-Asset Activities (2023)** — high-level recommendations for crypto-asset activities and global stablecoin arrangements.
+- **IOSCO Policy Recommendations for Crypto and Digital Asset Markets (2023)** — conflicts of interest, market abuse, custody and client-asset protection, retail distribution and cross-border cooperation.
+- **CPMI-IOSCO Application of the PFMI to Stablecoin Arrangements (2022)** — financial-market-infrastructure principles applied to systemically important stablecoin arrangements.
+- **BCBS Prudential Treatment of Cryptoasset Exposures (SCO60) and cryptoasset disclosure standard** — bank capital and disclosure requirements for cryptoasset exposures (targeted review in progress).
+- **US GENIUS Act (Public Law 119-27, 2025) and OCC implementing rule** — payment-stablecoin issuer licensing, reserves, redemption and custody (OCC rule effective 18 January 2027).
+- **NYDFS 23 NYCRR Part 200 (BitLicense)** — New York licensing of virtual-currency business activity.
+- **UK FSMA 2000 (Cryptoassets) Regulations 2026 and FCA cryptoasset regime** — UK authorisation and conduct regime for cryptoasset activities (commencing 25 October 2027).
+- **Hong Kong Stablecoins Ordinance (2025) and HKMA licensing regime** — licensing and supervision of fiat-referenced stablecoin issuers.
+- **EU DORA (Reg 2022/2554)** — digital operational resilience obligations applicable to crypto-asset service providers and token issuers.
+- **CryptoCurrency Security Standard (CCSS)** — security requirements for key generation, storage, use and wallet operations in digital-asset custody systems.
+- **EEA EthTrust Security Levels Specification (Version 3)** — security certification requirements for smart contracts.
+- **ISO 22739:2024, ISO/TS 23635:2022, ISO 23257:2022 (ISO/TC 307)** — blockchain and distributed-ledger vocabulary, governance guidelines and reference architecture.
+- **AICPA 2025 Criteria for Stablecoin Reporting (Part I) and Criteria for Controls Supporting Token Operations (Part II)** — stablecoin reserve disclosure and attestation of issuer controls.
+- **FASB ASU 2023-08** — fair-value measurement and disclosure of crypto assets.
+- **OECD Crypto-Asset Reporting Framework (CARF) and EU DAC8 (Council Directive (EU) 2023/2226)** — tax reporting of crypto-asset transactions by reporting crypto-asset service providers.
+- **ISO 24165 Digital Token Identifier (DTI)** — unique identification and reference data for digital tokens.
+- **IVMS 101 (interVASP Messaging Standard)** — common data model for Travel Rule originator and beneficiary information.
+
 **Education**
 
 - **1EdTech (formerly IMS Global) — LTI, QTI, OneRoster, Caliper Analytics, Common Cartridge, Open Badges, CASE** — interoperability standards for learning platforms, assessment, rostering, learning analytics, content packaging, digital credentialing, and academic-standards/competency exchange.
@@ -610,6 +676,29 @@ Where an industry reference framework exists, anchor the upper levels (L1 / L2) 
 - **IEC 62443** — industrial automation and control system cybersecurity.
 - **IATF 16949, ISO 26262** — automotive QMS and functional safety for electronic systems supplying automotive OEMs.
 - **RoHS 2011/65/EU, REACH, WEEE 2012/19/EU, EU Battery Regulation 2023/1542, Dodd-Frank §1502 / EU Conflict Minerals 2017/821** — substance restrictions, end-of-life, and responsible sourcing.
+
+**Gaming & Interactive Entertainment**
+
+- **APQC Process Classification Framework (Cross-Industry), ITIL 4, Google SRE practices, DORA capability model** — no game-specific process or capability framework is published; these cross-industry and software-operations anchors inform the upper levels.
+- **International Age Rating Coalition (IARC) and its participating authorities (ESRB, PEGI, USK, ClassInd, Australian Classification Board, GRAC, DGSC, IGRS, GMedia)** — global age and content rating of digitally distributed games, including descriptors for in-game purchases and paid random items.
+- **CERO (Computer Entertainment Rating Organization, Japan)** — age rating of games sold in Japan, operated outside the IARC system.
+- **Guidelines for the Classification of Computer Games 2023 (Australia, F2023L01424; in force 22 September 2024)** — mandatory minimum M classification for games with in-game purchases linked to chance and R 18+ for simulated gambling.
+- **China NPPA online game publication approval and the 2021 NPPA Notice on preventing minors' addiction to online games** — market-entry approval, real-name registration, and play-time limits for minors.
+- **South Korea Game Industry Promotion Act — probability disclosure for randomised items (in force 22 March 2024)** — mandatory disclosure of odds for paid probability-based items.
+- **Japan Payment Services Act (prepaid payment instruments) and Act against Unjustifiable Premiums and Misleading Representations** — treatment of in-game currency as a prepaid payment instrument and the prohibition of complete-gacha mechanics.
+- **EU CPC Network Key Principles on In-Game Virtual Currencies (March 2025); Unfair Commercial Practices Directive 2005/29/EC, Consumer Rights Directive 2011/83/EU, Digital Content Directive (EU) 2019/770** — EU consumer-law expectations for in-game purchases and virtual currencies.
+- **EU Digital Fairness Act (Commission proposal, 11 November 2026)** — proposed EU rules on addictive design, dark patterns, and overspending practices in digital services; a proposal, not yet law.
+- **UK Principles and Guidance on Paid Loot Boxes (Ukie / DCMS Technical Working Group, July 2023)** — industry-led protections for paid loot boxes.
+- **UK Online Safety Act 2023 and Ofcom codes of practice, EU Digital Services Act (Reg (EU) 2022/2065), COPPA (16 CFR Part 312), ICO Age Appropriate Design Code** — online safety of player interaction and protection of children's data.
+- **Disruption and Harms in Gaming Framework (Fair Play Alliance / ADL, 2020; now Thriving in Games Group)** — taxonomy of disruptive player behaviour for trust-and-safety programmes.
+- **ESIC (Esports Integrity Commission) Integrity Programme — Code of Conduct, Anti-Corruption Code, Anti-Doping Code** — competitive integrity in esports.
+- **Platform holder certification requirements (published technical and policy requirements of console, PC, and mobile platform operators)** — conformance criteria for releasing titles and updates on third-party game platforms.
+- **Game Accessibility Guidelines, WCAG 2.x, US CVAA advanced communications accessibility rules (47 CFR Part 14)** — accessibility of gameplay and of in-game player communication.
+- **ISO 9241-391:2016** — reduction of photosensitive seizure risk from displayed images.
+- **ISO/IEC 25010:2023** — software product quality model.
+- **IFRS 15 / ASC 606, IAS 38, ASC 985-20** — revenue recognition for virtual items and digital sales, and capitalisation of game development costs.
+- **Khronos glTF 2.0 (ISO/IEC 12113:2022), Khronos OpenXR, OpenUSD Core Specification 1.0 (Alliance for OpenUSD)** — 3D asset delivery, XR runtime, and 3D scene interchange standards.
+- **PCI DSS** — protection of payment-card data in game and storefront commerce.
 
 **Healthcare Providers**
 

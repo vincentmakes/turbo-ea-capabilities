@@ -1,0 +1,289 @@
+# Digital Asset Financial Crime Management
+id: BC-5920
+name: Digital Asset Financial Crime Management
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Prevention and detection of money laundering, terrorist financing, sanctions
+  evasion and fraud through digital-asset services: address and transaction
+  risk analytics, Travel Rule information exchange, fraud prevention, freezing
+  and law-enforcement cooperation, and investigations and reporting.
+references:
+  - https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-rba-virtual-assets-2021.html
+  - https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html
+  - https://eur-lex.europa.eu/eli/reg/2023/1113/oj
+  - https://intervasp.org/
+  - https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.htm
+children:
+  - id: BC-5920.10
+    name: Blockchain Transaction Monitoring
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Risk analytics on on-chain flows to and from the firm's addresses.
+    in_scope:
+      - Address risk scoring
+      - Exposure to illicit sources
+      - On-chain typologies
+      - Alert triage
+    out_of_scope:
+      - Fiat transaction monitoring (Financial Crime Management)
+      - Market-abuse surveillance (Digital Asset Trading Platform Management)
+    children:
+      - id: BC-5920.10.10
+        name: Address Risk Scoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Risk scores for counterparties' addresses and clusters.
+        children: []
+      - id: BC-5920.10.20
+        name: Illicit Exposure Detection
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Detection of direct and indirect exposure to illicit sources.
+        children: []
+      - id: BC-5920.10.30
+        name: On-Chain Typology Design
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Design of detection scenarios for digital-asset laundering
+          typologies.
+        children: []
+      - id: BC-5920.10.40
+        name: On-Chain Alert Triage
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Prioritisation and disposition of on-chain monitoring alerts.
+        children: []
+  - id: BC-5920.20
+    name: Address Sanctions Screening
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Prevention of transfers to or from sanctioned addresses and entities.
+    in_scope:
+      - Sanctioned address lists
+      - Pre-transfer screening
+      - Indirect sanctions exposure
+      - Hit resolution
+    out_of_scope:
+      - Client name screening (Digital Asset Client Management)
+      - Bank sanctions screening (Financial Crime Management)
+    children:
+      - id: BC-5920.20.10
+        name: Sanctioned Address Lists
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Maintenance of lists of sanctioned addresses.
+        children: []
+      - id: BC-5920.20.20
+        name: Pre-Transfer Address Screening
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Screening of destination and source addresses before release or
+          crediting.
+        children: []
+      - id: BC-5920.20.30
+        name: Indirect Sanctions Exposure
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assessment of exposure to sanctioned parties through intermediaries.
+        children: []
+      - id: BC-5920.20.40
+        name: Address Sanctions Hit Resolution
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Investigation and decisioning of address sanctions hits.
+        children: []
+  - id: BC-5920.30
+    name: Travel Rule Compliance
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Exchange of originator and beneficiary information with other service
+      providers for digital-asset transfers.
+    in_scope:
+      - Counterparty provider discovery and due diligence
+      - Originator and beneficiary data exchange
+      - Transfers involving self-hosted addresses
+      - Remediation of missing information
+    out_of_scope:
+      - "Wire-transfer messaging (Payments & Card Management)"
+      - Proof of control of self-hosted addresses (Digital Asset Client Management)
+    children:
+      - id: BC-5920.30.10
+        name: Counterparty Provider Discovery
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Identification of the service provider on the other side of a
+          transfer.
+        children: []
+      - id: BC-5920.30.20
+        name: Counterparty Provider Due Diligence
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Due diligence on counterparty providers before exchanging data.
+        children: []
+      - id: BC-5920.30.30
+        name: "Originator & Beneficiary Data Exchange"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Transmission and receipt of required transfer information.
+        children: []
+      - id: BC-5920.30.40
+        name: Self-Hosted Transfer Controls
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Additional controls for transfers to or from self-hosted addresses.
+        children: []
+      - id: BC-5920.30.50
+        name: Missing Information Remediation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Actions when required transfer information is missing or incomplete.
+        children: []
+  - id: BC-5920.40
+    name: Digital Asset Fraud Prevention
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Protection of clients and the firm from fraud specific to digital-asset
+      accounts and transfers.
+    in_scope:
+      - Account takeover
+      - Scam-induced withdrawals
+      - Address poisoning
+      - Fraud loss recovery
+    out_of_scope:
+      - "Card and payment fraud (Payments & Card Management)"
+      - Enterprise identity and access security (Cybersecurity Management)
+    children:
+      - id: BC-5920.40.10
+        name: Client Account Takeover Prevention
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Detection and prevention of unauthorised account access.
+        children: []
+      - id: BC-5920.40.20
+        name: Scam Withdrawal Intervention
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Intervention on withdrawals likely induced by scams.
+        children: []
+      - id: BC-5920.40.30
+        name: Address Poisoning Detection
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Detection of look-alike addresses inserted to divert transfers.
+        children: []
+      - id: BC-5920.40.40
+        name: Fraud Loss Recovery
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Recovery and reimbursement decisions for fraud losses.
+        children: []
+  - id: BC-5920.50
+    name: "Asset Freezing & Law Enforcement"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Restraint of digital assets and cooperation with authorities on seizures
+      and requests.
+    in_scope:
+      - Freezing of client assets
+      - Issuer freezing of tokens
+      - Compliance with seizure orders
+      - Law-enforcement requests
+    out_of_scope:
+      - "Business decisions to pause a token (Token Issuance & Lifecycle Management)"
+      - Litigation management (Legal Management)
+    children:
+      - id: BC-5920.50.10
+        name: Client Asset Freezing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Freezing of client balances on legal or risk grounds.
+        children: []
+      - id: BC-5920.50.20
+        name: Issuer Token Freezing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Freezing of tokens at contract level by an issuer.
+        children: []
+      - id: BC-5920.50.30
+        name: Seizure Order Compliance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Transfer of seized assets to authorities under court orders.
+        children: []
+      - id: BC-5920.50.40
+        name: Digital Asset Law Enforcement Requests
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Response to information and assistance requests from authorities.
+        children: []
+  - id: BC-5920.60
+    name: "Financial Crime Investigation & Reporting"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Investigation of suspected financial crime and reporting to authorities.
+    in_scope:
+      - Cross-chain fund tracing
+      - Case investigation
+      - Suspicious transaction reports
+      - Typology intelligence sharing
+    out_of_scope:
+      - Bank suspicious activity reporting (Financial Crime Management)
+      - Market-abuse reporting (Digital Asset Trading Platform Management)
+    children:
+      - id: BC-5920.60.10
+        name: Cross-Chain Fund Tracing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Tracing of funds across addresses, networks and services.
+        children: []
+      - id: BC-5920.60.20
+        name: Financial Crime Case Investigation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Investigation and documentation of financial-crime cases.
+        children: []
+      - id: BC-5920.60.30
+        name: Suspicious Transaction Reporting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Filing of suspicious transaction reports with financial intelligence
+          units.
+        children: []
+      - id: BC-5920.60.40
+        name: Typology Intelligence Sharing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Sharing of typologies and indicators with peers and authorities.
+        children: []
