@@ -1,0 +1,180 @@
+locale: pt
+source: L1-blockchain-network-operations-management.yaml
+entries:
+  BC-5900:
+    name: Gestão de operações de redes blockchain
+    description: |
+      Operação da participação da empresa em redes de registo distribuído: nós, validadores e sequenciadores, serviços de acesso a dados do registo, software cliente e atualizações de rede, participação na governação de protocolos e resiliência ao nível da rede.
+  BC-5900.10:
+    name: Operações da infraestrutura de nós
+    description: |
+      Operação de nós completos e de arquivo que dão à empresa uma visão independente de cada registo suportado.
+    in_scope:
+      - Aprovisionamento de nós
+      - Saúde dos nós
+      - Sincronização do registo
+      - Diversidade de nós entre localizações e fornecedores
+    out_of_scope:
+      - Alojamento geral e operações na nuvem (Gestão de tecnologia de informação)
+      - Fiabilidade do serviço SaaS (Gestão de operações da plataforma SaaS)
+  BC-5900.10.10:
+    name: Aprovisionamento da frota de nós
+    description: |
+      Aprovisionamento e configuração de nós por rede suportada.
+  BC-5900.10.20:
+    name: Monitorização da saúde dos nós
+    description: |
+      Monitorização da disponibilidade, sincronização e desempenho dos nós.
+  BC-5900.10.30:
+    name: Sincronização dos dados do registo
+    description: |
+      Sincronização inicial e contínua do estado do registo.
+  BC-5900.10.40:
+    name: Gestão da diversidade de nós
+    description: |
+      Diversidade de localizações de alojamento e de fornecedores para os nós.
+  BC-5900.20:
+    name: Operações de validadores e sequenciadores
+    description: |
+      Participação na produção e ordenação de blocos para o stake próprio e delegado da empresa.
+    in_scope:
+      - Operações de assinatura de validadores
+      - Participação na produção de blocos
+      - Prevenção de slashing
+      - Operação de sequenciadores
+      - Desempenho dos validadores
+    out_of_scope:
+      - Termos e recompensas de staking de clientes (Gestão de staking de ativos digitais)
+      - Chaves de assinatura de custódia (Gestão de custódia de ativos digitais)
+  BC-5900.20.10:
+    name: Operações de chaves de validadores
+    description: |
+      Operação segura das chaves de assinatura dos validadores.
+  BC-5900.20.20:
+    name: Participação na produção de blocos
+    description: |
+      Proposta e atestação de blocos.
+  BC-5900.20.30:
+    name: Controlos de prevenção de slashing
+    description: |
+      Controlos que previnem a dupla assinatura e outros comportamentos penalizados.
+  BC-5900.20.40:
+    name: Operações de sequenciadores
+    description: |
+      Ordenação de transações para redes operadas pela empresa.
+  BC-5900.20.50:
+    name: Monitorização do desempenho dos validadores
+    description: |
+      Monitorização do tempo de atividade, deveres falhados e recompensas.
+  BC-5900.30:
+    name: Serviços de acesso a dados da rede
+    description: |
+      Disponibilização de acesso fiável aos dados do registo para sistemas internos e consumidores externos.
+    in_scope:
+      - Endpoints de chamada de procedimento remoto
+      - Indexação de dados do registo
+      - Arquivos históricos
+      - Níveis de serviço de acesso a dados
+    out_of_scope:
+      - Análises comerciais e produtos de dados (setor de Serviços de Dados e Informação)
+      - Programas de API públicas (Gestão da plataforma de desenvolvedor e ecossistema de API)
+  BC-5900.30.10:
+    name: Endpoints de chamada de procedimento remoto
+    description: |
+      Endpoints para leitura do estado do registo e submissão de transações.
+  BC-5900.30.20:
+    name: Indexação de dados do registo
+    description: |
+      Indexação dos dados do registo para consultas eficientes.
+  BC-5900.30.30:
+    name: Arquivo histórico do registo
+    description: |
+      Conservação integral dos dados históricos do registo.
+  BC-5900.30.40:
+    name: Níveis de serviço de acesso a dados
+    description: |
+      Níveis de serviço para o acesso aos dados do registo.
+  BC-5900.40:
+    name: Software cliente e atualizações de rede
+    description: |
+      Seleção e atualização atempada do software cliente dos nós, incluindo atualizações de rede programadas.
+    in_scope:
+      - Diversidade do software cliente
+      - Gestão de versões
+      - Preparação para hard forks
+      - Participação em redes de teste
+    out_of_scope:
+      - Lançamento do software próprio da empresa (Gestão de tecnologia de informação)
+      - Decisões de suporte a forks contestados (Gestão de listagem de ativos digitais)
+  BC-5900.40.10:
+    name: Diversidade do software cliente
+    description: |
+      Utilização de múltiplas implementações cliente independentes.
+  BC-5900.40.20:
+    name: Gestão de versões do software cliente
+    description: |
+      Acompanhamento e atualização das versões do software cliente.
+  BC-5900.40.30:
+    name: Preparação para hard forks
+    description: |
+      Preparação para atualizações de protocolo programadas.
+  BC-5900.40.40:
+    name: Participação em redes de teste
+    description: |
+      Participação em redes de teste antes das atualizações.
+  BC-5900.50:
+    name: Participação na governação de protocolos
+    description: |
+      Voz própria da empresa na evolução dos protocolos de que depende.
+    in_scope:
+      - Acompanhamento de propostas de melhoria
+      - Votação com as detenções próprias da empresa
+      - Envolvimento com as comunidades dos protocolos
+      - Programas de subsídios ao ecossistema
+    out_of_scope:
+      - Votação em nome de clientes (Gestão de custódia de ativos digitais)
+      - Representação de interesses através de associações do setor (Gestão das comunicações corporativas)
+  BC-5900.50.10:
+    name: Acompanhamento de propostas de melhoria
+    description: |
+      Acompanhamento e avaliação do impacto de propostas de alteração de protocolos.
+  BC-5900.50.20:
+    name: Votação de governação por conta própria
+    description: |
+      Votação com os tokens próprios da empresa em decisões sobre protocolos.
+  BC-5900.50.30:
+    name: Envolvimento com as comunidades dos protocolos
+    description: |
+      Participação em comunidades de programadores e de validadores.
+  BC-5900.50.40:
+    name: Programas de subsídios ao ecossistema
+    description: |
+      Subsídios que financiam o desenvolvimento dos protocolos de que a empresa depende.
+  BC-5900.60:
+    name: Incidentes e resiliência de rede
+    description: |
+      Deteção de falhas ao nível da rede que afetam a empresa e resposta coordenada às mesmas.
+    in_scope:
+      - Vigilância da saúde da rede
+      - Resposta a falhas de consenso
+      - Recuperação coordenada da rede
+      - Testes de resiliência dos nós
+    out_of_scope:
+      - Resposta empresarial a incidentes cibernéticos (Gestão de cibersegurança)
+      - Explorações de contratos inteligentes (Gestão de risco de protocolos e contratos inteligentes)
+  BC-5900.60.10:
+    name: Vigilância da saúde da rede
+    description: |
+      Monitorização de indicadores à escala da rede, como atrasos de finalidade e paragens.
+  BC-5900.60.20:
+    name: Resposta a falhas de consenso
+    description: |
+      Resposta a paragens, forks e falhas de consenso.
+  BC-5900.60.30:
+    name: Recuperação coordenada da rede
+    description: |
+      Coordenação com outros operadores para restabelecer uma rede.
+  BC-5900.60.40:
+    name: Testes de resiliência dos nós
+    description: |
+      Testes de failover e recuperação da infraestrutura de nós.

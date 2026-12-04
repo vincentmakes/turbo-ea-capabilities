@@ -1,0 +1,222 @@
+locale: pt
+source: L1-ai-model-inference-operations-management.yaml
+entries:
+  BC-5260:
+    name: Gestão de operações de inferência de modelos de IA
+    description: |
+      Operação dos modelos lançados como serviço de inferência em produção,
+      assegurando a capacidade, latência, débito, disponibilidade e
+      eficiência de custos de que os clientes e os produtos dependem.
+  BC-5260.10:
+    name: Gestão de capacidade de inferência
+    description: |
+      Capacidade de disponibilização para cada modelo, região e tipo de
+      implementação que acompanha a procura.
+    in_scope:
+      - Previsão da procura de disponibilização
+      - Aprovisionamento de capacidade por modelo
+      - Política de escalonamento automático
+      - Capacidade regional de disponibilização
+    out_of_scope:
+      - Alocação ao nível da frota entre investigação, treino e disponibilização (abrangida pela Gestão de infraestrutura de computação de IA)
+  BC-5260.10.10:
+    name: Previsão da procura de inferência
+    description: |
+      Previsão da procura de pedidos e tokens por modelo, segmento de
+      clientes e região.
+  BC-5260.10.20:
+    name: Aprovisionamento de capacidade de modelos
+    description: |
+      Aprovisionamento de capacidade de disponibilização para cada modelo e
+      versão.
+  BC-5260.10.30:
+    name: Política de escalonamento automático da inferência
+    description: |
+      Regras para ajustar a capacidade de disponibilização à procura.
+  BC-5260.10.40:
+    name: Capacidade regional de disponibilização
+    description: |
+      Distribuição da capacidade de disponibilização pelas regiões para
+      cumprir requisitos de latência e de residência dos dados.
+  BC-5260.20:
+    name: Engenharia de disponibilização de modelos
+    description: |
+      Execução eficiente e correta dos modelos em produção, empacotados para
+      a plataforma de disponibilização.
+    in_scope:
+      - Runtime de disponibilização
+      - Otimização do débito
+      - Cache de contexto
+      - Empacotamento para implementação
+    out_of_scope:
+      - Compressão de modelos offline (abrangida pela Gestão de desenvolvimento de modelos de IA)
+      - Engenharia de lançamentos genérica (abrangida pela Gestão de lançamento e implementação de software)
+  BC-5260.20.10:
+    name: Gestão do runtime de disponibilização
+    description: |
+      Manutenção do runtime que executa os modelos em produção.
+  BC-5260.20.20:
+    name: Otimização do débito de inferência
+    description: |
+      Aumento dos tokens disponibilizados por acelerador sem perda de
+      qualidade.
+  BC-5260.20.30:
+    name: Gestão da cache de contexto
+    description: |
+      Reutilização de contexto já calculado entre pedidos para reduzir a
+      latência e o custo.
+  BC-5260.20.40:
+    name: Empacotamento de modelos para implementação
+    description: |
+      Empacotamento dos modelos lançados em artefactos de disponibilização
+      implementáveis.
+  BC-5260.30:
+    name: Gestão de tráfego de inferência
+    description: |
+      Encaminhamento e admissão de pedidos para que cada um chegue ao modelo
+      e à região corretos e a capacidade seja partilhada de acordo com o
+      segmento e a prioridade do cliente.
+    in_scope:
+      - Encaminhamento de pedidos
+      - Aplicação de limites de taxa
+      - Níveis de prioridade
+      - Rejeição controlada de carga
+    out_of_scope:
+      - Definição comercial de níveis e limites (abrangida pela Gestão da oferta de serviços de IA)
+      - Chaves de API e credenciais de desenvolvedor (abrangidas pela Gestão da plataforma de desenvolvedor e ecossistema de API)
+  BC-5260.30.10:
+    name: Encaminhamento de pedidos a modelos
+    description: |
+      Encaminhamento de pedidos entre modelos, versões e regiões.
+  BC-5260.30.20:
+    name: Aplicação de limites de taxa
+    description: |
+      Aplicação de limites de pedidos e tokens por cliente e por nível.
+  BC-5260.30.30:
+    name: Gestão de prioridades de tráfego
+    description: |
+      Priorização das classes de tráfego quando a capacidade é limitada.
+  BC-5260.30.40:
+    name: Gestão da rejeição controlada de carga
+    description: |
+      Rejeição controlada do excesso de carga para proteger a saúde global
+      do serviço.
+  BC-5260.40:
+    name: Gestão da fiabilidade da inferência
+    description: |
+      Serviço de inferência fiável que cumpre os seus objetivos, implementa
+      alterações de modelos de forma segura e recupera rapidamente de
+      falhas.
+    in_scope:
+      - Objetivos de nível de serviço da inferência
+      - Implementação de modelos na disponibilização
+      - Failover
+      - Resposta a incidentes de inferência
+    out_of_scope:
+      - Prática genérica de SRE e observabilidade (abrangida pela Gestão de operações da plataforma SaaS)
+      - Incidentes de segurança (abrangidos pela Gestão de segurança e alinhamento de IA)
+  BC-5260.40.10:
+    name: Objetivos de nível de serviço da inferência
+    description: |
+      Definição e acompanhamento de objetivos de disponibilidade e latência
+      para a disponibilização.
+  BC-5260.40.20:
+    name: Gestão da implementação de modelos
+    description: |
+      Implementação progressiva e reversão de versões de modelos na
+      disponibilização.
+  BC-5260.40.30:
+    name: Gestão de failover da disponibilização
+    description: |
+      Transferência do tráfego entre clusters e regiões em caso de
+      perturbação.
+  BC-5260.40.40:
+    name: Resposta a incidentes de inferência
+    description: |
+      Resposta a incidentes do serviço de inferência e recuperação dos
+      mesmos.
+  BC-5260.50:
+    name: Monitorização da qualidade da inferência
+    description: |
+      Confiança de que os resultados disponibilizados correspondem à
+      qualidade do modelo lançado e não regridem em produção.
+    in_scope:
+      - Verificação da correção da disponibilização
+      - Monitorização da qualidade dos resultados
+      - Deteção de regressões
+    out_of_scope:
+      - Avaliação prévia ao lançamento (abrangida pela Gestão de avaliação de modelos de IA)
+      - Deteção de utilização indevida (abrangida pela Gestão de políticas de utilização e utilização indevida de IA)
+  BC-5260.50.10:
+    name: Verificação da correção da disponibilização
+    description: |
+      Verificação de que a disponibilização em produção reproduz os
+      resultados do modelo de referência.
+  BC-5260.50.20:
+    name: Monitorização da qualidade dos resultados
+    description: |
+      Monitorização ao longo do tempo dos sinais de qualidade dos resultados
+      em produção.
+  BC-5260.50.30:
+    name: Deteção de regressões na inferência
+    description: |
+      Deteção de regressões de qualidade introduzidas por alterações na
+      disponibilização.
+  BC-5260.60:
+    name: Eficiência de custos da inferência
+    description: |
+      Custo de disponibilização por unidade de resultado que mantém as ofertas
+      do fornecedor economicamente viáveis.
+    in_scope:
+      - Custo por token
+      - Utilização da disponibilização
+      - Programa de eficiência da inferência
+    out_of_scope:
+      - Fixação de preços (abrangida pela Gestão de tarifação e pela Gestão da oferta de serviços de IA)
+      - Faturação (abrangida pela Gestão de faturação e receita de subscrições)
+  BC-5260.60.10:
+    name: Gestão do custo por token
+    description: |
+      Medição e gestão do custo de disponibilização por token, por modelo e
+      por implementação.
+  BC-5260.60.20:
+    name: Gestão da utilização da disponibilização
+    description: |
+      Gestão da utilização dos aceleradores nos clusters de
+      disponibilização.
+  BC-5260.60.30:
+    name: Programa de eficiência da inferência
+    description: |
+      Portefólio de melhorias que reduzem o custo de disponibilização.
+  BC-5260.70:
+    name: Ambientes de implementação da inferência
+    description: |
+      Operação dos modelos em cada ambiente oferecido pelo fornecedor, desde
+      a disponibilização partilhada multi-tenant até implementações
+      dedicadas, alojadas por parceiros e sujeitas a requisitos de
+      residência.
+    in_scope:
+      - Ambiente de disponibilização partilhado
+      - Ambientes de capacidade dedicada
+      - Implementações em clouds de parceiros
+      - Residência dos dados de inferência
+    out_of_scope:
+      - Conceção contratual das ofertas de implementação (abrangida pela Gestão da oferta de serviços de IA)
+      - Configuração de tenants de aplicações SaaS (abrangida pela Gestão de tenants SaaS)
+  BC-5260.70.10:
+    name: Ambiente de inferência partilhado
+    description: |
+      Operação do ambiente de disponibilização multi-tenant.
+  BC-5260.70.20:
+    name: Ambientes de capacidade dedicada
+    description: |
+      Operação de capacidade reservada a clientes individuais.
+  BC-5260.70.30:
+    name: Operações de implementação em clouds de parceiros
+    description: |
+      Operação de modelos alojados em plataformas cloud de parceiros.
+  BC-5260.70.40:
+    name: Residência dos dados de inferência
+    description: |
+      Manutenção do processamento e dos dados de inferência dentro das
+      jurisdições exigidas.

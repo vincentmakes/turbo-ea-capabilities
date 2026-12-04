@@ -1,0 +1,221 @@
+locale: pt
+source: L1-ai-service-offering-management.yaml
+entries:
+  BC-5270:
+    name: Gestão da oferta de serviços de IA
+    description: |
+      Definição, empacotamento e ciclo de vida das ofertas de IA do
+      fornecedor, abrangendo famílias e versões de modelos, níveis de acesso,
+      opções de personalização e implementação, termos de licenciamento e
+      canais de distribuição, desde o lançamento até à descontinuação e à
+      retirada.
+  BC-5270.10:
+    name: Gestão do portefólio de ofertas de IA
+    description: |
+      Portefólio coerente de ofertas de IA posicionado face às necessidades
+      dos clientes e ao mercado.
+    in_scope:
+      - Estratégia do portefólio de ofertas
+      - Posicionamento das linhas de modelos
+      - Roteiro de ofertas
+      - Análise do posicionamento no mercado
+    out_of_scope:
+      - Estratégia corporativa (abrangida pela Gestão estratégica)
+      - Fixação de preços (abrangida pela Gestão de tarifação)
+      - Metas de capacidade dos modelos (abrangidas pela Gestão de desenvolvimento de modelos de IA)
+  BC-5270.10.10:
+    name: Estratégia do portefólio de ofertas
+    description: |
+      Estratégia para o mix de modelos, níveis e opções de implementação
+      oferecidos.
+  BC-5270.10.20:
+    name: Posicionamento das linhas de modelos
+    description: |
+      Posicionamento de cada linha de modelos por capacidade, velocidade e
+      custo.
+  BC-5270.10.30:
+    name: Gestão do roteiro de ofertas
+    description: |
+      Roteiro de lançamentos, atualizações e retiradas planeados.
+  BC-5270.10.40:
+    name: Análise do posicionamento no mercado
+    description: |
+      Análise das ofertas do fornecedor face às alternativas do mercado.
+  BC-5270.20:
+    name: Ciclo de vida da disponibilidade de modelos
+    description: |
+      Disponibilidade previsível de cada versão de modelo para os clientes,
+      desde o lançamento até à retirada, com migração ordenada quando os
+      modelos são substituídos.
+    in_scope:
+      - Prontidão para o lançamento
+      - Disponibilidade de versões e aliases
+      - Calendários de descontinuação
+      - Retirada e migração de clientes
+    out_of_scope:
+      - Decisões de segurança para implementação (abrangidas pela Gestão de segurança e alinhamento de IA)
+      - Mecânica de implementação na disponibilização (abrangida pela Gestão de operações de inferência de modelos de IA)
+  BC-5270.20.10:
+    name: Prontidão para o lançamento de modelos
+    description: |
+      Verificações de prontidão comercial antes de um modelo ficar disponível
+      para os clientes.
+  BC-5270.20.20:
+    name: Disponibilidade de versões de modelos
+    description: |
+      Gestão das versões e aliases disponíveis em cada canal.
+  BC-5270.20.30:
+    name: Calendarização da descontinuação de modelos
+    description: |
+      Anúncio e calendarização das descontinuações de modelos com o
+      pré-aviso exigido.
+  BC-5270.20.40:
+    name: Retirada e migração de modelos
+    description: |
+      Retirada de modelos e apoio aos clientes na migração para os modelos
+      sucessores.
+  BC-5270.30:
+    name: Conceção de níveis de acesso e direitos
+    description: |
+      Definição dos níveis de acesso através dos quais os clientes utilizam
+      os modelos e dos direitos que cada nível confere.
+    in_scope:
+      - Definição de níveis de acesso
+      - Conceção de limites de utilização
+      - Direitos de acesso a funcionalidades de modelos
+    out_of_scope:
+      - Contratação de subscrições e aplicação de direitos em tempo de execução (abrangidas pela Gestão do ciclo de vida da subscrição)
+      - Medição da utilização e faturação (abrangidas pela Gestão de faturação e receita de subscrições)
+  BC-5270.30.10:
+    name: Definição de níveis de acesso
+    description: |
+      Definição dos níveis de acesso para consumidores, desenvolvedores e
+      empresas.
+  BC-5270.30.20:
+    name: Conceção de limites de utilização
+    description: |
+      Conceção dos limites e franquias de utilização por nível.
+  BC-5270.30.30:
+    name: Direitos de acesso a funcionalidades de modelos
+    description: |
+      Definição dos modelos e das funcionalidades de modelos incluídos em
+      cada nível.
+  BC-5270.40:
+    name: Serviços de personalização de modelos
+    description: |
+      Ofertas que adaptam os modelos do fornecedor ao domínio, aos dados e
+      às tarefas de um cliente.
+    in_scope:
+      - Ajuste fino para clientes
+      - Programas de modelos personalizados
+      - Fundamentação no conhecimento do cliente
+      - Apoio à avaliação para clientes
+    out_of_scope:
+      - Pós-treino próprio do fornecedor (abrangido pela Gestão de desenvolvimento de modelos de IA)
+      - Adoção e saúde dos clientes (abrangidas pela Gestão de sucesso do cliente)
+  BC-5270.40.10:
+    name: Serviço de ajuste fino para clientes
+    description: |
+      Oferta através da qual os clientes fazem o ajuste fino de modelos com
+      os seus próprios dados.
+  BC-5270.40.20:
+    name: Programa de modelos personalizados
+    description: |
+      Projetos de desenvolvimento de modelos à medida para clientes
+      estratégicos.
+  BC-5270.40.30:
+    name: Fundamentação no conhecimento empresarial
+    description: |
+      Ofertas que fundamentam as respostas dos modelos no conteúdo do
+      cliente.
+  BC-5270.40.40:
+    name: Apoio à avaliação para clientes
+    description: |
+      Apoio aos clientes para avaliarem modelos nas suas próprias tarefas.
+  BC-5270.50:
+    name: Implementação privada e soberana
+    description: |
+      Ofertas de implementação para clientes que necessitam de uma utilização
+      dedicada, isolada ou circunscrita a uma jurisdição dos modelos do
+      fornecedor.
+    in_scope:
+      - Ofertas de implementação dedicada
+      - Ofertas de implementação soberana e governamental
+      - Opções de compromisso de retenção de dados
+    out_of_scope:
+      - Operação destes ambientes (abrangida pela Gestão de operações de inferência de modelos de IA)
+      - Isolamento de tenants em aplicações SaaS (abrangido pela Gestão de tenants SaaS)
+  BC-5270.50.10:
+    name: Oferta de implementação dedicada
+    description: |
+      Ofertas que proporcionam aos clientes capacidade de modelos isolada e
+      dedicada.
+  BC-5270.50.20:
+    name: Oferta de implementação soberana
+    description: |
+      Ofertas que cumprem requisitos de soberania nacional e de segurança
+      governamental.
+  BC-5270.50.30:
+    name: Opções de compromisso de retenção de dados
+    description: |
+      Opções contratuais que limitam a retenção e a utilização das entradas
+      e dos resultados dos clientes.
+  BC-5270.60:
+    name: Gestão do licenciamento de modelos
+    description: |
+      Termos de licença ao abrigo dos quais os modelos e os seus resultados
+      podem ser utilizados, e garantia de que os licenciados os respeitam.
+    in_scope:
+      - Conceção de licenças de pesos abertos
+      - Licenciamento comercial de pesos
+      - Termos de direitos sobre os resultados e de indemnização
+      - Conformidade dos licenciados
+    out_of_scope:
+      - Patentes e marcas (abrangidas pela Gestão da propriedade intelectual)
+      - Licenças de entrada de conteúdo de treino (abrangidas pela Gestão de dados de treino de IA)
+  BC-5270.60.10:
+    name: Conceção de licenças de pesos abertos
+    description: |
+      Conceção da licença e das restrições de utilização associadas aos
+      pesos disponibilizados abertamente.
+  BC-5270.60.20:
+    name: Licenciamento comercial de pesos
+    description: |
+      Licenciamento de pesos de modelos a parceiros para utilização local ou
+      integrada.
+  BC-5270.60.30:
+    name: Termos de direitos sobre resultados e indemnização
+    description: |
+      Termos que regem a titularidade dos resultados e as indemnizações
+      oferecidas aos clientes.
+  BC-5270.60.40:
+    name: Monitorização da conformidade dos licenciados
+    description: |
+      Monitorização de que os licenciados utilizam os modelos dentro dos
+      termos da licença.
+  BC-5270.70:
+    name: Gestão de canais de distribuição de IA
+    description: |
+      Disponibilidade dos modelos do fornecedor através de plataformas de
+      parceiros e de acordos de integração.
+    in_scope:
+      - Distribuição através de plataformas cloud
+      - Parcerias de modelos integrados
+      - Capacitação de parceiros de canal
+    out_of_scope:
+      - Portal de desenvolvedores, SDK e listagens em marketplaces de software (abrangidos pela Gestão da plataforma de desenvolvedor e ecossistema de API)
+      - Vendas diretas (abrangidas pela Gestão de vendas)
+  BC-5270.70.10:
+    name: Distribuição através de plataformas cloud
+    description: |
+      Disponibilidade dos modelos através de plataformas cloud de terceiros.
+  BC-5270.70.20:
+    name: Parcerias de modelos integrados
+    description: |
+      Parcerias que integram os modelos do fornecedor em produtos e
+      dispositivos de parceiros.
+  BC-5270.70.30:
+    name: Capacitação de parceiros de canal de IA
+    description: |
+      Capacitação dos parceiros de canal para venderem e suportarem as
+      ofertas.
