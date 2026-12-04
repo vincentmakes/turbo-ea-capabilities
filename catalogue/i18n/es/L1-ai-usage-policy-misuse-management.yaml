@@ -1,0 +1,204 @@
+locale: es
+source: L1-ai-usage-policy-misuse-management.yaml
+entries:
+  BC-5280:
+    name: Gestión de la política de uso y el uso indebido de la IA
+    description: |
+      Definición y aplicación de la forma en que los clientes y los usuarios
+      finales pueden utilizar los servicios de IA del proveedor, detectando,
+      investigando y actuando frente al uso indebido para que los servicios no
+      se utilicen para causar daños.
+  BC-5280.10:
+    name: Gestión de la política de uso
+    description: |
+      Normas claras y actualizadas sobre los usos permitidos y prohibidos de los
+      servicios de IA del proveedor.
+    in_scope:
+      - Política de uso aceptable
+      - Políticas para casos de uso sensibles
+      - Excepciones de uso permitido
+      - Comunicación de la política
+    out_of_scope:
+      - Comportamiento de rechazo del modelo (cubierto por Gestión de la seguridad y la alineación de la IA)
+      - Redacción de las condiciones del servicio (cubierta por Gestión jurídica)
+  BC-5280.10.10:
+    name: Definición de la política de uso aceptable
+    description: |
+      Definición de los usos permitidos y prohibidos de los servicios.
+  BC-5280.10.20:
+    name: Políticas para casos de uso sensibles
+    description: |
+      Normas específicas para dominios de alto riesgo como la salud, las
+      elecciones y los menores.
+  BC-5280.10.30:
+    name: Excepciones de uso permitido
+    description: |
+      Aprobación de usos que de otro modo estarían restringidos para clientes y
+      finalidades verificados.
+  BC-5280.10.40:
+    name: Comunicación de la política de uso
+    description: |
+      Comunicación de las políticas de uso y de sus cambios a clientes y
+      usuarios.
+  BC-5280.20:
+    name: Verificación de casos de uso de clientes
+    description: |
+      Garantía de que los clientes que solicitan acceso, especialmente a usos
+      de alto riesgo, son quienes dicen ser y pretenden un uso legítimo.
+    in_scope:
+      - Verificación de la identidad de los clientes
+      - Revisión de casos de uso de alto riesgo
+      - Revisión continua del riesgo de los clientes
+    out_of_scope:
+      - Diligencia debida de integridad de terceros (cubierta por Gestión del cumplimiento)
+      - Identidad y acceso de clientes para aplicaciones (cubiertos por Gestión de ciberseguridad)
+  BC-5280.20.10:
+    name: Verificación de la identidad de los clientes
+    description: |
+      Verificación de la identidad de los clientes para el acceso a los
+      servicios.
+  BC-5280.20.20:
+    name: Revisión de casos de uso de alto riesgo
+    description: |
+      Revisión y aprobación de las aplicaciones de clientes en dominios de alto
+      riesgo.
+  BC-5280.20.30:
+    name: Revisión continua del riesgo de los clientes
+    description: |
+      Reevaluación periódica del riesgo de los clientes a medida que evoluciona
+      su uso.
+  BC-5280.30:
+    name: Detección del uso indebido
+    description: |
+      Detección oportuna del uso indebido de los servicios en cuentas,
+      aplicaciones y campañas coordinadas.
+    in_scope:
+      - Monitoreo de señales de uso indebido
+      - Detección de abusos coordinados
+      - Detección de cuentas fraudulentas
+      - Inteligencia de amenazas de uso indebido
+    out_of_scope:
+      - Ataques a los modelos y sistemas del proveedor (cubiertos por Gestión de la ciberseguridad de modelos de IA)
+      - Monitoreo de la calidad de las salidas en producción (cubierto por Gestión de operaciones de inferencia de modelos de IA)
+  BC-5280.30.10:
+    name: Monitoreo de señales de uso indebido
+    description: |
+      Monitoreo de las señales de uso que indican infracciones de la política.
+  BC-5280.30.20:
+    name: Detección de abusos coordinados
+    description: |
+      Detección de campañas coordinadas como operaciones de influencia y
+      estafas.
+  BC-5280.30.30:
+    name: Detección de cuentas fraudulentas
+    description: |
+      Detección de cuentas fraudulentas, evasivas o reincidentes.
+  BC-5280.30.40:
+    name: Inteligencia de amenazas de uso indebido
+    description: |
+      Inteligencia sobre los actores y métodos que buscan hacer un uso indebido
+      de los servicios de IA.
+  BC-5280.40:
+    name: Investigación del uso indebido
+    description: |
+      Investigación basada en evidencias de los presuntos usos indebidos e
+      intercambio de conclusiones con otros actores del sector.
+    in_scope:
+      - Gestión de casos de uso indebido
+      - Análisis de investigación
+      - Intercambio de información sobre amenazas en el sector
+    out_of_scope:
+      - Investigaciones de conducta de empleados (cubiertas por Gestión del cumplimiento)
+      - Litigios (cubiertos por Gestión jurídica)
+  BC-5280.40.10:
+    name: Gestión de casos de uso indebido
+    description: |
+      Gestión de los casos de uso indebido desde la clasificación inicial hasta
+      el cierre.
+  BC-5280.40.20:
+    name: Análisis de investigación del uso indebido
+    description: |
+      Análisis de la actividad de las cuentas y del contenido para establecer
+      el uso indebido.
+  BC-5280.40.30:
+    name: Intercambio de información sobre amenazas en el sector
+    description: |
+      Intercambio de indicadores de uso indebido con otros proveedores y
+      plataformas.
+  BC-5280.50:
+    name: Aplicación de medidas de uso y apelaciones
+    description: |
+      Actuación proporcionada y coherente frente a las infracciones de la
+      política, con una vía de apelación justa.
+    in_scope:
+      - Medidas de aplicación
+      - Apelaciones
+      - Aplicación de medidas en plataformas derivadas
+    out_of_scope:
+      - Resolución de contratos y litigios contractuales (cubiertos por Gestión jurídica)
+  BC-5280.50.10:
+    name: Gestión de medidas de aplicación
+    description: |
+      Aplicación de advertencias, restricciones, suspensiones y cancelaciones.
+  BC-5280.50.20:
+    name: Apelaciones contra medidas de aplicación
+    description: |
+      Revisión de las apelaciones de clientes y usuarios contra las decisiones
+      de aplicación de medidas.
+  BC-5280.50.30:
+    name: Aplicación de medidas en plataformas derivadas
+    description: |
+      Aplicación de medidas frente a las infracciones que se producen en
+      aplicaciones creadas por los clientes.
+  BC-5280.60:
+    name: Notificación de salidas dañinas
+    description: |
+      Recepción de denuncias de salidas dañinas y cumplimiento de la
+      notificación obligatoria a las autoridades.
+    in_scope:
+      - Denuncias de daños de usuarios
+      - Notificaciones sobre la seguridad infantil
+      - Respuesta ante imágenes íntimas no consentidas
+    out_of_scope:
+      - Incidentes de seguridad graves y su notificación (cubiertos por Gestión de la seguridad y la alineación de la IA)
+  BC-5280.60.10:
+    name: Recepción de denuncias de daños de usuarios
+    description: |
+      Recepción y clasificación de las denuncias de salidas dañinas
+      presentadas por usuarios y terceros.
+  BC-5280.60.20:
+    name: Notificaciones sobre la seguridad infantil
+    description: |
+      Notificación de material de abuso sexual infantil y de explotación
+      infantil a los organismos competentes.
+  BC-5280.60.30:
+    name: Respuesta ante imágenes no consentidas
+    description: |
+      Respuesta a las denuncias de imágenes íntimas o sexuales no consentidas.
+  BC-5280.70:
+    name: Gestión de solicitudes legales
+    description: |
+      Respuesta lícita y coherente a las solicitudes de las autoridades de
+      datos sobre los usuarios de los servicios.
+    in_scope:
+      - Solicitudes de las fuerzas del orden
+      - Solicitudes de divulgación de emergencia
+      - Solicitudes de datos gubernamentales
+    out_of_scope:
+      - Requerimientos de supervisión y regulatorios (cubiertos por Gestión del cumplimiento normativo y la transparencia de la IA)
+      - Exhibición de pruebas en litigios (cubierta por Gestión jurídica)
+  BC-5280.70.10:
+    name: Solicitudes de las fuerzas del orden al servicio de IA
+    description: |
+      Revisión y respuesta a las solicitudes de datos de usuarios por parte de
+      las fuerzas del orden.
+  BC-5280.70.20:
+    name: Solicitudes de divulgación de emergencia
+    description: |
+      Respuesta a solicitudes de emergencia que implican un riesgo inminente
+      para la vida.
+  BC-5280.70.30:
+    name: Solicitudes de datos gubernamentales
+    description: |
+      Revisión de las solicitudes de datos por motivos de seguridad nacional y
+      otras solicitudes gubernamentales.

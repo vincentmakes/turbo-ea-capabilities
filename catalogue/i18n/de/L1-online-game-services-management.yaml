@@ -1,0 +1,251 @@
+locale: de
+source: L1-online-game-services-management.yaml
+entries:
+  BC-5640:
+    name: Online-Spieledienste-Management
+    description: |
+      Spielerkonten und Identität, Matchmaking, Spieleserver-Hosting,
+      Crossplay und plattformübergreifender Fortschritt, soziale
+      Funktionen, Spielerdaten und Spielstände sowie
+      Cloud-Gaming-Streaming, die gemeinsames Online-Spielen
+      ermöglichen.
+  BC-5640.10:
+    name: Spielerkonto- und Identitätsdienste
+    description: |
+      Anlage und Lebenszyklus von Spielerkonten und deren Verknüpfung
+      über Plattformen und Titel hinweg.
+    in_scope:
+      - Kontoregistrierung
+      - Plattformübergreifende Kontoverknüpfung
+      - Spielerprofile
+      - Kontowiederherstellung
+      - Anfragen zu Spielerdatenrechten
+    out_of_scope:
+      - Identitäten der Belegschaft im Unternehmen (Cybersicherheitsmanagement, BC-620)
+      - Erkennung von Kontoübernahmen (Verhinderung von Konto- und Ökonomiemissbrauch im Spiel, BC-5680.50)
+      - Datenschutzrichtlinie und -Governance (Compliance-Management, BC-130)
+  BC-5640.10.10:
+    name: Spielerkontoregistrierung
+    description: |
+      Anlage von Spielerkonten einschließlich Altersabfrage und Annahme
+      der Nutzungsbedingungen.
+  BC-5640.10.20:
+    name: Plattformübergreifende Kontoverknüpfung
+    description: |
+      Verknüpfung der Plattformkonten eines Spielers mit einem einzigen
+      Publisher-Konto.
+  BC-5640.10.30:
+    name: Spielerprofil-Management
+    description: |
+      Spielernamen, Avatare, Einstellungen und Sichtbarkeit von
+      Profilen.
+  BC-5640.10.40:
+    name: Kontowiederherstellungsdienste
+    description: |
+      Wiederherstellung des Kontozugangs nach Verlust von Zugangsdaten.
+  BC-5640.10.50:
+    name: Anfragen zu Spielerdatenrechten
+    description: |
+      Erfüllung von Spieleranfragen auf Auskunft, Berichtigung, Export
+      oder Löschung von Kontodaten.
+  BC-5640.20:
+    name: Matchmaking- und Sitzungsdienste
+    description: |
+      Zusammenführung von Spielern zu fairen, zeitnahen Matches und
+      Spielsitzungen.
+    in_scope:
+      - Skill-Rating
+      - Matchmaking-Regeln
+      - Lobbys und Gruppen
+      - Sitzungszuweisung
+    out_of_scope:
+      - Wettbewerbsregeln für organisierten E-Sport (Wettbewerbsregeln und Schiedsrichterwesen, BC-5690.50)
+      - Kapazität der Serverflotte (Spieleserver-Hosting-Management, BC-5640.30)
+  BC-5640.20.10:
+    name: Skill-Rating-Management
+    description: |
+      Berechnung und Pflege von Spielstärke- und Ranglistenbewertungen
+      der Spieler.
+  BC-5640.20.20:
+    name: Matchmaking-Regelmanagement
+    description: |
+      Regeln, die Match-Qualität, Wartezeit, Latenz und
+      Gruppenzusammensetzung ausbalancieren.
+  BC-5640.20.30:
+    name: Lobby- und Gruppendienste
+    description: |
+      Zusammenführung von Spielern zu Gruppen und Lobbys vor dem Match.
+  BC-5640.20.40:
+    name: Zuweisung von Spielsitzungen
+    description: |
+      Zuweisung gematchter Spieler zu Spielsitzungen und Servern.
+  BC-5640.30:
+    name: Spieleserver-Hosting-Management
+    description: |
+      Bereitstellung und Betrieb der Serverkapazität, auf der
+      Online-Spielsitzungen laufen.
+    in_scope:
+      - Flotten dedizierter Server
+      - Regionale Serverplatzierung
+      - Prognose der Serverkapazität
+      - Rollout von Server-Builds
+      - Stilllegung von Servern
+    out_of_scope:
+      - Service-Zuverlässigkeit, Vorfallsreaktion und Disaster-Recovery-Praxis (SaaS-Plattformbetrieb Management, BC-4220)
+      - Unternehmensinfrastruktur (Informationstechnologiemanagement, BC-600)
+  BC-5640.30.10:
+    name: Management der Flotte dedizierter Server
+    description: |
+      Skalierung und Zustand der Spieleserverflotte über
+      Hosting-Anbieter hinweg.
+  BC-5640.30.20:
+    name: Regionale Serverplatzierung
+    description: |
+      Platzierung von Servern nach Region, um Latenz- und
+      Datenresidenzanforderungen zu erfüllen.
+  BC-5640.30.30:
+    name: Prognose der Serverkapazität
+    description: |
+      Prognose der Nachfrage gleichzeitig aktiver Spieler rund um
+      Launches und Live-Events.
+  BC-5640.30.40:
+    name: Rollout von Server-Builds
+    description: |
+      Ausrollen von Server-Builds im Gleichschritt mit Client-Releases.
+  BC-5640.30.50:
+    name: Stilllegung von Servern
+    description: |
+      Abwicklung von Servern und Online-Funktionen bei
+      Betriebseinstellung.
+  BC-5640.40:
+    name: Crossplay- und Cross-Progression-Dienste
+    description: |
+      Ermöglichung des gemeinsamen Spiels über Plattformen hinweg sowie
+      Erhalt von Fortschritt und Käufen beim Wechsel zwischen
+      Plattformen.
+    in_scope:
+      - Plattformübergreifendes Spielen
+      - Synchronisierung des Spielfortschritts
+      - Plattformübergreifender Berechtigungsabgleich
+      - Konformität mit Crossplay-Richtlinien
+    out_of_scope:
+      - Ledger für Gegenstände und Währungen (Management virtueller Gegenstände und Berechtigungen, BC-5660.40)
+      - Kontoverknüpfung (Spielerkonto- und Identitätsdienste, BC-5640.10)
+  BC-5640.40.10:
+    name: Crossplay-Interoperabilität
+    description: |
+      Gemeinsames Spielen über Plattformen hinweg einschließlich Opt-in
+      und eingabegeräteabhängigem Pooling.
+  BC-5640.40.20:
+    name: Synchronisierung des Spielfortschritts
+    description: |
+      Synchronisierung des Spielerfortschritts über Plattformen und
+      Geräte hinweg.
+  BC-5640.40.30:
+    name: Plattformübergreifender Berechtigungsabgleich
+    description: |
+      Anerkennung von Käufen auf einer Plattform beim Spielen auf einer
+      anderen.
+  BC-5640.40.40:
+    name: Konformität mit Crossplay-Richtlinien
+    description: |
+      Übereinstimmung von Crossplay-Funktionen mit den Richtlinien jeder
+      Plattform.
+  BC-5640.50:
+    name: Soziale Spielerdienste
+    description: |
+      Funktionen, mit denen Spieler andere Spieler finden, mit ihnen
+      kommunizieren und sich mit ihnen vergleichen können.
+    in_scope:
+      - Freunde und Präsenz
+      - Text- und Sprachchat
+      - Clans und Gruppen
+      - Bestenlisten und Erfolge
+      - Spielerbenachrichtigungen
+    out_of_scope:
+      - Moderation von Chat und Verhalten (Echtzeit-Kommunikationsmoderation, BC-5680.30)
+      - Community-Kanäle außerhalb des Spiels (Community-Kanal-Management, BC-5670.20)
+  BC-5640.50.10:
+    name: Freundes- und Präsenzdienste
+    description: |
+      Freundeslisten, Einladungen und Online-Präsenz.
+  BC-5640.50.20:
+    name: Text- und Sprachchatdienste
+    description: |
+      In-Game-Text- und Sprachkommunikation zwischen Spielern.
+  BC-5640.50.30:
+    name: Clan- und Gruppendienste
+    description: |
+      Dauerhafte Spielergruppen, Clans und Gilden.
+  BC-5640.50.40:
+    name: Bestenlisten und Erfolge
+    description: |
+      Bestenlisten, Erfolge und Spielerstatistiken.
+  BC-5640.50.50:
+    name: Spielerbenachrichtigungsdienste
+    description: |
+      Benachrichtigungen an Spieler über Einladungen, soziale
+      Aktivitäten und Belohnungen.
+  BC-5640.60:
+    name: Spielerdaten- und Spielstanddienste
+    description: |
+      Verwaltung von Spielerfortschritt, Spielständen und
+      Gameplay-Ereignisdaten, die beim Online-Spiel entstehen.
+    in_scope:
+      - Cloud-Spielstände
+      - Fortschrittsdatensätze
+      - Erfassung von Gameplay-Telemetrie
+      - Aufbewahrung von Spielerdaten
+    out_of_scope:
+      - Analyse von Gameplay-Daten (Live-Game-Analytik, BC-5650.50)
+      - Unternehmensweite Data Governance (Informations- und Datenmanagement, BC-610)
+  BC-5640.60.10:
+    name: Cloud-Spielstand-Management
+    description: |
+      Speicherung und Wiederherstellung von Spielständen über Geräte
+      hinweg.
+  BC-5640.60.20:
+    name: Verwaltung von Fortschrittsdaten
+    description: |
+      Integrität und Wiederherstellung der Fortschrittsdatensätze von
+      Spielern.
+  BC-5640.60.30:
+    name: Erfassung von Gameplay-Telemetrie
+    description: |
+      Erfassung von Gameplay-Ereignissen aus Clients und Servern.
+  BC-5640.60.40:
+    name: Aufbewahrung von Spielerdaten
+    description: |
+      Aufbewahrung und Löschung von Spielerdaten im Einklang mit
+      Richtlinien und Gesetzen.
+  BC-5640.70:
+    name: Cloud-Gaming-Streaming-Dienste
+    description: |
+      Ausführung von Spielen auf entfernter Hardware und Streaming des
+      Spielgeschehens auf die Geräte der Spieler.
+    in_scope:
+      - Bereitstellung von Streaming-Sitzungen
+      - Streamqualität
+      - Streaming-Kapazität
+      - Eingabelatenz
+    out_of_scope:
+      - Streaming von Videoinhalten (Inhaltsverteilung und Content-Auslieferung, BC-3740)
+      - Netzbereitstellung (Telekommunikations-Netzbetrieb, BC-2600)
+  BC-5640.70.10:
+    name: Bereitstellung von Streaming-Sitzungen
+    description: |
+      Zuweisung von Streaming-Hardware und Start von Spielsitzungen für
+      Spieler.
+  BC-5640.70.20:
+    name: Streamqualitäts-Management
+    description: |
+      Videoqualität, Auflösung und Anpassung an die Netzbedingungen.
+  BC-5640.70.30:
+    name: Streaming-Kapazitätsmanagement
+    description: |
+      Kapazitätsplanung der Streaming-Hardware nach Region.
+  BC-5640.70.40:
+    name: Eingabelatenz-Management
+    description: |
+      Erreichen einer akzeptablen End-to-End-Eingabelatenz beim
+      gestreamten Spielen.

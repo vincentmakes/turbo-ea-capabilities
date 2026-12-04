@@ -1,0 +1,185 @@
+# Gestione della criminalità finanziaria negli asset digitali (it) — translations for L1-digital-asset-financial-crime-management.yaml
+locale: it
+source: L1-digital-asset-financial-crime-management.yaml
+entries:
+  BC-5920:
+    name: Gestione della criminalità finanziaria negli asset digitali
+    description: |
+      Prevenzione e rilevamento di riciclaggio, finanziamento del terrorismo, elusione delle sanzioni
+      e frodi attraverso i servizi su asset digitali: analisi del rischio di indirizzi e transazioni,
+      scambio di informazioni Travel Rule, prevenzione delle frodi, congelamento e cooperazione con le
+      autorità di contrasto, indagini e segnalazioni.
+  BC-5920.10:
+    name: Monitoraggio delle transazioni blockchain
+    description: |
+      Analisi del rischio sui flussi on-chain da e verso gli indirizzi dell'impresa.
+    in_scope:
+      - Punteggio di rischio degli indirizzi
+      - Esposizione a fonti illecite
+      - Tipologie on-chain
+      - Triage degli alert
+    out_of_scope:
+      - Monitoraggio delle transazioni in valuta fiat (Gestione della criminalità finanziaria)
+      - Sorveglianza sugli abusi di mercato (Gestione della piattaforma di trading di asset digitali)
+  BC-5920.10.10:
+    name: Punteggio di rischio degli indirizzi
+    description: |
+      Punteggi di rischio per gli indirizzi e i cluster delle controparti.
+  BC-5920.10.20:
+    name: Rilevamento dell'esposizione illecita
+    description: |
+      Rilevamento dell'esposizione diretta e indiretta a fonti illecite.
+  BC-5920.10.30:
+    name: Progettazione delle tipologie on-chain
+    description: |
+      Progettazione di scenari di rilevamento per le tipologie di riciclaggio tramite asset digitali.
+  BC-5920.10.40:
+    name: Triage degli alert on-chain
+    description: |
+      Prioritizzazione e definizione degli alert del monitoraggio on-chain.
+  BC-5920.20:
+    name: Screening delle sanzioni sugli indirizzi
+    description: |
+      Prevenzione dei trasferimenti da o verso indirizzi ed entità sanzionati.
+    in_scope:
+      - Liste degli indirizzi sanzionati
+      - Screening prima del trasferimento
+      - Esposizione indiretta alle sanzioni
+      - Risoluzione degli hit
+    out_of_scope:
+      - Screening nominativo della clientela (Gestione della clientela di asset digitali)
+      - Screening delle sanzioni bancario (Gestione della criminalità finanziaria)
+  BC-5920.20.10:
+    name: Liste degli indirizzi sanzionati
+    description: |
+      Manutenzione delle liste degli indirizzi sanzionati.
+  BC-5920.20.20:
+    name: Screening degli indirizzi prima del trasferimento
+    description: |
+      Screening degli indirizzi di destinazione e di origine prima del rilascio o dell'accredito.
+  BC-5920.20.30:
+    name: Esposizione indiretta alle sanzioni
+    description: |
+      Valutazione dell'esposizione a soggetti sanzionati tramite intermediari.
+  BC-5920.20.40:
+    name: Risoluzione degli hit delle sanzioni sugli indirizzi
+    description: |
+      Indagine e decisione sugli hit delle sanzioni relativi agli indirizzi.
+  BC-5920.30:
+    name: Conformità alla Travel Rule
+    description: |
+      Scambio delle informazioni sull'ordinante e sul beneficiario con altri prestatori di servizi
+      per i trasferimenti di asset digitali.
+    in_scope:
+      - Individuazione e due diligence dei prestatori controparte
+      - Scambio dei dati dell'ordinante e del beneficiario
+      - Trasferimenti che coinvolgono indirizzi self-hosted
+      - Rimedio alle informazioni mancanti
+    out_of_scope:
+      - Messaggistica dei bonifici (Gestione dei pagamenti e delle carte)
+      - Prova del controllo degli indirizzi self-hosted (Gestione della clientela di asset digitali)
+  BC-5920.30.10:
+    name: Individuazione dei prestatori controparte
+    description: |
+      Identificazione del prestatore di servizi dall'altro lato di un trasferimento.
+  BC-5920.30.20:
+    name: Due diligence sui prestatori controparte
+    description: |
+      Due diligence sui prestatori controparte prima dello scambio di dati.
+  BC-5920.30.30:
+    name: Scambio dei dati dell'ordinante e del beneficiario
+    description: |
+      Trasmissione e ricezione delle informazioni richieste sui trasferimenti.
+  BC-5920.30.40:
+    name: Controlli sui trasferimenti self-hosted
+    description: |
+      Controlli aggiuntivi per i trasferimenti da o verso indirizzi self-hosted.
+  BC-5920.30.50:
+    name: Rimedio alle informazioni mancanti
+    description: |
+      Azioni da intraprendere quando le informazioni richieste sui trasferimenti sono mancanti o incomplete.
+  BC-5920.40:
+    name: Prevenzione delle frodi sugli asset digitali
+    description: |
+      Protezione della clientela e dell'impresa dalle frodi specifiche dei conti e dei trasferimenti
+      di asset digitali.
+    in_scope:
+      - Furto dell'account (account takeover)
+      - Prelievi indotti da truffe
+      - Address poisoning
+      - Recupero delle perdite da frode
+    out_of_scope:
+      - Frodi su carte e pagamenti (Gestione dei pagamenti e delle carte)
+      - Sicurezza aziendale delle identità e degli accessi (Gestione della sicurezza informatica)
+  BC-5920.40.10:
+    name: Prevenzione del furto degli account della clientela
+    description: |
+      Rilevamento e prevenzione degli accessi non autorizzati agli account.
+  BC-5920.40.20:
+    name: Intervento sui prelievi indotti da truffe
+    description: |
+      Intervento sui prelievi verosimilmente indotti da truffe.
+  BC-5920.40.30:
+    name: Rilevamento dell'address poisoning
+    description: |
+      Rilevamento di indirizzi simili inseriti per dirottare i trasferimenti.
+  BC-5920.40.40:
+    name: Recupero delle perdite da frode
+    description: |
+      Decisioni di recupero e rimborso per le perdite da frode.
+  BC-5920.50:
+    name: Congelamento degli asset e autorità di contrasto
+    description: |
+      Blocco di asset digitali e cooperazione con le autorità in materia di sequestri e richieste.
+    in_scope:
+      - Congelamento degli asset della clientela
+      - Congelamento dei token da parte dell'emittente
+      - Esecuzione degli ordini di sequestro
+      - Richieste delle autorità di contrasto
+    out_of_scope:
+      - Decisioni di business di sospensione di un token (Gestione dell'emissione e del ciclo di vita dei token)
+      - Gestione del contenzioso (Gestione legale)
+  BC-5920.50.10:
+    name: Congelamento degli asset della clientela
+    description: |
+      Congelamento dei saldi della clientela per motivi legali o di rischio.
+  BC-5920.50.20:
+    name: Congelamento dei token da parte dell'emittente
+    description: |
+      Congelamento dei token a livello di contratto da parte di un emittente.
+  BC-5920.50.30:
+    name: Esecuzione degli ordini di sequestro
+    description: |
+      Trasferimento degli asset sequestrati alle autorità in esecuzione di provvedimenti giudiziari.
+  BC-5920.50.40:
+    name: Richieste delle autorità di contrasto sugli asset digitali
+    description: |
+      Risposta alle richieste di informazioni e di assistenza delle autorità.
+  BC-5920.60:
+    name: Indagini e segnalazioni sulla criminalità finanziaria
+    description: |
+      Indagine sui sospetti di criminalità finanziaria e segnalazione alle autorità.
+    in_scope:
+      - Tracciamento cross-chain dei fondi
+      - Indagine sui casi
+      - Segnalazioni di operazioni sospette
+      - Condivisione di intelligence sulle tipologie
+    out_of_scope:
+      - Segnalazione bancaria di operazioni sospette (Gestione della criminalità finanziaria)
+      - Segnalazione degli abusi di mercato (Gestione della piattaforma di trading di asset digitali)
+  BC-5920.60.10:
+    name: Tracciamento cross-chain dei fondi
+    description: |
+      Tracciamento dei fondi tra indirizzi, reti e servizi.
+  BC-5920.60.20:
+    name: Indagine sui casi di criminalità finanziaria
+    description: |
+      Indagine e documentazione dei casi di criminalità finanziaria.
+  BC-5920.60.30:
+    name: Segnalazione di operazioni sospette
+    description: |
+      Invio delle segnalazioni di operazioni sospette alle unità di informazione finanziaria.
+  BC-5920.60.40:
+    name: Condivisione di intelligence sulle tipologie
+    description: |
+      Condivisione di tipologie e indicatori con altri operatori e con le autorità.

@@ -1,0 +1,234 @@
+locale: de
+source: L1-live-game-operations-management.yaml
+entries:
+  BC-5650:
+    name: Live-Game-Betriebsmanagement
+    description: |
+      Planung und Betrieb eines Spiels nach dem Launch als Live-Service:
+      Content-Roadmap, In-Game-Events, Balance-Tuning,
+      Live-Konfiguration, Live-Analytik, Koordination spielerrelevanter
+      Vorfälle und In-Game-Kommunikation mit Spielern.
+  BC-5650.10:
+    name: Live-Content-Roadmap-Management
+    description: |
+      Planung des fortlaufenden Stroms von Seasons, Events und
+      Content-Drops nach dem Launch, der ein Live-Game frisch hält.
+    in_scope:
+      - Season- und Content-Kalender
+      - Planung von In-Game-Events
+      - Planung von Content-Drops
+      - Priorisierung der Live-Roadmap
+    out_of_scope:
+      - Produktionsplanung vor dem Launch (Spiel-Vorproduktionsmanagement, BC-5610.10)
+      - Franchise-Planung (Spieleportfolio- und Franchise-Strategie, BC-5600.20)
+  BC-5650.10.10:
+    name: Season- und Content-Kalender
+    description: |
+      Kalender der Seasons, Updates und Content-Höhepunkte über das
+      Live-Jahr hinweg.
+  BC-5650.10.20:
+    name: Planung von In-Game-Events
+    description: |
+      Planung zeitlich begrenzter Events, Kooperationen und Feiern.
+  BC-5650.10.30:
+    name: Planung von Content-Drops
+    description: |
+      Terminierung neuer Inhaltsveröffentlichungen unter
+      Berücksichtigung von Produktions- und
+      Zertifizierungsvorlaufzeiten.
+  BC-5650.10.40:
+    name: Priorisierung der Live-Roadmap
+    description: |
+      Priorisierung von Live-Inhalten und -Features auf Basis von
+      Spieler- und kommerziellen Erkenntnissen.
+  BC-5650.20:
+    name: In-Game-Event-Betrieb
+    description: |
+      Durchführung zeitlich begrenzter Events und Modi, sobald sie live
+      sind.
+    in_scope:
+      - Event-Konfiguration
+      - Event-Belohnungen
+      - Zeitlich begrenzte Modi
+      - Auswertung der Event-Performance
+    out_of_scope:
+      - E-Sport-Turniere (Liga- und Turnierbetrieb, BC-5690.20)
+      - Physische Fan-Events (Veranstaltungs- und Gruppenbetrieb Management, BC-4110)
+  BC-5650.20.10:
+    name: Event-Konfiguration
+    description: |
+      Einrichtung von Event-Regeln, -Zeiten und -Inhalten im Live-Game.
+  BC-5650.20.20:
+    name: Event-Belohnungsmanagement
+    description: |
+      Festlegung und Vergabe von Event-Belohnungen und Verfolgung des
+      Abschlusses.
+  BC-5650.20.30:
+    name: Management zeitlich begrenzter Modi
+    description: |
+      Einführung und Beendigung temporärer Spielmodi.
+  BC-5650.20.40:
+    name: Auswertung der Event-Performance
+    description: |
+      Auswertung von Beteiligung und Ergebnissen nach jedem Event.
+  BC-5650.30:
+    name: Spielbalance und Tuning
+    description: |
+      Fortlaufende Anpassung der Gameplay-Balance nach dem Launch, damit
+      das Spiel fair und fesselnd bleibt.
+    in_scope:
+      - Balance-Monitoring
+      - Balance-Änderungen
+      - Tuning von Schwierigkeit und Progression
+      - Bewertung des kompetitiven Metas
+    out_of_scope:
+      - Balance vor dem Launch (Spieldesign-Management, BC-5610.20)
+      - Ökonomie-Balance (Balance-Management der virtuellen Ökonomie, BC-5660.70)
+      - E-Sport-Regelwerke (Wettbewerbsregeln und Schiedsrichterwesen, BC-5690.50)
+  BC-5650.30.10:
+    name: Gameplay-Balance-Monitoring
+    description: |
+      Beobachtung von Siegquoten, Nutzung und Ergebnisdaten auf
+      Balance-Probleme.
+  BC-5650.30.20:
+    name: Balance-Änderungsmanagement
+    description: |
+      Entscheidung, Test und Kommunikation von Balance-Änderungen.
+  BC-5650.30.30:
+    name: Tuning von Schwierigkeit und Progression
+    description: |
+      Anpassung von Schwierigkeitskurven und Progressionstempo.
+  BC-5650.30.40:
+    name: Bewertung des kompetitiven Metas
+    description: |
+      Bewertung dominanter Strategien und ihrer Auswirkungen auf das
+      kompetitive Spiel.
+  BC-5650.40:
+    name: Live-Konfigurationsmanagement
+    description: |
+      Steuerung serverseitiger Parameter und Inhalte, die das Live-Game
+      ohne Client-Release verändern.
+    in_scope:
+      - Live-Parameter
+      - Serverseitige Hotfixes
+      - Konfigurations-Rollback
+    out_of_scope:
+      - Client-Patches (Titel-Update- und Patch-Release, BC-5620.70)
+      - SaaS-Feature-Flags (Software-Release- und -Bereitstellungs-Management, BC-4210)
+  BC-5650.40.10:
+    name: Live-Parameter-Management
+    description: |
+      Änderungssteuerung serverseitiger Gameplay-, Store- und
+      Event-Parameter.
+  BC-5650.40.20:
+    name: Management serverseitiger Hotfixes
+    description: |
+      Dringende serverseitige Korrekturen an Gameplay- oder
+      Inhaltsproblemen.
+  BC-5650.40.30:
+    name: Konfigurations-Rollback-Management
+    description: |
+      Zurücknahme von Live-Änderungen, die Probleme für Spieler
+      verursachen.
+  BC-5650.50:
+    name: Live-Game-Analytik
+    description: |
+      Messung von Spielerengagement, -bindung und -verhalten im
+      Live-Game als Grundlage für Betriebsentscheidungen.
+    in_scope:
+      - Engagement- und Retention-Kennzahlen
+      - Spielersegmentierung
+      - Performance von Live-Inhalten
+      - Live-Experimente
+      - Churn-Prognose
+    out_of_scope:
+      - Erfassung von Gameplay-Ereignissen (Spielerdaten- und Spielstanddienste, BC-5640.60)
+      - SaaS-Produkttelemetrie (Produkttelemetrie und Produkterprobung, BC-4280)
+      - Gewinn- und Verlustrechnung je Titel (Titel-Finanzperformance-Management, BC-5600.70)
+  BC-5650.50.10:
+    name: Engagement- und Retention-Kennzahlen
+    description: |
+      Tägliche, wöchentliche und kohortenbasierte Messgrößen für
+      Spieleraktivität und -bindung.
+  BC-5650.50.20:
+    name: Spielersegmentierungsanalytik
+    description: |
+      Segmentierung von Spielern nach Verhalten, Ausgaben und
+      Lebenszyklusphase.
+  BC-5650.50.30:
+    name: Performance-Analyse von Live-Inhalten
+    description: |
+      Analyse, wie neue Inhalte, Events und Modi bei Spielern ankommen.
+  BC-5650.50.40:
+    name: Live-Experiment-Management
+    description: |
+      Kontrollierte Experimente mit Features und Parametern des
+      Live-Games.
+  BC-5650.50.50:
+    name: Spieler-Churn-Prognose
+    description: |
+      Prognose abwanderungsgefährdeter Spieler als Grundlage für
+      Bindungsmaßnahmen.
+  BC-5650.60:
+    name: Koordination von Live-Service-Vorfällen
+    description: |
+      Spielerseitige Koordination, wenn Ausfälle oder Fehler das
+      Live-Game beeinträchtigen.
+    in_scope:
+      - Bewertung der Auswirkungen auf Spieler
+      - Kommunikation des Servicestatus
+      - Entschädigungen für Spieler
+      - Lessons-Learned-Reviews zu Vorfällen
+    out_of_scope:
+      - Technische Vorfallsreaktion und Postmortems (SaaS-Plattformbetrieb Management, BC-4220)
+      - Unternehmensweites Krisenmanagement (Betriebskontinuitätsmanagement, BC-160)
+  BC-5650.60.10:
+    name: Bewertung der Auswirkungen auf Spieler
+    description: |
+      Bewertung, wie viele Spieler und welche Käufe oder Fortschritte
+      von einem Vorfall betroffen sind.
+  BC-5650.60.20:
+    name: Kommunikation des Servicestatus
+    description: |
+      Zeitnahe Statusmeldungen an Spieler während Störungen.
+  BC-5650.60.30:
+    name: Management von Vorfallsentschädigungen
+    description: |
+      Entscheidung über und Gewährung von Entschädigungen an betroffene
+      Spieler.
+  BC-5650.60.40:
+    name: Lessons-Learned-Review zu Vorfällen
+    description: |
+      Review der Auswirkungen auf Spieler nach Vorfällen, um eine
+      Wiederholung zu verhindern.
+  BC-5650.70:
+    name: In-Game-Spielerkommunikation
+    description: |
+      Kommunikation mit Spielern innerhalb des Spiel-Clients, die sie
+      informiert, ohne sie zu überfordern oder unter Druck zu setzen.
+    in_scope:
+      - In-Game-Ankündigungen
+      - Segmentierte Kommunikation
+      - Governance der Nachrichtenhäufigkeit
+      - In-Game-Umfragen
+    out_of_scope:
+      - Kommunikation außerhalb des Spiels (Spielerkommunikationsmanagement, BC-5670.30)
+      - Marketingkampagnen (Marketing-Management, BC-400)
+  BC-5650.70.10:
+    name: Management von In-Game-Ankündigungen
+    description: |
+      Ankündigungen, News-Panels und Hinweise im Spiel-Client.
+  BC-5650.70.20:
+    name: Segmentierte Spielerkommunikation
+    description: |
+      Nachrichten, die auf Spielersegmente und Lebenszyklusphasen
+      zugeschnitten sind.
+  BC-5650.70.30:
+    name: Governance der Nachrichtenhäufigkeit
+    description: |
+      Limits, die übermäßige oder manipulative In-Game-Nachrichten
+      verhindern.
+  BC-5650.70.40:
+    name: Management von In-Game-Umfragen
+    description: |
+      Umfragen, die Spielern innerhalb des Spiels angezeigt werden.

@@ -1,0 +1,168 @@
+locale: de
+source: L1-protocol-smart-contract-risk-management.yaml
+entries:
+  BC-5910:
+    name: Protokoll- und Smart-Contract-Risikomanagement
+    description: |
+      Identifizierung, Bewertung und Steuerung der für die Distributed-Ledger-Technologie spezifischen Risiken: Protokoll- und Konsensrisiko, Smart-Contract-Fehler, Risiken privilegierter Rollen und Upgrades, Bridge- und Orakelrisiko, Exposition gegenüber externen Protokollen sowie Reaktion auf On-Chain-Exploits.
+  BC-5910.10:
+    name: Protokollrisikobewertung
+    description: |
+      Bewertung der Sicherheit und Resilienz der vom Unternehmen genutzten Netzwerke.
+    in_scope:
+      - Konsenssicherheit
+      - Konzentration von Validatoren und Rechenleistung
+      - Bewertung der Protokollreife
+      - Protokollrisikoregister
+    out_of_scope:
+      - Marktintegrität von Token (Digital-Asset-Listing-Management)
+      - Unternehmensweites Risikorahmenwerk (Unternehmensweites Risikomanagement)
+  BC-5910.10.10:
+    name: Bewertung der Konsenssicherheit
+    description: |
+      Bewertung von Kosten und Wahrscheinlichkeit von Angriffen auf den Konsens.
+  BC-5910.10.20:
+    name: Netzwerkkonzentrationsanalyse
+    description: |
+      Analyse der Konzentration von Validatoren, Mining oder Client-Software.
+  BC-5910.10.30:
+    name: Bewertung der Protokollreife
+    description: |
+      Bewertung von Protokollreife, Governance und Vorfallhistorie.
+  BC-5910.10.40:
+    name: Protokollrisikoregister
+    description: |
+      Register der Protokollrisiken und ihrer Behandlung.
+  BC-5910.20:
+    name: Smart-Contract-Assurance
+    description: |
+      Sicherstellung, dass vom Unternehmen bereitgestellte oder genutzte Smart Contracts sicher sind und sich wie vorgesehen verhalten.
+    in_scope:
+      - Sicherheitsstandards für Verträge
+      - Unabhängige Audits
+      - Formale Verifikation
+      - Bug-Bounties
+      - Verfolgung von Zertifizierungen
+    out_of_scope:
+      - Vertragsentwicklung (Software-Produktentwicklung Management)
+      - Anwendungssicherheit von Off-Chain-Systemen (Cybersicherheitsmanagement)
+  BC-5910.20.10:
+    name: Sicherheitsstandards für Smart Contracts
+    description: |
+      Für Smart Contracts geltende Sicherheitsanforderungen.
+  BC-5910.20.20:
+    name: Unabhängiges Smart-Contract-Audit
+    description: |
+      Sicherheitsaudits durch Dritte vor und nach der Bereitstellung.
+  BC-5910.20.30:
+    name: Formale Verifikation
+    description: |
+      Mathematische Verifikation kritischer Vertragseigenschaften.
+  BC-5910.20.40:
+    name: Bug-Bounty-Programm
+    description: |
+      Belohnungen für die verantwortungsvolle Offenlegung von Schwachstellen in Verträgen.
+  BC-5910.20.50:
+    name: Verfolgung von Vertragszertifizierungen
+    description: |
+      Verfolgung der von Verträgen erreichten Sicherheitszertifizierungsstufen.
+  BC-5910.30:
+    name: Vertrags-Upgrades und privilegierter Zugriff
+    description: |
+      Kontrolle darüber, wer bereitgestellte Verträge ändern oder privilegierte Rollen ausüben darf.
+    in_scope:
+      - Upgradefähigkeitsrichtlinie
+      - Governance privilegierter Rollen
+      - Timelocks
+      - Freigabe der Bereitstellung
+    out_of_scope:
+      - Geschäftsentscheidungen über Prägung, Vernichtung oder Pausierung (Token-Emissions- und Lebenszyklus-Management)
+      - Signaturquoren der Verwahrung (Digital-Asset-Verwahrungs-Management)
+  BC-5910.30.10:
+    name: Upgradefähigkeitsrichtlinie
+    description: |
+      Richtlinie dazu, ob und wie bereitgestellte Verträge aktualisiert werden dürfen.
+  BC-5910.30.20:
+    name: Governance privilegierter Rollen
+    description: |
+      Zuweisung und Mehrparteienkontrolle administrativer Vertragsrollen.
+  BC-5910.30.30:
+    name: Timelock-Kontrollen für Upgrades
+    description: |
+      Verpflichtende Verzögerungen und Ankündigungen, bevor Vertragsänderungen wirksam werden.
+  BC-5910.30.40:
+    name: Freigabe der Vertragsbereitstellung
+    description: |
+      Freigabeschwelle, bevor Verträge in Produktivnetzwerken bereitgestellt werden.
+  BC-5910.40:
+    name: Bridge- und Orakelrisiko
+    description: |
+      Bewertung und Begrenzung der Abhängigkeiten von Cross-Chain-Bridges und externen Daten-Feeds.
+    in_scope:
+      - Bewertung der Bridge-Sicherheit
+      - Bewertung von Orakelabhängigkeiten
+      - Limits für Cross-Chain-Exposition
+    out_of_scope:
+      - Operative Cross-Chain-Transfers (Digital-Asset-Transfer- und Abwicklungs-Management)
+  BC-5910.40.10:
+    name: Bewertung der Bridge-Sicherheit
+    description: |
+      Bewertung von Bridge-Design, Verwahrung und Validator-Sicherheit.
+  BC-5910.40.20:
+    name: Bewertung von Orakelabhängigkeiten
+    description: |
+      Bewertung der Abhängigkeit von externen Preis- und Daten-Feeds.
+  BC-5910.40.30:
+    name: Limits für Cross-Chain-Exposition
+    description: |
+      Limits für Vermögenswerte, die in Bridges gehalten werden oder von ihnen abhängen.
+  BC-5910.50:
+    name: Exposition gegenüber externen Protokollen
+    description: |
+      Steuerung der Exposition, die entsteht, wenn Vermögenswerte des Unternehmens oder von Kunden mit Protokollen Dritter interagieren.
+    in_scope:
+      - Due Diligence externer Protokolle
+      - Protokoll-Expositionslimits
+      - Prüfung der Deckung von Wrapped Assets
+    out_of_scope:
+      - Kreditrisikopositionen gegenüber rechtlichen Gegenparteien (Digital-Asset-Margin- und Kreditvergabe-Management)
+  BC-5910.50.10:
+    name: Due Diligence externer Protokolle
+    description: |
+      Due Diligence von Protokollen Dritter vor deren Nutzung.
+  BC-5910.50.20:
+    name: Protokoll-Expositionslimits
+    description: |
+      Limits für in Protokolle Dritter eingesetzte Vermögenswerte.
+  BC-5910.50.30:
+    name: Prüfung der Deckung von Wrapped Assets
+    description: |
+      Prüfung der Deckung gehaltener Wrapped- und Bridged-Assets.
+  BC-5910.60:
+    name: Reaktion auf On-Chain-Exploits
+    description: |
+      Erkennung, Eindämmung und Wiederherstellung nach Exploits von Verträgen oder Protokollen, von denen das Unternehmen abhängt.
+    in_scope:
+      - Überwachung der Vertragsaktivität
+      - Eindämmung von Exploits
+      - Rückholung abgeflossener Mittel
+      - Nachbetrachtung von Exploits
+    out_of_scope:
+      - Unternehmensweite Reaktion auf Cybervorfälle (Cybersicherheitsmanagement)
+      - Mittelverfolgung für Ermittlungen (Digital-Asset-Finanzkriminalitäts-Management)
+  BC-5910.60.10:
+    name: Überwachung der Vertragsaktivität
+    description: |
+      Echtzeitüberwachung von Verträgen auf auffällige Aktivitäten.
+  BC-5910.60.20:
+    name: Exploit-Eindämmung
+    description: |
+      Pausieren, Begrenzen oder Isolieren betroffener Verträge und Vermögenswerte.
+  BC-5910.60.30:
+    name: Rückholung von Exploit-Mitteln
+    description: |
+      Koordination zur Rückholung oder zum Einfrieren durch Exploits abgeflossener Mittel.
+  BC-5910.60.40:
+    name: Nachbetrachtung von Exploits
+    description: |
+      Ursachenanalyse und Behebung nach einem Exploit.

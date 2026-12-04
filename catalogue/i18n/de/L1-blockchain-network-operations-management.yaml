@@ -1,0 +1,180 @@
+locale: de
+source: L1-blockchain-network-operations-management.yaml
+entries:
+  BC-5900:
+    name: Blockchain-Netzwerkbetriebs-Management
+    description: |
+      Betrieb der Teilnahme des Unternehmens an Distributed-Ledger-Netzwerken: Nodes, Validatoren und Sequencer, Dienste für den Zugriff auf Ledger-Daten, Client-Software und Netzwerk-Upgrades, Mitwirkung an der Protokoll-Governance sowie Resilienz auf Netzwerkebene.
+  BC-5900.10:
+    name: Node-Infrastrukturbetrieb
+    description: |
+      Betrieb von Full- und Archive-Nodes, die dem Unternehmen eine unabhängige Sicht auf jedes unterstützte Ledger geben.
+    in_scope:
+      - Node-Bereitstellung
+      - Node-Zustand
+      - Ledger-Synchronisierung
+      - Node-Diversität über Standorte und Anbieter
+    out_of_scope:
+      - Allgemeiner Hosting- und Cloud-Betrieb (Informationstechnologiemanagement)
+      - Zuverlässigkeit von SaaS-Diensten (SaaS-Plattformbetrieb Management)
+  BC-5900.10.10:
+    name: Bereitstellung der Node-Flotte
+    description: |
+      Bereitstellung und Konfiguration von Nodes je unterstütztem Netzwerk.
+  BC-5900.10.20:
+    name: Node-Zustandsüberwachung
+    description: |
+      Überwachung von Verfügbarkeit, Synchronisierung und Leistung der Nodes.
+  BC-5900.10.30:
+    name: Ledger-Datensynchronisierung
+    description: |
+      Erst- und laufende Synchronisierung des Ledger-Zustands.
+  BC-5900.10.40:
+    name: Node-Diversitäts-Management
+    description: |
+      Diversität der Hosting-Standorte und -Anbieter für Nodes.
+  BC-5900.20:
+    name: Validator- und Sequencer-Betrieb
+    description: |
+      Mitwirkung an Blockproduktion und Transaktionsreihenfolge für eigenen und delegierten Stake des Unternehmens.
+    in_scope:
+      - Signaturbetrieb von Validatoren
+      - Mitwirkung an der Blockproduktion
+      - Slashing-Prävention
+      - Sequencer-Betrieb
+      - Validator-Leistung
+    out_of_scope:
+      - Staking-Bedingungen und -Erträge für Kunden (Digital-Asset-Staking-Management)
+      - Signaturschlüssel der Verwahrung (Digital-Asset-Verwahrungs-Management)
+  BC-5900.20.10:
+    name: Validator-Schlüsselbetrieb
+    description: |
+      Sicherer Betrieb von Validator-Signaturschlüsseln.
+  BC-5900.20.20:
+    name: Mitwirkung an der Blockproduktion
+    description: |
+      Vorschlag und Attestierung von Blöcken.
+  BC-5900.20.30:
+    name: Kontrollen zur Slashing-Prävention
+    description: |
+      Kontrollen zur Verhinderung von Doppelsignaturen und anderem sanktioniertem Verhalten.
+  BC-5900.20.40:
+    name: Sequencer-Betrieb
+    description: |
+      Festlegung der Transaktionsreihenfolge für vom Unternehmen betriebene Netzwerke.
+  BC-5900.20.50:
+    name: Validator-Leistungsüberwachung
+    description: |
+      Überwachung von Betriebszeit, versäumten Pflichten und Erträgen.
+  BC-5900.30:
+    name: Netzwerkdaten-Zugriffsdienste
+    description: |
+      Bereitstellung eines zuverlässigen Zugriffs auf Ledger-Daten für interne Systeme und externe Nutzer.
+    in_scope:
+      - RPC-Endpunkte (Remote Procedure Call)
+      - Indexierung von Ledger-Daten
+      - Historische Archive
+      - Service-Levels für den Datenzugriff
+    out_of_scope:
+      - Kommerzielle Analysen und Datenprodukte (Branche Daten- und Informationsdienste)
+      - Öffentliche API-Programme (Entwicklerplattform und API-Ökosystem)
+  BC-5900.30.10:
+    name: RPC-Endpunkte
+    description: |
+      Endpunkte zum Lesen des Ledger-Zustands und zum Übermitteln von Transaktionen.
+  BC-5900.30.20:
+    name: Indexierung von Ledger-Daten
+    description: |
+      Indexierung von Ledger-Daten für effiziente Abfragen.
+  BC-5900.30.30:
+    name: Historisches Ledger-Archiv
+    description: |
+      Aufbewahrung vollständiger historischer Ledger-Daten.
+  BC-5900.30.40:
+    name: Service-Levels für den Datenzugriff
+    description: |
+      Service-Levels für den Zugriff auf Ledger-Daten.
+  BC-5900.40:
+    name: Client-Software und Netzwerk-Upgrades
+    description: |
+      Auswahl und zeitnahes Upgrade der Node-Client-Software, einschließlich geplanter Netzwerk-Upgrades.
+    in_scope:
+      - Diversität der Client-Software
+      - Versionsmanagement
+      - Hard-Fork-Bereitschaft
+      - Teilnahme an Testnetzwerken
+    out_of_scope:
+      - Eigene Software-Releases des Unternehmens (Informationstechnologiemanagement)
+      - Unterstützungsentscheidungen zu umstrittenen Forks (Digital-Asset-Listing-Management)
+  BC-5900.40.10:
+    name: Client-Software-Diversität
+    description: |
+      Einsatz mehrerer unabhängiger Client-Implementierungen.
+  BC-5900.40.20:
+    name: Client-Versionsmanagement
+    description: |
+      Verfolgung und Aktualisierung der Versionen der Client-Software.
+  BC-5900.40.30:
+    name: Hard-Fork-Bereitschaft
+    description: |
+      Bereitschaft für geplante Protokoll-Upgrades.
+  BC-5900.40.40:
+    name: Testnet-Teilnahme
+    description: |
+      Teilnahme an Testnetzwerken im Vorfeld von Upgrades.
+  BC-5900.50:
+    name: Mitwirkung an der Protokoll-Governance
+    description: |
+      Eigene Stimme des Unternehmens bei der Weiterentwicklung der Protokolle, von denen es abhängt.
+    in_scope:
+      - Verfolgung von Verbesserungsvorschlägen
+      - Abstimmung mit eigenen Beständen des Unternehmens
+      - Engagement in Protokoll-Communities
+      - Ökosystem-Förderprogramme
+    out_of_scope:
+      - Abstimmung im Namen von Kunden (Digital-Asset-Verwahrungs-Management)
+      - Lobbyarbeit über Branchenverbände (Unternehmenskommunikations-Management)
+  BC-5900.50.10:
+    name: Verfolgung von Verbesserungsvorschlägen
+    description: |
+      Verfolgung und Auswirkungsanalyse von Vorschlägen zur Protokolländerung.
+  BC-5900.50.20:
+    name: Governance-Abstimmung mit Eigenbeständen
+    description: |
+      Abstimmung mit eigenen Token des Unternehmens über Protokollentscheidungen.
+  BC-5900.50.30:
+    name: Engagement in Protokoll-Communities
+    description: |
+      Mitwirkung in Entwickler- und Validator-Communities.
+  BC-5900.50.40:
+    name: Ökosystem-Förderprogramme
+    description: |
+      Fördermittel zur Finanzierung der Entwicklung von Protokollen, auf die das Unternehmen angewiesen ist.
+  BC-5900.60:
+    name: Netzwerkvorfälle und Resilienz
+    description: |
+      Erkennung von und koordinierte Reaktion auf Ausfälle auf Netzwerkebene, die das Unternehmen betreffen.
+    in_scope:
+      - Überwachung des Netzwerkzustands
+      - Reaktion auf Konsensausfälle
+      - Koordinierte Netzwerkwiederherstellung
+      - Resilienztests für Nodes
+    out_of_scope:
+      - Unternehmensweite Reaktion auf Cybervorfälle (Cybersicherheitsmanagement)
+      - Smart-Contract-Exploits (Protokoll- und Smart-Contract-Risikomanagement)
+  BC-5900.60.10:
+    name: Überwachung des Netzwerkzustands
+    description: |
+      Überwachung netzwerkweiter Indikatoren wie Finalitätsverzögerungen und Stillstände.
+  BC-5900.60.20:
+    name: Reaktion auf Konsensausfälle
+    description: |
+      Reaktion auf Stillstände, Forks und Konsensausfälle.
+  BC-5900.60.30:
+    name: Koordinierte Netzwerkwiederherstellung
+    description: |
+      Abstimmung mit anderen Betreibern zur Wiederherstellung eines Netzwerks.
+  BC-5900.60.40:
+    name: Node-Resilienztests
+    description: |
+      Tests von Failover und Wiederherstellung der Node-Infrastruktur.

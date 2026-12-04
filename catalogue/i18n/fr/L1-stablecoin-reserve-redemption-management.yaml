@@ -1,0 +1,174 @@
+locale: fr
+source: L1-stablecoin-reserve-redemption-management.yaml
+entries:
+  BC-5890:
+    name: Gestion des réserves et du remboursement des stablecoins
+    description: |
+      Maintien de la créance au pair des détenteurs de stablecoins — émission et remboursement primaires, composition et conservation des actifs de réserve, stabilité de l'ancrage, publication et attestation des réserves, ainsi que redressement et extinction ordonnée.
+  BC-5890.10:
+    name: Émission et remboursement primaires
+    description: |
+      Émission de stablecoins contre les fonds reçus et leur remboursement au pair.
+    in_scope:
+      - Droits de remboursement des détenteurs
+      - Frappe contre monnaie fiduciaire
+      - Règlement des remboursements au pair
+      - Frais de remboursement
+      - Éligibilité des détenteurs directs
+    out_of_scope:
+      - Gouvernance de l'offre de jetons en général (Gestion de l'émission et du cycle de vie des jetons)
+      - Rails de paiement en monnaie fiduciaire (Gestion des paiements et des cartes)
+  BC-5890.10.10:
+    name: Administration des droits de remboursement
+    description: |
+      Administration des droits de remboursement contractuels et légaux des détenteurs.
+  BC-5890.10.20:
+    name: Frappe adossée à la monnaie fiduciaire
+    description: |
+      Émission de nouveaux stablecoins uniquement contre des fonds de réserve reçus.
+  BC-5890.10.30:
+    name: Règlement des remboursements au pair
+    description: |
+      Paiement en temps utile de la valeur au pair lors du remboursement.
+  BC-5890.10.40:
+    name: Politique des frais de remboursement
+    description: |
+      Frais éventuellement prélevés lors de l'émission et du remboursement.
+  BC-5890.10.50:
+    name: Éligibilité des détenteurs directs
+    description: |
+      Entrée en relation et éligibilité des détenteurs qui frappent et remboursent directement.
+  BC-5890.20:
+    name: Gestion des actifs de réserve
+    description: |
+      Composition, qualité et placement des actifs adossés aux stablecoins en circulation.
+    in_scope:
+      - Actifs de réserve éligibles
+      - Limites de composition et d'échéance
+      - Placement des réserves
+      - Revenus des réserves
+    out_of_scope:
+      - Trésorerie et placements de l'entreprise (Gestion de la trésorerie)
+      - Coussins d'actifs liquides bancaires (Gestion de la trésorerie et de l'actif-passif)
+  BC-5890.20.10:
+    name: Politique des actifs de réserve éligibles
+    description: |
+      Actifs autorisés dans la réserve et leurs critères de qualité.
+  BC-5890.20.20:
+    name: Limites de composition des réserves
+    description: |
+      Limites de concentration et d'échéance applicables aux avoirs de réserve.
+  BC-5890.20.30:
+    name: Opérations de placement des réserves
+    description: |
+      Placement et renouvellement des actifs de réserve dans le respect de la politique.
+  BC-5890.20.40:
+    name: Affectation des revenus des réserves
+    description: |
+      Affectation des revenus générés par les actifs de réserve.
+  BC-5890.30:
+    name: Conservation et ségrégation des réserves
+    description: |
+      Garde des actifs de réserve séparément des actifs propres de l'émetteur.
+    in_scope:
+      - Comptes de réserve ségrégués
+      - Conservateurs des réserves
+      - Protection contre la faillite
+      - Diversification des partenaires bancaires
+    out_of_scope:
+      - Ségrégation des actifs numériques des clients (Gestion de la conservation d'actifs numériques)
+      - Gestion des relations bancaires (Gestion de la trésorerie)
+  BC-5890.30.10:
+    name: Comptes de réserve ségrégués
+    description: |
+      Comptes détenant les actifs de réserve séparément des fonds de l'émetteur.
+  BC-5890.30.20:
+    name: Supervision des conservateurs des réserves
+    description: |
+      Sélection et suivi des conservateurs détenant les actifs de réserve.
+  BC-5890.30.30:
+    name: Protection des réserves contre la faillite
+    description: |
+      Protection juridique des réserves au profit des détenteurs en cas d'insolvabilité de l'émetteur.
+  BC-5890.30.40:
+    name: Diversification bancaire des réserves
+    description: |
+      Diversification des dépôts de réserve entre partenaires bancaires.
+  BC-5890.40:
+    name: Stabilité de l'ancrage et liquidité
+    description: |
+      Préservation de la valeur du stablecoin et de la capacité de l'émetteur à honorer les remboursements en situation de tension.
+    in_scope:
+      - Surveillance des écarts par rapport à l'ancrage
+      - Coussins de liquidité
+      - Tests de résistance aux remboursements
+      - Réponse au désancrage
+    out_of_scope:
+      - Prévision de liquidité de l'entreprise (Gestion de la trésorerie)
+      - Contrôles de marché sur les plateformes de négociation (Gestion des plateformes de négociation d'actifs numériques)
+  BC-5890.40.10:
+    name: Surveillance des écarts par rapport à l'ancrage
+    description: |
+      Surveillance des prix sur le marché secondaire par rapport au pair.
+  BC-5890.40.20:
+    name: Coussin de liquidité pour remboursements
+    description: |
+      Réserves liquides détenues pour honorer les remboursements le jour même.
+  BC-5890.40.30:
+    name: Tests de résistance aux remboursements
+    description: |
+      Scénarios de tension portant sur des remboursements massifs.
+  BC-5890.40.40:
+    name: Plan de réponse au désancrage
+    description: |
+      Actions convenues à l'avance lorsque le stablecoin s'échange en dehors du pair.
+  BC-5890.50:
+    name: Publication et attestation des réserves
+    description: |
+      Preuves, publiques et à destination des autorités de surveillance, des jetons en circulation, de la composition des réserves et des contrôles de l'émetteur.
+    in_scope:
+      - Rapports sur la composition des réserves
+      - Rapports sur les jetons en circulation
+      - Attestations indépendantes des réserves
+      - Attestation des contrôles des opérations sur jetons
+    out_of_scope:
+      - Preuve de réserves des actifs clients conservés (Gestion de la conservation d'actifs numériques)
+      - États financiers statutaires (Gestion financière)
+  BC-5890.50.10:
+    name: Publication de la composition des réserves
+    description: |
+      Publication périodique de la composition des réserves.
+  BC-5890.50.20:
+    name: Publication des jetons en circulation
+    description: |
+      Publication périodique des stablecoins en circulation.
+  BC-5890.50.30:
+    name: Attestation indépendante des réserves
+    description: |
+      Attestation par un expert-comptable des réserves au regard des jetons en circulation.
+  BC-5890.50.40:
+    name: Attestation des contrôles des opérations sur jetons
+    description: |
+      Attestation indépendante des contrôles portant sur la frappe, le remboursement et les clés.
+  BC-5890.60:
+    name: Redressement et extinction des stablecoins
+    description: |
+      Plans protégeant les détenteurs si l'émetteur est en difficulté ou se retire.
+    in_scope:
+      - Plans de redressement
+      - Plans de remboursement ordonné
+      - Priorisation des créances des détenteurs
+    out_of_scope:
+      - Continuité d'activité de l'entreprise (Gestion de la continuité d'activité)
+  BC-5890.60.10:
+    name: Plan de redressement du stablecoin
+    description: |
+      Mesures visant à rétablir les réserves ou la liquidité en situation de tension.
+  BC-5890.60.20:
+    name: Plan de remboursement ordonné
+    description: |
+      Plan de remboursement de l'ensemble des détenteurs en cas d'extinction.
+  BC-5890.60.30:
+    name: Priorisation des créances des détenteurs
+    description: |
+      Rang des créances des détenteurs sur les actifs de réserve.

@@ -1,0 +1,200 @@
+locale: de
+source: L1-ai-usage-policy-misuse-management.yaml
+entries:
+  BC-5280:
+    name: KI-Nutzungsrichtlinien- und Missbrauchs-Management
+    description: |
+      Festlegung und Durchsetzung, wie Kunden und Endnutzer die KI-Services des
+      Anbieters nutzen dürfen, sowie Erkennung, Untersuchung und Ahndung von
+      Missbrauch, damit die Services nicht zur Schadensverursachung genutzt
+      werden.
+  BC-5280.10:
+    name: Nutzungsrichtlinien-Management
+    description: |
+      Klare, aktuelle Regeln zu zulässigen und verbotenen Nutzungen der
+      KI-Services des Anbieters.
+    in_scope:
+      - Richtlinie zur akzeptablen Nutzung
+      - Richtlinien für sensible Anwendungsfälle
+      - Ausnahmen für zulässige Nutzungen
+      - Kommunikation der Richtlinien
+    out_of_scope:
+      - Ablehnungsverhalten des Modells (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+      - Ausarbeitung der Nutzungsbedingungen (abgedeckt durch Rechtsmanagement)
+  BC-5280.10.10:
+    name: Definition der Richtlinie zur akzeptablen Nutzung
+    description: |
+      Festlegung zulässiger und verbotener Nutzungen der Services.
+  BC-5280.10.20:
+    name: Richtlinien für sensible Anwendungsfälle
+    description: |
+      Spezifische Regeln für Hochrisikobereiche wie Gesundheit, Wahlen und
+      Minderjährige.
+  BC-5280.10.30:
+    name: Ausnahmen für zulässige Nutzungen
+    description: |
+      Genehmigung ansonsten eingeschränkter Nutzungen für geprüfte Kunden und
+      Zwecke.
+  BC-5280.10.40:
+    name: Kommunikation der Nutzungsrichtlinien
+    description: |
+      Kommunikation der Nutzungsrichtlinien und ihrer Änderungen an Kunden und
+      Nutzer.
+  BC-5280.20:
+    name: Prüfung von Kundenanwendungsfällen
+    description: |
+      Sicherstellung, dass Kunden, die Zugang – insbesondere zu
+      Hochrisikonutzungen – beantragen, die sind, die sie vorgeben zu sein, und
+      eine legitime Nutzung beabsichtigen.
+    in_scope:
+      - Überprüfung der Kundenidentität
+      - Prüfung von Hochrisiko-Anwendungsfällen
+      - Laufende Überprüfung des Kundenrisikos
+    out_of_scope:
+      - Integritätsprüfung von Dritten (abgedeckt durch Compliance-Management)
+      - Kundenidentitäten und -zugriffe für Anwendungen (abgedeckt durch Cybersicherheitsmanagement)
+  BC-5280.20.10:
+    name: Überprüfung der Kundenidentität
+    description: |
+      Überprüfung der Kundenidentität für den Zugang zu den Services.
+  BC-5280.20.20:
+    name: Prüfung von Hochrisiko-Anwendungsfällen
+    description: |
+      Prüfung und Genehmigung von Kundenanwendungen in Hochrisikobereichen.
+  BC-5280.20.30:
+    name: Laufende Überprüfung des Kundenrisikos
+    description: |
+      Regelmäßige Neubewertung des Kundenrisikos bei sich verändernder Nutzung.
+  BC-5280.30:
+    name: Missbrauchserkennung
+    description: |
+      Zeitnahe Erkennung von Missbrauch der Services über Konten, Anwendungen
+      und koordinierte Kampagnen hinweg.
+    in_scope:
+      - Überwachung von Missbrauchssignalen
+      - Erkennung koordinierten Missbrauchs
+      - Erkennung betrügerischer Konten
+      - Bedrohungsaufklärung zu Missbrauch
+    out_of_scope:
+      - Angriffe auf die Modelle und Systeme des Anbieters (abgedeckt durch KI-Modell-Security-Management)
+      - Überwachung der Ausgabequalität im Produktivbetrieb (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+  BC-5280.30.10:
+    name: Überwachung von Missbrauchssignalen
+    description: |
+      Überwachung von Nutzungssignalen, die auf Richtlinienverstöße hindeuten.
+  BC-5280.30.20:
+    name: Erkennung koordinierten Missbrauchs
+    description: |
+      Erkennung koordinierter Kampagnen wie Einflussoperationen und
+      Betrugsmaschen.
+  BC-5280.30.30:
+    name: Erkennung betrügerischer Konten
+    description: |
+      Erkennung betrügerischer, verschleiernder oder wiederholt verstoßender
+      Konten.
+  BC-5280.30.40:
+    name: Bedrohungsaufklärung zu Missbrauch
+    description: |
+      Erkenntnisse über Akteure und Methoden, die KI-Services missbrauchen
+      wollen.
+  BC-5280.40:
+    name: Missbrauchsuntersuchung
+    description: |
+      Evidenzbasierte Untersuchung von Missbrauchsverdachtsfällen und Austausch
+      der Erkenntnisse mit anderen Akteuren der Branche.
+    in_scope:
+      - Missbrauchsfallmanagement
+      - Untersuchungsanalyse
+      - Branchenweiter Austausch zu Bedrohungen
+    out_of_scope:
+      - Untersuchungen zum Verhalten von Mitarbeitenden (abgedeckt durch Compliance-Management)
+      - Rechtsstreitigkeiten (abgedeckt durch Rechtsmanagement)
+  BC-5280.40.10:
+    name: Missbrauchsfallmanagement
+    description: |
+      Management von Missbrauchsfällen von der Triage bis zum Abschluss.
+  BC-5280.40.20:
+    name: Analyse bei Missbrauchsuntersuchungen
+    description: |
+      Analyse von Kontoaktivitäten und Inhalten zum Nachweis von Missbrauch.
+  BC-5280.40.30:
+    name: Branchenweiter Austausch zu Bedrohungen
+    description: |
+      Austausch von Missbrauchsindikatoren mit anderen Anbietern und
+      Plattformen.
+  BC-5280.50:
+    name: Nutzungsdurchsetzung und Einsprüche
+    description: |
+      Verhältnismäßige, konsistente Maßnahmen gegen Richtlinienverstöße mit
+      einem fairen Weg zum Einspruch.
+    in_scope:
+      - Durchsetzungsmaßnahmen
+      - Einsprüche
+      - Durchsetzung auf nachgelagerten Plattformen
+    out_of_scope:
+      - Vertragskündigung und Streitigkeiten (abgedeckt durch Rechtsmanagement)
+  BC-5280.50.10:
+    name: Management von Durchsetzungsmaßnahmen
+    description: |
+      Anwendung von Verwarnungen, Einschränkungen, Sperrungen und Kündigungen.
+  BC-5280.50.20:
+    name: Einsprüche gegen Durchsetzungsmaßnahmen
+    description: |
+      Prüfung von Einsprüchen von Kunden und Nutzern gegen
+      Durchsetzungsentscheidungen.
+  BC-5280.50.30:
+    name: Durchsetzung auf nachgelagerten Plattformen
+    description: |
+      Durchsetzung gegen Verstöße in von Kunden entwickelten Anwendungen.
+  BC-5280.60:
+    name: Meldung schädlicher Ausgaben
+    description: |
+      Entgegennahme von Meldungen über schädliche Ausgaben und Erfüllung
+      gesetzlicher Meldepflichten gegenüber Behörden.
+    in_scope:
+      - Schadensmeldungen von Nutzern
+      - Meldungen zum Kinderschutz
+      - Reaktion auf nicht einvernehmliche intime Bilder
+    out_of_scope:
+      - Schwerwiegende Sicherheitsvorfälle und ihre Meldung (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+  BC-5280.60.10:
+    name: Entgegennahme von Schadensmeldungen
+    description: |
+      Entgegennahme und Triage von Meldungen von Nutzern und Dritten über
+      schädliche Ausgaben.
+  BC-5280.60.20:
+    name: Meldungen zum Kinderschutz
+    description: |
+      Meldung von Darstellungen sexuellen Kindesmissbrauchs und
+      Ausbeutung an die zuständigen Stellen.
+  BC-5280.60.30:
+    name: Reaktion auf nicht einvernehmliche Bilder
+    description: |
+      Reaktion auf Meldungen nicht einvernehmlicher intimer oder sexueller
+      Bilder.
+  BC-5280.70:
+    name: Management behördlicher Auskunftsersuchen
+    description: |
+      Rechtmäßige und konsistente Beantwortung von Ersuchen von Behörden um
+      Daten über Nutzer der Services.
+    in_scope:
+      - Ersuchen von Strafverfolgungsbehörden
+      - Notfall-Offenlegungsersuchen
+      - Behördliche Datenersuchen
+    out_of_scope:
+      - Aufsichtsrechtliche und regulatorische Anfragen (abgedeckt durch KI-Regulierungs-Compliance- und Transparenz-Management)
+      - Offenlegung im Rahmen von Rechtsstreitigkeiten (abgedeckt durch Rechtsmanagement)
+  BC-5280.70.10:
+    name: Ersuchen von Strafverfolgungsbehörden an KI-Services
+    description: |
+      Prüfung und Beantwortung von Ersuchen von Strafverfolgungsbehörden um
+      Nutzerdaten.
+  BC-5280.70.20:
+    name: Notfall-Offenlegungsersuchen
+    description: |
+      Beantwortung von Notfallersuchen bei unmittelbarer Lebensgefahr.
+  BC-5280.70.30:
+    name: Behördliche Datenersuchen
+    description: |
+      Prüfung von Datenersuchen zur nationalen Sicherheit und anderer
+      staatlicher Stellen.

@@ -1,0 +1,345 @@
+locale: de
+source: L1-game-development-production-management.yaml
+entries:
+  BC-5610:
+    name: Spieleentwicklung und Produktionsmanagement
+    description: |
+      Vorproduktion, Spieldesign, Inhaltsproduktion, Engine und
+      Technologie, Build-Management, externe Entwicklungspartner,
+      Lokalisierung, Qualitätssicherung und Playtesting, die ein Spiel
+      vom genehmigten Konzept bis zum Gold-fähigen Build führen.
+  BC-5610.10:
+    name: Spiel-Vorproduktionsmanagement
+    description: |
+      Festlegung, was gebaut wird und wie die Produktion personell und
+      finanziell ausgestattet wird, bevor die vollständige Produktion
+      beginnt.
+    in_scope:
+      - Definition des Spielkonzepts
+      - Vertical Slice
+      - Produktionsumfang, Zeitplan und Teamplan
+    out_of_scope:
+      - Investitionsfreigabe (Titel-Grünlicht und Investitionssteuerung, BC-5600.10)
+      - Unternehmensweite Projektmethodik (Projektportfolio-Management, BC-900)
+  BC-5610.10.10:
+    name: Definition des Spielkonzepts
+    description: |
+      Formulierung der zentralen Spielfantasie, Zielgruppe, Designsäulen
+      und Alleinstellungsmerkmale des Spiels.
+  BC-5610.10.20:
+    name: Vertical-Slice-Produktion
+    description: |
+      Produktion eines repräsentativen Ausschnitts in finaler Qualität,
+      der das Kernerlebnis und die Pipeline belegt.
+  BC-5610.10.30:
+    name: Planung des Produktionsumfangs
+    description: |
+      Festlegung des Feature-, Inhalts- und Plattformumfangs für die
+      vollständige Produktion.
+  BC-5610.10.40:
+    name: Entwicklungszeitplan und -budget
+    description: |
+      Zeitplan-, Meilenstein- und Budget-Baseline für das
+      Entwicklungsteam.
+  BC-5610.10.50:
+    name: Teamzusammensetzungsplanung
+    description: |
+      Planung von Disziplinenmix, Personalaufbau und externer Kapazität
+      für die Produktion.
+  BC-5610.20:
+    name: Spieldesign-Management
+    description: |
+      Verantwortung für das gestaltete Spielerlebnis: Regeln, Systeme,
+      Welten, Narrative, Benutzeroberfläche und inklusives Design.
+    in_scope:
+      - Mechanik- und Systemdesign
+      - Level- und Weltdesign
+      - Narratives Design
+      - Interface- und Experience-Design
+      - Barrierefreiheits-Design
+    out_of_scope:
+      - Balance-Tuning nach dem Launch (Spielbalance und Tuning, BC-5650.30)
+      - Monetarisierungs- und Ökonomiedesign (Monetarisierungsstrategie und -design, BC-5660.10)
+      - Produktdesign für Nicht-Spiele-Software (Software-Produktentwicklung Management, BC-4200)
+  BC-5610.20.10:
+    name: Spielmechanik-Design
+    description: |
+      Design von Kern-Loops, Regeln, Steuerung und Gameplay-Systemen.
+  BC-5610.20.20:
+    name: Level- und Weltdesign
+    description: |
+      Design von Levels, Karten und Spielwelten einschließlich Pacing
+      und Spielerführung.
+  BC-5610.20.30:
+    name: Narratives Design
+    description: |
+      Design von Story, Figuren, Dialogstruktur und erzählerischer
+      Vermittlung im Spielverlauf.
+  BC-5610.20.40:
+    name: Spieler-Interface- und Experience-Design
+    description: |
+      Design von Menüs, Heads-up-Displays, Onboarding und der
+      Gesamtbedienbarkeit des Spiels.
+  BC-5610.20.50:
+    name: Balance-Design vor dem Launch
+    description: |
+      Erstes Tuning von Schwierigkeit, Progression und Systembalance vor
+      der Veröffentlichung.
+  BC-5610.20.60:
+    name: Barrierefreiheits-Design für Spiele
+    description: |
+      Design von Optionen und Funktionen, die das Spiel für Spieler mit
+      Behinderungen spielbar machen.
+  BC-5610.30:
+    name: Spielinhaltsproduktion
+    description: |
+      Erstellung von Grafik, Animation, Audio und Textinhalten, aus
+      denen das Spiel besteht.
+    in_scope:
+      - Visuelle Grafik
+      - Animation und Cinematics
+      - Audio und Musik
+      - Texte und Sprachaufnahmen
+    out_of_scope:
+      - Lineare audiovisuelle Produktion (Inhaltsproduktion und Content-Produktion, BC-3700)
+      - Ausgelagerte Inhaltspartner (Management externer Entwicklungspartner, BC-5610.60)
+      - Komponisten- und Interpretenverträge (Kreativpersonal und Künstlerisches Personal, BC-3790)
+  BC-5610.30.10:
+    name: Produktion visueller Grafik
+    description: |
+      Produktion von Concept Art, Figuren, Umgebungen, Props und
+      visuellen Effekten.
+  BC-5610.30.20:
+    name: Animations- und Cinematics-Produktion
+    description: |
+      Produktion von In-Game-Animationen und filmischen Sequenzen.
+  BC-5610.30.30:
+    name: Spiel-Audioproduktion
+    description: |
+      Produktion von Soundeffekten, Atmo, Musik und interaktiver
+      Audio-Implementierung.
+  BC-5610.30.40:
+    name: Text- und Sprachproduktion
+    description: |
+      Skripterstellung, Casting-Koordination und Sprachaufnahmen für das
+      Spiel.
+  BC-5610.40:
+    name: Engine- und Technologiemanagement
+    description: |
+      Betreuung von Spiel-Engine, Middleware, Tools und Content-Pipeline
+      sowie der technischen Leistung des Spiels auf jeder Zielplattform.
+    in_scope:
+      - Engine-Auswahl und -Anpassung
+      - Middleware und Tools
+      - Content-Pipeline
+      - Plattformportierung
+      - Laufzeitperformance
+    out_of_scope:
+      - Unternehmens-IT-Plattformen (Informationstechnologiemanagement, BC-600)
+      - Beschaffung von Middleware-Lizenzen (Beschaffungsmanagement, BC-500)
+      - Online-Backend-Dienste (Online-Spieledienste-Management, BC-5640)
+  BC-5610.40.10:
+    name: Spiel-Engine-Management
+    description: |
+      Auswahl, Anpassung und Aktualisierung der Engine, mit der Titel
+      entwickelt werden.
+  BC-5610.40.20:
+    name: Middleware- und Toolchain-Management
+    description: |
+      Integration und Pflege von Middleware, Editoren und
+      Produktionswerkzeugen.
+  BC-5610.40.30:
+    name: Content-Pipeline-Management
+    description: |
+      Pipelines, die Grafik, Audio und Daten importieren, konvertieren
+      und zu laufzeitfertigen Assets paketieren.
+  BC-5610.40.40:
+    name: Multiplattform-Portierung
+    description: |
+      Anpassung des Spiels an Hardware und Systemsoftware jeder
+      Zielplattform.
+  BC-5610.40.50:
+    name: Optimierung der Laufzeitperformance
+    description: |
+      Erreichen der Ziele für Bildrate, Speicher, Ladezeiten und
+      Stabilität auf jeder Plattform.
+  BC-5610.50:
+    name: Spiel-Build- und Versionsmanagement
+    description: |
+      Versionskontrolle von Code und Assets und zuverlässige Erstellung
+      spielbarer Builds für den internen Gebrauch.
+    in_scope:
+      - Versionskontrolle für Quellcode und Assets
+      - Build-Pipelines
+      - Interne Build-Verteilung
+      - Branch- und Release-Candidate-Management
+    out_of_scope:
+      - Veröffentlichung von Builds an Spieler und Stores (Spielezertifizierung und Release-Management, BC-5620)
+      - Continuous Integration und Deployment für SaaS (Software-Release- und -Bereitstellungs-Management, BC-4210)
+  BC-5610.50.10:
+    name: Versionskontrolle für Quellcode und Assets
+    description: |
+      Versionierung und Branching von Code und großen binären Assets.
+  BC-5610.50.20:
+    name: Spiel-Build-Pipeline
+    description: |
+      Automatisierte, wiederholbare Erstellung von Spiel-Builds für jede
+      Zielplattform.
+  BC-5610.50.30:
+    name: Interne Build-Verteilung
+    description: |
+      Verteilung von Builds an Entwicklungs-, Test- und Partnerteams.
+  BC-5610.50.40:
+    name: Release-Candidate-Branch-Management
+    description: |
+      Branch-Strategie und Stabilisierung von Release-Candidate-Builds.
+  BC-5610.60:
+    name: Management externer Entwicklungspartner
+    description: |
+      Einbindung und Integration von Co-Development-Studios und
+      Outsourcing-Anbietern für Inhalte, die unter der Leitung des
+      Lead-Studios an einem Titel arbeiten.
+    in_scope:
+      - Co-Development-Partner
+      - Ausgelagerte Grafik, Animation und Audio
+      - Prüfung von Partner-Lieferergebnissen und Pipeline-Integration
+    out_of_scope:
+      - Studios, die für die Entwicklung ganzer Titel unter Vertrag genommen werden (Entwicklerverpflichtung und Publishing-Verträge, BC-5600.30)
+      - Generisches Lieferantenmanagement (Lieferantenmanagement, BC-510)
+  BC-5610.60.10:
+    name: Einbindung von Co-Development-Partnern
+    description: |
+      Festlegung des Umfangs und Koordination der mit
+      Co-Development-Studios geteilten Arbeit.
+  BC-5610.60.20:
+    name: Ausgelagerte Inhaltsproduktion
+    description: |
+      Spezifikation und Verfolgung von Grafik-, Animations- und
+      Audioarbeiten, die Outsourcing-Anbieter erstellen.
+  BC-5610.60.30:
+    name: Prüfung von Partner-Lieferergebnissen
+    description: |
+      Qualitätsprüfung und Abnahme von Inhalten und Code, die Partner
+      erstellt haben.
+  BC-5610.60.40:
+    name: Partner-Pipeline-Integration
+    description: |
+      Zugangs-, Tooling- und Sicherheitsregelungen, die Partnern die
+      Arbeit in der Studio-Pipeline ermöglichen.
+  BC-5610.70:
+    name: Spiellokalisierungsmanagement
+    description: |
+      Anpassung von Spieltext, Audio und Inhalten an jede Zielsprache
+      und -kultur.
+    in_scope:
+      - Übersetzung von Text und Benutzeroberfläche
+      - Voice-over-Lokalisierung
+      - Kulturalisierungsprüfung
+      - Verwaltung von Lokalisierungs-Assets
+    out_of_scope:
+      - Lokalisierung linearer Medien (Inhaltsproduktion und Content-Produktion, BC-3700)
+      - Lokalisierungstests (Spiel-Qualitätssicherung, BC-5610.80)
+  BC-5610.70.10:
+    name: Text- und Interface-Übersetzung
+    description: |
+      Übersetzung von In-Game-Texten, Interface-Strings und
+      Begleitmaterialien.
+  BC-5610.70.20:
+    name: Voice-over-Lokalisierung
+    description: |
+      Casting und Aufnahme lokalisierter Voice-overs.
+  BC-5610.70.30:
+    name: Kulturalisierungsprüfung
+    description: |
+      Prüfung von Inhalten auf kulturelle, religiöse und politische
+      Sensibilitäten in den Zielmärkten.
+  BC-5610.70.40:
+    name: Verwaltung von Lokalisierungs-Assets
+    description: |
+      Verwaltung von String-Tabellen, Glossaren und Translation Memory
+      über Titel hinweg.
+  BC-5610.80:
+    name: Spiel-Qualitätssicherung
+    description: |
+      Nachweis vor der Veröffentlichung, dass das Spiel wie vorgesehen
+      funktioniert, auf der Zielhardware performant läuft und die
+      Erwartungen an Barrierefreiheit und Sicherheit erfüllt.
+    in_scope:
+      - Funktions- und Regressionstests
+      - Kompatibilitätstests
+      - Lokalisierungstests
+      - Performancetests
+      - Barrierefreiheits- und Photosensitivitätstests
+    out_of_scope:
+      - Tests gegen Plattformanforderungen für die Zertifizierung (Plattformzertifizierungsmanagement, BC-5620.30)
+      - Forschung zum Spielererlebnis (Playtesting und Spielerforschung, BC-5610.90)
+      - Unternehmensweites Qualitätsmanagementsystem (Qualitätsmanagement, BC-720)
+  BC-5610.80.10:
+    name: Funktionstests
+    description: |
+      Prüfung von Features, Progression und Inhalten auf Fehler
+      einschließlich Regressionstests.
+  BC-5610.80.20:
+    name: Kompatibilitäts- und Hardwaretests
+    description: |
+      Tests über Geräte, Hardwarekonfigurationen und Peripheriegeräte
+      hinweg.
+  BC-5610.80.30:
+    name: Lokalisierungs-Qualitätstests
+    description: |
+      Prüfung übersetzter Texte und Audioinhalte im Kontext auf
+      Richtigkeit und Passung.
+  BC-5610.80.40:
+    name: Performance- und Stabilitätstests
+    description: |
+      Tests von Bildrate, Speicher, Ladezeiten, Abstürzen und
+      Dauerlaststabilität.
+  BC-5610.80.50:
+    name: Barrierefreiheits-Konformitätstests
+    description: |
+      Prüfung der Barrierefreiheitsfunktionen gegen die
+      Barrierefreiheitszusagen des Studios.
+  BC-5610.80.60:
+    name: Photosensitivitäts-Risikotests
+    description: |
+      Prüfung visueller Inhalte auf Blitz- und Musterrisiken, die
+      photosensitive Anfälle auslösen können.
+  BC-5610.90:
+    name: Playtesting und Spielerforschung
+    description: |
+      Strukturierte Beobachtung realer Spieler, um vor und rund um den
+      Launch zu verstehen, ob das Spiel verständlich ist, Spaß macht und
+      fesselt.
+    in_scope:
+      - Interne und externe Playtests
+      - Playtester-Panels
+      - Usability- und Experience-Forschung
+      - Geschlossene und offene Betas
+    out_of_scope:
+      - Fehlertests (Spiel-Qualitätssicherung, BC-5610.80)
+      - Spieleranalytik nach dem Launch (Live-Game-Analytik, BC-5650.50)
+      - Generische Marktforschung (Marketing-Management, BC-400)
+  BC-5610.90.10:
+    name: Playtest-Programmmanagement
+    description: |
+      Planung und Durchführung interner und externer Playtest-Sitzungen.
+  BC-5610.90.20:
+    name: Playtester-Panel-Management
+    description: |
+      Rekrutierung, Profilierung und Vertraulichkeitsvereinbarungen für
+      Playtest-Teilnehmer.
+  BC-5610.90.30:
+    name: Usability- und Experience-Forschung
+    description: |
+      Forschung zu Spielerverständnis, Bedienbarkeit und emotionaler
+      Reaktion.
+  BC-5610.90.40:
+    name: Geschlossene und offene Beta-Programme
+    description: |
+      Beta-Tests vor der Veröffentlichung, die Spielerfeedback sammeln
+      und die Online-Bereitschaft validieren.
+  BC-5610.90.50:
+    name: Synthese von Playtest-Erkenntnissen
+    description: |
+      Verdichtung von Playtest-Ergebnissen zu priorisierten
+      Designempfehlungen.
