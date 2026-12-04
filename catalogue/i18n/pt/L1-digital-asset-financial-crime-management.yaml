@@ -1,0 +1,179 @@
+locale: pt
+source: L1-digital-asset-financial-crime-management.yaml
+entries:
+  BC-5920:
+    name: Gestão de crime financeiro em ativos digitais
+    description: |
+      Prevenção e deteção de branqueamento de capitais, financiamento do terrorismo, evasão a sanções e fraude através de serviços de ativos digitais: análise de risco de endereços e transações, troca de informação da Travel Rule, prevenção de fraude, congelamento e cooperação com as autoridades de aplicação da lei, e investigações e comunicações.
+  BC-5920.10:
+    name: Monitorização de transações em blockchain
+    description: |
+      Análise de risco dos fluxos on-chain de e para os endereços da empresa.
+    in_scope:
+      - Classificação de risco de endereços
+      - Exposição a fontes ilícitas
+      - Tipologias on-chain
+      - Triagem de alertas
+    out_of_scope:
+      - Monitorização de transações em moeda fiduciária (Gestão de crime financeiro)
+      - Vigilância de abuso de mercado (Gestão de plataformas de negociação de ativos digitais)
+  BC-5920.10.10:
+    name: Classificação de risco de endereços
+    description: |
+      Pontuações de risco para endereços e agrupamentos de endereços de contrapartes.
+  BC-5920.10.20:
+    name: Deteção de exposição ilícita
+    description: |
+      Deteção de exposição direta e indireta a fontes ilícitas.
+  BC-5920.10.30:
+    name: Conceção de tipologias on-chain
+    description: |
+      Conceção de cenários de deteção para tipologias de branqueamento com ativos digitais.
+  BC-5920.10.40:
+    name: Triagem de alertas on-chain
+    description: |
+      Priorização e decisão sobre alertas de monitorização on-chain.
+  BC-5920.20:
+    name: Rastreio de sanções de endereços
+    description: |
+      Prevenção de transferências de ou para endereços e entidades sancionados.
+    in_scope:
+      - Listas de endereços sancionados
+      - Rastreio antes da transferência
+      - Exposição indireta a sanções
+      - Resolução de ocorrências
+    out_of_scope:
+      - Rastreio de nomes de clientes (Gestão de clientes de ativos digitais)
+      - Rastreio de sanções bancário (Gestão de crime financeiro)
+  BC-5920.20.10:
+    name: Listas de endereços sancionados
+    description: |
+      Manutenção de listas de endereços sancionados.
+  BC-5920.20.20:
+    name: Rastreio de endereços antes da transferência
+    description: |
+      Rastreio dos endereços de destino e de origem antes da libertação ou da creditação.
+  BC-5920.20.30:
+    name: Exposição indireta a sanções
+    description: |
+      Avaliação da exposição a partes sancionadas através de intermediários.
+  BC-5920.20.40:
+    name: Resolução de ocorrências de sanções de endereços
+    description: |
+      Investigação e decisão sobre ocorrências de sanções de endereços.
+  BC-5920.30:
+    name: Conformidade com a Travel Rule
+    description: |
+      Troca de informação sobre o ordenante e o beneficiário com outros prestadores de serviços nas transferências de ativos digitais.
+    in_scope:
+      - Identificação e diligência devida de prestadores contrapartes
+      - Troca de dados do ordenante e do beneficiário
+      - Transferências que envolvem endereços autoalojados
+      - Correção de informação em falta
+    out_of_scope:
+      - Mensagens de transferências bancárias (Gestão de pagamentos e cartões)
+      - Prova de controlo de endereços autoalojados (Gestão de clientes de ativos digitais)
+  BC-5920.30.10:
+    name: Identificação de prestadores contrapartes
+    description: |
+      Identificação do prestador de serviços do outro lado de uma transferência.
+  BC-5920.30.20:
+    name: Diligência devida de prestadores contrapartes
+    description: |
+      Diligência devida sobre os prestadores contrapartes antes da troca de dados.
+  BC-5920.30.30:
+    name: Troca de dados do ordenante e do beneficiário
+    description: |
+      Transmissão e receção da informação obrigatória sobre as transferências.
+  BC-5920.30.40:
+    name: Controlos de transferências autoalojadas
+    description: |
+      Controlos adicionais para transferências de ou para endereços autoalojados.
+  BC-5920.30.50:
+    name: Correção de informação em falta
+    description: |
+      Medidas a tomar quando a informação obrigatória sobre a transferência está em falta ou incompleta.
+  BC-5920.40:
+    name: Prevenção de fraude em ativos digitais
+    description: |
+      Proteção dos clientes e da empresa contra fraudes específicas de contas e transferências de ativos digitais.
+    in_scope:
+      - Usurpação de contas
+      - Levantamentos induzidos por burlas
+      - Envenenamento de endereços
+      - Recuperação de perdas por fraude
+    out_of_scope:
+      - Fraude com cartões e pagamentos (Gestão de pagamentos e cartões)
+      - Segurança de identidades e acessos da empresa (Gestão de cibersegurança)
+  BC-5920.40.10:
+    name: Prevenção da usurpação de contas de clientes
+    description: |
+      Deteção e prevenção de acessos não autorizados a contas.
+  BC-5920.40.20:
+    name: Intervenção em levantamentos por burla
+    description: |
+      Intervenção em levantamentos provavelmente induzidos por burlas.
+  BC-5920.40.30:
+    name: Deteção de envenenamento de endereços
+    description: |
+      Deteção de endereços semelhantes inseridos para desviar transferências.
+  BC-5920.40.40:
+    name: Recuperação de perdas por fraude
+    description: |
+      Decisões de recuperação e reembolso de perdas por fraude.
+  BC-5920.50:
+    name: Congelamento de ativos e aplicação da lei
+    description: |
+      Restrição de ativos digitais e cooperação com as autoridades em apreensões e pedidos.
+    in_scope:
+      - Congelamento de ativos de clientes
+      - Congelamento de tokens pelo emitente
+      - Cumprimento de ordens de apreensão
+      - Pedidos das autoridades de aplicação da lei
+    out_of_scope:
+      - Decisões de negócio de pausar um token (Gestão da emissão e ciclo de vida de tokens)
+      - Gestão de contencioso (Gestão jurídica)
+  BC-5920.50.10:
+    name: Congelamento de ativos de clientes
+    description: |
+      Congelamento de saldos de clientes por motivos jurídicos ou de risco.
+  BC-5920.50.20:
+    name: Congelamento de tokens pelo emitente
+    description: |
+      Congelamento de tokens ao nível do contrato por um emitente.
+  BC-5920.50.30:
+    name: Cumprimento de ordens de apreensão
+    description: |
+      Transferência de ativos apreendidos para as autoridades ao abrigo de ordens judiciais.
+  BC-5920.50.40:
+    name: Pedidos das autoridades sobre ativos digitais
+    description: |
+      Resposta a pedidos de informação e de assistência das autoridades.
+  BC-5920.60:
+    name: Investigação e comunicação de crime financeiro
+    description: |
+      Investigação de suspeitas de crime financeiro e comunicação às autoridades.
+    in_scope:
+      - Rastreamento de fundos entre cadeias
+      - Investigação de casos
+      - Comunicações de transações suspeitas
+      - Partilha de informação sobre tipologias
+    out_of_scope:
+      - Comunicação de atividades suspeitas bancárias (Gestão de crime financeiro)
+      - Comunicação de abuso de mercado (Gestão de plataformas de negociação de ativos digitais)
+  BC-5920.60.10:
+    name: Rastreamento de fundos entre cadeias
+    description: |
+      Rastreamento de fundos entre endereços, redes e serviços.
+  BC-5920.60.20:
+    name: Investigação de casos de crime financeiro
+    description: |
+      Investigação e documentação de casos de crime financeiro.
+  BC-5920.60.30:
+    name: Comunicação de transações suspeitas
+    description: |
+      Apresentação de comunicações de transações suspeitas às unidades de informação financeira.
+  BC-5920.60.40:
+    name: Partilha de informação sobre tipologias
+    description: |
+      Partilha de tipologias e indicadores com pares e autoridades.
