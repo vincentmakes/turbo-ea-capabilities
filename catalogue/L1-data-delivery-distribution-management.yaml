@@ -1,0 +1,314 @@
+# Data Delivery & Distribution Management
+id: BC-5470
+name: "Data Delivery & Distribution Management"
+level: 1
+industry: Data & Information Services
+description: |
+  Reliable delivery of data products to clients and channels in the modes they
+  need, including real-time feeds, files, on-demand access, display, and cloud
+  sharing, with release control and delivery service levels.
+references:
+  - https://www.fixtrading.org/standards/sbe/
+  - https://www.iso20022.org/about-iso-20022
+  - https://www.ogc.org/standards/wfs/
+  - https://wmo.int/activities/wmo-information-system-wis
+  - https://community.wmo.int/site/knowledge-hub/programmes-and-initiatives/wmo-information-system-wis/about-manual-codes-volume-i2
+  - https://unstats.un.org/fpos/
+children:
+  - id: BC-5470.10
+    name: Real-Time Feed Distribution
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Streaming data delivered to clients with the latency, completeness, and
+      recovery they contract for.
+    in_scope:
+      - Low-latency and consolidated feeds
+      - Conflated feeds
+      - Feed recovery and replay
+    out_of_scope:
+      - Inbound feed monitoring (covered under Data Content Operations Management)
+      - Audiovisual streaming (covered under Content Distribution & Delivery Management)
+    children:
+      - id: BC-5470.10.10
+        name: Low-Latency Feed Provision
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Provision of direct and co-located feeds for latency-sensitive
+          clients.
+        children: []
+      - id: BC-5470.10.20
+        name: Conflated Feed Provision
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Provision of rate-limited feeds for display and less sensitive uses.
+        children: []
+      - id: BC-5470.10.30
+        name: "Feed Recovery & Replay"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Recovery of missed messages and replay of feed history.
+        children: []
+  - id: BC-5470.20
+    name: "Bulk & File Delivery"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Scheduled and on-request file deliveries that arrive complete, on time,
+      and confirmed.
+    in_scope:
+      - Scheduled file delivery
+      - Bulk dataset download
+      - Delivery confirmation
+    out_of_scope:
+      - Bulk source intake (covered under Data Content Operations Management)
+    children:
+      - id: BC-5470.20.10
+        name: Scheduled File Delivery
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Delivery of periodic product files to client destinations.
+        children: []
+      - id: BC-5470.20.20
+        name: Bulk Dataset Download
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Self-service download of full and incremental datasets.
+        children: []
+      - id: BC-5470.20.30
+        name: File Delivery Confirmation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Confirmation and reconciliation of delivered files with clients.
+        children: []
+  - id: BC-5470.30
+    name: On-Demand Data Access
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Clients able to query and retrieve exactly the data they need when they
+      need it.
+    in_scope:
+      - Query and lookup services
+      - Geospatial map and feature services
+      - Data request fulfilment
+    out_of_scope:
+      - Developer portal and SDKs for software products (covered under Developer Platform & API Ecosystem Management)
+      - Access entitlement rules (covered under Data Licensing & Entitlement Management)
+    children:
+      - id: BC-5470.30.10
+        name: Data Query Service
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Provision of query and lookup access to product content.
+        children: []
+      - id: BC-5470.30.20
+        name: "Map & Feature Services"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Provision of geospatial map, tile, and feature services.
+        children: []
+      - id: BC-5470.30.30
+        name: Ad Hoc Data Request Fulfilment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Fulfilment of one-off client data requests from standard content.
+        children: []
+  - id: BC-5470.40
+    name: "Display & Alert Delivery"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Data made usable directly by people through display applications,
+      charts, maps, and alerts.
+    in_scope:
+      - Interactive display services
+      - Map and chart rendering
+      - Alerts and notifications
+    out_of_scope:
+      - Software product engineering of display applications (covered under Software Product Engineering Management)
+      - Public weather warnings by national authorities (covered under Public Safety & Emergency Operations Management)
+    children:
+      - id: BC-5470.40.10
+        name: Interactive Display Service
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Provision of interactive display of data to end users.
+        children: []
+      - id: BC-5470.40.20
+        name: "Map & Chart Rendering"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Rendering of maps, charts, and visual products from data.
+        children: []
+      - id: BC-5470.40.30
+        name: Data Alert Notification
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Notification of users when data meets defined conditions.
+        children: []
+  - id: BC-5470.50
+    name: Cloud Data Sharing
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Data products made available in place within clients' cloud and
+      collaboration environments.
+    in_scope:
+      - Cloud share provisioning
+      - Data clean room collaboration
+      - Cloud listing management
+    out_of_scope:
+      - Tenant hosting for software products (covered under SaaS Tenant Management)
+      - Enterprise cloud platform operations (covered under Information Technology Management)
+    children:
+      - id: BC-5470.50.10
+        name: Cloud Share Provisioning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Provisioning of in-place data shares to client cloud accounts.
+        children: []
+      - id: BC-5470.50.20
+        name: Data Clean Room Collaboration
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Joint analysis with clients without exchanging underlying records.
+        children: []
+      - id: BC-5470.50.30
+        name: Cloud Listing Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Management of product listings on cloud data exchanges.
+        children: []
+  - id: BC-5470.60
+    name: Redistribution Channel Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Broad market reach through redistributors and channel partners that
+      carry the provider's data to their own clients.
+    in_scope:
+      - Redistributor onboarding
+      - Channel content delivery
+      - Channel coverage planning
+    out_of_scope:
+      - Redistribution licence terms and audit (covered under Data Licensing & Entitlement Management)
+      - Partner relationship for software marketplaces (covered under Developer Platform & API Ecosystem Management)
+    children:
+      - id: BC-5470.60.10
+        name: Redistributor Onboarding
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Technical and commercial onboarding of redistributors.
+        children: []
+      - id: BC-5470.60.20
+        name: Channel Content Delivery
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Delivery of content to redistributors and their platforms.
+        children: []
+      - id: BC-5470.60.30
+        name: Channel Coverage Planning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Planning of channel coverage across client segments and regions.
+        children: []
+  - id: BC-5470.70
+    name: "Release & Embargo Management"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Market-sensitive and official data released at the announced time, to
+      all users equally, with pre-release access controlled.
+    in_scope:
+      - Release calendars
+      - Embargo and lock-up control
+      - Pre-release access control
+      - Simultaneous release assurance
+    out_of_scope:
+      - Production scheduling (covered under Data Content Operations Management)
+      - Market disclosure of the enterprise's own results (covered under Investor Relations Management)
+    children:
+      - id: BC-5470.70.10
+        name: Release Calendar Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Publication and maintenance of advance release calendars.
+        children: []
+      - id: BC-5470.70.20
+        name: "Embargo & Lock-Up Control"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Control of embargoed releases and lock-up arrangements.
+        children: []
+      - id: BC-5470.70.30
+        name: Pre-Release Access Control
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Control and disclosure of privileged pre-release access.
+        children: []
+      - id: BC-5470.70.40
+        name: Simultaneous Release Assurance
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assurance that releases reach all users at the same time.
+        children: []
+  - id: BC-5470.80
+    name: Delivery Service Level Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Delivery performance that meets client service levels, with clear
+      communication when it does not.
+    in_scope:
+      - Delivery performance monitoring
+      - Client delivery incident communication
+      - Delivery continuity arrangements
+    out_of_scope:
+      - Contractual service level terms (covered under Data Licensing & Entitlement Management)
+      - Enterprise business continuity (covered under Business Continuity Management)
+    children:
+      - id: BC-5470.80.10
+        name: Delivery Performance Monitoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Monitoring of delivery timeliness and completeness against service
+          levels.
+        children: []
+      - id: BC-5470.80.20
+        name: Delivery Incident Communication
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Communication with clients about delivery incidents and recovery.
+        children: []
+      - id: BC-5470.80.30
+        name: Delivery Continuity Arrangements
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Alternate delivery routes and sites that sustain client deliveries.
+        children: []

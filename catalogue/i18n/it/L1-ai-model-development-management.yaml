@@ -1,0 +1,247 @@
+# Gestione dello sviluppo dei modelli AI (it) — translations for L1-ai-model-development-management.yaml
+locale: it
+source: L1-ai-model-development-management.yaml
+entries:
+  BC-5220:
+    name: Gestione dello sviluppo dei modelli AI
+    description: |
+      Ricerca, progettazione e addestramento dei modelli del fornitore, dalla ricerca su architetture
+      e scalabilità, attraverso pre-addestramento e post-addestramento, fino a un modello release candidate
+      che soddisfa la propria specifica di capacità e di comportamento.
+    source_hash: sha256-db00fa3e822d7ac5
+  BC-5220.10:
+    name: Ricerca fondamentale sui modelli
+    description: |
+      Ricerca che accresce la capacità del fornitore di costruire modelli più capaci ed efficienti,
+      dalle architetture e dal comportamento di scalabilità fino agli algoritmi di addestramento.
+    in_scope:
+      - Ricerca sulle architetture dei modelli
+      - Ricerca sulla scalabilità
+      - Ricerca sugli algoritmi di addestramento
+      - Agenda di ricerca e decisioni di pubblicazione
+    out_of_scope:
+      - Portafoglio generico di R&S, sovvenzioni e crediti d'imposta (coperti da Gestione della ricerca e sviluppo)
+      - Ricerca su allineamento e interpretabilità (coperta da Gestione della sicurezza e dell'allineamento dell'AI)
+      - Deposito dei brevetti (coperto da Gestione della proprietà intellettuale)
+    source_hash: sha256-d2982f605e024d56
+  BC-5220.10.10:
+    name: Ricerca sulle architetture dei modelli
+    description: |
+      Ricerca su architetture, modalità e componenti dei modelli.
+    source_hash: sha256-e9eae201a9b75662
+  BC-5220.10.20:
+    name: Ricerca sulla scalabilità
+    description: |
+      Studio di come capacità ed efficienza variano in funzione di dati, parametri e calcolo.
+    source_hash: sha256-9cb3b0557fbd9473
+  BC-5220.10.30:
+    name: Ricerca sugli algoritmi di addestramento
+    description: |
+      Ricerca su ottimizzazione, obiettivi di apprendimento e metodi di addestramento.
+    source_hash: sha256-c74161be05cdbe2b
+  BC-5220.10.40:
+    name: Agenda di ricerca sui modelli
+    description: |
+      Prioritizzazione delle direzioni di ricerca rispetto alla strategia dei modelli del fornitore.
+    source_hash: sha256-0cdfa8f92d210937
+  BC-5220.10.50:
+    name: Pubblicazione della ricerca sui modelli
+    description: |
+      Decisioni sulla pubblicazione esterna dei risultati della ricerca e relativa preparazione.
+    source_hash: sha256-ce84aacd2cce7025
+  BC-5220.20:
+    name: Gestione delle specifiche dei modelli
+    description: |
+      Definizione di ciò che ogni modello o famiglia di modelli deve essere, comprese le capacità obiettivo,
+      il comportamento previsto, le varianti di dimensione e il piano di addestramento per raggiungerli.
+    in_scope:
+      - Pianificazione delle famiglie di modelli e delle dimensioni
+      - Obiettivi di capacità
+      - Specifica del comportamento
+      - Piani dei cicli di addestramento
+    out_of_scope:
+      - Progettazione e posizionamento dell'offerta commerciale (coperti da Gestione dell'offerta di servizi AI)
+      - Soglie di rischio e salvaguardie richieste (coperte da Gestione della sicurezza e dell'allineamento dell'AI)
+    source_hash: sha256-36d0ae4cfb3b060c
+  BC-5220.20.10:
+    name: Pianificazione delle famiglie di modelli
+    description: |
+      Pianificazione di famiglie di modelli, varianti di dimensione e modalità nell'arco di una generazione.
+    source_hash: sha256-5b0de5c205cf63ab
+  BC-5220.20.20:
+    name: Definizione degli obiettivi di capacità
+    description: |
+      Definizione degli obiettivi di capacità che un modello in sviluppo deve raggiungere.
+    source_hash: sha256-4860375f8c17ddc5
+  BC-5220.20.30:
+    name: Specifica del comportamento del modello
+    description: |
+      Specifica scritta di come il modello deve comportarsi, inclusi i suoi valori, il tono e le priorità.
+    source_hash: sha256-6da9b33f1921242b
+  BC-5220.20.40:
+    name: Pianificazione dei cicli di addestramento
+    description: |
+      Pianificazione di dati, calcolo e tempistiche per ogni ciclo di addestramento principale.
+    source_hash: sha256-9ed0aacc3779cbea
+  BC-5220.30:
+    name: Pre-addestramento dei modelli
+    description: |
+      Cicli di pre-addestramento su larga scala che trasformano dati curati e calcolo allocato in modelli base,
+      portati a termine nonostante instabilità e guasti.
+    in_scope:
+      - Esecuzione dei cicli di pre-addestramento
+      - Monitoraggio dei cicli
+      - Checkpointing
+      - Ripristino dei cicli
+    out_of_scope:
+      - Allocazione e schedulazione dei cluster (coperte da Gestione dell'infrastruttura di calcolo AI)
+      - Progettazione del mix di dati di addestramento (coperta da Gestione dei dati di addestramento AI)
+    source_hash: sha256-b972c0692c8021d0
+  BC-5220.30.10:
+    name: Esecuzione dei cicli di pre-addestramento
+    description: |
+      Esecuzione dei cicli di pre-addestramento secondo il piano, dall'avvio al checkpoint finale.
+    source_hash: sha256-7215a59e10952613
+  BC-5220.30.20:
+    name: Monitoraggio dei cicli di addestramento
+    description: |
+      Monitoraggio dei segnali di loss, stabilità e throughput durante i cicli di addestramento.
+    source_hash: sha256-55a77c3e6292e3a4
+  BC-5220.30.30:
+    name: Gestione dei checkpoint
+    description: |
+      Creazione, conservazione e selezione dei checkpoint intermedi e finali.
+    source_hash: sha256-47bb30779e5f81e8
+  BC-5220.30.40:
+    name: Ripristino dei cicli di addestramento
+    description: |
+      Ripristino dei cicli in seguito a guasti hardware, divergenze o problemi nei dati.
+    source_hash: sha256-71eee0be09112840
+  BC-5220.40:
+    name: Post-addestramento dei modelli
+    description: |
+      Trasformazione dei modelli base in modelli utili e dal comportamento corretto mediante instruction tuning,
+      apprendimento per rinforzo e addestramento mirato di specifiche capacità.
+    in_scope:
+      - Fine-tuning supervisionato
+      - Apprendimento per rinforzo da feedback umano e automatizzato
+      - Sviluppo dei modelli di ricompensa
+      - Addestramento all'uso di strumenti e ai task multi-step
+    out_of_scope:
+      - Servizi di fine-tuning specifici per il cliente (coperti da Gestione dell'offerta di servizi AI)
+      - Definizione degli obiettivi di addestramento per la sicurezza (coperta da Gestione della sicurezza e dell'allineamento dell'AI)
+    source_hash: sha256-26cd86913d5ef1d5
+  BC-5220.40.10:
+    name: Fine-tuning supervisionato
+    description: |
+      Fine-tuning dei modelli base su dimostrazioni e istruzioni curate.
+    source_hash: sha256-23ce0a228ff5c0a5
+  BC-5220.40.20:
+    name: Addestramento con apprendimento per rinforzo
+    description: |
+      Addestramento dei modelli con apprendimento per rinforzo sulla base di feedback umano,
+      di modelli o dell'ambiente.
+    source_hash: sha256-094e75438eb5f8ef
+  BC-5220.40.30:
+    name: Sviluppo dei modelli di ricompensa
+    description: |
+      Sviluppo di modelli di ricompensa e valutatori che assegnano punteggi agli output dei modelli.
+    source_hash: sha256-2f9a5b78316dc8cc
+  BC-5220.40.40:
+    name: Addestramento all'uso di strumenti
+    description: |
+      Addestramento dei modelli a usare strumenti e a completare in modo affidabile task multi-step.
+    source_hash: sha256-4264078440a1e755
+  BC-5220.50:
+    name: Ottimizzazione e compressione dei modelli
+    description: |
+      Varianti di modello più piccole, veloci ed economiche che preservano la capacità richiesta,
+      ottenute tramite distillazione, quantizzazione e tecniche affini.
+    in_scope:
+      - Distillazione dei modelli
+      - Quantizzazione
+      - Sparsità e pruning
+      - Progettazione orientata all'efficienza dell'inferenza
+    out_of_scope:
+      - Ottimizzazione del runtime in fase di erogazione (coperta da Gestione dell'esercizio dell'inferenza dei modelli AI)
+    source_hash: sha256-592518012a7a7da2
+  BC-5220.50.10:
+    name: Distillazione dei modelli
+    description: |
+      Trasferimento di capacità da modelli più grandi a modelli studente più piccoli.
+    source_hash: sha256-f14e6cc954b3e7d6
+  BC-5220.50.20:
+    name: Quantizzazione dei modelli
+    description: |
+      Riduzione della precisione numerica preservando la qualità del modello.
+    source_hash: sha256-2309d5991831c144
+  BC-5220.50.30:
+    name: Sparsità e pruning dei modelli
+    description: |
+      Rimozione di parametri o calcoli ridondanti dai modelli addestrati.
+    source_hash: sha256-eb18a8f009fad9b6
+  BC-5220.50.40:
+    name: Co-progettazione per l'efficienza dell'inferenza
+    description: |
+      Orientamento delle decisioni di progettazione del modello agli obiettivi di costo
+      e di latenza dell'erogazione.
+    source_hash: sha256-b792f30f119b3cbb
+  BC-5220.60:
+    name: Strumenti per lo sviluppo dei modelli
+    description: |
+      Software e ambienti condivisi che rendono la ricerca e l'addestramento dei modelli produttivi,
+      riproducibili e scalabili.
+    in_scope:
+      - Framework di addestramento distribuito
+      - Tracciamento degli esperimenti
+      - Ambienti di ricerca
+    out_of_scope:
+      - Strumenti generici di CI e di delivery del software (coperti da Gestione del rilascio e della distribuzione del software)
+      - Harness di valutazione (coperti da Gestione della valutazione dei modelli AI)
+    source_hash: sha256-1c7f109f6a3a9f3d
+  BC-5220.60.10:
+    name: Framework di addestramento distribuito
+    description: |
+      Framework che parallelizzano l'addestramento su migliaia di acceleratori.
+    source_hash: sha256-9c7be04771775427
+  BC-5220.60.20:
+    name: Tracciamento degli esperimenti di addestramento
+    description: |
+      Registrazione di configurazioni, metriche e risultati degli esperimenti di addestramento.
+    source_hash: sha256-5f225b2f4a80004a
+  BC-5220.60.30:
+    name: Gestione degli ambienti di ricerca
+    description: |
+      Messa a disposizione di ambienti interattivi in cui i ricercatori sviluppano ed eseguono il debug dei modelli.
+    source_hash: sha256-14f3d5f1d9bf55be
+  BC-5220.70:
+    name: Gestione delle release candidate dei modelli
+    description: |
+      Versionamento e selezione controllati degli artefatti dei modelli addestrati, affinché un unico candidato
+      ben identificato venga consegnato alla valutazione, alla revisione di sicurezza e al rilascio.
+    in_scope:
+      - Registro degli artefatti dei modelli
+      - Lineage delle versioni
+      - Selezione della release candidate
+    out_of_scope:
+      - Decisioni di sicurezza sul deployment (coperte da Gestione della sicurezza e dell'allineamento dell'AI)
+      - Disponibilità pubblica e deprecazione dei modelli (coperte da Gestione dell'offerta di servizi AI)
+    source_hash: sha256-93a0aadd5d267054
+  BC-5220.70.10:
+    name: Registro degli artefatti dei modelli
+    description: |
+      Registro degli artefatti dei modelli addestrati con identità, metadati e controllo degli accessi.
+    source_hash: sha256-4ac29d60d538b086
+  BC-5220.70.20:
+    name: Lineage delle versioni del modello
+    description: |
+      Registrazione dei dati, del codice e dei checkpoint di origine alla base di ogni versione del modello.
+    source_hash: sha256-dcd253b63a7fcedb
+  BC-5220.70.30:
+    name: Selezione della release candidate
+    description: |
+      Selezione della versione del modello da sottoporre alla revisione per il rilascio.
+    source_hash: sha256-8d2707cea6482d47
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

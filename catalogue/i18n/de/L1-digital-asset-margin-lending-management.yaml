@@ -1,0 +1,188 @@
+locale: de
+source: L1-digital-asset-margin-lending-management.yaml
+entries:
+  BC-5840:
+    name: Digital-Asset-Margin- und Kreditvergabe-Management
+    description: |
+      Bereitstellung von Hebel und Kredit gegen Sicherheiten in digitalen Vermögenswerten: Margin-Handel, automatisierte Liquidation, besicherte Kreditvergabe und -aufnahme sowie die Ausfallressourcen, die Fehlbeträge auffangen.
+    source_hash: sha256-3fe15a0f6227aa07
+  BC-5840.10:
+    name: Margin-Konto-Management
+    description: |
+      Bedingungen und Anforderungen, unter denen Kunden gehebelte Positionen in digitalen Vermögenswerten halten.
+    in_scope:
+      - Initial- und Maintenance-Margin
+      - Hebelgrenzen
+      - Cross- und Isolated-Margin-Modi
+      - Benachrichtigung bei Nachschussforderungen
+    out_of_scope:
+      - Clearinghaus-Margin (Kapitalmarktabwicklungs-Management)
+      - Zulässigkeit von Kunden für Hebelprodukte (Digital-Asset-Kundenmanagement)
+    source_hash: sha256-8bee4e304c436c81
+  BC-5840.10.10:
+    name: Kalibrierung des Margin-Modells
+    description: |
+      Kalibrierung der Anforderungen an Initial- und Maintenance-Margin.
+    source_hash: sha256-4d511d03eccd287c
+  BC-5840.10.20:
+    name: Festlegung von Hebelgrenzen
+    description: |
+      Maximaler Hebel nach Produkt, Vermögenswert und Kundenkategorie.
+    source_hash: sha256-469952fa9a5a4ce6
+  BC-5840.10.30:
+    name: Cross- und Isolated-Margin
+    description: |
+      Regeln zur gemeinsamen Nutzung oder Abschottung von Sicherheiten über Positionen hinweg.
+    source_hash: sha256-aa4e5a08333bbd05
+  BC-5840.10.40:
+    name: Benachrichtigung bei Nachschussforderungen
+    description: |
+      Zeitnahe Benachrichtigung von Kunden, die sich Margin-Schwellen nähern.
+    source_hash: sha256-d88f01c51f3da362
+  BC-5840.20:
+    name: Sicherheitenbewertung und Bewertungsabschläge
+    description: |
+      Zulässigkeit, Bewertung und Bewertungsabschläge von Sicherheiten in digitalen Vermögenswerten und Fiatgeld.
+    in_scope:
+      - Verzeichnis zulässiger Sicherheiten
+      - Bewertungsabschläge
+      - Konzentrationslimits
+      - Preisquellen für Sicherheiten
+    out_of_scope:
+      - Veröffentlichung von Handelsplatzdaten (Digital-Asset-Handelsplattform-Management)
+      - Sicherheitenoptimierung von Banken (Kapitalmarktabwicklungs-Management)
+    source_hash: sha256-7dc96287580e6184
+  BC-5840.20.10:
+    name: Verzeichnis zulässiger Sicherheiten
+    description: |
+      Liste der als Sicherheit akzeptierten Vermögenswerte und ihrer Bedingungen.
+    source_hash: sha256-050f4e3e6ca77d22
+  BC-5840.20.20:
+    name: Kalibrierung von Sicherheitenabschlägen
+    description: |
+      Bewertungsabschläge, die Volatilität und Liquidität jedes Sicherheitenwerts widerspiegeln.
+    source_hash: sha256-0f2e4d3d50d98c7f
+  BC-5840.20.30:
+    name: Konzentrationslimits für Sicherheiten
+    description: |
+      Limits für die Abhängigkeit von einem einzelnen Sicherheitenwert.
+    source_hash: sha256-6848c35ac88a2d64
+  BC-5840.20.40:
+    name: Beschaffung von Sicherheitenpreisen
+    description: |
+      Robuste Referenzpreise zur Bewertung von Sicherheiten.
+    source_hash: sha256-e1b4d79d9d6e2365
+  BC-5840.30:
+    name: Liquidations- und Ausfallmanagement
+    description: |
+      Glattstellung unterbesicherter Positionen und Zuordnung der daraus entstehenden Verluste.
+    in_scope:
+      - Liquidationsschwellen
+      - Liquidation von Positionen
+      - Automatisches Deleveraging
+      - Versicherungsfonds
+      - Verlustsozialisierung
+    out_of_scope:
+      - Handelsaussetzungen (Digital-Asset-Handelsplattform-Management)
+      - Unternehmensweites Forderungsinkasso (Finanzmanagement)
+    source_hash: sha256-ecc2f4f9f0bb822c
+  BC-5840.30.10:
+    name: Überwachung von Liquidationsschwellen
+    description: |
+      Laufende Überwachung von Positionen anhand der Liquidationsschwellen.
+    source_hash: sha256-89ad2660c060ccc7
+  BC-5840.30.20:
+    name: Liquidation von Positionen
+    description: |
+      Geordnete Glattstellung von Positionen, die die Maintenance-Anforderungen verletzen.
+    source_hash: sha256-e7ab05e5c4eb6bd7
+  BC-5840.30.30:
+    name: Auto-Deleveraging-Governance
+    description: |
+      Regeln zur Reduzierung gegenläufiger Positionen, wenn die Ausfallressourcen erschöpft sind.
+    source_hash: sha256-6fc35dc041e707d1
+  BC-5840.30.40:
+    name: Versicherungsfonds-Management
+    description: |
+      Dotierung, Verwendung und Offenlegung des Ausfallversicherungsfonds.
+    source_hash: sha256-e374dac6db9006f0
+  BC-5840.30.50:
+    name: Richtlinie zur Verlustsozialisierung
+    description: |
+      Richtlinie zur Verteilung verbleibender Verluste auf die Teilnehmer.
+    source_hash: sha256-7b3935668feee5b7
+  BC-5840.40:
+    name: Digital-Asset-Kreditvergabe
+    description: |
+      Verleihen und Entleihen digitaler Vermögenswerte sowie Fiatkredite, besichert durch digitale Vermögenswerte.
+    in_scope:
+      - Krypto-besicherte Kredite an Kunden
+      - Entleihung von Kundenvermögen im Rahmen von Verleihprogrammen
+      - Institutionelle Verleihung digitaler Vermögenswerte
+      - Zustimmung zur Weiterverpfändung
+    out_of_scope:
+      - Fiat-Kreditwürdigkeitsprüfung (Kredit- und Kreditvergabe-Management)
+      - Wertpapierleihe (Kapitalmarktabwicklungs-Management)
+      - Staking-Programme (Digital-Asset-Staking-Management)
+    source_hash: sha256-d4e4aeef45927386
+  BC-5840.40.10:
+    name: Vergabe krypto-besicherter Kredite
+    description: |
+      Vergabe von Krediten, die durch Sicherheiten in digitalen Vermögenswerten besichert sind.
+    source_hash: sha256-9697087c59bd0157
+  BC-5840.40.20:
+    name: Überwachung von Kreditsicherheiten
+    description: |
+      Überwachung des Beleihungsauslaufs und von Sicherheitennachschüssen während der Kreditlaufzeit.
+    source_hash: sha256-6bb6b770a000159d
+  BC-5840.40.30:
+    name: Institutionelle Asset-Entleihung
+    description: |
+      Entleihung digitaler Vermögenswerte von institutionellen Verleihern.
+    source_hash: sha256-46ba6bab94724577
+  BC-5840.40.40:
+    name: Kundenverleihprogramm
+    description: |
+      Programme, in deren Rahmen Kunden ihre Vermögenswerte an das Unternehmen oder Dritte verleihen.
+    source_hash: sha256-4d72eb39aa9f5fad
+  BC-5840.40.50:
+    name: Zustimmung zur Weiterverpfändung
+    description: |
+      Kundenzustimmung und Limits für die Weiterverwendung verpfändeter Vermögenswerte.
+    source_hash: sha256-25993d885b2c6111
+  BC-5840.50:
+    name: Kreditrisikopositionen und Limits
+    description: |
+      Messung und Begrenzung von Kreditrisikopositionen gegenüber Gegenparteien und Kunden im Bereich digitaler Vermögenswerte.
+    in_scope:
+      - Bonitätsbewertung von Gegenparteien
+      - Kreditlinien
+      - Aggregation von Risikopositionen
+      - Eskalation von Limitüberschreitungen
+    out_of_scope:
+      - Gegenparteiausfallrisiko von Banken (Bankenrisiko-Management)
+      - Unternehmensweiter Risikoappetit (Unternehmensweites Risikomanagement)
+    source_hash: sha256-0548c99a1d4f1704
+  BC-5840.50.10:
+    name: Bonitätsbewertung von Gegenparteien
+    description: |
+      Bewertung der Kreditwürdigkeit institutioneller Kunden und Gegenparteien.
+    source_hash: sha256-05944a67024d89d4
+  BC-5840.50.20:
+    name: Kreditlinienverwaltung
+    description: |
+      Genehmigung und Pflege von Kreditlinien und Verzichten auf Vorfinanzierung.
+    source_hash: sha256-4a3ef63af7055371
+  BC-5840.50.30:
+    name: Aggregation von Risikopositionen
+    description: |
+      Aggregation von Risikopositionen über Handelsplätze, Produkte und juristische Personen hinweg.
+    source_hash: sha256-f853a5a0eec5d555
+  BC-5840.50.40:
+    name: Eskalation von Limitüberschreitungen
+    description: |
+      Eskalation und Behebung von Überschreitungen der Kreditlimits.
+    source_hash: sha256-4332fb4e8f6646f5
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

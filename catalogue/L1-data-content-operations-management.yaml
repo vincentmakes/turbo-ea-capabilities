@@ -1,0 +1,267 @@
+# Data Content Operations Management
+id: BC-5420
+name: Data Content Operations Management
+level: 1
+industry: Data & Information Services
+description: |
+  Production of validated, consistent, and timely product content from raw
+  inputs, including ingestion, normalisation, quality control, correction,
+  production scheduling, and content lineage.
+references:
+  - https://www.iso.org/standard/81745.html
+  - https://www.iso.org/standard/35736.html
+  - https://www.iso.org/standard/78900.html
+  - https://www.w3.org/TR/prov-overview/
+children:
+  - id: BC-5420.10
+    name: Content Ingestion Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Complete and timely intake of source and collected data into the
+      production environment.
+    in_scope:
+      - Feed and file ingestion monitoring
+      - Bulk source loading
+      - Ingestion exception resolution
+    out_of_scope:
+      - Source contracting (covered under Data Sourcing & Contributor Management)
+      - Integration platforms for the enterprise's own systems (covered under Information Technology Management)
+    children:
+      - id: BC-5420.10.10
+        name: Feed Ingestion Monitoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Monitoring of inbound feeds for completeness, sequence gaps, and
+          latency.
+        children: []
+      - id: BC-5420.10.20
+        name: Bulk Source Loading
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Loading of periodic and historical source files into production.
+        children: []
+      - id: BC-5420.10.30
+        name: Ingestion Exception Resolution
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Resolution of rejected, late, or malformed source deliveries.
+        children: []
+  - id: BC-5420.20
+    name: "Content Normalisation & Mapping"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Consistent product content from heterogeneous sources through common
+      schemas, units, conventions, and reference frames.
+    in_scope:
+      - Source-to-product schema mapping
+      - Unit, currency, and convention harmonisation
+      - Coordinate reference transformation
+    out_of_scope:
+      - Identifier cross-referencing (covered under Identifier & Reference Entity Management)
+      - Enterprise data modelling (covered under Information & Data Management)
+    children:
+      - id: BC-5420.20.10
+        name: Schema Mapping Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of mappings from each source schema to product schemas.
+        children: []
+      - id: BC-5420.20.20
+        name: "Unit & Convention Harmonisation"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Harmonisation of units, currencies, time zones, and calendar
+          conventions.
+        children: []
+      - id: BC-5420.20.30
+        name: Coordinate Reference Transformation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Transformation of geospatial content between coordinate reference
+          systems.
+        children: []
+      - id: BC-5420.20.40
+        name: Source Code List Mapping
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Mapping of source-specific codes to product code lists.
+        children: []
+  - id: BC-5420.30
+    name: Content Quality Control
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Product content that meets published quality targets for accuracy,
+      completeness, consistency, and plausibility before release.
+    in_scope:
+      - Automated validation rules
+      - Anomaly and outlier detection
+      - Expert content review
+      - Content quality measurement
+    out_of_scope:
+      - Quality of the enterprise's internal data (covered under Information & Data Management)
+      - Validation of model and methodology outputs (covered under Evaluated & Derived Data Management)
+    children:
+      - id: BC-5420.30.10
+        name: Content Validation Rules
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Definition and execution of rules that check content against
+          expected values and relationships.
+        children: []
+      - id: BC-5420.30.20
+        name: "Anomaly & Outlier Detection"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Detection of improbable values and unexpected changes in content.
+        children: []
+      - id: BC-5420.30.30
+        name: Expert Content Review
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Review of flagged content by domain specialists before release.
+        children: []
+      - id: BC-5420.30.40
+        name: Content Quality Measurement
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Measurement of content against published quality dimensions and
+          targets.
+        children: []
+  - id: BC-5420.40
+    name: "Content Correction & Restatement"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Prompt, transparent correction of published errors and restatement of
+      history when facts or sources change.
+    in_scope:
+      - Error correction
+      - Historical restatement
+      - Correction notices to clients
+      - Client content queries
+    out_of_scope:
+      - Consumer credit-file disputes (covered under Information Services Regulatory Compliance Management)
+      - Challenges to evaluated prices (covered under Evaluated & Derived Data Management)
+    children:
+      - id: BC-5420.40.10
+        name: Error Correction Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Correction of confirmed content errors across affected products and
+          deliveries.
+        children: []
+      - id: BC-5420.40.20
+        name: Historical Restatement Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Controlled restatement of historical content after source or
+          methodology changes.
+        children: []
+      - id: BC-5420.40.30
+        name: Correction Notice Publication
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Notification of clients about corrections and their scope.
+        children: []
+      - id: BC-5420.40.40
+        name: Client Content Query Resolution
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Investigation and response to client questions about specific
+          content.
+        children: []
+  - id: BC-5420.50
+    name: Content Production Scheduling
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Content produced and released on schedule, with production cycles and
+      cut-offs that meet timeliness commitments.
+    in_scope:
+      - Production cycle and cut-off scheduling
+      - Content latency monitoring
+      - Production disruption recovery
+    out_of_scope:
+      - Release calendars and embargoes (covered under Data Delivery & Distribution Management)
+      - Infrastructure incident response (covered under Information Technology Management)
+    children:
+      - id: BC-5420.50.10
+        name: Production Cycle Scheduling
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Scheduling of production runs and cut-offs across time zones and
+          sources.
+        children: []
+      - id: BC-5420.50.20
+        name: Content Latency Monitoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Monitoring of end-to-end content latency against timeliness
+          commitments.
+        children: []
+      - id: BC-5420.50.30
+        name: Production Disruption Recovery
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Recovery of content production after source or production
+          disruptions.
+        children: []
+  - id: BC-5420.60
+    name: "Content Lineage & Versioning"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Ability to show, for any published value, its sources, transformations,
+      and what was known at a given point in time.
+    in_scope:
+      - Record-level lineage
+      - Point-in-time versioning
+      - Production audit trail
+    out_of_scope:
+      - Source rights and provenance (covered under Data Sourcing & Contributor Management)
+      - Product schema versioning (covered under Commercial Data Product Management)
+    children:
+      - id: BC-5420.60.10
+        name: Record Lineage Capture
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Capture of the sources and transformations behind each published
+          record.
+        children: []
+      - id: BC-5420.60.20
+        name: Point-in-Time Versioning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Retention of content as known at each point in time, separate from
+          later corrections.
+        children: []
+      - id: BC-5420.60.30
+        name: Production Audit Trail
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Tamper-evident record of who changed content, when, and why.
+        children: []

@@ -1,0 +1,326 @@
+locale: de
+source: L1-game-certification-release-management.yaml
+entries:
+  BC-5620:
+    name: Spielezertifizierung und Release-Management
+    description: |
+      Alters- und Inhaltseinstufung, Marktzulassung,
+      Plattformzertifizierung, Release-Candidate- und SKU-Management,
+      physische und digitale Veröffentlichung, Titel-Updates und
+      Titelabkündigung, die ein fertiges Spiel rechtmäßig und gemäß
+      Plattformstandards zu den Spielern bringen.
+    source_hash: sha256-f58f5d46846a6720
+  BC-5620.10:
+    name: Alterseinstufungsmanagement für Spiele
+    description: |
+      Einholung und Pflege von Alters- und Inhaltseinstufungen für jeden
+      Titel in jedem Markt, in dem er angeboten wird.
+    in_scope:
+      - Einstufungsfragebögen und Einreichungen bei Einstufungsstellen
+      - Inhaltsdeskriptoren einschließlich Hinweisen auf In-Game-Käufe und Zufallsgegenstände
+      - Neueinstufung nach Inhaltsänderungen
+      - Anzeige der Einstufung auf Verpackungen und Store-Seiten
+    out_of_scope:
+      - Klassifizierung von Film-, Fernseh- und anderen audiovisuellen Inhalten (Inhaltsklassifizierungs- und Bewertungs-Management, BC-3780.10)
+      - Plattformweite Jugendschutzeinstellungen (Plattform-Jugendschutz- und Familieneinstellungen, BC-5630.90)
+    source_hash: sha256-e7dab67e48834f34
+  BC-5620.10.10:
+    name: Einstufungsfragebogen-Management
+    description: |
+      Ausfüllen und Pflege von Selbstauskunfts-Einstufungsfragebögen,
+      die digitale Storefronts verwenden.
+    source_hash: sha256-948511c0380ad653
+  BC-5620.10.20:
+    name: Einreichung bei Einstufungsstellen
+    description: |
+      Einreichung von Titeln und Nachweisen bei nationalen
+      Einstufungsstellen, die Spiele direkt prüfen.
+    source_hash: sha256-d61e45ad165bac3e
+  BC-5620.10.30:
+    name: Inhaltsdeskriptoren-Management
+    description: |
+      Verwaltung von Inhaltsdeskriptoren und Hinweisen zu interaktiven
+      Elementen, In-Game-Käufen und kostenpflichtigen
+      Zufallsgegenständen.
+    source_hash: sha256-162a7d1216299cb5
+  BC-5620.10.40:
+    name: Neueinstufungsmanagement
+    description: |
+      Neubewertung von Einstufungen, wenn Updates oder Zusatzinhalte die
+      eingestuften Inhalte eines Titels verändern.
+    source_hash: sha256-7ae451a9ff42a2c4
+  BC-5620.10.50:
+    name: Konformität der Einstufungsanzeige
+    description: |
+      Korrekte Anzeige von Einstufungen und Deskriptoren auf
+      Verpackungen, Store-Seiten und im Marketing.
+    source_hash: sha256-ff0c9e1cc4181c96
+  BC-5620.20:
+    name: Marktzulassung
+    description: |
+      Einholung behördlicher Genehmigungen oder Lizenzen, die
+      erforderlich sind, bevor ein Spiel in einem Markt veröffentlicht
+      oder betrieben werden darf.
+    in_scope:
+      - Veröffentlichungsgenehmigungen für Spiele
+      - Vereinbarungen mit lokalen Publishing-Partnern
+      - Marktspezifische Inhaltsbeschränkungen
+      - Register der Marktlizenzen
+    out_of_scope:
+      - Alterseinstufung (Alterseinstufungsmanagement für Spiele, BC-5620.10)
+      - Allgemeine regulatorische Beobachtung (Compliance-Management, BC-130)
+      - Auslandsinvestitionen und gesellschaftsrechtliche Lizenzen (Rechtsmanagement, BC-150)
+    source_hash: sha256-1e378792ef06bd6e
+  BC-5620.20.10:
+    name: Veröffentlichungsgenehmigung für Spiele
+    description: |
+      Anträge auf behördliche Genehmigung zur Veröffentlichung oder zum
+      Betrieb eines Titels in Märkten, die dies vorschreiben.
+    source_hash: sha256-499a59e1512be1b5
+  BC-5620.20.20:
+    name: Vereinbarungen mit lokalen Publishern
+    description: |
+      Vereinbarungen mit lizenzierten lokalen Publishern oder
+      Betreibern, wo ausländische Publisher nicht direkt veröffentlichen
+      dürfen.
+    source_hash: sha256-9e4bbc5e76c95b5e
+  BC-5620.20.30:
+    name: Prüfung marktspezifischer Inhaltsbeschränkungen
+    description: |
+      Bewertung von Inhalten gegen marktspezifische Verbote vor der
+      Einreichung.
+    source_hash: sha256-1381fbfaa7d69aad
+  BC-5620.20.40:
+    name: Marktlizenzregister
+    description: |
+      Verzeichnis von Genehmigungen, Lizenznummern, Auflagen und
+      Verlängerungsterminen nach Titel und Markt.
+    source_hash: sha256-89e585946cb69c9a
+  BC-5620.30:
+    name: Plattformzertifizierungsmanagement
+    description: |
+      Erfüllung der technischen und richtlinienbezogenen Anforderungen,
+      die Plattformbetreiber stellen, bevor ein Titel oder Update auf
+      ihrer Plattform veröffentlicht werden darf.
+    in_scope:
+      - Verfolgung von Plattformanforderungen
+      - Compliance-Tests vor der Zertifizierung
+      - Zertifizierungseinreichungen, Ausnahmegenehmigungen und Behebung von Zertifizierungsfehlern
+    out_of_scope:
+      - Erstellung von Zertifizierungskriterien durch einen Plattformbetreiber (Plattformrichtlinien- und Anforderungsmanagement, BC-5630.20)
+      - Allgemeine Funktionstests (Spiel-Qualitätssicherung, BC-5610.80)
+    source_hash: sha256-959ce7544bef28e9
+  BC-5620.30.10:
+    name: Verfolgung von Plattformanforderungen
+    description: |
+      Verfolgung der aktuellen Zertifizierungsanforderungen für jede
+      Zielplattform.
+    source_hash: sha256-d6578c2190016983
+  BC-5620.30.20:
+    name: Compliance-Tests vor der Zertifizierung
+    description: |
+      Prüfung von Builds gegen Plattformanforderungen vor der formalen
+      Einreichung.
+    source_hash: sha256-f48944f2fa51ba92
+  BC-5620.30.30:
+    name: Einreichung zur Plattformzertifizierung
+    description: |
+      Vorbereitung, Einreichung und Statusverfolgung von Builds, die zur
+      Plattformzertifizierung gesendet werden.
+    source_hash: sha256-6ab6681781f48132
+  BC-5620.30.40:
+    name: Management von Zertifizierungsausnahmen
+    description: |
+      Beantragung und Verfolgung vereinbarter Ausnahmen von
+      Plattformanforderungen.
+    source_hash: sha256-dedcbc8f2a8cc0b1
+  BC-5620.30.50:
+    name: Behebung von Zertifizierungsfehlern
+    description: |
+      Fehlerbehebung und erneute Einreichung, nachdem ein Build die
+      Zertifizierung nicht bestanden hat.
+    source_hash: sha256-5b516d7ccd451b1a
+  BC-5620.40:
+    name: Release-Candidate- und SKU-Management
+    description: |
+      Festlegung der zu veröffentlichenden Produkte und Freigabe der
+      finalen Builds für jedes Produkt.
+    in_scope:
+      - Editionen, Bundles und regionale SKUs
+      - Gold-Master-Freigabe
+      - Vorbereitung des Release-Pakets
+    out_of_scope:
+      - Interne Build-Erstellung (Spiel-Build- und Versionsmanagement, BC-5610.50)
+      - Produktstammdaten außerhalb von Spielen (Produktlebenszyklusmanagement, BC-820)
+    source_hash: sha256-ec0bfcb8ac3059bc
+  BC-5620.40.10:
+    name: SKU- und Editionsdefinition
+    description: |
+      Festlegung von Editionen, Bundles und Lagerhaltungseinheiten
+      (SKUs) nach Plattform und Region.
+    source_hash: sha256-93d2610523cca24b
+  BC-5620.40.20:
+    name: Management regionaler Varianten
+    description: |
+      Verwaltung regionsspezifischer Builds, Inhaltsvarianten und
+      Sprachpakete.
+    source_hash: sha256-fc8aa25b6eb6bc48
+  BC-5620.40.30:
+    name: Gold-Master-Freigabe
+    description: |
+      Formale Freigabe des finalen Builds für die Fertigung oder
+      digitale Veröffentlichung.
+    source_hash: sha256-1872b70540ca7bef
+  BC-5620.40.40:
+    name: Vorbereitung des Release-Pakets
+    description: |
+      Zusammenstellung von Builds, Metadaten, Artwork und rechtlichen
+      Texten, die für die Veröffentlichung erforderlich sind.
+    source_hash: sha256-3c83c1168706276c
+  BC-5620.50:
+    name: Physische Spielproduktion
+    description: |
+      Fertigung und Zuteilung physischer Spielmedien und Verpackungen
+      für den Einzelhandelsvertrieb.
+    in_scope:
+      - Fertigungsaufträge für Discs und Module
+      - Verpackungs-Artwork
+      - Einzelhandelszuteilung
+    out_of_scope:
+      - Lagerhaltung und Logistik (Lieferkettenmanagement, BC-520)
+      - Einzelhandelsvertrieb und Handelskonditionen (Vertriebsmanagement, BC-410)
+    source_hash: sha256-71cd9bb0e849f10b
+  BC-5620.50.10:
+    name: Fertigung physischer Medien
+    description: |
+      Bestellung und Qualitätskontrolle von Discs, Modulen und
+      physischen Codes.
+    source_hash: sha256-dcb10114a57bb987
+  BC-5620.50.20:
+    name: Verpackungs- und Beilagen-Artwork
+    description: |
+      Erstellung und Freigabe von Verpackungen, Beilagen und gesetzlich
+      vorgeschriebenen Kennzeichnungen.
+    source_hash: sha256-e5ae787625d2cde0
+  BC-5620.50.30:
+    name: Zuteilung an den physischen Einzelhandel
+    description: |
+      Zuteilung gefertigter Einheiten an Einzelhandelskanäle und
+      Territorien.
+    source_hash: sha256-eb2d250f4563fe8c
+  BC-5620.60:
+    name: Digitales Release-Management
+    description: |
+      Veröffentlichung von Titeln und Zusatzinhalten auf digitalen
+      Storefronts und deren Freischaltung für Spieler zum Launch.
+    in_scope:
+      - Produkteinträge in Storefronts
+      - Vorbestellungen und Pre-Loads
+      - Regionales Release-Timing
+      - Launch-Bereitschaft
+    out_of_scope:
+      - Betrieb der Storefront selbst (Storefront-Katalog und Merchandising, BC-5630.40)
+      - Launch-Marketingkampagnen (Marketing-Management, BC-400)
+    source_hash: sha256-0621c84bf1eac848
+  BC-5620.60.10:
+    name: Storefront-Produkteintrag
+    description: |
+      Erstellung und Pflege von Einträgen für Titel und Zusatzinhalte in
+      jeder Storefront.
+    source_hash: sha256-a48bf2f966401b5c
+  BC-5620.60.20:
+    name: Vorbestellungs- und Pre-Load-Management
+    description: |
+      Konfiguration von Vorbestellungen, Pre-Load-Zeitfenstern und
+      Vorbesteller-Berechtigungen.
+    source_hash: sha256-07611266e8d1c21a
+  BC-5620.60.30:
+    name: Regionales Release-Timing
+    description: |
+      Abstimmung von Veröffentlichungsterminen und Freischaltzeiten über
+      Regionen und Plattformen hinweg.
+    source_hash: sha256-b41e12de01da9e75
+  BC-5620.60.40:
+    name: Launch-Bereitschaftsprüfung
+    description: |
+      Funktionsübergreifende Go/No-Go-Prüfung, bevor ein Titel live
+      geht.
+    source_hash: sha256-813a6fb1bf13eeab
+  BC-5620.70:
+    name: Titel-Update- und Patch-Release
+    description: |
+      Veröffentlichung von Client-Updates, herunterladbaren Inhalten und
+      Hotfixes für Spieler nach dem Launch.
+    in_scope:
+      - Patch-Planung
+      - Veröffentlichung herunterladbarer Inhalte
+      - Client-Hotfixes
+      - Patchnotes
+    out_of_scope:
+      - Serverseitige Konfigurationsänderungen (Live-Konfigurationsmanagement, BC-5650.40)
+      - Neuzertifizierung von Updates (Plattformzertifizierungsmanagement, BC-5620.30)
+    source_hash: sha256-be8e30b4e8c3c560
+  BC-5620.70.10:
+    name: Patch-Release-Planung
+    description: |
+      Planung von Client-Updates unter Berücksichtigung von
+      Zertifizierungsvorlaufzeiten und Live-Events.
+    source_hash: sha256-3c8b6610a8918806
+  BC-5620.70.20:
+    name: Release herunterladbarer Inhalte
+    description: |
+      Veröffentlichung kostenpflichtiger und kostenloser
+      Zusatzinhaltspakete.
+    source_hash: sha256-b936334c4d68812f
+  BC-5620.70.30:
+    name: Client-Hotfix-Release
+    description: |
+      Beschleunigte Veröffentlichung dringender Client-Fehlerbehebungen.
+    source_hash: sha256-14cc77fa71468c4a
+  BC-5620.70.40:
+    name: Veröffentlichung von Patchnotes
+    description: |
+      Veröffentlichung spielerorientierter Hinweise, die Inhalt und
+      Änderungen eines Updates beschreiben.
+    source_hash: sha256-07561b8449f35685
+  BC-5620.80:
+    name: Titelabkündigung und Delisting
+    description: |
+      Geordnete Einstellung von Verkauf und Betrieb von Titeln bei
+      fairer Behandlung der Spieler, die sie besitzen.
+    in_scope:
+      - Delisting-Entscheidungen
+      - Hinweise zur Betriebseinstellung
+      - Delisting bei Lizenzablauf
+      - Titelbewahrung
+    out_of_scope:
+      - Stilllegung von Spieleservern (Spieleserver-Hosting-Management, BC-5640.30)
+      - Richtlinie zur Aufbewahrung von Unterlagen (Informations- und Datenmanagement, BC-610)
+    source_hash: sha256-e2c0a53c73fc0e27
+  BC-5620.80.10:
+    name: Delisting-Autorisierung
+    description: |
+      Entscheidungen, Titel oder Zusatzinhalte aus dem Verkauf zu
+      nehmen, und die zugehörige kommerzielle Behandlung.
+    source_hash: sha256-6e23161b8a99d1ea
+  BC-5620.80.20:
+    name: Spielerhinweis zur Betriebseinstellung
+    description: |
+      Vorabinformation der Spieler über die Einstellung von
+      Online-Diensten und deren Auswirkungen auf Käufe.
+    source_hash: sha256-01f73a13ebe3c9ce
+  BC-5620.80.30:
+    name: Delisting bei Lizenzablauf
+    description: |
+      Entfernung oder Änderung von Titeln, wenn lizenzierte
+      Inhaltsrechte auslaufen.
+    source_hash: sha256-56ed830748494e96
+  BC-5620.80.40:
+    name: Titelbewahrung und Archivierung
+    description: |
+      Archivierung finaler Builds, Quellcodes und Assets zur Bewahrung
+      und für künftige Neuveröffentlichungen.
+    source_hash: sha256-181a6ba5380fe10f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

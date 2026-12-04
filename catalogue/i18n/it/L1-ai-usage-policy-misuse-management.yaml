@@ -1,0 +1,215 @@
+# Gestione delle policy d'uso e dell'uso improprio dell'AI (it) — translations for L1-ai-usage-policy-misuse-management.yaml
+locale: it
+source: L1-ai-usage-policy-misuse-management.yaml
+entries:
+  BC-5280:
+    name: Gestione delle policy d'uso e dell'uso improprio dell'AI
+    description: |
+      Definizione e applicazione delle modalità con cui clienti e utenti finali possono utilizzare i servizi AI
+      del fornitore, rilevando, indagando e contrastando l'uso improprio affinché i servizi non vengano
+      utilizzati per causare danni.
+    source_hash: sha256-4b322c4c7928fdac
+  BC-5280.10:
+    name: Gestione delle policy d'uso
+    description: |
+      Regole chiare e aggiornate sugli usi consentiti e vietati dei servizi AI del fornitore.
+    in_scope:
+      - Policy di utilizzo accettabile
+      - Policy per i casi d'uso sensibili
+      - Eccezioni per usi consentiti
+      - Comunicazione delle policy
+    out_of_scope:
+      - Comportamento di rifiuto del modello (coperto da Gestione della sicurezza e dell'allineamento dell'AI)
+      - Redazione dei termini di servizio (coperta da Gestione legale)
+    source_hash: sha256-b55003d163ef4271
+  BC-5280.10.10:
+    name: Definizione della policy di utilizzo accettabile
+    description: |
+      Definizione degli usi consentiti e vietati dei servizi.
+    source_hash: sha256-c53cc43171f439b3
+  BC-5280.10.20:
+    name: Policy per i casi d'uso sensibili
+    description: |
+      Regole specifiche per i domini ad alto rischio come salute, elezioni e minori.
+    source_hash: sha256-a3412ef8535167b2
+  BC-5280.10.30:
+    name: Eccezioni per usi consentiti
+    description: |
+      Approvazione di usi altrimenti limitati per clienti e finalità verificati.
+    source_hash: sha256-4efa9ee7275dbef7
+  BC-5280.10.40:
+    name: Comunicazione delle policy d'uso
+    description: |
+      Comunicazione a clienti e utenti delle policy d'uso e delle relative modifiche.
+    source_hash: sha256-a11575e3fb661e59
+  BC-5280.20:
+    name: Verifica dei casi d'uso dei clienti
+    description: |
+      Garanzia che i clienti che richiedono l'accesso, in particolare per usi ad alto rischio,
+      siano chi dichiarano di essere e intendano farne un uso legittimo.
+    in_scope:
+      - Verifica dell'identità dei clienti
+      - Revisione dei casi d'uso ad alto rischio
+      - Revisione continuativa del rischio dei clienti
+    out_of_scope:
+      - Due diligence sull'integrità di terze parti (coperta da Gestione della conformità)
+      - Identità e accesso dei clienti alle applicazioni (coperti da Gestione della sicurezza informatica)
+    source_hash: sha256-8d9cf52281a41c65
+  BC-5280.20.10:
+    name: Verifica dell'identità dei clienti
+    description: |
+      Verifica dell'identità dei clienti per l'accesso ai servizi.
+    source_hash: sha256-38a761a5c794c600
+  BC-5280.20.20:
+    name: Revisione dei casi d'uso ad alto rischio
+    description: |
+      Revisione e approvazione delle applicazioni dei clienti nei domini ad alto rischio.
+    source_hash: sha256-e417819c1507ea20
+  BC-5280.20.30:
+    name: Revisione continuativa del rischio dei clienti
+    description: |
+      Rivalutazione periodica del rischio dei clienti con l'evolvere dell'utilizzo.
+    source_hash: sha256-d32375894d0307f7
+  BC-5280.30:
+    name: Rilevamento dell'uso improprio
+    description: |
+      Rilevamento tempestivo dell'uso improprio dei servizi tra account, applicazioni e campagne coordinate.
+    in_scope:
+      - Monitoraggio dei segnali di uso improprio
+      - Rilevamento degli abusi coordinati
+      - Rilevamento degli account fraudolenti
+      - Threat intelligence sull'uso improprio
+    out_of_scope:
+      - Attacchi ai modelli e ai sistemi del fornitore (coperti da Gestione della sicurezza informatica dei modelli AI)
+      - Monitoraggio della qualità degli output in produzione (coperto da Gestione dell'esercizio dell'inferenza dei modelli AI)
+    source_hash: sha256-b706cb24edbbf875
+  BC-5280.30.10:
+    name: Monitoraggio dei segnali di uso improprio
+    description: |
+      Monitoraggio dei segnali di utilizzo che indicano violazioni delle policy.
+    source_hash: sha256-efcf1b5fca2d66c7
+  BC-5280.30.20:
+    name: Rilevamento degli abusi coordinati
+    description: |
+      Rilevamento di campagne coordinate come operazioni di influenza e truffe.
+    source_hash: sha256-9e4d967f33fb0bc8
+  BC-5280.30.30:
+    name: Rilevamento degli account fraudolenti
+    description: |
+      Rilevamento di account fraudolenti, elusivi o di trasgressori recidivi.
+    source_hash: sha256-0c3aae48caa1d940
+  BC-5280.30.40:
+    name: Threat intelligence sull'uso improprio
+    description: |
+      Intelligence sugli attori e sui metodi che cercano di fare un uso improprio dei servizi AI.
+    source_hash: sha256-5fb1f01a764886e2
+  BC-5280.40:
+    name: Indagine sull'uso improprio
+    description: |
+      Indagine basata su evidenze sui casi sospetti di uso improprio e condivisione dei risultati
+      con gli altri operatori del settore.
+    in_scope:
+      - Gestione dei casi di uso improprio
+      - Analisi investigativa
+      - Condivisione delle minacce nel settore
+    out_of_scope:
+      - Indagini sulla condotta dei dipendenti (coperte da Gestione della conformità)
+      - Contenzioso (coperto da Gestione legale)
+    source_hash: sha256-3380f508b16f4208
+  BC-5280.40.10:
+    name: Gestione dei casi di uso improprio
+    description: |
+      Gestione dei casi di uso improprio dal triage alla chiusura.
+    source_hash: sha256-21260bb0e338f9c5
+  BC-5280.40.20:
+    name: Analisi investigativa dell'uso improprio
+    description: |
+      Analisi dell'attività degli account e dei contenuti per accertare l'uso improprio.
+    source_hash: sha256-ae7ddc1287286f56
+  BC-5280.40.30:
+    name: Condivisione delle minacce nel settore
+    description: |
+      Scambio di indicatori di uso improprio con altri fornitori e piattaforme.
+    source_hash: sha256-2c492e4bda98d407
+  BC-5280.50:
+    name: Applicazione delle regole d'uso e ricorsi
+    description: |
+      Misure proporzionate e coerenti contro le violazioni delle policy, con un percorso equo di ricorso.
+    in_scope:
+      - Provvedimenti sanzionatori
+      - Ricorsi
+      - Applicazione delle regole sulle piattaforme a valle
+    out_of_scope:
+      - Risoluzione dei contratti e controversie (coperte da Gestione legale)
+    source_hash: sha256-5f553429613d5509
+  BC-5280.50.10:
+    name: Gestione dei provvedimenti sanzionatori
+    description: |
+      Applicazione di avvertimenti, restrizioni, sospensioni e chiusure degli account.
+    source_hash: sha256-2a9ba0d89404c275
+  BC-5280.50.20:
+    name: Ricorsi contro i provvedimenti sanzionatori
+    description: |
+      Esame dei ricorsi di clienti e utenti contro i provvedimenti sanzionatori.
+    source_hash: sha256-1ba0257c57fbdc55
+  BC-5280.50.30:
+    name: Applicazione delle regole sulle piattaforme a valle
+    description: |
+      Applicazione delle regole contro le violazioni che si verificano nelle applicazioni realizzate dai clienti.
+    source_hash: sha256-0085f66d8cc79dd9
+  BC-5280.60:
+    name: Segnalazione degli output dannosi
+    description: |
+      Ricezione delle segnalazioni di output dannosi e adempimento degli obblighi di segnalazione alle autorità.
+    in_scope:
+      - Segnalazioni di danni da parte degli utenti
+      - Segnalazioni per la tutela dei minori
+      - Risposta alle immagini intime non consensuali
+    out_of_scope:
+      - Incidenti di sicurezza gravi e relativa notifica (coperti da Gestione della sicurezza e dell'allineamento dell'AI)
+    source_hash: sha256-f4d6c3d46c969b2a
+  BC-5280.60.10:
+    name: Ricezione delle segnalazioni di danni degli utenti
+    description: |
+      Ricezione e triage delle segnalazioni di output dannosi da parte di utenti e terzi.
+    source_hash: sha256-f26c85f51ee8536c
+  BC-5280.60.20:
+    name: Segnalazioni per la tutela dei minori
+    description: |
+      Segnalazione agli organismi competenti di materiale di abuso sessuale su minori e di sfruttamento.
+    source_hash: sha256-793c3bd7b8d7d961
+  BC-5280.60.30:
+    name: Risposta alle immagini non consensuali
+    description: |
+      Risposta alle segnalazioni di immagini intime o sessuali non consensuali.
+    source_hash: sha256-8f8c1cd617afce65
+  BC-5280.70:
+    name: Gestione delle richieste delle autorità
+    description: |
+      Risposta lecita e coerente alle richieste delle autorità di dati sugli utenti dei servizi.
+    in_scope:
+      - Richieste delle forze dell'ordine
+      - Richieste di divulgazione d'emergenza
+      - Richieste di dati da parte di enti governativi
+    out_of_scope:
+      - Richieste di informazioni delle autorità di vigilanza e regolamentazione (coperte da Gestione della conformità normativa e della trasparenza dell'AI)
+      - Discovery nel contenzioso (coperta da Gestione legale)
+    source_hash: sha256-a005ebf9e0f0e077
+  BC-5280.70.10:
+    name: Richieste delle forze dell'ordine ai servizi AI
+    description: |
+      Esame delle richieste di dati degli utenti da parte delle forze dell'ordine e relativa risposta.
+    source_hash: sha256-08b71edf882d1abb
+  BC-5280.70.20:
+    name: Richieste di divulgazione d'emergenza
+    description: |
+      Risposta alle richieste di emergenza che comportano un rischio imminente per la vita.
+    source_hash: sha256-971c31308ae67777
+  BC-5280.70.30:
+    name: Richieste di dati da parte di enti governativi
+    description: |
+      Esame delle richieste di dati per motivi di sicurezza nazionale e di altre richieste governative.
+    source_hash: sha256-8cfa86c8728f683f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

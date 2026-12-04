@@ -1,0 +1,357 @@
+# Online Game Services Management
+id: BC-5640
+name: Online Game Services Management
+level: 1
+industry: Gaming & Interactive Entertainment
+description: |
+  Player accounts and identity, matchmaking, game server hosting, cross-play
+  and cross-progression, social features, player data and saves, and cloud
+  game streaming that let people play together online.
+references:
+  - https://www.axelos.com/certifications/itil-service-management
+  - https://sre.google/sre-book/table-of-contents/
+  - https://dora.dev/
+  - https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312
+children:
+  - id: BC-5640.10
+    name: "Player Account & Identity Services"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Creation and lifecycle of player accounts and their links across
+      platforms and titles.
+    in_scope:
+      - Account registration
+      - Cross-platform account linking
+      - Player profiles
+      - Account recovery
+      - Player data rights requests
+    out_of_scope:
+      - Enterprise workforce identity (Cybersecurity Management, BC-620)
+      - "Account takeover detection (Game Account & Economy Abuse Prevention, BC-5680.50)"
+      - Privacy policy and governance (Compliance Management, BC-130)
+    children:
+      - id: BC-5640.10.10
+        name: Player Account Registration
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Creation of player accounts, including age capture and terms
+          acceptance.
+        children: []
+      - id: BC-5640.10.20
+        name: Cross-Platform Account Linking
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Linking of a player's platform accounts to a single publisher
+          account.
+        children: []
+      - id: BC-5640.10.30
+        name: Player Profile Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Player names, avatars, preferences, and profile visibility.
+        children: []
+      - id: BC-5640.10.40
+        name: Account Recovery Services
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Recovery of access to accounts after lost credentials.
+        children: []
+      - id: BC-5640.10.50
+        name: Player Data Rights Requests
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Fulfilment of player requests to access, correct, export, or delete
+          account data.
+        children: []
+  - id: BC-5640.20
+    name: "Matchmaking & Session Services"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Grouping of players into fair, timely matches and game sessions.
+    in_scope:
+      - Skill rating
+      - Matchmaking rules
+      - Lobbies and parties
+      - Session allocation
+    out_of_scope:
+      - "Competitive rules for organised esports (Competitive Rules & Officiating, BC-5690.50)"
+      - Server fleet capacity (Game Server Hosting Management, BC-5640.30)
+    children:
+      - id: BC-5640.20.10
+        name: Skill Rating Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Calculation and maintenance of player skill and ranking ratings.
+        children: []
+      - id: BC-5640.20.20
+        name: Matchmaking Rule Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Rules balancing match quality, wait time, latency, and party
+          composition.
+        children: []
+      - id: BC-5640.20.30
+        name: "Lobby & Party Services"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Pre-match grouping of players into parties and lobbies.
+        children: []
+      - id: BC-5640.20.40
+        name: Game Session Allocation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Allocation of matched players to game sessions and servers.
+        children: []
+  - id: BC-5640.30
+    name: Game Server Hosting Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Provision and operation of the server capacity on which online game
+      sessions run.
+    in_scope:
+      - Dedicated server fleets
+      - Regional server placement
+      - Server capacity forecasting
+      - Server build rollout
+      - Server decommissioning
+    out_of_scope:
+      - Service reliability, incident response, and disaster recovery practice (SaaS Platform Operations Management, BC-4220)
+      - Enterprise infrastructure (Information Technology Management, BC-600)
+    children:
+      - id: BC-5640.30.10
+        name: Dedicated Server Fleet Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Scaling and health of the fleet of game servers across hosting
+          providers.
+        children: []
+      - id: BC-5640.30.20
+        name: Regional Server Placement
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Placement of servers by region to meet latency and data-residency
+          needs.
+        children: []
+      - id: BC-5640.30.30
+        name: Server Capacity Forecasting
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Forecasting of concurrent-player demand around launches and live
+          events.
+        children: []
+      - id: BC-5640.30.40
+        name: Server Build Rollout
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Rollout of server builds in step with client releases.
+        children: []
+      - id: BC-5640.30.50
+        name: Server Decommissioning
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Wind-down of servers and online features at end of service.
+        children: []
+  - id: BC-5640.40
+    name: "Cross-Play & Cross-Progression Services"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Letting players on different platforms play together and keep their
+      progress and purchases as they move between platforms.
+    in_scope:
+      - Cross-platform play
+      - Progression synchronisation
+      - Cross-platform entitlement reconciliation
+      - Cross-play policy conformance
+    out_of_scope:
+      - "Item and currency ledgers (Virtual Item & Entitlement Management, BC-5660.40)"
+      - "Account linking (Player Account & Identity Services, BC-5640.10)"
+    children:
+      - id: BC-5640.40.10
+        name: Cross-Play Interoperability
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Shared play across platforms, including opt-in and input-based
+          pooling.
+        children: []
+      - id: BC-5640.40.20
+        name: Progression Synchronisation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Synchronisation of player progress across platforms and devices.
+        children: []
+      - id: BC-5640.40.30
+        name: Cross-Platform Entitlement Reconciliation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Honouring of purchases made on one platform when playing on another.
+        children: []
+      - id: BC-5640.40.40
+        name: Cross-Play Policy Conformance
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Conformance of cross-play features to each platform's policies.
+        children: []
+  - id: BC-5640.50
+    name: Player Social Services
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Features that let players find, communicate with, and compare themselves
+      to other players.
+    in_scope:
+      - Friends and presence
+      - Text and voice chat
+      - Clans and groups
+      - Leaderboards and achievements
+      - Player notifications
+    out_of_scope:
+      - Moderation of chat and conduct (Real-Time Communication Moderation, BC-5680.30)
+      - Community channels outside the game (Community Channel Management, BC-5670.20)
+    children:
+      - id: BC-5640.50.10
+        name: "Friends & Presence Services"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Friend lists, invitations, and online presence.
+        children: []
+      - id: BC-5640.50.20
+        name: "Text & Voice Chat Services"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          In-game text and voice communication between players.
+        children: []
+      - id: BC-5640.50.30
+        name: "Clans & Groups Services"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Persistent player groups, clans, and guilds.
+        children: []
+      - id: BC-5640.50.40
+        name: "Leaderboards & Achievements"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Leaderboards, achievements, and player statistics.
+        children: []
+      - id: BC-5640.50.50
+        name: Player Notification Services
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Notifications to players about invitations, social activity, and
+          rewards.
+        children: []
+  - id: BC-5640.60
+    name: "Player Data & Save Services"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Stewardship of player progress, saves, and gameplay event data generated
+      by online play.
+    in_scope:
+      - Cloud saves
+      - Progression records
+      - Gameplay telemetry collection
+      - Player data retention
+    out_of_scope:
+      - Analysis of gameplay data (Live Game Analytics, BC-5650.50)
+      - "Enterprise data governance (Information & Data Management, BC-610)"
+    children:
+      - id: BC-5640.60.10
+        name: Cloud Save Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Storage and restoration of player saves across devices.
+        children: []
+      - id: BC-5640.60.20
+        name: Progression Data Stewardship
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Integrity and restoration of player progression records.
+        children: []
+      - id: BC-5640.60.30
+        name: Gameplay Telemetry Collection
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Collection of gameplay events from clients and servers.
+        children: []
+      - id: BC-5640.60.40
+        name: Player Data Retention
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Retention and deletion of player data in line with policy and law.
+        children: []
+  - id: BC-5640.70
+    name: Cloud Game Streaming Services
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Running games on remote hardware and streaming play to players' devices.
+    in_scope:
+      - Streaming session provisioning
+      - Stream quality
+      - Streaming capacity
+      - Input latency
+    out_of_scope:
+      - "Streaming of video content (Content Distribution & Delivery Management, BC-3740)"
+      - Network provision (Telecom Network Operations Management, BC-2600)
+    children:
+      - id: BC-5640.70.10
+        name: Streaming Session Provisioning
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Allocation of streaming hardware and launch of game sessions for
+          players.
+        children: []
+      - id: BC-5640.70.20
+        name: Stream Quality Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Video quality, resolution, and adaptation to network conditions.
+        children: []
+      - id: BC-5640.70.30
+        name: Streaming Capacity Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Capacity planning of streaming hardware by region.
+        children: []
+      - id: BC-5640.70.40
+        name: Input Latency Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Achievement of acceptable end-to-end input latency for streamed
+          play.
+        children: []

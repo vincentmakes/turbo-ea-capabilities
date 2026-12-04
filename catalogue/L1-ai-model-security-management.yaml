@@ -1,0 +1,272 @@
+# AI Model Security Management
+id: BC-5250
+name: AI Model Security Management
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Protection of model weights, training pipelines, and the model supply chain,
+  and defence of the provider's models and AI services against adversarial
+  attacks that target their data, parameters, or behaviour.
+references:
+  - https://www.iso.org/standard/27090
+  - https://csrc.nist.gov/pubs/ai/100/2/e2025/final
+  - https://atlas.mitre.org/
+  - https://genai.owasp.org/llm-top-10/
+  - https://cloudsecurityalliance.org/artifacts/ai-controls-matrix
+  - https://ecma-international.org/publications-and-standards/standards/ecma-424/
+children:
+  - id: BC-5250.10
+    name: Model Weight Protection
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Confidentiality and integrity of unreleased and proprietary model
+      weights against external theft and insider risk.
+    in_scope:
+      - Access control over weights
+      - Secure storage of weights
+      - Exfiltration detection
+      - Insider risk for weight access
+    out_of_scope:
+      - Enterprise identity and privileged access (covered by Cybersecurity Management)
+      - Physical data-centre security (covered by AI Compute Infrastructure Management)
+    children:
+      - id: BC-5250.10.10
+        name: Weight Access Control
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Least-privilege control and approval of every access path to model
+          weights.
+        children: []
+      - id: BC-5250.10.20
+        name: Weight Storage Security
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Encryption and hardening of the systems that store and move weights.
+        children: []
+      - id: BC-5250.10.30
+        name: Weight Exfiltration Detection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Detection of attempts to copy or transfer weights outside authorised
+          boundaries.
+        children: []
+      - id: BC-5250.10.40
+        name: Weight Insider Risk Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Controls that limit and monitor insider opportunity to compromise
+          weights.
+        children: []
+  - id: BC-5250.20
+    name: Training Pipeline Integrity
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Assurance that training data and pipelines have not been tampered with
+      to implant hidden behaviour in models.
+    in_scope:
+      - Data poisoning defence
+      - Pipeline tamper protection
+      - Backdoor detection
+    out_of_scope:
+      - Data quality and harmful content filtering (covered by AI Training Data Management)
+    children:
+      - id: BC-5250.20.10
+        name: Data Poisoning Defence
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Detection and prevention of deliberately corrupted training data.
+        children: []
+      - id: BC-5250.20.20
+        name: Training Pipeline Tamper Protection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Integrity controls over training code, configuration, and artefacts.
+        children: []
+      - id: BC-5250.20.30
+        name: Model Backdoor Detection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Testing of trained models for implanted triggers and hidden
+          behaviour.
+        children: []
+  - id: BC-5250.30
+    name: Model Supply Chain Security
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Trustworthy intake, composition, and distribution of models, datasets,
+      and machine-learning components, with verifiable provenance.
+    in_scope:
+      - Third-party model intake review
+      - Model artefact signing
+      - AI bills of materials
+      - Machine-learning dependency risk
+    out_of_scope:
+      - Generic software supply-chain security (covered by Software Product Engineering Management)
+      - Supplier risk management (covered by Supplier Management)
+      - Dataset inventories (covered by AI Training Data Management)
+    children:
+      - id: BC-5250.30.10
+        name: Third-Party Model Intake Review
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Security review of external models and checkpoints before internal
+          use.
+        children: []
+      - id: BC-5250.30.20
+        name: Model Artefact Signing
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Cryptographic signing and verification of released model artefacts.
+        children: []
+      - id: BC-5250.30.30
+        name: AI Bill of Materials
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Machine-readable inventory of the models, datasets, and components
+          composing an AI system.
+        children: []
+      - id: BC-5250.30.40
+        name: ML Dependency Risk Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Monitoring of vulnerabilities in machine-learning libraries and
+          runtimes.
+        children: []
+  - id: BC-5250.40
+    name: Adversarial Robustness Engineering
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Resistance of models and AI services to attacks that manipulate inputs
+      to subvert behaviour or extract protected information.
+    in_scope:
+      - Prompt injection defence
+      - Jailbreak resistance
+      - Model extraction defence
+      - Membership inference and inversion defence
+    out_of_scope:
+      - Definition of refusal behaviour and harm policy (covered by AI Safety & Alignment Management)
+    children:
+      - id: BC-5250.40.10
+        name: Prompt Injection Defence
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Protection against instructions smuggled into model inputs from
+          untrusted content.
+        children: []
+      - id: BC-5250.40.20
+        name: Jailbreak Resistance
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Hardening of models against inputs crafted to bypass their
+          safeguards.
+        children: []
+      - id: BC-5250.40.30
+        name: Model Extraction Defence
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Prevention of model replication or unauthorised distillation through
+          queries.
+        children: []
+      - id: BC-5250.40.40
+        name: Training Data Inference Defence
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Protection against recovering training data or membership through
+          model outputs.
+        children: []
+  - id: BC-5250.50
+    name: AI Security Testing
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Independent offensive testing of AI systems for security weaknesses,
+      including through external researchers.
+    in_scope:
+      - Adversarial machine-learning testing
+      - Security testing of AI applications
+      - AI vulnerability disclosure
+    out_of_scope:
+      - Infrastructure penetration testing (covered by Cybersecurity Management)
+      - Safety red teaming (covered by AI Safety & Alignment Management)
+    children:
+      - id: BC-5250.50.10
+        name: Adversarial Machine Learning Testing
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Testing of models against evasion, poisoning, extraction, and
+          privacy attacks.
+        children: []
+      - id: BC-5250.50.20
+        name: AI Application Security Testing
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Security testing of AI-enabled applications, agents, and
+          integrations.
+        children: []
+      - id: BC-5250.50.30
+        name: AI Vulnerability Disclosure Programme
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Intake and reward of externally reported AI security
+          vulnerabilities.
+        children: []
+  - id: BC-5250.60
+    name: AI Threat Response
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Understanding of the actors and techniques targeting AI systems, and
+      response when an AI-specific security incident occurs.
+    in_scope:
+      - AI threat intelligence
+      - AI threat modelling
+      - AI security incident response
+    out_of_scope:
+      - Misuse of the service by customers (covered by AI Usage Policy & Misuse Management)
+      - Enterprise security operations (covered by Cybersecurity Management)
+    children:
+      - id: BC-5250.60.10
+        name: AI Threat Intelligence
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Intelligence on actors and techniques targeting models, weights, and
+          AI services.
+        children: []
+      - id: BC-5250.60.20
+        name: AI Threat Modelling
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Threat modelling of AI systems across their life cycle.
+        children: []
+      - id: BC-5250.60.30
+        name: AI Security Incident Response
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Containment and recovery from incidents affecting models, weights,
+          or pipelines.
+        children: []

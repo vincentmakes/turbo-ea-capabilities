@@ -1,0 +1,220 @@
+# Gestione della criminalità finanziaria negli asset digitali (it) — translations for L1-digital-asset-financial-crime-management.yaml
+locale: it
+source: L1-digital-asset-financial-crime-management.yaml
+entries:
+  BC-5920:
+    name: Gestione della criminalità finanziaria negli asset digitali
+    description: |
+      Prevenzione e rilevamento di riciclaggio, finanziamento del terrorismo, elusione delle sanzioni
+      e frodi attraverso i servizi su asset digitali: analisi del rischio di indirizzi e transazioni,
+      scambio di informazioni Travel Rule, prevenzione delle frodi, congelamento e cooperazione con le
+      autorità di contrasto, indagini e segnalazioni.
+    source_hash: sha256-2ca138efc57a8a82
+  BC-5920.10:
+    name: Monitoraggio delle transazioni blockchain
+    description: |
+      Analisi del rischio sui flussi on-chain da e verso gli indirizzi dell'impresa.
+    in_scope:
+      - Punteggio di rischio degli indirizzi
+      - Esposizione a fonti illecite
+      - Tipologie on-chain
+      - Triage degli alert
+    out_of_scope:
+      - Monitoraggio delle transazioni in valuta fiat (Gestione della criminalità finanziaria)
+      - Sorveglianza sugli abusi di mercato (Gestione della piattaforma di trading di asset digitali)
+    source_hash: sha256-2a784b203461202b
+  BC-5920.10.10:
+    name: Punteggio di rischio degli indirizzi
+    description: |
+      Punteggi di rischio per gli indirizzi e i cluster delle controparti.
+    source_hash: sha256-92eaf13f777fa29d
+  BC-5920.10.20:
+    name: Rilevamento dell'esposizione illecita
+    description: |
+      Rilevamento dell'esposizione diretta e indiretta a fonti illecite.
+    source_hash: sha256-ec2bea29a1524d85
+  BC-5920.10.30:
+    name: Progettazione delle tipologie on-chain
+    description: |
+      Progettazione di scenari di rilevamento per le tipologie di riciclaggio tramite asset digitali.
+    source_hash: sha256-34e5b3fb04a95bfe
+  BC-5920.10.40:
+    name: Triage degli alert on-chain
+    description: |
+      Prioritizzazione e definizione degli alert del monitoraggio on-chain.
+    source_hash: sha256-16be1b96cae5e5d8
+  BC-5920.20:
+    name: Screening delle sanzioni sugli indirizzi
+    description: |
+      Prevenzione dei trasferimenti da o verso indirizzi ed entità sanzionati.
+    in_scope:
+      - Liste degli indirizzi sanzionati
+      - Screening prima del trasferimento
+      - Esposizione indiretta alle sanzioni
+      - Risoluzione degli hit
+    out_of_scope:
+      - Screening nominativo della clientela (Gestione della clientela di asset digitali)
+      - Screening delle sanzioni bancario (Gestione della criminalità finanziaria)
+    source_hash: sha256-b840e8b87f7a33d2
+  BC-5920.20.10:
+    name: Liste degli indirizzi sanzionati
+    description: |
+      Manutenzione delle liste degli indirizzi sanzionati.
+    source_hash: sha256-d373bd0e9a304a16
+  BC-5920.20.20:
+    name: Screening degli indirizzi prima del trasferimento
+    description: |
+      Screening degli indirizzi di destinazione e di origine prima del rilascio o dell'accredito.
+    source_hash: sha256-b419505ff48f90d4
+  BC-5920.20.30:
+    name: Esposizione indiretta alle sanzioni
+    description: |
+      Valutazione dell'esposizione a soggetti sanzionati tramite intermediari.
+    source_hash: sha256-bf9357cb008693f9
+  BC-5920.20.40:
+    name: Risoluzione degli hit delle sanzioni sugli indirizzi
+    description: |
+      Indagine e decisione sugli hit delle sanzioni relativi agli indirizzi.
+    source_hash: sha256-d314691df020fe0b
+  BC-5920.30:
+    name: Conformità alla Travel Rule
+    description: |
+      Scambio delle informazioni sull'ordinante e sul beneficiario con altri prestatori di servizi
+      per i trasferimenti di asset digitali.
+    in_scope:
+      - Individuazione e due diligence dei prestatori controparte
+      - Scambio dei dati dell'ordinante e del beneficiario
+      - Trasferimenti che coinvolgono indirizzi self-hosted
+      - Rimedio alle informazioni mancanti
+    out_of_scope:
+      - Messaggistica dei bonifici (Gestione dei pagamenti e delle carte)
+      - Prova del controllo degli indirizzi self-hosted (Gestione della clientela di asset digitali)
+    source_hash: sha256-4334cb00d000c974
+  BC-5920.30.10:
+    name: Individuazione dei prestatori controparte
+    description: |
+      Identificazione del prestatore di servizi dall'altro lato di un trasferimento.
+    source_hash: sha256-6f1ecf13c228b3fd
+  BC-5920.30.20:
+    name: Due diligence sui prestatori controparte
+    description: |
+      Due diligence sui prestatori controparte prima dello scambio di dati.
+    source_hash: sha256-3807a55f2964796d
+  BC-5920.30.30:
+    name: Scambio dei dati dell'ordinante e del beneficiario
+    description: |
+      Trasmissione e ricezione delle informazioni richieste sui trasferimenti.
+    source_hash: sha256-53a14596e03616e1
+  BC-5920.30.40:
+    name: Controlli sui trasferimenti self-hosted
+    description: |
+      Controlli aggiuntivi per i trasferimenti da o verso indirizzi self-hosted.
+    source_hash: sha256-d29c533665ddff94
+  BC-5920.30.50:
+    name: Rimedio alle informazioni mancanti
+    description: |
+      Azioni da intraprendere quando le informazioni richieste sui trasferimenti sono mancanti o incomplete.
+    source_hash: sha256-76e27b3d5c146f21
+  BC-5920.40:
+    name: Prevenzione delle frodi sugli asset digitali
+    description: |
+      Protezione della clientela e dell'impresa dalle frodi specifiche dei conti e dei trasferimenti
+      di asset digitali.
+    in_scope:
+      - Furto dell'account (account takeover)
+      - Prelievi indotti da truffe
+      - Address poisoning
+      - Recupero delle perdite da frode
+    out_of_scope:
+      - Frodi su carte e pagamenti (Gestione dei pagamenti e delle carte)
+      - Sicurezza aziendale delle identità e degli accessi (Gestione della sicurezza informatica)
+    source_hash: sha256-fb854aebc1177000
+  BC-5920.40.10:
+    name: Prevenzione del furto degli account della clientela
+    description: |
+      Rilevamento e prevenzione degli accessi non autorizzati agli account.
+    source_hash: sha256-347b9ce557512f56
+  BC-5920.40.20:
+    name: Intervento sui prelievi indotti da truffe
+    description: |
+      Intervento sui prelievi verosimilmente indotti da truffe.
+    source_hash: sha256-c6d096bb301ec52a
+  BC-5920.40.30:
+    name: Rilevamento dell'address poisoning
+    description: |
+      Rilevamento di indirizzi simili inseriti per dirottare i trasferimenti.
+    source_hash: sha256-6f6d3584ba90f2e7
+  BC-5920.40.40:
+    name: Recupero delle perdite da frode
+    description: |
+      Decisioni di recupero e rimborso per le perdite da frode.
+    source_hash: sha256-2483cf541d9fa78d
+  BC-5920.50:
+    name: Congelamento degli asset e autorità di contrasto
+    description: |
+      Blocco di asset digitali e cooperazione con le autorità in materia di sequestri e richieste.
+    in_scope:
+      - Congelamento degli asset della clientela
+      - Congelamento dei token da parte dell'emittente
+      - Esecuzione degli ordini di sequestro
+      - Richieste delle autorità di contrasto
+    out_of_scope:
+      - Decisioni di business di sospensione di un token (Gestione dell'emissione e del ciclo di vita dei token)
+      - Gestione del contenzioso (Gestione legale)
+    source_hash: sha256-bf953440cada26ba
+  BC-5920.50.10:
+    name: Congelamento degli asset della clientela
+    description: |
+      Congelamento dei saldi della clientela per motivi legali o di rischio.
+    source_hash: sha256-284f447b727a1397
+  BC-5920.50.20:
+    name: Congelamento dei token da parte dell'emittente
+    description: |
+      Congelamento dei token a livello di contratto da parte di un emittente.
+    source_hash: sha256-4aead3ee57bb36ff
+  BC-5920.50.30:
+    name: Esecuzione degli ordini di sequestro
+    description: |
+      Trasferimento degli asset sequestrati alle autorità in esecuzione di provvedimenti giudiziari.
+    source_hash: sha256-3b596dafa0c213a8
+  BC-5920.50.40:
+    name: Richieste delle autorità di contrasto sugli asset digitali
+    description: |
+      Risposta alle richieste di informazioni e di assistenza delle autorità.
+    source_hash: sha256-0a31e1bd2ef40f34
+  BC-5920.60:
+    name: Indagini e segnalazioni sulla criminalità finanziaria
+    description: |
+      Indagine sui sospetti di criminalità finanziaria e segnalazione alle autorità.
+    in_scope:
+      - Tracciamento cross-chain dei fondi
+      - Indagine sui casi
+      - Segnalazioni di operazioni sospette
+      - Condivisione di intelligence sulle tipologie
+    out_of_scope:
+      - Segnalazione bancaria di operazioni sospette (Gestione della criminalità finanziaria)
+      - Segnalazione degli abusi di mercato (Gestione della piattaforma di trading di asset digitali)
+    source_hash: sha256-a4780a84c22c99b7
+  BC-5920.60.10:
+    name: Tracciamento cross-chain dei fondi
+    description: |
+      Tracciamento dei fondi tra indirizzi, reti e servizi.
+    source_hash: sha256-556c0146679724c8
+  BC-5920.60.20:
+    name: Indagine sui casi di criminalità finanziaria
+    description: |
+      Indagine e documentazione dei casi di criminalità finanziaria.
+    source_hash: sha256-eaf5b1f0886189c9
+  BC-5920.60.30:
+    name: Segnalazione di operazioni sospette
+    description: |
+      Invio delle segnalazioni di operazioni sospette alle unità di informazione finanziaria.
+    source_hash: sha256-575ce263f5ed1955
+  BC-5920.60.40:
+    name: Condivisione di intelligence sulle tipologie
+    description: |
+      Condivisione di tipologie e indicatori con altri operatori e con le autorità.
+    source_hash: sha256-20133d2e6c8efa01
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

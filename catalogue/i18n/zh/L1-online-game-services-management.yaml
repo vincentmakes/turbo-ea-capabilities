@@ -1,0 +1,261 @@
+locale: zh
+source: L1-online-game-services-management.yaml
+entries:
+  BC-5640:
+    name: 在线游戏服务管理
+    description: |
+      涵盖玩家账户与身份、匹配、游戏服务器托管、跨平台游玩与跨平台进度、社交功能、玩家数据与存档以及云游戏串流，使玩家能够在线一起游玩。
+    source_hash: sha256-9efa981e9c2604a4
+  BC-5640.10:
+    name: 玩家账户与身份服务
+    description: |
+      创建玩家账户并管理其生命周期，以及账户在不同平台和产品之间的关联。
+    in_scope:
+      - 账户注册
+      - 跨平台账户关联
+      - 玩家资料
+      - 账户找回
+      - 玩家数据权利请求
+    out_of_scope:
+      - 企业员工身份（由网络安全管理负责，BC-620）
+      - 账户盗用检测（由游戏账户与经济滥用防范负责，BC-5680.50）
+      - 隐私政策与治理（由合规管理负责，BC-130）
+    source_hash: sha256-beb404c17aedba6f
+  BC-5640.10.10:
+    name: 玩家账户注册
+    description: |
+      创建玩家账户，包括采集年龄信息及接受服务条款。
+    source_hash: sha256-8a91f794a051c288
+  BC-5640.10.20:
+    name: 跨平台账户关联
+    description: |
+      将玩家的各平台账户关联至同一个发行商账户。
+    source_hash: sha256-9914c5a496dd6161
+  BC-5640.10.30:
+    name: 玩家资料管理
+    description: |
+      管理玩家名称、头像、偏好设置及资料可见性。
+    source_hash: sha256-a61f6fe113c68980
+  BC-5640.10.40:
+    name: 账户找回服务
+    description: |
+      在登录凭据丢失后恢复账户访问权限。
+    source_hash: sha256-459e030e685587ef
+  BC-5640.10.50:
+    name: 玩家数据权利请求
+    description: |
+      响应玩家访问、更正、导出或删除账户数据的请求。
+    source_hash: sha256-8ee6ac8c7c755e93
+  BC-5640.20:
+    name: 匹配与对局服务
+    description: |
+      将玩家组合成公平、及时的对局和游戏会话。
+    in_scope:
+      - 技能评级
+      - 匹配规则
+      - 大厅与组队
+      - 会话分配
+    out_of_scope:
+      - 有组织电竞赛事的竞赛规则（由竞赛规则与裁判负责，BC-5690.50）
+      - 服务器集群容量（由游戏服务器托管管理负责，BC-5640.30）
+    source_hash: sha256-ca63b1afa92f3fab
+  BC-5640.20.10:
+    name: 技能评级管理
+    description: |
+      计算并维护玩家的技能及排位评级。
+    source_hash: sha256-b85535b29f412681
+  BC-5640.20.20:
+    name: 匹配规则管理
+    description: |
+      制定在对局质量、等待时间、网络延迟及队伍构成之间取得平衡的规则。
+    source_hash: sha256-ee9d28509f5f0112
+  BC-5640.20.30:
+    name: 大厅与组队服务
+    description: |
+      在对局开始前将玩家组合成队伍和大厅。
+    source_hash: sha256-b5c7a780367bc659
+  BC-5640.20.40:
+    name: 游戏会话分配
+    description: |
+      将已匹配的玩家分配至游戏会话和服务器。
+    source_hash: sha256-45bd28a27e467955
+  BC-5640.30:
+    name: 游戏服务器托管管理
+    description: |
+      提供并运营承载在线游戏会话的服务器容量。
+    in_scope:
+      - 专用服务器集群
+      - 区域服务器部署
+      - 服务器容量预测
+      - 服务器构建版本上线
+      - 服务器退役
+    out_of_scope:
+      - 服务可靠性、故障事件响应及灾难恢复实践（由SaaS平台运营管理负责，BC-4220）
+      - 企业基础设施（由信息技术管理负责，BC-600）
+    source_hash: sha256-b7770a45f52ee570
+  BC-5640.30.10:
+    name: 专用服务器集群管理
+    description: |
+      跨托管服务商管理游戏服务器集群的扩缩容及健康状况。
+    source_hash: sha256-0a3c0bc5df9906ed
+  BC-5640.30.20:
+    name: 区域服务器部署
+    description: |
+      按区域部署服务器，以满足延迟及数据驻留要求。
+    source_hash: sha256-911056ede498f2b6
+  BC-5640.30.30:
+    name: 服务器容量预测
+    description: |
+      围绕上线及实时活动预测同时在线玩家需求。
+    source_hash: sha256-d4b2ed5f4e47a1cd
+  BC-5640.30.40:
+    name: 服务器构建版本上线
+    description: |
+      与客户端发布同步上线服务器构建版本。
+    source_hash: sha256-73cffe915ddd91b6
+  BC-5640.30.50:
+    name: 服务器退役
+    description: |
+      在停服时逐步关闭服务器及在线功能。
+    source_hash: sha256-baa90fa719cf544a
+  BC-5640.40:
+    name: 跨平台游玩与跨平台进度服务
+    description: |
+      使不同平台的玩家能够一起游玩，并在切换平台时保留其进度和已购内容。
+    in_scope:
+      - 跨平台游玩
+      - 进度同步
+      - 跨平台权益核对
+      - 跨平台游玩政策合规
+    out_of_scope:
+      - 物品与货币账本（由虚拟物品与权益管理负责，BC-5660.40）
+      - 账户关联（由玩家账户与身份服务负责，BC-5640.10）
+    source_hash: sha256-fe5eb87190c4ff31
+  BC-5640.40.10:
+    name: 跨平台游玩互通
+    description: |
+      实现跨平台共同游玩，包括玩家自主选择加入及按输入设备分池匹配。
+    source_hash: sha256-e00cb6a23ae7ce2b
+  BC-5640.40.20:
+    name: 进度同步
+    description: |
+      在不同平台和设备之间同步玩家进度。
+    source_hash: sha256-b9a5adf05bdb2ffb
+  BC-5640.40.30:
+    name: 跨平台权益核对
+    description: |
+      在玩家于其他平台游玩时，承认其在某一平台上的购买。
+    source_hash: sha256-354d22ed08f8d611
+  BC-5640.40.40:
+    name: 跨平台游玩政策合规
+    description: |
+      确保跨平台游玩功能符合各平台的政策。
+    source_hash: sha256-67a49a9f32322b8c
+  BC-5640.50:
+    name: 玩家社交服务
+    description: |
+      使玩家能够发现其他玩家、与其沟通并相互比较的功能。
+    in_scope:
+      - 好友与在线状态
+      - 文字及语音聊天
+      - 战队与群组
+      - 排行榜与成就
+      - 玩家通知
+    out_of_scope:
+      - 聊天与行为审核（由实时通信内容审核负责，BC-5680.30）
+      - 游戏外的社区渠道（由社区渠道管理负责，BC-5670.20）
+    source_hash: sha256-e8a10572577b170d
+  BC-5640.50.10:
+    name: 好友与在线状态服务
+    description: |
+      提供好友列表、邀请及在线状态显示。
+    source_hash: sha256-672fc514a94ea6e1
+  BC-5640.50.20:
+    name: 文字与语音聊天服务
+    description: |
+      提供玩家之间的游戏内文字及语音沟通。
+    source_hash: sha256-9774017087447cc2
+  BC-5640.50.30:
+    name: 战队与群组服务
+    description: |
+      提供持久性的玩家群组、战队及公会。
+    source_hash: sha256-7f1e8c134a781886
+  BC-5640.50.40:
+    name: 排行榜与成就
+    description: |
+      提供排行榜、成就及玩家统计数据。
+    source_hash: sha256-1515ebcd11d8bc50
+  BC-5640.50.50:
+    name: 玩家通知服务
+    description: |
+      向玩家推送有关邀请、社交动态及奖励的通知。
+    source_hash: sha256-bccd49560c901087
+  BC-5640.60:
+    name: 玩家数据与存档服务
+    description: |
+      管理在线游玩所产生的玩家进度、存档及游戏事件数据。
+    in_scope:
+      - 云存档
+      - 进度记录
+      - 游戏遥测数据采集
+      - 玩家数据保留
+    out_of_scope:
+      - 游戏数据分析（由实时运营数据分析负责，BC-5650.50）
+      - 企业数据治理（由信息与数据管理负责，BC-610）
+    source_hash: sha256-2468134201f8482f
+  BC-5640.60.10:
+    name: 云存档管理
+    description: |
+      跨设备存储并恢复玩家存档。
+    source_hash: sha256-c17ed3ac226c2b62
+  BC-5640.60.20:
+    name: 进度数据管理
+    description: |
+      确保玩家进度记录的完整性并支持其恢复。
+    source_hash: sha256-ae246f6a385f28ce
+  BC-5640.60.30:
+    name: 游戏遥测数据采集
+    description: |
+      从客户端和服务器采集游戏事件。
+    source_hash: sha256-66ba475d63b95b0b
+  BC-5640.60.40:
+    name: 玩家数据保留
+    description: |
+      依照政策和法律保留及删除玩家数据。
+    source_hash: sha256-a44b9d8545d24cc4
+  BC-5640.70:
+    name: 云游戏串流服务
+    description: |
+      在远程硬件上运行游戏，并将游戏画面串流至玩家设备。
+    in_scope:
+      - 串流会话配置
+      - 串流质量
+      - 串流容量
+      - 输入延迟
+    out_of_scope:
+      - 视频内容串流（由内容分发与传输管理负责，BC-3740）
+      - 网络供给（由电信网络运营管理负责，BC-2600）
+    source_hash: sha256-fea7cea922439831
+  BC-5640.70.10:
+    name: 串流会话配置
+    description: |
+      为玩家分配串流硬件并启动游戏会话。
+    source_hash: sha256-0ca6e9dfab16399b
+  BC-5640.70.20:
+    name: 串流质量管理
+    description: |
+      管理视频画质、分辨率及对网络状况的自适应。
+    source_hash: sha256-80f5112cf66a50ed
+  BC-5640.70.30:
+    name: 串流容量管理
+    description: |
+      按区域规划串流硬件容量。
+    source_hash: sha256-728e73d4bd69dcf6
+  BC-5640.70.40:
+    name: 输入延迟管理
+    description: |
+      使串流游玩达到可接受的端到端输入延迟。
+    source_hash: sha256-dfe2b69bb32a9e5c
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

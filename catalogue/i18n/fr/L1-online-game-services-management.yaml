@@ -1,0 +1,261 @@
+locale: fr
+source: L1-online-game-services-management.yaml
+entries:
+  BC-5640:
+    name: Gestion des services de jeu en ligne
+    description: |
+      Comptes et identité des joueurs, matchmaking, hébergement des serveurs de jeu, jeu et progression multiplateformes, fonctionnalités sociales, données et sauvegardes des joueurs, et streaming de jeux dans le cloud qui permettent de jouer ensemble en ligne.
+    source_hash: sha256-9efa981e9c2604a4
+  BC-5640.10:
+    name: Services de comptes et d'identité des joueurs
+    description: |
+      Création et cycle de vie des comptes joueurs et de leurs liaisons entre plateformes et titres.
+    in_scope:
+      - Inscription des comptes
+      - Liaison des comptes entre plateformes
+      - Profils des joueurs
+      - Récupération des comptes
+      - Demandes d'exercice des droits sur les données des joueurs
+    out_of_scope:
+      - Identité des collaborateurs de l'entreprise (Gestion de la cybersécurité, BC-620)
+      - Détection des prises de contrôle de comptes (Prévention des abus de comptes et d'économie de jeu, BC-5680.50)
+      - Politique et gouvernance de la confidentialité (Gestion de la conformité, BC-130)
+    source_hash: sha256-beb404c17aedba6f
+  BC-5640.10.10:
+    name: Inscription des comptes joueurs
+    description: |
+      Création des comptes joueurs, y compris le recueil de l'âge et l'acceptation des conditions d'utilisation.
+    source_hash: sha256-8a91f794a051c288
+  BC-5640.10.20:
+    name: Liaison des comptes entre plateformes
+    description: |
+      Rattachement des comptes de plateforme d'un joueur à un compte éditeur unique.
+    source_hash: sha256-9914c5a496dd6161
+  BC-5640.10.30:
+    name: Gestion des profils joueurs
+    description: |
+      Pseudonymes, avatars, préférences et visibilité des profils des joueurs.
+    source_hash: sha256-a61f6fe113c68980
+  BC-5640.10.40:
+    name: Services de récupération de compte
+    description: |
+      Récupération de l'accès aux comptes après perte des identifiants.
+    source_hash: sha256-459e030e685587ef
+  BC-5640.10.50:
+    name: Demandes d'exercice des droits sur les données des joueurs
+    description: |
+      Traitement des demandes des joueurs visant à accéder à leurs données de compte, à les rectifier, à les exporter ou à les supprimer.
+    source_hash: sha256-8ee6ac8c7c755e93
+  BC-5640.20:
+    name: Services de matchmaking et de sessions
+    description: |
+      Regroupement des joueurs dans des parties et sessions de jeu équitables et rapides.
+    in_scope:
+      - Classement par niveau
+      - Règles de matchmaking
+      - Salons et groupes
+      - Attribution des sessions
+    out_of_scope:
+      - Règles de compétition de l'esport organisé (Règles de compétition et arbitrage, BC-5690.50)
+      - Capacité du parc de serveurs (Gestion de l'hébergement des serveurs de jeu, BC-5640.30)
+    source_hash: sha256-ca63b1afa92f3fab
+  BC-5640.20.10:
+    name: Gestion du classement par niveau
+    description: |
+      Calcul et mise à jour des évaluations de niveau et des classements des joueurs.
+    source_hash: sha256-b85535b29f412681
+  BC-5640.20.20:
+    name: Gestion des règles de matchmaking
+    description: |
+      Règles d'arbitrage entre qualité des parties, temps d'attente, latence et composition des groupes.
+    source_hash: sha256-ee9d28509f5f0112
+  BC-5640.20.30:
+    name: Services de salons et de groupes
+    description: |
+      Regroupement des joueurs en groupes et en salons avant les parties.
+    source_hash: sha256-b5c7a780367bc659
+  BC-5640.20.40:
+    name: Attribution des sessions de jeu
+    description: |
+      Attribution des joueurs appariés aux sessions de jeu et aux serveurs.
+    source_hash: sha256-45bd28a27e467955
+  BC-5640.30:
+    name: Gestion de l'hébergement des serveurs de jeu
+    description: |
+      Mise à disposition et exploitation de la capacité serveur sur laquelle s'exécutent les sessions de jeu en ligne.
+    in_scope:
+      - Parcs de serveurs dédiés
+      - Implantation régionale des serveurs
+      - Prévision de la capacité serveur
+      - Déploiement des builds serveur
+      - Mise hors service des serveurs
+    out_of_scope:
+      - Pratiques de fiabilité des services, de réponse aux incidents et de reprise après sinistre (Gestion des opérations de la plateforme SaaS, BC-4220)
+      - Infrastructure de l'entreprise (Gestion des technologies de l'information, BC-600)
+    source_hash: sha256-b7770a45f52ee570
+  BC-5640.30.10:
+    name: Gestion du parc de serveurs dédiés
+    description: |
+      Mise à l'échelle et santé du parc de serveurs de jeu chez les différents hébergeurs.
+    source_hash: sha256-0a3c0bc5df9906ed
+  BC-5640.30.20:
+    name: Implantation régionale des serveurs
+    description: |
+      Implantation des serveurs par région pour répondre aux exigences de latence et de résidence des données.
+    source_hash: sha256-911056ede498f2b6
+  BC-5640.30.30:
+    name: Prévision de la capacité serveur
+    description: |
+      Prévision de la demande en joueurs simultanés lors des lancements et des événements live.
+    source_hash: sha256-d4b2ed5f4e47a1cd
+  BC-5640.30.40:
+    name: Déploiement des builds serveur
+    description: |
+      Déploiement des builds serveur en phase avec les sorties client.
+    source_hash: sha256-73cffe915ddd91b6
+  BC-5640.30.50:
+    name: Mise hors service des serveurs
+    description: |
+      Arrêt progressif des serveurs et des fonctionnalités en ligne en fin de service.
+    source_hash: sha256-baa90fa719cf544a
+  BC-5640.40:
+    name: Services de jeu et de progression multiplateformes
+    description: |
+      Permettre aux joueurs de plateformes différentes de jouer ensemble et de conserver leur progression et leurs achats lorsqu'ils changent de plateforme.
+    in_scope:
+      - Jeu multiplateforme
+      - Synchronisation de la progression
+      - Rapprochement des droits d'accès entre plateformes
+      - Conformité aux politiques de jeu multiplateforme
+    out_of_scope:
+      - Registres des objets et des monnaies (Gestion des objets virtuels et des droits d'accès, BC-5660.40)
+      - Liaison des comptes (Services de comptes et d'identité des joueurs, BC-5640.10)
+    source_hash: sha256-fe5eb87190c4ff31
+  BC-5640.40.10:
+    name: Interopérabilité du jeu multiplateforme
+    description: |
+      Jeu partagé entre plateformes, y compris l'activation volontaire et le regroupement par périphérique de contrôle.
+    source_hash: sha256-e00cb6a23ae7ce2b
+  BC-5640.40.20:
+    name: Synchronisation de la progression
+    description: |
+      Synchronisation de la progression des joueurs entre plateformes et appareils.
+    source_hash: sha256-b9a5adf05bdb2ffb
+  BC-5640.40.30:
+    name: Rapprochement des droits d'accès entre plateformes
+    description: |
+      Reconnaissance des achats effectués sur une plateforme lorsque le joueur joue sur une autre.
+    source_hash: sha256-354d22ed08f8d611
+  BC-5640.40.40:
+    name: Conformité aux politiques de jeu multiplateforme
+    description: |
+      Conformité des fonctionnalités de jeu multiplateforme aux politiques de chaque plateforme.
+    source_hash: sha256-67a49a9f32322b8c
+  BC-5640.50:
+    name: Services sociaux pour les joueurs
+    description: |
+      Fonctionnalités permettant aux joueurs de trouver d'autres joueurs, de communiquer avec eux et de se comparer à eux.
+    in_scope:
+      - Amis et présence
+      - Chat textuel et vocal
+      - Clans et groupes
+      - Classements et succès
+      - Notifications aux joueurs
+    out_of_scope:
+      - Modération du chat et du comportement (Modération des communications en temps réel, BC-5680.30)
+      - Canaux communautaires hors du jeu (Gestion des canaux communautaires, BC-5670.20)
+    source_hash: sha256-e8a10572577b170d
+  BC-5640.50.10:
+    name: Services d'amis et de présence
+    description: |
+      Listes d'amis, invitations et présence en ligne.
+    source_hash: sha256-672fc514a94ea6e1
+  BC-5640.50.20:
+    name: Services de chat textuel et vocal
+    description: |
+      Communication textuelle et vocale en jeu entre joueurs.
+    source_hash: sha256-9774017087447cc2
+  BC-5640.50.30:
+    name: Services de clans et de groupes
+    description: |
+      Groupes de joueurs, clans et guildes persistants.
+    source_hash: sha256-7f1e8c134a781886
+  BC-5640.50.40:
+    name: Classements et succès
+    description: |
+      Classements, succès et statistiques des joueurs.
+    source_hash: sha256-1515ebcd11d8bc50
+  BC-5640.50.50:
+    name: Services de notification aux joueurs
+    description: |
+      Notifications aux joueurs concernant les invitations, l'activité sociale et les récompenses.
+    source_hash: sha256-bccd49560c901087
+  BC-5640.60:
+    name: Services de données et de sauvegarde des joueurs
+    description: |
+      Gestion de la progression, des sauvegardes et des données d'événements de jeu des joueurs générées par le jeu en ligne.
+    in_scope:
+      - Sauvegardes dans le cloud
+      - Registres de progression
+      - Collecte de la télémétrie de jeu
+      - Conservation des données des joueurs
+    out_of_scope:
+      - Analyse des données de jeu (Analytique du jeu live, BC-5650.50)
+      - Gouvernance des données de l'entreprise (Gestion de l'information et des données, BC-610)
+    source_hash: sha256-2468134201f8482f
+  BC-5640.60.10:
+    name: Gestion des sauvegardes dans le cloud
+    description: |
+      Stockage et restauration des sauvegardes des joueurs entre appareils.
+    source_hash: sha256-c17ed3ac226c2b62
+  BC-5640.60.20:
+    name: Gestion des données de progression
+    description: |
+      Intégrité et restauration des registres de progression des joueurs.
+    source_hash: sha256-ae246f6a385f28ce
+  BC-5640.60.30:
+    name: Collecte de la télémétrie de jeu
+    description: |
+      Collecte des événements de jeu provenant des clients et des serveurs.
+    source_hash: sha256-66ba475d63b95b0b
+  BC-5640.60.40:
+    name: Conservation des données des joueurs
+    description: |
+      Conservation et suppression des données des joueurs conformément aux politiques et à la loi.
+    source_hash: sha256-a44b9d8545d24cc4
+  BC-5640.70:
+    name: Services de streaming de jeux dans le cloud
+    description: |
+      Exécution des jeux sur du matériel distant et diffusion en streaming de la partie sur les appareils des joueurs.
+    in_scope:
+      - Mise à disposition des sessions de streaming
+      - Qualité du flux
+      - Capacité de streaming
+      - Latence des commandes
+    out_of_scope:
+      - Streaming de contenus vidéo (Gestion de la distribution et de la diffusion de contenu, BC-3740)
+      - Fourniture du réseau (Gestion des opérations réseau télécom, BC-2600)
+    source_hash: sha256-fea7cea922439831
+  BC-5640.70.10:
+    name: Mise à disposition des sessions de streaming
+    description: |
+      Attribution du matériel de streaming et lancement des sessions de jeu pour les joueurs.
+    source_hash: sha256-0ca6e9dfab16399b
+  BC-5640.70.20:
+    name: Gestion de la qualité du flux
+    description: |
+      Qualité vidéo, résolution et adaptation aux conditions du réseau.
+    source_hash: sha256-80f5112cf66a50ed
+  BC-5640.70.30:
+    name: Gestion de la capacité de streaming
+    description: |
+      Planification de la capacité du matériel de streaming par région.
+    source_hash: sha256-728e73d4bd69dcf6
+  BC-5640.70.40:
+    name: Gestion de la latence des commandes
+    description: |
+      Atteinte d'une latence de bout en bout acceptable des commandes pour le jeu en streaming.
+    source_hash: sha256-dfe2b69bb32a9e5c
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

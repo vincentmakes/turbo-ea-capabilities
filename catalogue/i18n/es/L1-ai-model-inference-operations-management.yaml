@@ -1,0 +1,259 @@
+locale: es
+source: L1-ai-model-inference-operations-management.yaml
+entries:
+  BC-5260:
+    name: Gestión de operaciones de inferencia de modelos de IA
+    description: |
+      Operación de los modelos lanzados como servicio de inferencia en
+      producción, proporcionando la capacidad, la latencia, el rendimiento, la
+      disponibilidad y la eficiencia en costes de las que dependen clientes y
+      productos.
+    source_hash: sha256-83f50ec6393b69a5
+  BC-5260.10:
+    name: Gestión de la capacidad de inferencia
+    description: |
+      Capacidad de servicio de inferencia para cada modelo, región y tipo de
+      despliegue que se mantiene al ritmo de la demanda.
+    in_scope:
+      - Previsión de la demanda de servicio de inferencia
+      - Aprovisionamiento de capacidad por modelo
+      - Política de escalado automático
+      - Capacidad regional de servicio de inferencia
+    out_of_scope:
+      - Asignación a nivel de flota entre investigación, entrenamiento y servicio de inferencia (cubierta por Gestión de la infraestructura de cómputo de IA)
+    source_hash: sha256-ad739aa5fea646fe
+  BC-5260.10.10:
+    name: Previsión de la demanda de inferencia
+    description: |
+      Previsión de la demanda de solicitudes y tokens por modelo, nivel de
+      cliente y región.
+    source_hash: sha256-fd910a56ab9aad85
+  BC-5260.10.20:
+    name: Aprovisionamiento de capacidad de modelos
+    description: |
+      Aprovisionamiento de capacidad de servicio de inferencia para cada modelo
+      y versión.
+    source_hash: sha256-073f18f54d406d39
+  BC-5260.10.30:
+    name: Política de escalado automático de inferencia
+    description: |
+      Reglas para escalar la capacidad de servicio de inferencia según la
+      demanda.
+    source_hash: sha256-85f51fafc06c2815
+  BC-5260.10.40:
+    name: Capacidad regional de servicio de inferencia
+    description: |
+      Distribución de la capacidad de servicio de inferencia entre regiones
+      para cumplir las necesidades de latencia y residencia.
+    source_hash: sha256-aa9d24428c4a1e07
+  BC-5260.20:
+    name: Ingeniería del servicio de modelos
+    description: |
+      Ejecución eficiente y correcta de los modelos en producción, empaquetados
+      para la plataforma de servicio de inferencia.
+    in_scope:
+      - Entorno de ejecución del servicio de inferencia
+      - Optimización del rendimiento
+      - Caché de contexto
+      - Empaquetado para el despliegue
+    out_of_scope:
+      - Compresión de modelos fuera de línea (cubierta por Gestión del desarrollo de modelos de IA)
+      - Ingeniería genérica de lanzamientos (cubierta por Gestión de lanzamiento e implantación de software)
+    source_hash: sha256-ddacc3c3f3115109
+  BC-5260.20.10:
+    name: Gestión del entorno de ejecución de servicio
+    description: |
+      Mantenimiento del entorno de ejecución que ejecuta los modelos en
+      producción.
+    source_hash: sha256-e813a07a4f4391bd
+  BC-5260.20.20:
+    name: Optimización del rendimiento de inferencia
+    description: |
+      Aumento de los tokens servidos por acelerador sin pérdida de calidad.
+    source_hash: sha256-8c9e863a4323f4e3
+  BC-5260.20.30:
+    name: Gestión de la caché de contexto
+    description: |
+      Reutilización del contexto ya calculado entre solicitudes para reducir la
+      latencia y el coste.
+    source_hash: sha256-b6ed6c057cbef264
+  BC-5260.20.40:
+    name: Empaquetado de modelos para despliegue
+    description: |
+      Empaquetado de los modelos lanzados en artefactos de servicio
+      desplegables.
+    source_hash: sha256-adfcfbf337918c8b
+  BC-5260.30:
+    name: Gestión del tráfico de inferencia
+    description: |
+      Enrutamiento y admisión de solicitudes para que cada una llegue al modelo
+      y la región adecuados y la capacidad se reparta según el nivel y la
+      prioridad del cliente.
+    in_scope:
+      - Enrutamiento de solicitudes
+      - Aplicación de límites de tasa
+      - Niveles de prioridad
+      - Descarte de carga
+    out_of_scope:
+      - Definición comercial de niveles y límites (cubierta por Gestión de la oferta de servicios de IA)
+      - Claves de API y credenciales de desarrolladores (cubiertas por Gestión de la plataforma de desarrolladores y ecosistema de API)
+    source_hash: sha256-1400aab743cc0086
+  BC-5260.30.10:
+    name: Enrutamiento de solicitudes a modelos
+    description: |
+      Enrutamiento de solicitudes entre modelos, versiones y regiones.
+    source_hash: sha256-c96243a3029a2eb8
+  BC-5260.30.20:
+    name: Aplicación de límites de tasa
+    description: |
+      Aplicación de límites de solicitudes y tokens por cliente y nivel.
+    source_hash: sha256-86983688b99e3f57
+  BC-5260.30.30:
+    name: Gestión de la prioridad del tráfico
+    description: |
+      Priorización de clases de tráfico cuando la capacidad está limitada.
+    source_hash: sha256-b694fa01234ce6f3
+  BC-5260.30.40:
+    name: Gestión del descarte de carga
+    description: |
+      Rechazo controlado de la carga excedente para proteger la salud global
+      del servicio.
+    source_hash: sha256-ed190efc319ec8b5
+  BC-5260.40:
+    name: Gestión de la confiabilidad de la inferencia
+    description: |
+      Servicio de inferencia fiable que cumple sus objetivos, despliega los
+      cambios de modelo de forma segura y se recupera rápidamente de los fallos.
+    in_scope:
+      - Objetivos de nivel de servicio de inferencia
+      - Despliegue de modelos en el servicio de inferencia
+      - Conmutación por error
+      - Respuesta a incidentes de inferencia
+    out_of_scope:
+      - Práctica genérica de SRE y observabilidad (cubierta por Gestión de operaciones de plataforma SaaS)
+      - Incidentes de seguridad (cubiertos por Gestión de la seguridad y la alineación de la IA)
+    source_hash: sha256-71d9ea8fd694535d
+  BC-5260.40.10:
+    name: Objetivos de nivel de servicio de inferencia
+    description: |
+      Definición y seguimiento de los objetivos de disponibilidad y latencia
+      del servicio de inferencia.
+    source_hash: sha256-b6d9e39e1ee677f2
+  BC-5260.40.20:
+    name: Gestión del despliegue de modelos
+    description: |
+      Despliegue progresivo y reversión de versiones de modelos en el servicio
+      de inferencia.
+    source_hash: sha256-679337332d8d0365
+  BC-5260.40.30:
+    name: Gestión de la conmutación por error del servicio
+    description: |
+      Conmutación del tráfico entre clústeres y regiones durante
+      interrupciones.
+    source_hash: sha256-31add75c98566eca
+  BC-5260.40.40:
+    name: Respuesta a incidentes de inferencia
+    description: |
+      Respuesta a los incidentes del servicio de inferencia y recuperación tras
+      ellos.
+    source_hash: sha256-16f751fe641ae3b8
+  BC-5260.50:
+    name: Monitoreo de la calidad de la inferencia
+    description: |
+      Garantía de que las salidas servidas igualan la calidad del modelo lanzado
+      y no se degradan en producción.
+    in_scope:
+      - Verificación de la corrección del servicio
+      - Monitoreo de la calidad de las salidas
+      - Detección de regresiones
+    out_of_scope:
+      - Evaluación previa al lanzamiento (cubierta por Gestión de la evaluación de modelos de IA)
+      - Detección de uso indebido (cubierta por Gestión de la política de uso y el uso indebido de la IA)
+    source_hash: sha256-3c871559af85df8b
+  BC-5260.50.10:
+    name: Verificación de la corrección del servicio
+    description: |
+      Verificación de que el servicio en producción reproduce las salidas del
+      modelo de referencia.
+    source_hash: sha256-5c9b57144d3a7486
+  BC-5260.50.20:
+    name: Monitoreo de la calidad de las salidas
+    description: |
+      Monitoreo a lo largo del tiempo de las señales de calidad de las salidas
+      en producción.
+    source_hash: sha256-9bda109dd0be3bc5
+  BC-5260.50.30:
+    name: Detección de regresiones de inferencia
+    description: |
+      Detección de regresiones de calidad introducidas por cambios en el
+      servicio de inferencia.
+    source_hash: sha256-f149ab2968f94a31
+  BC-5260.60:
+    name: Eficiencia de costes de la inferencia
+    description: |
+      Coste de servicio por unidad de salida que mantiene la viabilidad
+      económica de las ofertas del proveedor.
+    in_scope:
+      - Coste por token
+      - Utilización del servicio de inferencia
+      - Programa de eficiencia de la inferencia
+    out_of_scope:
+      - Fijación de precios (cubierta por Gestión de la fijación de precios y Gestión de la oferta de servicios de IA)
+      - Facturación y emisión de facturas (cubiertas por Gestión de facturación e ingresos por suscripción)
+    source_hash: sha256-1980622b1431c9df
+  BC-5260.60.10:
+    name: Gestión del coste por token
+    description: |
+      Medición y gestión del coste de servicio por token por modelo y
+      despliegue.
+    source_hash: sha256-d28420ccdd80c025
+  BC-5260.60.20:
+    name: Gestión de la utilización del servicio de inferencia
+    description: |
+      Gestión de la utilización de los aceleradores en los clústeres de
+      servicio de inferencia.
+    source_hash: sha256-dd100e4447e9e428
+  BC-5260.60.30:
+    name: Programa de eficiencia de la inferencia
+    description: |
+      Cartera de mejoras que reducen el coste del servicio de inferencia.
+    source_hash: sha256-1ab78ec902706630
+  BC-5260.70:
+    name: Entornos de despliegue de inferencia
+    description: |
+      Operación de los modelos en cada entorno que ofrece el proveedor, desde
+      el servicio compartido multiinquilino hasta despliegues dedicados,
+      alojados por socios y sujetos a requisitos de residencia.
+    in_scope:
+      - Entorno de servicio compartido
+      - Entornos de capacidad dedicada
+      - Despliegues en nubes de socios
+      - Residencia de datos de inferencia
+    out_of_scope:
+      - Diseño contractual de las ofertas de despliegue (cubierto por Gestión de la oferta de servicios de IA)
+      - Configuración de inquilinos de aplicaciones SaaS (cubierta por Gestión de inquilinos SaaS)
+    source_hash: sha256-eb2e3b20890ec962
+  BC-5260.70.10:
+    name: Entorno de inferencia compartido
+    description: |
+      Operación del entorno de servicio de inferencia multiinquilino.
+    source_hash: sha256-69812fd624e0d27f
+  BC-5260.70.20:
+    name: Entornos de capacidad dedicada
+    description: |
+      Operación de la capacidad reservada para clientes individuales.
+    source_hash: sha256-36e163c872eb0568
+  BC-5260.70.30:
+    name: Operaciones de despliegue en nubes de socios
+    description: |
+      Operación de modelos alojados en plataformas en la nube de socios.
+    source_hash: sha256-849712144fe78c7b
+  BC-5260.70.40:
+    name: Residencia de datos de inferencia
+    description: |
+      Mantenimiento del procesamiento y los datos de inferencia dentro de las
+      jurisdicciones exigidas.
+    source_hash: sha256-8e61aecf6f94933f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

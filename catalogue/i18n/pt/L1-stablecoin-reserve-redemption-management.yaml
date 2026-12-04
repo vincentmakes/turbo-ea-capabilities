@@ -1,0 +1,208 @@
+locale: pt
+source: L1-stablecoin-reserve-redemption-management.yaml
+entries:
+  BC-5890:
+    name: Gestão de reservas e resgate de stablecoins
+    description: |
+      Preservação do direito dos detentores de stablecoins ao valor nominal: emissão e resgate primários, composição e custódia dos ativos de reserva, estabilidade da paridade, divulgação e atestação das reservas, e recuperação e descontinuação ordenada.
+    source_hash: sha256-553dcf1febe04d42
+  BC-5890.10:
+    name: Emissão e resgate primários
+    description: |
+      Emissão de stablecoins contra fundos recebidos e respetivo resgate ao valor nominal.
+    in_scope:
+      - Direitos de resgate dos detentores
+      - Cunhagem contra moeda fiduciária
+      - Liquidação de resgates ao valor nominal
+      - Comissões de resgate
+      - Elegibilidade de detentores diretos
+    out_of_scope:
+      - Governação da oferta de tokens em geral (Gestão da emissão e ciclo de vida de tokens)
+      - Circuitos de pagamento em moeda fiduciária (Gestão de pagamentos e cartões)
+    source_hash: sha256-3675c44edfb8443a
+  BC-5890.10.10:
+    name: Administração dos direitos de resgate
+    description: |
+      Administração dos direitos de resgate contratuais e legais dos detentores.
+    source_hash: sha256-7abf9a8e50cad758
+  BC-5890.10.20:
+    name: Cunhagem lastreada em moeda fiduciária
+    description: |
+      Emissão de novas stablecoins apenas contra fundos de reserva recebidos.
+    source_hash: sha256-f1503c6c64c4370c
+  BC-5890.10.30:
+    name: Liquidação de resgates ao valor nominal
+    description: |
+      Pagamento atempado do valor nominal no resgate.
+    source_hash: sha256-61a05ef2e04af051
+  BC-5890.10.40:
+    name: Política de comissões de resgate
+    description: |
+      Comissões eventualmente cobradas na emissão e no resgate.
+    source_hash: sha256-2980492af77124fd
+  BC-5890.10.50:
+    name: Elegibilidade de detentores diretos
+    description: |
+      Integração e elegibilidade dos detentores que cunham e resgatam diretamente.
+    source_hash: sha256-ef8c67a2f15a11d3
+  BC-5890.20:
+    name: Gestão de ativos de reserva
+    description: |
+      Composição, qualidade e investimento dos ativos que lastreiam as stablecoins em circulação.
+    in_scope:
+      - Ativos de reserva elegíveis
+      - Limites de composição e de maturidade
+      - Investimento da reserva
+      - Rendimento da reserva
+    out_of_scope:
+      - Liquidez e investimentos da empresa (Gestão de tesouraria)
+      - Reservas de ativos líquidos bancários (Gestão de tesouraria e ativo e passivo)
+    source_hash: sha256-7918113ac91c5df4
+  BC-5890.20.10:
+    name: Política de ativos de reserva elegíveis
+    description: |
+      Ativos permitidos na reserva e respetivos critérios de qualidade.
+    source_hash: sha256-40c6b0bc0fed648b
+  BC-5890.20.20:
+    name: Limites de composição da reserva
+    description: |
+      Limites de concentração e de maturidade das detenções da reserva.
+    source_hash: sha256-76a1f57050a7b1c8
+  BC-5890.20.30:
+    name: Operações de investimento da reserva
+    description: |
+      Investimento e renovação dos ativos de reserva dentro da política.
+    source_hash: sha256-e2ed87ddcb61d087
+  BC-5890.20.40:
+    name: Afetação do rendimento da reserva
+    description: |
+      Afetação do rendimento obtido com os ativos de reserva.
+    source_hash: sha256-eff55ebd3f01a2ee
+  BC-5890.30:
+    name: Custódia e segregação da reserva
+    description: |
+      Guarda dos ativos de reserva separadamente dos ativos próprios do emitente.
+    in_scope:
+      - Contas de reserva segregadas
+      - Custodiantes da reserva
+      - Afastamento do risco de insolvência
+      - Diversificação de parceiros bancários
+    out_of_scope:
+      - Segregação de ativos digitais de clientes (Gestão de custódia de ativos digitais)
+      - Gestão das relações bancárias (Gestão de tesouraria)
+    source_hash: sha256-bae11cb8dba33764
+  BC-5890.30.10:
+    name: Contas de reserva segregadas
+    description: |
+      Contas que detêm os ativos de reserva separadamente dos fundos do emitente.
+    source_hash: sha256-e586e5301e4f7e92
+  BC-5890.30.20:
+    name: Supervisão dos custodiantes da reserva
+    description: |
+      Seleção e monitorização dos custodiantes que detêm os ativos de reserva.
+    source_hash: sha256-90319590df54bb9c
+  BC-5890.30.30:
+    name: Afastamento da reserva do risco de insolvência
+    description: |
+      Proteção jurídica das reservas a favor dos detentores em caso de insolvência do emitente.
+    source_hash: sha256-2f5d913fc9f8c903
+  BC-5890.30.40:
+    name: Diversificação bancária da reserva
+    description: |
+      Diversificação dos depósitos da reserva entre parceiros bancários.
+    source_hash: sha256-8b0f14d930c0ae78
+  BC-5890.40:
+    name: Estabilidade da paridade e liquidez
+    description: |
+      Preservação do valor da stablecoin e da capacidade do emitente para satisfazer resgates em situações de tensão.
+    in_scope:
+      - Monitorização de desvios da paridade
+      - Reservas de liquidez
+      - Testes de esforço de resgate
+      - Resposta à perda de paridade
+    out_of_scope:
+      - Previsão de liquidez da empresa (Gestão de tesouraria)
+      - Controlos de mercado nas plataformas de negociação (Gestão de plataformas de negociação de ativos digitais)
+    source_hash: sha256-adb1daf1754d0f25
+  BC-5890.40.10:
+    name: Monitorização de desvios da paridade
+    description: |
+      Monitorização dos preços no mercado secundário face ao valor nominal.
+    source_hash: sha256-f02ae478fc97cf1d
+  BC-5890.40.20:
+    name: Reserva de liquidez para resgates
+    description: |
+      Reservas líquidas detidas para satisfazer resgates no próprio dia.
+    source_hash: sha256-f2ea1ba9a92801ed
+  BC-5890.40.30:
+    name: Testes de esforço de resgate
+    description: |
+      Cenários de esforço para resgates em massa.
+    source_hash: sha256-361bf5c092f33e89
+  BC-5890.40.40:
+    name: Plano de resposta à perda de paridade
+    description: |
+      Ações previamente acordadas para quando a stablecoin é negociada afastada do valor nominal.
+    source_hash: sha256-27842464431fadcc
+  BC-5890.50:
+    name: Divulgação e atestação das reservas
+    description: |
+      Evidência pública e de supervisão dos tokens em circulação, da composição da reserva e dos controlos do emitente.
+    in_scope:
+      - Relatórios de composição da reserva
+      - Relatórios de tokens em circulação
+      - Atestações independentes das reservas
+      - Atestação dos controlos das operações com tokens
+    out_of_scope:
+      - Prova de reservas dos ativos de clientes em custódia (Gestão de custódia de ativos digitais)
+      - Demonstrações financeiras estatutárias (Gestão financeira)
+    source_hash: sha256-1c90c7b0e138a0d2
+  BC-5890.50.10:
+    name: Reporte da composição da reserva
+    description: |
+      Publicação periódica da composição da reserva.
+    source_hash: sha256-252222ee0e555186
+  BC-5890.50.20:
+    name: Reporte dos tokens em circulação
+    description: |
+      Publicação periódica das stablecoins em circulação.
+    source_hash: sha256-0af6af725f3b95f7
+  BC-5890.50.30:
+    name: Atestação independente das reservas
+    description: |
+      Atestação por revisor das reservas face aos tokens em circulação.
+    source_hash: sha256-7f1833bac896f788
+  BC-5890.50.40:
+    name: Atestação dos controlos das operações com tokens
+    description: |
+      Atestação independente dos controlos sobre a cunhagem, o resgate e as chaves.
+    source_hash: sha256-d8e8baf2e494a2b9
+  BC-5890.60:
+    name: Recuperação e descontinuação de stablecoins
+    description: |
+      Planos que protegem os detentores se o emitente estiver sob tensão ou sair do mercado.
+    in_scope:
+      - Planos de recuperação
+      - Planos de resgate ordenado
+      - Priorização dos créditos dos detentores
+    out_of_scope:
+      - Continuidade de negócio da empresa (Gestão da continuidade de negócio)
+    source_hash: sha256-d401b2a578ecc613
+  BC-5890.60.10:
+    name: Plano de recuperação de stablecoins
+    description: |
+      Medidas para restabelecer as reservas ou a liquidez em situações de tensão.
+    source_hash: sha256-b05b459f65a7d783
+  BC-5890.60.20:
+    name: Plano de resgate ordenado
+    description: |
+      Plano para resgatar todos os detentores na descontinuação.
+    source_hash: sha256-2f5c56c33384aabe
+  BC-5890.60.30:
+    name: Priorização dos créditos dos detentores
+    description: |
+      Prioridade dos créditos dos detentores sobre os ativos de reserva.
+    source_hash: sha256-a59e73d66b4d6627
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

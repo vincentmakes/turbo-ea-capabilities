@@ -1,0 +1,215 @@
+locale: es
+source: L1-stablecoin-reserve-redemption-management.yaml
+entries:
+  BC-5890:
+    name: Gestión de reservas y reembolso de stablecoins
+    description: |
+      Mantenimiento del derecho de los titulares de stablecoins a la par: emisión primaria y
+      reembolso, composición y custodia de los activos de reserva, estabilidad de la paridad,
+      divulgación y atestación de las reservas, y recuperación y cese ordenado.
+    source_hash: sha256-553dcf1febe04d42
+  BC-5890.10:
+    name: Emisión primaria y reembolso
+    description: |
+      Emisión de stablecoins contra los fondos recibidos y su reembolso a la par.
+    in_scope:
+      - "Derechos de reembolso de los titulares"
+      - "Acuñación contra moneda fiduciaria"
+      - "Liquidación del reembolso a la par"
+      - "Comisiones de reembolso"
+      - "Elegibilidad de los titulares directos"
+    out_of_scope:
+      - "Gobierno de la oferta de tokens en general (Gestión de emisión y ciclo de vida de tokens)"
+      - "Infraestructuras de pago en moneda fiduciaria (Gestión de pagos y tarjetas)"
+    source_hash: sha256-3675c44edfb8443a
+  BC-5890.10.10:
+    name: Administración de los derechos de reembolso
+    description: |
+      Administración de los derechos de reembolso contractuales y legales de los titulares.
+    source_hash: sha256-7abf9a8e50cad758
+  BC-5890.10.20:
+    name: Acuñación respaldada por moneda fiduciaria
+    description: |
+      Emisión de nuevas stablecoins únicamente contra fondos de reserva recibidos.
+    source_hash: sha256-f1503c6c64c4370c
+  BC-5890.10.30:
+    name: Liquidación del reembolso a la par
+    description: |
+      Pago oportuno del valor nominal en el reembolso.
+    source_hash: sha256-61a05ef2e04af051
+  BC-5890.10.40:
+    name: Política de comisiones de reembolso
+    description: |
+      Comisiones que, en su caso, se cobran por la emisión y el reembolso.
+    source_hash: sha256-2980492af77124fd
+  BC-5890.10.50:
+    name: Elegibilidad de los titulares directos
+    description: |
+      Incorporación y elegibilidad de los titulares que acuñan y reembolsan directamente.
+    source_hash: sha256-ef8c67a2f15a11d3
+  BC-5890.20:
+    name: Gestión de activos de reserva
+    description: |
+      Composición, calidad e inversión de los activos que respaldan las stablecoins en
+      circulación.
+    in_scope:
+      - "Activos de reserva admisibles"
+      - "Límites de composición y vencimiento"
+      - "Inversión de la reserva"
+      - "Rendimientos de la reserva"
+    out_of_scope:
+      - "Efectivo e inversiones corporativos (Gestión de tesorería)"
+      - "Colchones de activos líquidos bancarios (Tesorería y gestión de activos y pasivos)"
+    source_hash: sha256-7918113ac91c5df4
+  BC-5890.20.10:
+    name: Política de activos de reserva admisibles
+    description: |
+      Activos permitidos en la reserva y sus criterios de calidad.
+    source_hash: sha256-40c6b0bc0fed648b
+  BC-5890.20.20:
+    name: Límites de composición de la reserva
+    description: |
+      Límites de concentración y vencimiento de las tenencias de la reserva.
+    source_hash: sha256-76a1f57050a7b1c8
+  BC-5890.20.30:
+    name: Operaciones de inversión de la reserva
+    description: |
+      Inversión y renovación de los activos de reserva dentro de la política.
+    source_hash: sha256-e2ed87ddcb61d087
+  BC-5890.20.40:
+    name: Asignación de los rendimientos de la reserva
+    description: |
+      Asignación de los rendimientos obtenidos sobre los activos de reserva.
+    source_hash: sha256-eff55ebd3f01a2ee
+  BC-5890.30:
+    name: Custodia y segregación de la reserva
+    description: |
+      Salvaguarda de los activos de reserva separados de los activos propios del emisor.
+    in_scope:
+      - "Cuentas de reserva segregadas"
+      - "Custodios de la reserva"
+      - "Aislamiento concursal"
+      - "Diversificación de bancos colaboradores"
+    out_of_scope:
+      - "Segregación de activos digitales de clientes (Gestión de custodia de activos digitales)"
+      - "Gestión de relaciones bancarias (Gestión de tesorería)"
+    source_hash: sha256-bae11cb8dba33764
+  BC-5890.30.10:
+    name: Cuentas de reserva segregadas
+    description: |
+      Cuentas que mantienen los activos de reserva separados de los fondos del emisor.
+    source_hash: sha256-e586e5301e4f7e92
+  BC-5890.30.20:
+    name: Supervisión de los custodios de la reserva
+    description: |
+      Selección y seguimiento de los custodios que mantienen los activos de reserva.
+    source_hash: sha256-90319590df54bb9c
+  BC-5890.30.30:
+    name: Aislamiento concursal de la reserva
+    description: |
+      Protección jurídica de las reservas en favor de los titulares en caso de insolvencia del
+      emisor.
+    source_hash: sha256-2f5d913fc9f8c903
+  BC-5890.30.40:
+    name: Diversificación bancaria de la reserva
+    description: |
+      Diversificación de los depósitos de la reserva entre bancos colaboradores.
+    source_hash: sha256-8b0f14d930c0ae78
+  BC-5890.40:
+    name: Estabilidad de la paridad y liquidez
+    description: |
+      Preservación del valor de la stablecoin y de la capacidad del emisor para atender los
+      reembolsos en situaciones de tensión.
+    in_scope:
+      - "Seguimiento de las desviaciones de la paridad"
+      - "Colchones de liquidez"
+      - "Pruebas de resistencia de reembolsos"
+      - "Respuesta a la pérdida de paridad"
+    out_of_scope:
+      - "Previsión de liquidez de la empresa (Gestión de tesorería)"
+      - "Controles de mercado en los centros de negociación (Gestión de plataformas de negociación de activos digitales)"
+    source_hash: sha256-adb1daf1754d0f25
+  BC-5890.40.10:
+    name: Seguimiento de las desviaciones de la paridad
+    description: |
+      Seguimiento de los precios del mercado secundario frente a la par.
+    source_hash: sha256-f02ae478fc97cf1d
+  BC-5890.40.20:
+    name: Colchón de liquidez para reembolsos
+    description: |
+      Reservas líquidas mantenidas para atender reembolsos en el mismo día.
+    source_hash: sha256-f2ea1ba9a92801ed
+  BC-5890.40.30:
+    name: Pruebas de resistencia de reembolsos
+    description: |
+      Escenarios de tensión de reembolsos masivos.
+    source_hash: sha256-361bf5c092f33e89
+  BC-5890.40.40:
+    name: Plan de respuesta a la pérdida de paridad
+    description: |
+      Medidas acordadas previamente cuando la stablecoin cotiza alejada de la par.
+    source_hash: sha256-27842464431fadcc
+  BC-5890.50:
+    name: Divulgación y atestación de reservas
+    description: |
+      Evidencia pública y para el supervisor de los tokens en circulación, la composición de la
+      reserva y los controles del emisor.
+    in_scope:
+      - "Informes de composición de la reserva"
+      - "Informes de tokens en circulación"
+      - "Atestaciones independientes de la reserva"
+      - "Atestación de los controles de las operaciones con tokens"
+    out_of_scope:
+      - "Prueba de reservas de los activos de clientes en custodia (Gestión de custodia de activos digitales)"
+      - "Estados financieros legales (Gestión financiera)"
+    source_hash: sha256-1c90c7b0e138a0d2
+  BC-5890.50.10:
+    name: Información sobre la composición de la reserva
+    description: |
+      Publicación periódica de la composición de la reserva.
+    source_hash: sha256-252222ee0e555186
+  BC-5890.50.20:
+    name: Información sobre tokens en circulación
+    description: |
+      Publicación periódica de las stablecoins en circulación.
+    source_hash: sha256-0af6af725f3b95f7
+  BC-5890.50.30:
+    name: Atestación independiente de la reserva
+    description: |
+      Atestación por un auditor de las reservas frente a los tokens en circulación.
+    source_hash: sha256-7f1833bac896f788
+  BC-5890.50.40:
+    name: Atestación de los controles de las operaciones con tokens
+    description: |
+      Atestación independiente de los controles sobre la acuñación, el reembolso y las claves.
+    source_hash: sha256-d8e8baf2e494a2b9
+  BC-5890.60:
+    name: Recuperación y cese ordenado de stablecoins
+    description: |
+      Planes que protegen a los titulares si el emisor atraviesa dificultades o abandona la
+      actividad.
+    in_scope:
+      - "Planes de recuperación"
+      - "Planes de reembolso ordenado"
+      - "Prelación de los derechos de los titulares"
+    out_of_scope:
+      - "Continuidad del negocio de la empresa (Gestión de la continuidad del negocio)"
+    source_hash: sha256-d401b2a578ecc613
+  BC-5890.60.10:
+    name: Plan de recuperación de stablecoins
+    description: |
+      Medidas para restablecer las reservas o la liquidez en situaciones de tensión.
+    source_hash: sha256-b05b459f65a7d783
+  BC-5890.60.20:
+    name: Plan de reembolso ordenado
+    description: |
+      Plan para reembolsar a todos los titulares en caso de cese.
+    source_hash: sha256-2f5c56c33384aabe
+  BC-5890.60.30:
+    name: Prelación de los derechos de los titulares
+    description: |
+      Prioridad de los derechos de los titulares sobre los activos de reserva.
+    source_hash: sha256-a59e73d66b4d6627
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

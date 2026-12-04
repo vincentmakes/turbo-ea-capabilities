@@ -1,0 +1,285 @@
+# Digital Asset Custody Management
+id: BC-5850
+name: Digital Asset Custody Management
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Safekeeping and administration of digital assets for clients and the firm:
+  control of signing keys, wallet structure, segregation, client-asset
+  records, reconciliation and reserve evidence, and asset servicing.
+references:
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf
+  - https://cryptoconsortium.org/cryptocurrency-security-standard-documentation/ccss-details-v9/
+  - https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html
+children:
+  - id: BC-5850.10
+    name: Key Lifecycle Management
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Secure generation, storage, backup, rotation and destruction of keys
+      that control client and firm digital assets.
+    in_scope:
+      - Key generation ceremonies
+      - Key backup and storage
+      - Key-share custodians
+      - Key rotation and destruction
+    out_of_scope:
+      - Enterprise cryptography and PKI (Cybersecurity Management)
+      - Validator signing keys (Blockchain Network Operations Management)
+    children:
+      - id: BC-5850.10.10
+        name: Key Generation Ceremony
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Controlled, witnessed generation of custody keys.
+        children: []
+      - id: BC-5850.10.20
+        name: "Key Backup & Storage"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Geographically resilient backup and secure storage of key material.
+        children: []
+      - id: BC-5850.10.30
+        name: Key Share Custodianship
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Appointment and oversight of individuals holding key shares.
+        children: []
+      - id: BC-5850.10.40
+        name: "Key Rotation & Destruction"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Rotation and secure destruction of retired key material.
+        children: []
+  - id: BC-5850.20
+    name: Signing Authorisation Governance
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Rules governing who may authorise movements of custodied assets and
+      under what conditions.
+    in_scope:
+      - Signing quorums
+      - Transaction approval policies
+      - Emergency signing arrangements
+      - Signer access recertification
+    out_of_scope:
+      - "Withdrawal limits and queues (Digital Asset Transfer & Settlement Management)"
+      - Enterprise access management (Cybersecurity Management)
+    children:
+      - id: BC-5850.20.10
+        name: Signing Quorum Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Number and roles of approvers required to sign transfers.
+        children: []
+      - id: BC-5850.20.20
+        name: Transaction Approval Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Rules on amounts, destinations and timing that require additional
+          approval.
+        children: []
+      - id: BC-5850.20.30
+        name: Emergency Signing Arrangements
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Pre-agreed arrangements for signing when normal approvers are
+          unavailable.
+        children: []
+      - id: BC-5850.20.40
+        name: Signer Access Recertification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Periodic review of who holds signing authority.
+        children: []
+  - id: BC-5850.30
+    name: "Wallet Structure & Tiering"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Design and operation of the firm's wallet estate across online and
+      offline tiers.
+    in_scope:
+      - Hot, warm and cold tier policy
+      - Rebalancing between tiers
+      - Deposit address generation
+      - Wallet inventory
+    out_of_scope:
+      - Client external addresses (Digital Asset Client Management)
+      - "Transfer construction and broadcast (Digital Asset Transfer & Settlement Management)"
+    children:
+      - id: BC-5850.30.10
+        name: Wallet Tier Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Proportion of assets held in each tier and the controls for each.
+        children: []
+      - id: BC-5850.30.20
+        name: Wallet Rebalancing Thresholds
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Thresholds and approvals for moving assets between tiers.
+        children: []
+      - id: BC-5850.30.30
+        name: Deposit Address Generation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Issuance of deposit addresses to clients.
+        children: []
+      - id: BC-5850.30.40
+        name: Wallet Inventory Register
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Register of all wallets, their purpose, owner and controls.
+        children: []
+  - id: BC-5850.40
+    name: "Client Asset Segregation & Records"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Legal and record-keeping arrangements that keep client digital assets
+      identifiable and protected from the firm's creditors.
+    in_scope:
+      - Omnibus and segregated models
+      - Client entitlement ledger
+      - Insolvency protection arrangements
+      - Sub-custodian oversight
+    out_of_scope:
+      - Securities safekeeping through central securities depositories (Capital Markets Operations Management)
+      - "Stablecoin reserve segregation (Stablecoin Reserve & Redemption Management)"
+    children:
+      - id: BC-5850.40.10
+        name: Segregation Model Design
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Choice of omnibus or individually segregated holding structures.
+        children: []
+      - id: BC-5850.40.20
+        name: Client Entitlement Ledger
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Books and records of each client's digital-asset entitlements.
+        children: []
+      - id: BC-5850.40.30
+        name: Client Asset Protection Arrangements
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Trust, bankruptcy-remote and contractual protections for client
+          assets.
+        children: []
+      - id: BC-5850.40.40
+        name: Sub-Custodian Oversight
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Due diligence and monitoring of third-party custodians.
+        children: []
+  - id: BC-5850.50
+    name: "Custody Reconciliation & Reserves"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Evidence that on-ledger holdings match client entitlements and firm
+      liabilities.
+    in_scope:
+      - On-chain to ledger reconciliation
+      - Break resolution
+      - Proof of reserves
+      - Completeness of client liabilities
+    out_of_scope:
+      - "Stablecoin reserve attestation (Stablecoin Reserve & Redemption Management)"
+      - General ledger reconciliation (Financial Management)
+    children:
+      - id: BC-5850.50.10
+        name: On-Chain Balance Reconciliation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Reconciliation of on-chain balances to client and firm records.
+        children: []
+      - id: BC-5850.50.20
+        name: Reconciliation Break Resolution
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Investigation and resolution of reconciliation differences.
+        children: []
+      - id: BC-5850.50.30
+        name: Proof of Reserves Attestation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Independent evidence that assets held cover client liabilities.
+        children: []
+      - id: BC-5850.50.40
+        name: Liability Completeness Verification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Verification that all client liabilities are included in reserve
+          evidence.
+        children: []
+  - id: BC-5850.60
+    name: Custody Asset Servicing
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Administration of events affecting custodied assets on behalf of their
+      owners.
+    in_scope:
+      - Fork and airdrop entitlements
+      - Token migrations
+      - Governance voting for clients
+      - Technical recovery of misdirected assets
+    out_of_scope:
+      - Support decisions for network events (Digital Asset Listing Management)
+      - Staking rewards (Digital Asset Staking Management)
+    children:
+      - id: BC-5850.60.10
+        name: "Fork & Airdrop Entitlement"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Calculation and crediting of client entitlements from forks and
+          airdrops.
+        children: []
+      - id: BC-5850.60.20
+        name: Token Migration Servicing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Conversion of client holdings during contract or network migrations.
+        children: []
+      - id: BC-5850.60.30
+        name: Client Governance Voting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Exercise of on-chain governance votes on clients' instructions.
+        children: []
+      - id: BC-5850.60.40
+        name: Misdirected Asset Recovery
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Technical recovery of assets sent to unsupported addresses or
+          networks.
+        children: []

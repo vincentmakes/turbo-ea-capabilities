@@ -1,0 +1,222 @@
+locale: de
+source: L1-token-issuance-lifecycle-management.yaml
+entries:
+  BC-5880:
+    name: Token-Emissions- und Lebenszyklus-Management
+    description: |
+      Gestaltung, Einführung und Betreuung von Token, die vom Unternehmen oder für Emittentenkunden ausgegeben werden, einschließlich tokenisierter Real-World-Assets auf Emissionsebene: Token-Ökonomie, Angebotsdokumente, Primärplatzierung, Angebotsmengenkontrollen und Lebenszyklusereignisse der Inhaber.
+    source_hash: sha256-84980049df4567d9
+  BC-5880.10:
+    name: Token-Design und -Ökonomie
+    description: |
+      Festlegung der Rechte, der Angebotsmenge und der Zuteilung eines Tokens vor der Emission.
+    in_scope:
+      - Inhaberrechte
+      - Emissionsplan
+      - Vesting und Zuteilung
+      - Einstufungsgutachten auf Emittentenseite
+    out_of_scope:
+      - Einstufung von Drittanbieter-Token für das Listing (Digital-Asset-Listing-Management)
+      - Smart-Contract-Entwicklung (Software-Produktentwicklung Management)
+    source_hash: sha256-a5846b8a801802cb
+  BC-5880.10.10:
+    name: Festlegung der Token-Rechte
+    description: |
+      Mit dem Halten des Tokens verbundene Rechte und Pflichten.
+    source_hash: sha256-f4d65b0bdfd8e65e
+  BC-5880.10.20:
+    name: Gestaltung der Token-Angebotsmenge
+    description: |
+      Anfängliche Angebotsmenge, Emissionsplan und Obergrenzen.
+    source_hash: sha256-fa7bc7ac64034545
+  BC-5880.10.30:
+    name: Vesting- und Zuteilungsplan
+    description: |
+      Zuteilung von Token an Stakeholder und deren Vesting-Bedingungen.
+    source_hash: sha256-96bb6b3cc0d1d5ad
+  BC-5880.10.40:
+    name: Token-Einstufung durch den Emittenten
+    description: |
+      Rechtliche Einstufung des eigenen Tokens durch den Emittenten.
+    source_hash: sha256-4e90e6f35d11970c
+  BC-5880.20:
+    name: Angebotsdokumentation
+    description: |
+      Erstellung, Notifizierung und Pflege von Whitepapers und Angebotskommunikation.
+    in_scope:
+      - Erstellung von Whitepapers
+      - Notifizierung an Behörden
+      - Prüfung der Angebotskommunikation
+      - Aktualisierung von Whitepapers
+    out_of_scope:
+      - Prüfung von Whitepapers Dritter (Digital-Asset-Listing-Management)
+      - Allgemeines Marketing (Marketing-Management)
+    source_hash: sha256-06cc0a095db9d6ea
+  BC-5880.20.10:
+    name: Whitepaper-Erstellung
+    description: |
+      Abfassung des Token-Whitepapers mit den vorgeschriebenen Offenlegungen.
+    source_hash: sha256-e03822c3172b2f6a
+  BC-5880.20.20:
+    name: Whitepaper-Notifizierung
+    description: |
+      Notifizierung oder Genehmigung des Whitepapers bei den zuständigen Behörden.
+    source_hash: sha256-3691933a23dc3994
+  BC-5880.20.30:
+    name: Prüfung der Angebotskommunikation
+    description: |
+      Prüfung von Marketingmitteilungen im Zusammenhang mit dem Angebot.
+    source_hash: sha256-d3c90e1f91f648b5
+  BC-5880.20.40:
+    name: Whitepaper-Pflege
+    description: |
+      Aktualisierung des Whitepapers nach wesentlichen Änderungen.
+    source_hash: sha256-2dedb8c1efa264b5
+  BC-5880.30:
+    name: Primärplatzierung von Token
+    description: |
+      Angebot, Platzierung und Zuteilung neu ausgegebener Token an ihre ersten Inhaber.
+    in_scope:
+      - Öffentliche Angebote und Verkäufe
+      - Platzierung
+      - Sicherung von Zeichnungsgeldern
+      - Zuteilungsaufzeichnungen
+      - Anträge auf Zulassung zum Handel
+    out_of_scope:
+      - Emission von Unternehmensanleihen (Treasury-Management)
+      - Zulassungsentscheidungen des Handelsplatzes (Digital-Asset-Listing-Management)
+    source_hash: sha256-3acf75c8b954b34c
+  BC-5880.30.10:
+    name: Verwaltung von Token-Verkäufen
+    description: |
+      Verwaltung öffentlicher Angebote und Verkäufe von Token.
+    source_hash: sha256-8ee1e49ca1b0eaa0
+  BC-5880.30.20:
+    name: Token-Platzierung
+    description: |
+      Platzierung von Token bei Anlegern über Intermediäre.
+    source_hash: sha256-223352a0e43c39a2
+  BC-5880.30.30:
+    name: Sicherung von Zeichnungsgeldern
+    description: |
+      Sicherung der vor Abschluss des Angebots eingegangenen Gelder.
+    source_hash: sha256-ba42f742d925ad89
+  BC-5880.30.40:
+    name: Zuteilungs- und Verteilungsaufzeichnungen
+    description: |
+      Aufzeichnungen über die jedem Inhaber zugeteilten und gelieferten Token.
+    source_hash: sha256-46bf9283cd96e2bc
+  BC-5880.30.50:
+    name: Antrag auf Handelszulassung
+    description: |
+      Anträge auf Zulassung des Tokens zum Handel an Handelsplätzen.
+    source_hash: sha256-59634bae8559a1c5
+  BC-5880.40:
+    name: Token-Angebotsmengenkontrolle
+    description: |
+      Steuerung der Befugnis des Emittenten, Token zu erzeugen, zu vernichten, zu pausieren oder zurückzuhalten.
+    in_scope:
+      - Befugnis zu Prägung und Vernichtung (Mint und Burn)
+      - Obergrenzen der Angebotsmenge
+      - Governance der Pausier- und Einfrierfunktion
+      - Token-Reserve des Emittenten
+    out_of_scope:
+      - Prägung von Stablecoins gegen Fiatgeld (Stablecoin-Reserve- und Rücktausch-Management)
+      - Sicherheit privilegierter Vertragsrollen (Protokoll- und Smart-Contract-Risikomanagement)
+      - Einfrieren für Strafverfolgungszwecke (Digital-Asset-Finanzkriminalitäts-Management)
+    source_hash: sha256-22e76ef7f6180cd5
+  BC-5880.40.10:
+    name: Mint- und Burn-Befugnis
+    description: |
+      Regeln dazu, wer Token erzeugen und vernichten darf und wann.
+    source_hash: sha256-e01e9ce2bf710b64
+  BC-5880.40.20:
+    name: Durchsetzung der Angebotsobergrenze
+    description: |
+      Sicherstellung, dass die umlaufende Menge innerhalb festgelegter Grenzen bleibt.
+    source_hash: sha256-2b34585e9a77e8b4
+  BC-5880.40.30:
+    name: Governance der Token-Pausierung
+    description: |
+      Kriterien und Genehmigungen für das Pausieren von Token-Transfers.
+    source_hash: sha256-8c2572edfd5abc3b
+  BC-5880.40.40:
+    name: Token-Reserve des Emittenten
+    description: |
+      Verwaltung der vom Emittenten zurückbehaltenen Token.
+    source_hash: sha256-bd4a5f64f17f3063
+  BC-5880.50:
+    name: Lebenszyklus der Token-Inhaber
+    description: |
+      Ereignisse und Pflichten gegenüber Token-Inhabern nach der Emission.
+    in_scope:
+      - Inhaberregister
+      - Ausschüttungen an Inhaber
+      - Übertragungsbeschränkungen
+      - Fälligkeit und Rückzahlung tokenisierter Instrumente
+      - Inhaberkommunikation
+    out_of_scope:
+      - Nachhandels-Servicing tokenisierter Wertpapiere durch Verwahrer (Kapitalmarktabwicklungs-Management)
+      - Verwahrer-Servicing von Kundenansprüchen (Digital-Asset-Verwahrungs-Management)
+    source_hash: sha256-3032e21ad360400e
+  BC-5880.50.10:
+    name: Token-Inhaberregister
+    description: |
+      Register der Inhaber, soweit es die Rechtsnatur des Tokens erfordert.
+    source_hash: sha256-e35e1b4b06a5745c
+  BC-5880.50.20:
+    name: Ausschüttungsereignisse an Inhaber
+    description: |
+      Zahlung von Erträgen oder sonstigen Ausschüttungen an Inhaber.
+    source_hash: sha256-46d4a43ae286b7f6
+  BC-5880.50.30:
+    name: Regeln für Übertragungsbeschränkungen
+    description: |
+      Im Token verankerte Zulässigkeits- und Übertragungsbeschränkungen.
+    source_hash: sha256-284d3dbff341c437
+  BC-5880.50.40:
+    name: Token-Fälligkeit und -Rückzahlung
+    description: |
+      Rückzahlung von Token bei Fälligkeit oder auf Verlangen des Inhabers.
+    source_hash: sha256-80cc6d60b3448713
+  BC-5880.50.50:
+    name: Inhaberkommunikation
+    description: |
+      Mitteilungen und Berichte an Token-Inhaber.
+    source_hash: sha256-9ae9dd395cf0c507
+  BC-5880.60:
+    name: Strukturierung tokenisierter Vermögenswerte
+    description: |
+      Strukturierung von Token, die Real-World-Assets repräsentieren, sodass der Token den Basiswert zuverlässig abbildet.
+    in_scope:
+      - Verknüpfung zwischen Token und Basiswert
+      - Rechtsstruktur der Tokenisierung
+      - Off-Chain-Prüfung des Basiswerts
+      - Registrierung tokenisierter Instrumente
+    out_of_scope:
+      - Management der zugrunde liegenden Immobilien, Fonds oder Wertpapiere (jeweilige Branchen-L1s)
+      - Stablecoins (Stablecoin-Reserve- und Rücktausch-Management)
+    source_hash: sha256-2cddc586de27bbb8
+  BC-5880.60.10:
+    name: Verknüpfung mit dem Basiswert
+    description: |
+      Mechanismen, die jeden Token an seinen Basiswert binden.
+    source_hash: sha256-3155bedae9358310
+  BC-5880.60.20:
+    name: Rechtsstruktur der Tokenisierung
+    description: |
+      Rechtliches Vehikel und Dokumentation, die den Token ihren Anspruch verleihen.
+    source_hash: sha256-44a52c4cdb00fc30
+  BC-5880.60.30:
+    name: Off-Chain-Prüfung von Vermögenswerten
+    description: |
+      Unabhängige Prüfung des Bestehens der zugrunde liegenden Vermögenswerte.
+    source_hash: sha256-5fa699c9a2e99fc6
+  BC-5880.60.40:
+    name: Registrierung tokenisierter Instrumente
+    description: |
+      Registrierung und Identifizierung tokenisierter Instrumente.
+    source_hash: sha256-60b3c2e74091a645
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

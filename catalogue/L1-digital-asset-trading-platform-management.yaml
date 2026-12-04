@@ -1,0 +1,340 @@
+# Digital Asset Trading Platform Management
+id: BC-5820
+name: Digital Asset Trading Platform Management
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Operation of continuous multilateral trading venues for digital assets,
+  including spot and, where authorised, derivative and tokenised-instrument
+  markets, so that trading is fair, orderly, transparent and surveilled.
+references:
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf
+  - https://www.fsb.org/work-of-the-fsb/policy-development/additional-policy-areas/crypto-assets-and-global-stablecoins/
+children:
+  - id: BC-5820.10
+    name: "Venue Rulebook & Participation"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Operating rules of the venue and the terms on which participants access
+      it.
+    in_scope:
+      - Venue operating rules
+      - Participant admission and access agreements
+      - Venue fee schedule
+      - Market availability calendar and maintenance windows
+    out_of_scope:
+      - Retail client onboarding (Digital Asset Client Management)
+      - Decisions on which assets trade (Digital Asset Listing Management)
+    children:
+      - id: BC-5820.10.10
+        name: Venue Operating Rules
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Non-discretionary rules governing trading on the venue.
+        children: []
+      - id: BC-5820.10.20
+        name: Platform Participant Admission
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Admission and access terms for brokers, market makers and direct
+          participants.
+        children: []
+      - id: BC-5820.10.30
+        name: Venue Fee Schedule
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Maker, taker and other venue fees and rebates.
+        children: []
+      - id: BC-5820.10.40
+        name: Market Availability Calendar
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Planned availability, maintenance windows and their notification for
+          a continuous market.
+        children: []
+  - id: BC-5820.20
+    name: "Order Book & Matching"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Acceptance, matching and protection of orders on the venue's order
+      books.
+    in_scope:
+      - Order types
+      - Continuous matching
+      - Pre-trade risk controls
+      - Self-trade prevention
+      - Opening and reopening auctions
+    out_of_scope:
+      - Client order routing across venues (Digital Asset Brokerage Management)
+      - "Margin checks on leveraged orders (Digital Asset Margin & Lending Management)"
+    children:
+      - id: BC-5820.20.10
+        name: Order Type Configuration
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Definition of the order types and parameters the venue accepts.
+        children: []
+      - id: BC-5820.20.20
+        name: Continuous Order Matching
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Price-time priority matching of orders in continuous trading.
+        children: []
+      - id: BC-5820.20.30
+        name: Pre-Trade Risk Controls
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Price collars, size limits and throttles applied before orders reach
+          the book.
+        children: []
+      - id: BC-5820.20.40
+        name: Self-Trade Prevention
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Prevention of trades between orders of the same beneficial owner.
+        children: []
+      - id: BC-5820.20.50
+        name: "Opening & Reopening Auctions"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Auctions used to start or resume trading in an instrument.
+        children: []
+  - id: BC-5820.30
+    name: "Market Quality & Liquidity Programmes"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Measurement and stimulation of liquidity and price quality on the venue.
+    in_scope:
+      - Market-maker programmes and obligations
+      - Liquidity incentives
+      - Spread and depth metrics
+    out_of_scope:
+      - The firm's own dealing inventory (Digital Asset Brokerage Management)
+      - Venue market data distribution (Venue Market Data)
+    children:
+      - id: BC-5820.30.10
+        name: Market Maker Programme
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Terms, obligations and benefits of designated market makers.
+        children: []
+      - id: BC-5820.30.20
+        name: Liquidity Obligation Monitoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Monitoring of market-maker compliance with quoting obligations.
+        children: []
+      - id: BC-5820.30.30
+        name: Market Quality Metrics
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Spread, depth and resilience measures per instrument.
+        children: []
+      - id: BC-5820.30.40
+        name: Liquidity Incentive Schemes
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Fee tiers and rebates designed to attract liquidity.
+        children: []
+  - id: BC-5820.40
+    name: "Market Controls & Resilience"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Controls that keep the venue orderly under stress and recover it after
+      disruption.
+    in_scope:
+      - Volatility circuit breakers
+      - Instrument and venue trading halts
+      - Erroneous trade policy
+      - Venue outage recovery
+    out_of_scope:
+      - Network-level incidents (Blockchain Network Operations Management)
+      - Enterprise business continuity (Business Continuity Management)
+    children:
+      - id: BC-5820.40.10
+        name: Volatility Circuit Breakers
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Automatic pauses triggered by extreme price movements.
+        children: []
+      - id: BC-5820.40.20
+        name: Trading Halt Management
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Decisions and communication of instrument or venue trading halts.
+        children: []
+      - id: BC-5820.40.30
+        name: Erroneous Trade Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Rules for reviewing, adjusting or cancelling trades executed in
+          error.
+        children: []
+      - id: BC-5820.40.40
+        name: Venue Outage Recovery
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Restoration of orderly trading and order book state after an outage.
+        children: []
+  - id: BC-5820.50
+    name: Venue Market Data
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Publication and licensing of the venue's own pre- and post-trade data.
+    in_scope:
+      - Pre-trade order book transparency
+      - Post-trade trade publication
+      - Venue data feeds
+      - Venue data licensing
+    out_of_scope:
+      - "Commercial index and reference-data products (Data & Information Services industry)"
+      - "Collateral price sourcing (Digital Asset Margin & Lending Management)"
+    children:
+      - id: BC-5820.50.10
+        name: Pre-Trade Transparency
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Publication of current bids, offers and depth.
+        children: []
+      - id: BC-5820.50.20
+        name: Post-Trade Transparency
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Publication of executed trade prices, volumes and times.
+        children: []
+      - id: BC-5820.50.30
+        name: Venue Data Distribution
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Provision of venue data feeds to participants and the public.
+        children: []
+      - id: BC-5820.50.40
+        name: Venue Data Licensing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Commercial terms and entitlements for redistribution of venue data.
+        children: []
+  - id: BC-5820.60
+    name: Venue Market Surveillance
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Detection and reporting of market abuse on the venue.
+    in_scope:
+      - Wash trading and manipulation detection
+      - Insider dealing around listings and announcements
+      - Suspicious order and transaction reports
+      - Surveillance case review
+    out_of_scope:
+      - Money-laundering monitoring (Digital Asset Financial Crime Management)
+      - Bank trading-desk surveillance (Capital Markets Trading Management)
+    children:
+      - id: BC-5820.60.10
+        name: Wash Trading Detection
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Detection of trades without change in beneficial ownership.
+        children: []
+      - id: BC-5820.60.20
+        name: Manipulative Order Detection
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Detection of spoofing, layering and pump-and-dump patterns.
+        children: []
+      - id: BC-5820.60.30
+        name: Insider Dealing Detection
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Detection of trading on inside information such as pending listings.
+        children: []
+      - id: BC-5820.60.40
+        name: Suspicious Order Reporting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Reporting of suspected market abuse to competent authorities.
+        children: []
+      - id: BC-5820.60.50
+        name: Surveillance Case Review
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Investigation and disposition of surveillance alerts.
+        children: []
+  - id: BC-5820.70
+    name: "Derivative & Tokenised Instrument Markets"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Design and operation of derivative and tokenised-instrument segments of
+      the venue where authorised.
+    in_scope:
+      - Derivative contract specifications
+      - Funding rate administration for perpetual contracts
+      - Settlement and mark prices
+      - Tokenised-instrument trading segments
+    out_of_scope:
+      - "Margining and liquidation of positions (Digital Asset Margin & Lending Management)"
+      - Post-trade servicing of tokenised securities (Capital Markets Operations Management)
+    children:
+      - id: BC-5820.70.10
+        name: Derivative Contract Specification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Terms of futures, options and perpetual contracts listed on the
+          venue.
+        children: []
+      - id: BC-5820.70.20
+        name: Funding Rate Administration
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Calculation and publication of periodic funding rates for perpetual
+          contracts.
+        children: []
+      - id: BC-5820.70.30
+        name: Settlement Price Determination
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Methodology and publication of mark, index and settlement prices.
+        children: []
+      - id: BC-5820.70.40
+        name: Tokenised Instrument Segment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Trading segment for tokenised securities and other tokenised
+          instruments.
+        children: []

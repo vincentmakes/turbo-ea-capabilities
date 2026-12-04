@@ -1,0 +1,275 @@
+locale: es
+source: L1-evaluated-derived-data-management.yaml
+entries:
+  BC-5440:
+    name: Gestión de datos evaluados y derivados
+    description: |
+      Datos publicados de valor añadido creados mediante metodologías o
+      modelos, como precios evaluados, puntuaciones de crédito y riesgo,
+      calificaciones ESG, previsiones, productos geoespaciales derivados y
+      estimaciones estadísticas, con gobierno de las metodologías que los
+      sustentan.
+    source_hash: sha256-0c34a8157f76760c
+  BC-5440.10:
+    name: Gestión de precios evaluados
+    description: |
+      Precios defendibles para instrumentos que no cotizan de forma continua,
+      con transparencia sobre los datos de entrada de cada evaluación.
+    in_scope:
+      - Evaluación de renta fija y derivados
+      - Valoración de activos ilíquidos y privados
+      - Impugnaciones de evaluaciones por parte de clientes
+      - Transparencia de los datos de entrada de la valoración
+    out_of_scope:
+      - Valores de índices e índices de referencia (cubiertos por Gestión de la administración de índices e índices de referencia)
+      - Valoración de las posiciones propias de la empresa (cubierta por Gestión financiera)
+    source_hash: sha256-a15800b6e841d987
+  BC-5440.10.10:
+    name: Precios evaluados de bonos
+    description: |
+      Evaluación de precios de bonos y renta fija a partir de datos de entrada
+      observados y modelizados.
+    source_hash: sha256-dbd0ed9e10afdf8d
+  BC-5440.10.20:
+    name: Valoración de activos ilíquidos
+    description: |
+      Valoración de activos privados y de escasa negociación.
+    source_hash: sha256-62161739bd4e2c42
+  BC-5440.10.30:
+    name: Revisión de impugnaciones de evaluaciones
+    description: |
+      Revisión y respuesta cuando los clientes impugnan un precio evaluado.
+    source_hash: sha256-3e864331fe5fd61e
+  BC-5440.10.40:
+    name: Transparencia de los datos de entrada de la valoración
+    description: |
+      Divulgación de la calidad y la observabilidad de los datos de entrada de
+      cada evaluación.
+    source_hash: sha256-d78165a2c43a5c9e
+  BC-5440.20:
+    name: Puntuación de crédito y riesgo
+    description: |
+      Puntuaciones predictivas y explicables del riesgo de crédito, de fraude y
+      de identidad de consumidores y empresas.
+    in_scope:
+      - Puntuaciones de crédito de consumidores
+      - Puntuaciones de crédito comercial y de quiebra
+      - Puntuaciones de riesgo de fraude e identidad
+      - Códigos de motivo de la puntuación
+    out_of_scope:
+      - Modelos de crédito internos de los prestamistas (cubiertos por Gestión de crédito y préstamos)
+      - Calificaciones crediticias de agencias de calificación registradas (fuera del alcance de esta industria)
+    source_hash: sha256-037de01df9342b33
+  BC-5440.20.10:
+    name: Puntuación de crédito de consumidores
+    description: |
+      Desarrollo y producción de puntuaciones de riesgo de crédito de
+      consumidores.
+    source_hash: sha256-f2d06eb6606055b8
+  BC-5440.20.20:
+    name: Puntuación de crédito comercial
+    description: |
+      Desarrollo y producción de puntuaciones de riesgo de crédito y de quiebra
+      de empresas.
+    source_hash: sha256-a35e85450b2af5c4
+  BC-5440.20.30:
+    name: Puntuación de riesgo de fraude e identidad
+    description: |
+      Desarrollo y producción de puntuaciones de riesgo de fraude e
+      identidad.
+    source_hash: sha256-67148531de4d8e2b
+  BC-5440.20.40:
+    name: Gestión de códigos de motivo de la puntuación
+    description: |
+      Mantenimiento de los códigos de motivo que explican cada puntuación
+      individual.
+    source_hash: sha256-f29284cfa5bee6a9
+  BC-5440.30:
+    name: Producción de calificaciones y puntuaciones ESG
+    description: |
+      Calificaciones, puntuaciones e indicadores ESG coherentes, basados en
+      metodologías y evidencias divulgadas.
+    in_scope:
+      - Estimación de indicadores ESG
+      - Evaluación de calificaciones ESG
+      - Evaluación de controversias
+    out_of_scope:
+      - Obligaciones regulatorias de conducta de los proveedores de calificaciones ESG (cubiertas por Gestión del cumplimiento normativo de servicios de información)
+      - Divulgación de sostenibilidad de la propia empresa (cubierta por Gestión de la sostenibilidad)
+    source_hash: sha256-98c1a3543a35e213
+  BC-5440.30.10:
+    name: Estimación de indicadores ESG
+    description: |
+      Estimación de indicadores ESG cuando los emisores no los divulgan.
+    source_hash: sha256-a1b68422b8dd3cce
+  BC-5440.30.20:
+    name: Evaluación de calificaciones ESG
+    description: |
+      Evaluación de los emisores conforme a las metodologías de calificación
+      ESG.
+    source_hash: sha256-c146b18d6d71c751
+  BC-5440.30.30:
+    name: Evaluación de controversias
+    description: |
+      Evaluación de controversias e incidentes que afectan a las calificaciones
+      ESG.
+    source_hash: sha256-a2b47b4b32c40604
+  BC-5440.40:
+    name: Productos de previsión y predicción
+    description: |
+      Previsiones, predicciones inmediatas y proyecciones de calidad sobre el
+      tiempo, el clima y las condiciones ambientales para uso comercial y
+      público.
+    in_scope:
+      - Predicción numérica
+      - Predicción inmediata
+      - Calibración y regionalización de previsiones
+      - Productos de proyecciones climáticas
+      - Verificación de previsiones
+    out_of_scope:
+      - Previsiones meteorológicas para la aviación (cubiertas por Gestión de meteorología aeronáutica)
+      - Previsión financiera de la empresa (cubierta por Planificación financiera y análisis)
+    source_hash: sha256-fb7bb7d4a5f5c989
+  BC-5440.40.10:
+    name: Operaciones de predicción numérica
+    description: |
+      Operación de modelos de predicción numérica que generan campos de
+      previsión.
+    source_hash: sha256-123984bba98b9531
+  BC-5440.40.20:
+    name: Producción de predicciones inmediatas
+    description: |
+      Producción de previsiones a muy corto plazo a partir de las últimas
+      observaciones.
+    source_hash: sha256-4130ef1b1aecf8b2
+  BC-5440.40.30:
+    name: Calibración y regionalización de previsiones
+    description: |
+      Calibración estadística y regionalización de las salidas de los modelos
+      a las condiciones locales.
+    source_hash: sha256-216721b556d5329a
+  BC-5440.40.40:
+    name: Productos de proyecciones climáticas
+    description: |
+      Producción de proyecciones climáticas y conjuntos de datos de
+      escenarios.
+    source_hash: sha256-d03795bd328d3137
+  BC-5440.40.50:
+    name: Verificación de previsiones
+    description: |
+      Verificación de la calidad de las previsiones frente a los resultados
+      observados.
+    source_hash: sha256-0c3983929a354ef2
+  BC-5440.50:
+    name: Productos geoespaciales derivados
+    description: |
+      Productos geoespaciales derivados de datos capturados y obtenidos de
+      fuentes, como modelos del terreno, cobertura del suelo, redes navegables
+      y cartografía.
+    in_scope:
+      - Modelos de elevación y del terreno
+      - Clasificación de la cobertura y los usos del suelo
+      - Datos de redes navegables
+      - Productos cartográficos
+    out_of_scope:
+      - Captura primaria de imágenes y elementos geográficos (cubierta por Gestión de la recopilación de datos primarios)
+      - Modelos de información de construcción de activos propios (cubiertos por Ingeniería digital y gestión de la información de activos)
+    source_hash: sha256-62ed0af59479060e
+  BC-5440.50.10:
+    name: Modelos de elevación y del terreno
+    description: |
+      Producción de modelos de elevación, de superficie y del terreno.
+    source_hash: sha256-87ef69d9b56cbb38
+  BC-5440.50.20:
+    name: Clasificación de la cobertura del suelo
+    description: |
+      Clasificación de la cobertura y los usos del suelo a partir de
+      imágenes.
+    source_hash: sha256-176348dab3f1de0c
+  BC-5440.50.30:
+    name: Datos de redes navegables
+    description: |
+      Producción de datos enrutables de redes viarias, de caminos y de
+      transporte.
+    source_hash: sha256-1aae6472cb24e8b3
+  BC-5440.50.40:
+    name: Compilación de productos cartográficos
+    description: |
+      Compilación de mapas y productos cartográficos a escalas definidas.
+    source_hash: sha256-24e1814700344f01
+  BC-5440.60:
+    name: Estimaciones e indicadores estadísticos
+    description: |
+      Estimaciones, agregados e indicadores estadísticos fiables elaborados a
+      partir de datos de encuestas, administrativos y de mercado.
+    in_scope:
+      - Estimaciones de consenso y de analistas
+      - Imputación y estimación
+      - Ajuste estacional
+      - Indicadores económicos y sociales
+    out_of_scope:
+      - Diseño de encuestas y trabajo de campo (cubiertos por Gestión de la recopilación de datos primarios)
+      - Informes internos de gestión (cubiertos por Gestión de la información y los datos)
+    source_hash: sha256-67d20d75ccab2bb7
+  BC-5440.60.10:
+    name: Compilación de estimaciones de consenso
+    description: |
+      Compilación de previsiones de consenso a partir de las estimaciones
+      aportadas por analistas.
+    source_hash: sha256-dc4fbfa1d36ab321
+  BC-5440.60.20:
+    name: Imputación estadística
+    description: |
+      Estimación de valores ausentes y de la falta de respuesta mediante
+      métodos documentados.
+    source_hash: sha256-316c6042a526d008
+  BC-5440.60.30:
+    name: Ajuste estacional
+    description: |
+      Ajuste estacional y de calendario de series temporales.
+    source_hash: sha256-b6112d64d70c5f59
+  BC-5440.60.40:
+    name: Compilación de indicadores
+    description: |
+      Compilación de indicadores económicos, sociales y ambientales.
+    source_hash: sha256-b7de96c85d1117cb
+  BC-5440.70:
+    name: Gobierno de metodologías y modelos de resultados
+    description: |
+      Metodologías y modelos que sustentan los resultados publicados,
+      documentados, validados, consultados y modificados bajo control.
+    in_scope:
+      - Documentación y aprobación de metodologías
+      - Validación de modelos de resultados
+      - Consulta sobre cambios de metodología
+    out_of_scope:
+      - Metodología de índices e índices de referencia (cubierta por Gestión de la administración de índices e índices de referencia)
+      - Gobierno de modelos de IA para uso propio de la empresa (cubierto por Gestión de la información y los datos)
+    source_hash: sha256-805d6f5d1499b3ce
+  BC-5440.70.10:
+    name: Documentación y aprobación de metodologías
+    description: |
+      Documentación y aprobación formal de las metodologías de los resultados
+      publicados.
+    source_hash: sha256-2c3542d04d090e79
+  BC-5440.70.20:
+    name: Validación de modelos de resultados
+    description: |
+      Validación independiente de los modelos que generan resultados
+      publicados.
+    source_hash: sha256-3a8f08f668dc7156
+  BC-5440.70.30:
+    name: Consulta sobre cambios de metodología
+    description: |
+      Consulta a clientes y partes interesadas sobre cambios metodológicos
+      significativos.
+    source_hash: sha256-683ca98a527f0b9d
+  BC-5440.70.40:
+    name: Revisión del rendimiento de modelos de resultados
+    description: |
+      Revisión periódica del rendimiento de los modelos frente a los
+      resultados reales.
+    source_hash: sha256-589a96ddc6f4dad8
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

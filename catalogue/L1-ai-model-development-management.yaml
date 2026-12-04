@@ -1,0 +1,340 @@
+# AI Model Development Management
+id: BC-5220
+name: AI Model Development Management
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Research, design, and training of the provider's models, from architecture
+  and scaling research through pre-training and post-training to a release-
+  candidate model that meets its capability and behaviour specification.
+references:
+  - https://www.iso.org/standard/74438.html
+  - https://www.iso.org/standard/81118.html
+  - https://csrc.nist.gov/pubs/sp/800/218/a/final
+  - https://onnx.ai/
+children:
+  - id: BC-5220.10
+    name: Foundational Model Research
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Research that advances the provider's ability to build more capable and
+      efficient models, from architectures and scaling behaviour to training
+      algorithms.
+    in_scope:
+      - Model architecture research
+      - Scaling research
+      - Training algorithm research
+      - Research agenda and publication decisions
+    out_of_scope:
+      - Generic R&D portfolio, grants, and tax credits (covered by Research & Development Management)
+      - Alignment and interpretability research (covered by AI Safety & Alignment Management)
+      - Patent filing (covered by Intellectual Property Management)
+    children:
+      - id: BC-5220.10.10
+        name: Model Architecture Research
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Research into model architectures, modalities, and components.
+        children: []
+      - id: BC-5220.10.20
+        name: Scaling Research
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Study of how capability and efficiency change with data, parameters,
+          and compute.
+        children: []
+      - id: BC-5220.10.30
+        name: Training Algorithm Research
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Research into optimisation, learning objectives, and training
+          methods.
+        children: []
+      - id: BC-5220.10.40
+        name: Model Research Agenda
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Prioritisation of research directions against the provider's model
+          strategy.
+        children: []
+      - id: BC-5220.10.50
+        name: Model Research Publication
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Decisions on, and preparation of, external publication of research
+          results.
+        children: []
+  - id: BC-5220.20
+    name: Model Specification Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Definition of what each model or model family is meant to be, covering
+      its target capabilities, intended behaviour, size variants, and the
+      training plan to reach them.
+    in_scope:
+      - Model family and size planning
+      - Capability targets
+      - Behaviour specification
+      - Training run plans
+    out_of_scope:
+      - Commercial offering design and positioning (covered by AI Service Offering Management)
+      - Risk thresholds and required safeguards (covered by AI Safety & Alignment Management)
+    children:
+      - id: BC-5220.20.10
+        name: Model Family Planning
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Planning of model families, size variants, and modalities across a
+          generation.
+        children: []
+      - id: BC-5220.20.20
+        name: Capability Target Definition
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Definition of the capability targets a model under development must
+          reach.
+        children: []
+      - id: BC-5220.20.30
+        name: Model Behaviour Specification
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Written specification of how the model should behave, including its
+          values, tone, and priorities.
+        children: []
+      - id: BC-5220.20.40
+        name: Training Run Planning
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Planning of data, compute, and schedule for each major training run.
+        children: []
+  - id: BC-5220.30
+    name: Model Pre-Training
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Large-scale pre-training runs that turn curated data and allocated
+      compute into base models, carried through to completion despite
+      instabilities and failures.
+    in_scope:
+      - Pre-training run execution
+      - Run monitoring
+      - Checkpointing
+      - Run recovery
+    out_of_scope:
+      - Cluster allocation and scheduling (covered by AI Compute Infrastructure Management)
+      - Training data mixture design (covered by AI Training Data Management)
+    children:
+      - id: BC-5220.30.10
+        name: Pre-Training Run Execution
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Execution of pre-training runs to plan, from launch to final
+          checkpoint.
+        children: []
+      - id: BC-5220.30.20
+        name: Training Run Monitoring
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Monitoring of loss, stability, and throughput signals during
+          training runs.
+        children: []
+      - id: BC-5220.30.30
+        name: Checkpoint Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Creation, retention, and selection of intermediate and final
+          checkpoints.
+        children: []
+      - id: BC-5220.30.40
+        name: Training Run Recovery
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Recovery of runs from hardware failures, divergence, or data issues.
+        children: []
+  - id: BC-5220.40
+    name: Model Post-Training
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Shaping of base models into useful, well-behaved models through
+      instruction tuning, reinforcement learning, and targeted capability
+      training.
+    in_scope:
+      - Supervised fine-tuning
+      - Reinforcement learning from human and automated feedback
+      - Reward model development
+      - Tool-use and multi-step task training
+    out_of_scope:
+      - Customer-specific fine-tuning services (covered by AI Service Offering Management)
+      - Definition of safety training objectives (covered by AI Safety & Alignment Management)
+    children:
+      - id: BC-5220.40.10
+        name: Supervised Fine-Tuning
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Fine-tuning of base models on curated demonstrations and
+          instructions.
+        children: []
+      - id: BC-5220.40.20
+        name: Reinforcement Learning Training
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Training of models with reinforcement learning against human, model,
+          or environment feedback.
+        children: []
+      - id: BC-5220.40.30
+        name: Reward Model Development
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Development of reward models and graders that score model outputs.
+        children: []
+      - id: BC-5220.40.40
+        name: Tool Use Training
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Training of models to use tools and complete multi-step tasks
+          reliably.
+        children: []
+  - id: BC-5220.50
+    name: "Model Optimisation & Compression"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Smaller, faster, and cheaper model variants that preserve the required
+      capability, produced through distillation, quantisation, and related
+      techniques.
+    in_scope:
+      - Model distillation
+      - Quantisation
+      - Sparsity and pruning
+      - Design for inference efficiency
+    out_of_scope:
+      - Serving-time runtime optimisation (covered by AI Model Inference Operations Management)
+    children:
+      - id: BC-5220.50.10
+        name: Model Distillation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Transfer of capability from larger models into smaller student
+          models.
+        children: []
+      - id: BC-5220.50.20
+        name: Model Quantisation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Reduction of numerical precision while preserving model quality.
+        children: []
+      - id: BC-5220.50.30
+        name: "Model Sparsity & Pruning"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Removal of redundant parameters or computation from trained models.
+        children: []
+      - id: BC-5220.50.40
+        name: Inference Efficiency Co-Design
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Shaping of model design decisions around serving cost and latency
+          targets.
+        children: []
+  - id: BC-5220.60
+    name: Model Development Tooling
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Shared software and environments that make model research and training
+      productive, reproducible, and scalable.
+    in_scope:
+      - Distributed training frameworks
+      - Experiment tracking
+      - Research environments
+    out_of_scope:
+      - Generic CI and software delivery tooling (covered by Software Release & Deployment Management)
+      - Evaluation harnesses (covered by AI Model Evaluation Management)
+    children:
+      - id: BC-5220.60.10
+        name: Distributed Training Frameworks
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Frameworks that parallelise training across thousands of
+          accelerators.
+        children: []
+      - id: BC-5220.60.20
+        name: Training Experiment Tracking
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Recording of configurations, metrics, and outcomes of training
+          experiments.
+        children: []
+      - id: BC-5220.60.30
+        name: Research Environment Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Provision of interactive environments for researchers to develop and
+          debug models.
+        children: []
+  - id: BC-5220.70
+    name: Model Release Candidate Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Controlled versioning and selection of trained model artefacts so that a
+      single, well-identified candidate is handed on for evaluation, safety
+      review, and release.
+    in_scope:
+      - Model artefact registry
+      - Version lineage
+      - Release-candidate selection
+    out_of_scope:
+      - Deployment safety decisions (covered by AI Safety & Alignment Management)
+      - Public availability and deprecation of models (covered by AI Service Offering Management)
+    children:
+      - id: BC-5220.70.10
+        name: Model Artefact Registry
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Registry of trained model artefacts with identity, metadata, and
+          access control.
+        children: []
+      - id: BC-5220.70.20
+        name: Model Version Lineage
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Record of the data, code, and parent checkpoints behind each model
+          version.
+        children: []
+      - id: BC-5220.70.30
+        name: Release Candidate Selection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Selection of the model version to be put forward for release review.
+        children: []

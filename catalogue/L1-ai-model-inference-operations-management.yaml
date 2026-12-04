@@ -1,0 +1,315 @@
+# AI Model Inference Operations Management
+id: BC-5260
+name: AI Model Inference Operations Management
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Operation of released models as a production inference service, delivering
+  the capacity, latency, throughput, availability, and cost-efficiency that
+  customers and products depend on.
+references:
+  - https://www.iso.org/standard/81118.html
+  - https://mlcommons.org/benchmarks/
+  - https://onnx.ai/
+children:
+  - id: BC-5260.10
+    name: Inference Capacity Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Serving capacity for every model, region, and deployment type that keeps
+      pace with demand.
+    in_scope:
+      - Serving demand forecasting
+      - Per-model capacity provisioning
+      - Autoscaling policy
+      - Regional serving capacity
+    out_of_scope:
+      - Fleet-level allocation between research, training, and serving (covered by AI Compute Infrastructure Management)
+    children:
+      - id: BC-5260.10.10
+        name: Inference Demand Forecasting
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Forecasting of request and token demand by model, customer tier, and
+          region.
+        children: []
+      - id: BC-5260.10.20
+        name: Model Capacity Provisioning
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Provisioning of serving capacity for each model and version.
+        children: []
+      - id: BC-5260.10.30
+        name: Inference Autoscaling Policy
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Rules for scaling serving capacity with demand.
+        children: []
+      - id: BC-5260.10.40
+        name: Regional Serving Capacity
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Placement of serving capacity across regions to meet latency and
+          residency needs.
+        children: []
+  - id: BC-5260.20
+    name: Model Serving Engineering
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Efficient and correct execution of models in production, packaged for
+      the serving platform.
+    in_scope:
+      - Serving runtime
+      - Throughput optimisation
+      - Context caching
+      - Deployment packaging
+    out_of_scope:
+      - Offline model compression (covered by AI Model Development Management)
+      - Generic release engineering (covered by Software Release & Deployment Management)
+    children:
+      - id: BC-5260.20.10
+        name: Serving Runtime Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Maintenance of the runtime that executes models in production.
+        children: []
+      - id: BC-5260.20.20
+        name: Inference Throughput Optimisation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Improvement of tokens served per accelerator without loss of
+          quality.
+        children: []
+      - id: BC-5260.20.30
+        name: Context Cache Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Reuse of computed context across requests to reduce latency and
+          cost.
+        children: []
+      - id: BC-5260.20.40
+        name: Model Deployment Packaging
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Packaging of released models into deployable serving artefacts.
+        children: []
+  - id: BC-5260.30
+    name: Inference Traffic Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Routing and admission of requests so that each reaches the right model
+      and region and that capacity is shared according to customer tier and
+      priority.
+    in_scope:
+      - Request routing
+      - Rate-limit enforcement
+      - Priority tiers
+      - Load shedding
+    out_of_scope:
+      - Commercial definition of tiers and limits (covered by AI Service Offering Management)
+      - API keys and developer credentials (covered by Developer Platform & API Ecosystem Management)
+    children:
+      - id: BC-5260.30.10
+        name: Model Request Routing
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Routing of requests across models, versions, and regions.
+        children: []
+      - id: BC-5260.30.20
+        name: Rate Limit Enforcement
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Enforcement of request and token limits per customer and tier.
+        children: []
+      - id: BC-5260.30.30
+        name: Traffic Priority Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Prioritisation of traffic classes when capacity is constrained.
+        children: []
+      - id: BC-5260.30.40
+        name: Load Shedding Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Controlled rejection of excess load to protect overall service
+          health.
+        children: []
+  - id: BC-5260.40
+    name: Inference Reliability Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Dependable inference service that meets its objectives, rolls out model
+      changes safely, and recovers quickly from failure.
+    in_scope:
+      - Inference service-level objectives
+      - Model roll-out to serving
+      - Failover
+      - Inference incident response
+    out_of_scope:
+      - Generic SRE and observability practice (covered by SaaS Platform Operations Management)
+      - Safety incidents (covered by AI Safety & Alignment Management)
+    children:
+      - id: BC-5260.40.10
+        name: Inference Service Level Objectives
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Definition and tracking of availability and latency objectives for
+          serving.
+        children: []
+      - id: BC-5260.40.20
+        name: Model Rollout Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Progressive roll-out and rollback of model versions in serving.
+        children: []
+      - id: BC-5260.40.30
+        name: Serving Failover Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Failover of traffic across clusters and regions during disruption.
+        children: []
+      - id: BC-5260.40.40
+        name: Inference Incident Response
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Response to and recovery from inference service incidents.
+        children: []
+  - id: BC-5260.50
+    name: Inference Quality Monitoring
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Confidence that served outputs match the quality of the released model
+      and do not regress in production.
+    in_scope:
+      - Serving correctness verification
+      - Output quality monitoring
+      - Regression detection
+    out_of_scope:
+      - Pre-release evaluation (covered by AI Model Evaluation Management)
+      - Misuse detection (covered by AI Usage Policy & Misuse Management)
+    children:
+      - id: BC-5260.50.10
+        name: Serving Correctness Verification
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Verification that production serving reproduces reference model
+          outputs.
+        children: []
+      - id: BC-5260.50.20
+        name: Output Quality Monitoring
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Monitoring of production output quality signals over time.
+        children: []
+      - id: BC-5260.50.30
+        name: Inference Regression Detection
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Detection of quality regressions introduced by serving changes.
+        children: []
+  - id: BC-5260.60
+    name: Inference Cost Efficiency
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Serving cost per unit of output that keeps the provider's offerings
+      economically viable.
+    in_scope:
+      - Cost per token
+      - Serving utilisation
+      - Inference efficiency programme
+    out_of_scope:
+      - Price setting (covered by Pricing Management and AI Service Offering Management)
+      - Billing and invoicing (covered by Subscription Billing & Revenue Management)
+    children:
+      - id: BC-5260.60.10
+        name: Cost Per Token Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Measurement and management of serving cost per token by model and
+          deployment.
+        children: []
+      - id: BC-5260.60.20
+        name: Serving Utilisation Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Management of accelerator utilisation in serving clusters.
+        children: []
+      - id: BC-5260.60.30
+        name: Inference Efficiency Programme
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Portfolio of improvements that reduce serving cost.
+        children: []
+  - id: BC-5260.70
+    name: Inference Deployment Environments
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Operation of models in each environment the provider offers, from shared
+      multi-tenant serving to dedicated, partner-hosted, and residency-bound
+      deployments.
+    in_scope:
+      - Shared serving environment
+      - Dedicated capacity environments
+      - Partner cloud deployments
+      - Inference data residency
+    out_of_scope:
+      - Contractual design of deployment offerings (covered by AI Service Offering Management)
+      - Tenant configuration of SaaS applications (covered by SaaS Tenant Management)
+    children:
+      - id: BC-5260.70.10
+        name: Shared Inference Environment
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Operation of the multi-tenant serving environment.
+        children: []
+      - id: BC-5260.70.20
+        name: Dedicated Capacity Environments
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Operation of capacity reserved for individual customers.
+        children: []
+      - id: BC-5260.70.30
+        name: Partner Cloud Deployment Operations
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Operation of models hosted within partner cloud platforms.
+        children: []
+      - id: BC-5260.70.40
+        name: Inference Data Residency
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Keeping inference processing and data within required jurisdictions.
+        children: []

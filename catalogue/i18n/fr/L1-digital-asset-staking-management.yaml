@@ -1,0 +1,172 @@
+locale: fr
+source: L1-digital-asset-staking-management.yaml
+entries:
+  BC-5870:
+    name: Gestion du staking d'actifs numériques
+    description: |
+      Programmes de staking pour les clients — conditions des programmes, délégation des actifs des clients, calcul et distribution des récompenses, déblocage (unbonding) et répartition des pertes liées au slashing.
+    source_hash: sha256-b00b02a535eb9229
+  BC-5870.10:
+    name: Gouvernance des programmes de staking
+    description: |
+      Conditions, réseaux éligibles et dispositifs avec les prestataires selon lesquels les clients peuvent staker.
+    in_scope:
+      - Conditions des programmes
+      - Réseaux éligibles
+      - Commission
+      - Choix entre validateurs propres et validateurs tiers
+    out_of_scope:
+      - Exploitation des validateurs (Gestion des opérations de réseau blockchain)
+      - Prêt des actifs des clients (Gestion des marges et des prêts d'actifs numériques)
+    source_hash: sha256-3b509caee20a8226
+  BC-5870.10.10:
+    name: Conditions des programmes de staking
+    description: |
+      Conditions contractuelles et informations sur les risques des programmes de staking.
+    source_hash: sha256-29679660c10ca22c
+  BC-5870.10.20:
+    name: Éligibilité des réseaux au staking
+    description: |
+      Sélection des réseaux proposés pour le staking.
+    source_hash: sha256-d4840b5431e074aa
+  BC-5870.10.30:
+    name: Politique de commission sur le staking
+    description: |
+      Commission prélevée par l'entreprise sur les récompenses de staking.
+    source_hash: sha256-bb1a77c5eaf34254
+  BC-5870.10.40:
+    name: Sélection des fournisseurs de validateurs
+    description: |
+      Sélection et supervision des validateurs utilisés pour le stake des clients.
+    source_hash: sha256-e3c3a9ec9edf4c37
+  BC-5870.20:
+    name: Délégation du stake des clients
+    description: |
+      Engagement des actifs des clients dans le staking avec leur consentement et répartition entre validateurs.
+    in_scope:
+      - Consentement des clients
+      - Répartition du stake
+      - Jetons représentatifs de staking
+      - Redélégation
+    out_of_scope:
+      - Conservation des actifs sous-jacents (Gestion de la conservation d'actifs numériques)
+    source_hash: sha256-4474605555d41a3b
+  BC-5870.20.10:
+    name: Consentement des clients au staking
+    description: |
+      Consentement enregistré des clients au staking d'actifs déterminés.
+    source_hash: sha256-d7bb8da1a70399d1
+  BC-5870.20.20:
+    name: Répartition du stake
+    description: |
+      Répartition du stake des clients entre validateurs et réseaux.
+    source_hash: sha256-913702c8d1809532
+  BC-5870.20.30:
+    name: Jetons représentatifs de staking
+    description: |
+      Jetons représentant des positions stakées émis au profit des clients.
+    source_hash: sha256-21158a872cdb2e2b
+  BC-5870.20.40:
+    name: Gestion des redélégations
+    description: |
+      Transfert du stake d'un validateur à un autre.
+    source_hash: sha256-673b104655a7e443
+  BC-5870.30:
+    name: Administration des récompenses de staking
+    description: |
+      Calcul, distribution et reporting des récompenses générées par les actifs stakés.
+    in_scope:
+      - Récompenses courues
+      - Distribution des récompenses
+      - Relevés des récompenses
+      - Données sur les récompenses pour la déclaration fiscale
+    out_of_scope:
+      - Déclaration fiscale des crypto-actifs aux autorités (Gestion de la conformité réglementaire des actifs numériques)
+    source_hash: sha256-27e33e7be731b3cd
+  BC-5870.30.10:
+    name: Calcul des récompenses courues
+    description: |
+      Calcul des récompenses attribuables à chaque client.
+    source_hash: sha256-089d86503760979f
+  BC-5870.30.20:
+    name: Distribution des récompenses
+    description: |
+      Crédit des récompenses sur les soldes des clients.
+    source_hash: sha256-a12056480351ba0f
+  BC-5870.30.30:
+    name: Fourniture des relevés de récompenses
+    description: |
+      Relevés des récompenses perçues et des commissions prélevées.
+    source_hash: sha256-34e082507067128e
+  BC-5870.30.40:
+    name: Données fiscales sur les récompenses
+    description: |
+      Données sur les récompenses préparées pour les déclarations fiscales des clients et des autorités.
+    source_hash: sha256-f09a7a88276d71c2
+  BC-5870.40:
+    name: Déblocage et sortie
+    description: |
+      Restitution des actifs stakés aux clients, y compris les périodes d'attente et les options de sortie anticipée.
+    in_scope:
+      - Demandes de désengagement du staking
+      - Suivi des périodes de déblocage
+      - Liquidité de sortie anticipée
+      - Restitution des actifs stakés
+    out_of_scope:
+      - Libération des retraits vers des adresses externes (Gestion des transferts et du règlement d'actifs numériques)
+    source_hash: sha256-350a7806a630664a
+  BC-5870.40.10:
+    name: Réception des demandes de désengagement du staking
+    description: |
+      Acceptation des demandes des clients visant à cesser le staking.
+    source_hash: sha256-ff4ca0e68bed51af
+  BC-5870.40.20:
+    name: Suivi des périodes de déblocage
+    description: |
+      Suivi des périodes de déblocage des réseaux et information des clients.
+    source_hash: sha256-0a3ed4dc0b7f5166
+  BC-5870.40.30:
+    name: Liquidité de sortie anticipée
+    description: |
+      Liquidité proposée aux clients qui sortent avant la fin du déblocage.
+    source_hash: sha256-e5901fcec98820f2
+  BC-5870.40.40:
+    name: Restitution des actifs stakés
+    description: |
+      Restitution des actifs débloqués sur les soldes des clients.
+    source_hash: sha256-38c3421abcc2f21c
+  BC-5870.50:
+    name: Répartition du slashing et des pénalités
+    description: |
+      Évaluation et répartition équitable des pertes résultant des pénalités de réseau sur les actifs stakés.
+    in_scope:
+      - Évaluation des événements de slashing
+      - Répartition des pertes
+      - Dispositifs de couverture
+      - Information des clients sur les événements de pénalité
+    out_of_scope:
+      - Prévention du slashing dans l'exploitation des validateurs (Gestion des opérations de réseau blockchain)
+    source_hash: sha256-63f119398778ee78
+  BC-5870.50.10:
+    name: Évaluation des événements de slashing
+    description: |
+      Détermination de la cause et de l'ampleur des événements de pénalité.
+    source_hash: sha256-134fa3ba8f4b595d
+  BC-5870.50.20:
+    name: Répartition des pertes liées au slashing
+    description: |
+      Répartition des pertes liées aux pénalités entre les clients, l'entreprise et les prestataires.
+    source_hash: sha256-9a085c199817baef
+  BC-5870.50.30:
+    name: Dispositifs de couverture du slashing
+    description: |
+      Garanties ou assurances couvrant les pertes liées aux pénalités.
+    source_hash: sha256-659be0c889c2457b
+  BC-5870.50.40:
+    name: Information sur les événements de pénalité
+    description: |
+      Information des clients concernés sur les événements de pénalité.
+    source_hash: sha256-849cc027647bbf07
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

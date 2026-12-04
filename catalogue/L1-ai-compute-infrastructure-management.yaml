@@ -1,0 +1,308 @@
+# AI Compute Infrastructure Management
+id: BC-5200
+name: AI Compute Infrastructure Management
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Planning, securing, operating, and allocating the accelerator compute fleet
+  that trains and serves the provider's models, from long-range capacity and
+  power strategy to day-to-day cluster scheduling and utilisation.
+references:
+  - https://www.iso.org/standard/78550.html
+  - https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj
+  - https://mlcommons.org/benchmarks/
+children:
+  - id: BC-5200.10
+    name: Compute Capacity Strategy
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Long-range view of how much accelerator compute the provider needs,
+      when, and from which sources, so that research, training, and serving
+      ambitions are matched by secured capacity.
+    in_scope:
+      - Multi-year compute demand outlook across research, training, and inference
+      - Owned, leased, and cloud-sourced capacity mix decisions
+      - Accelerator technology roadmap assessment
+    out_of_scope:
+      - Purchase contracting and supplier negotiation (covered by Procurement Management and Supplier Management)
+      - Corporate capital budgeting (covered by Financial Planning & Analysis)
+      - Enterprise IT technology roadmap (covered by Information Technology Management)
+    children:
+      - id: BC-5200.10.10
+        name: Compute Demand Forecasting
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Forecasting of accelerator compute demand by workload type and time
+          horizon.
+        children: []
+      - id: BC-5200.10.20
+        name: Compute Sourcing Mix Strategy
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Choice of the balance between owned, leased, colocated, and cloud-
+          sourced compute capacity.
+        children: []
+      - id: BC-5200.10.30
+        name: Accelerator Roadmap Assessment
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Assessment of accelerator generations and architectures against the
+          provider's model and cost plans.
+        children: []
+      - id: BC-5200.10.40
+        name: Compute Scenario Planning
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Scenario analysis of compute shortfalls, surpluses, and timing risks
+          across the capacity plan.
+        children: []
+  - id: BC-5200.20
+    name: AI Data Centre Capacity Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Availability of sites, power, and cooling able to host high-density
+      accelerator clusters, together with the energy and efficiency reporting
+      that such facilities attract.
+    in_scope:
+      - Site and grid-power capacity for AI clusters
+      - High-density cooling capacity
+      - Colocation capacity commitments
+      - Data-centre energy and efficiency reporting
+    out_of_scope:
+      - Workplace facilities (covered by Facilities Management)
+      - Corporate property portfolio (covered by Corporate Real Estate Management)
+      - Enterprise sustainability disclosure (covered by Sustainability Management)
+    children:
+      - id: BC-5200.20.10
+        name: "Site & Power Capacity Planning"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Securing of data-centre sites and grid connections sized for
+          accelerator cluster power demand.
+        children: []
+      - id: BC-5200.20.20
+        name: High-Density Cooling Capacity
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Provision of cooling capacity suited to high-density accelerator
+          racks.
+        children: []
+      - id: BC-5200.20.30
+        name: Colocation Capacity Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Management of colocation commitments, expansion options, and service
+          levels with facility operators.
+        children: []
+      - id: BC-5200.20.40
+        name: Data Centre Energy Reporting
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Measurement and reporting of data-centre energy, water, and
+          efficiency indicators required by regulation.
+        children: []
+  - id: BC-5200.30
+    name: Accelerator Cluster Engineering
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Design, build, and acceptance of accelerator clusters, including their
+      interconnect and storage, so that new capacity enters service performing
+      to specification.
+    in_scope:
+      - Cluster topology and architecture
+      - High-bandwidth interconnect fabric
+      - Storage for training and checkpoint data
+      - Cluster acceptance and burn-in
+    out_of_scope:
+      - General enterprise compute, storage, and network (covered by Information Technology Management)
+      - Ongoing cluster operations (covered by Cluster Operations & Reliability)
+    children:
+      - id: BC-5200.30.10
+        name: Cluster Architecture Design
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Design of cluster topology, node configuration, and failure domains
+          for target workloads.
+        children: []
+      - id: BC-5200.30.20
+        name: High-Speed Interconnect Fabric
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Design and provisioning of the high-bandwidth fabric linking
+          accelerators within and across clusters.
+        children: []
+      - id: BC-5200.30.30
+        name: Training Storage Infrastructure
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Provision of storage able to feed training data and absorb
+          checkpoints at cluster scale.
+        children: []
+      - id: BC-5200.30.40
+        name: "Cluster Acceptance & Burn-In"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Acceptance testing and burn-in of new capacity before it is released
+          for workloads.
+        children: []
+  - id: BC-5200.40
+    name: "Cluster Operations & Reliability"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Healthy, available accelerator clusters through continuous monitoring,
+      fault remediation, and planned maintenance of the fleet.
+    in_scope:
+      - Accelerator and node health monitoring
+      - Hardware fault diagnosis and replacement
+      - Fleet firmware and driver currency
+      - Planned maintenance windows
+    out_of_scope:
+      - Availability of the inference service (covered by AI Model Inference Operations Management)
+      - Reliability of SaaS application services (covered by SaaS Platform Operations Management)
+    children:
+      - id: BC-5200.40.10
+        name: Accelerator Health Monitoring
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Continuous monitoring of accelerator, node, and fabric health across
+          the fleet.
+        children: []
+      - id: BC-5200.40.20
+        name: Hardware Fault Remediation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Diagnosis, isolation, and replacement of failed or degraded
+          hardware.
+        children: []
+      - id: BC-5200.40.30
+        name: "Fleet Firmware & Driver Management"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Qualification and roll-out of firmware and driver versions across
+          the fleet.
+        children: []
+      - id: BC-5200.40.40
+        name: Cluster Maintenance Scheduling
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Planning of maintenance windows that minimise disruption to running
+          workloads.
+        children: []
+  - id: BC-5200.50
+    name: "Compute Allocation & Scheduling"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Fair, transparent, and strategy-aligned allocation of available compute
+      among research, training, evaluation, and serving, and the scheduling of
+      work onto it.
+    in_scope:
+      - Compute allocation governance and priorities
+      - Job queuing and scheduling
+      - Research compute quotas
+      - Pre-emption rules between workload classes
+    out_of_scope:
+      - Execution of individual training runs (covered by AI Model Development Management)
+      - Autoscaling of serving capacity (covered by AI Model Inference Operations Management)
+    children:
+      - id: BC-5200.50.10
+        name: Compute Allocation Governance
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Decision rights and priorities for dividing compute among competing
+          workload classes.
+        children: []
+      - id: BC-5200.50.20
+        name: "Workload Scheduling & Queuing"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Placement and queuing of jobs onto clusters according to allocation
+          rules.
+        children: []
+      - id: BC-5200.50.30
+        name: Research Compute Quota Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Assignment and tracking of compute quotas for research teams and
+          projects.
+        children: []
+      - id: BC-5200.50.40
+        name: Compute Pre-Emption Policy
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Rules governing when lower-priority workloads yield capacity to
+          higher-priority ones.
+        children: []
+  - id: BC-5200.60
+    name: "Compute Utilisation & Cost Management"
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Visibility and improvement of how efficiently the compute fleet is used
+      and what each unit of compute costs, attributed to the model lines and
+      activities that consume it.
+    in_scope:
+      - Accelerator utilisation measurement
+      - Unit cost of compute
+      - Efficiency improvement programmes
+      - Compute cost attribution to model lines
+    out_of_scope:
+      - Enterprise IT chargeback and cloud FinOps (covered by Information Technology Management)
+      - Serving cost per token (covered by AI Model Inference Operations Management)
+    children:
+      - id: BC-5200.60.10
+        name: Accelerator Utilisation Measurement
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Measurement of effective accelerator utilisation by cluster,
+          workload, and team.
+        children: []
+      - id: BC-5200.60.20
+        name: Compute Unit Cost Management
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Determination and tracking of the fully loaded cost of an
+          accelerator-hour.
+        children: []
+      - id: BC-5200.60.30
+        name: Compute Efficiency Improvement
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Identification and delivery of improvements that raise useful work
+          per unit of compute.
+        children: []
+      - id: BC-5200.60.40
+        name: Compute Cost Attribution
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Attribution of compute cost to research programmes, model lines, and
+          offerings.
+        children: []

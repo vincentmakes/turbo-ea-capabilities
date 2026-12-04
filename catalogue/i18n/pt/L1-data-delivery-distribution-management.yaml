@@ -1,0 +1,257 @@
+locale: pt
+source: L1-data-delivery-distribution-management.yaml
+entries:
+  BC-5470:
+    name: Gestão da entrega e distribuição de dados
+    description: |
+      Entrega fiável de produtos de dados a clientes e canais nos modos de que
+      necessitam, incluindo feeds em tempo real, ficheiros, acesso a pedido,
+      apresentação e partilha na cloud, com controlo da publicação e níveis de
+      serviço de entrega.
+    source_hash: sha256-90a40ff6dc24a7e3
+  BC-5470.10:
+    name: Distribuição de feeds em tempo real
+    description: |
+      Dados em streaming entregues aos clientes com a latência, a completude e a
+      recuperação contratadas.
+    in_scope:
+      - Feeds de baixa latência e consolidados
+      - Feeds condensados
+      - Recuperação e repetição de feeds
+    out_of_scope:
+      - Monitorização de feeds de entrada (abrangida em Gestão das operações de conteúdo de dados)
+      - Streaming audiovisual (abrangido em Gestão de distribuição e entrega de conteúdos)
+    source_hash: sha256-7c51e78b4a310077
+  BC-5470.10.10:
+    name: Disponibilização de feeds de baixa latência
+    description: |
+      Disponibilização de feeds diretos e em colocalização para clientes
+      sensíveis à latência.
+    source_hash: sha256-8eabdd78a0fbfd6e
+  BC-5470.10.20:
+    name: Disponibilização de feeds condensados
+    description: |
+      Disponibilização de feeds com débito limitado para apresentação e usos
+      menos sensíveis.
+    source_hash: sha256-66df0dbd173d0f1e
+  BC-5470.10.30:
+    name: Recuperação e repetição de feeds
+    description: |
+      Recuperação de mensagens perdidas e repetição do histórico dos feeds.
+    source_hash: sha256-1e5639dda7b70a13
+  BC-5470.20:
+    name: Entrega em massa e de ficheiros
+    description: |
+      Entregas de ficheiros programadas e a pedido que chegam completas, a tempo
+      e confirmadas.
+    in_scope:
+      - Entrega programada de ficheiros
+      - Descarregamento em massa de conjuntos de dados
+      - Confirmação da entrega
+    out_of_scope:
+      - Integração em massa de fontes (abrangida em Gestão das operações de conteúdo de dados)
+    source_hash: sha256-56ad3a557394418c
+  BC-5470.20.10:
+    name: Entrega programada de ficheiros
+    description: |
+      Entrega de ficheiros periódicos de produtos nos destinos dos clientes.
+    source_hash: sha256-3c042be707cde85b
+  BC-5470.20.20:
+    name: Descarregamento em massa de conjuntos de dados
+    description: |
+      Descarregamento em regime de self-service de conjuntos de dados completos
+      e incrementais.
+    source_hash: sha256-d5f8bb19d9c1578b
+  BC-5470.20.30:
+    name: Confirmação da entrega de ficheiros
+    description: |
+      Confirmação e reconciliação dos ficheiros entregues com os clientes.
+    source_hash: sha256-cd75b9aa5c62ba4b
+  BC-5470.30:
+    name: Acesso a dados a pedido
+    description: |
+      Clientes capazes de consultar e obter exatamente os dados de que precisam,
+      quando precisam.
+    in_scope:
+      - Serviços de consulta e pesquisa
+      - Serviços geoespaciais de mapas e de elementos
+      - Satisfação de pedidos de dados
+    out_of_scope:
+      - Portal de desenvolvedores e SDK para produtos de software (abrangidos em Gestão da plataforma de desenvolvedor e ecossistema de API)
+      - Regras de direitos de acesso (abrangidas em Gestão de licenciamento de dados e direitos de acesso)
+    source_hash: sha256-f4ebbfcb331a1bad
+  BC-5470.30.10:
+    name: Serviço de consulta de dados
+    description: |
+      Disponibilização de acesso de consulta e pesquisa ao conteúdo dos
+      produtos.
+    source_hash: sha256-8dc1f540b9dfc623
+  BC-5470.30.20:
+    name: Serviços de mapas e de elementos
+    description: |
+      Disponibilização de serviços geoespaciais de mapas, mosaicos e elementos.
+    source_hash: sha256-bb05be2538ebcc0e
+  BC-5470.30.30:
+    name: Satisfação de pedidos de dados pontuais
+    description: |
+      Satisfação de pedidos de dados pontuais de clientes a partir do conteúdo
+      normalizado.
+    source_hash: sha256-c9dab20d19b89a4f
+  BC-5470.40:
+    name: Entrega de apresentação e alertas
+    description: |
+      Dados tornados diretamente utilizáveis pelas pessoas através de aplicações
+      de apresentação, gráficos, mapas e alertas.
+    in_scope:
+      - Serviços de apresentação interativa
+      - Renderização de mapas e gráficos
+      - Alertas e notificações
+    out_of_scope:
+      - Engenharia de produto de software de aplicações de apresentação (abrangida em Gestão de engenharia de produto de software)
+      - Avisos meteorológicos públicos emitidos por autoridades nacionais (abrangidos em Gestão de segurança pública e operações de emergência)
+    source_hash: sha256-9681b8b4c01550f4
+  BC-5470.40.10:
+    name: Serviço de apresentação interativa
+    description: |
+      Disponibilização de apresentação interativa de dados aos utilizadores
+      finais.
+    source_hash: sha256-7b9c7031227f5f9a
+  BC-5470.40.20:
+    name: Renderização de mapas e gráficos
+    description: |
+      Renderização de mapas, gráficos e produtos visuais a partir de dados.
+    source_hash: sha256-ea0f4a20638de9ac
+  BC-5470.40.30:
+    name: Notificação de alertas de dados
+    description: |
+      Notificação dos utilizadores quando os dados cumprem condições definidas.
+    source_hash: sha256-18b93b4b4e6ec383
+  BC-5470.50:
+    name: Partilha de dados na cloud
+    description: |
+      Produtos de dados disponibilizados no local, nos ambientes de cloud e de
+      colaboração dos clientes.
+    in_scope:
+      - Aprovisionamento de partilhas na cloud
+      - Colaboração em salas limpas de dados
+      - Gestão de listagens na cloud
+    out_of_scope:
+      - Alojamento de tenants para produtos de software (abrangido em Gestão de tenants SaaS)
+      - Operações da plataforma cloud da empresa (abrangidas em Gestão de tecnologia de informação)
+    source_hash: sha256-b53ec454c96072f0
+  BC-5470.50.10:
+    name: Aprovisionamento de partilhas na cloud
+    description: |
+      Aprovisionamento de partilhas de dados no local para as contas de cloud dos
+      clientes.
+    source_hash: sha256-8dd25fd4ac470e01
+  BC-5470.50.20:
+    name: Colaboração em salas limpas de dados
+    description: |
+      Análise conjunta com clientes sem troca dos registos subjacentes.
+    source_hash: sha256-57ae4294935a23bb
+  BC-5470.50.30:
+    name: Gestão de listagens na cloud
+    description: |
+      Gestão das listagens de produtos em plataformas de troca de dados na
+      cloud.
+    source_hash: sha256-f6963a54f1722f15
+  BC-5470.60:
+    name: Gestão de canais de redistribuição
+    description: |
+      Amplo alcance de mercado através de redistribuidores e parceiros de canal
+      que levam os dados do prestador aos seus próprios clientes.
+    in_scope:
+      - Integração de redistribuidores
+      - Entrega de conteúdo aos canais
+      - Planeamento da cobertura dos canais
+    out_of_scope:
+      - Termos e auditoria de licenças de redistribuição (abrangidos em Gestão de licenciamento de dados e direitos de acesso)
+      - Relação com parceiros em marketplaces de software (abrangida em Gestão da plataforma de desenvolvedor e ecossistema de API)
+    source_hash: sha256-833cbb1baea8df9d
+  BC-5470.60.10:
+    name: Integração de redistribuidores
+    description: |
+      Integração técnica e comercial de redistribuidores.
+    source_hash: sha256-086cf6c4a879c5e1
+  BC-5470.60.20:
+    name: Entrega de conteúdo aos canais
+    description: |
+      Entrega de conteúdo aos redistribuidores e às respetivas plataformas.
+    source_hash: sha256-175e2e2a59ffc5bd
+  BC-5470.60.30:
+    name: Planeamento da cobertura dos canais
+    description: |
+      Planeamento da cobertura dos canais entre segmentos de clientes e regiões.
+    source_hash: sha256-a5a6de67fb6f759d
+  BC-5470.70:
+    name: Gestão de publicações e embargos
+    description: |
+      Dados oficiais e sensíveis para o mercado publicados à hora anunciada, para
+      todos os utilizadores em igualdade, com controlo do acesso prévio à
+      publicação.
+    in_scope:
+      - Calendários de publicação
+      - Controlo de embargos e de períodos de reserva (lock-up)
+      - Controlo do acesso prévio à publicação
+      - Garantia de publicação simultânea
+    out_of_scope:
+      - Calendarização da produção (abrangida em Gestão das operações de conteúdo de dados)
+      - Divulgação ao mercado dos resultados da própria empresa (abrangida em Gestão de relações com investidores)
+    source_hash: sha256-af3f3601d68fa5bd
+  BC-5470.70.10:
+    name: Gestão de calendários de publicação
+    description: |
+      Publicação e manutenção de calendários antecipados de publicação.
+    source_hash: sha256-dbb33c92a0cea998
+  BC-5470.70.20:
+    name: Controlo de embargos e períodos de reserva
+    description: |
+      Controlo das publicações sob embargo e dos acordos de período de reserva
+      (lock-up).
+    source_hash: sha256-19b40aba881a3372
+  BC-5470.70.30:
+    name: Controlo do acesso prévio à publicação
+    description: |
+      Controlo e divulgação do acesso privilegiado prévio à publicação.
+    source_hash: sha256-99b1f578f16687c0
+  BC-5470.70.40:
+    name: Garantia de publicação simultânea
+    description: |
+      Garantia de que as publicações chegam a todos os utilizadores ao mesmo
+      tempo.
+    source_hash: sha256-cb1cf9e51a1a6117
+  BC-5470.80:
+    name: Gestão dos níveis de serviço de entrega
+    description: |
+      Desempenho de entrega que cumpre os níveis de serviço acordados com os
+      clientes, com comunicação clara quando tal não acontece.
+    in_scope:
+      - Monitorização do desempenho de entrega
+      - Comunicação de incidentes de entrega aos clientes
+      - Mecanismos de continuidade da entrega
+    out_of_scope:
+      - Termos contratuais de níveis de serviço (abrangidos em Gestão de licenciamento de dados e direitos de acesso)
+      - Continuidade de negócio da empresa (abrangida em Gestão da continuidade de negócio)
+    source_hash: sha256-206a6fa009080f76
+  BC-5470.80.10:
+    name: Monitorização do desempenho de entrega
+    description: |
+      Monitorização da pontualidade e da completude das entregas face aos níveis
+      de serviço.
+    source_hash: sha256-408bd6b18f8c463c
+  BC-5470.80.20:
+    name: Comunicação de incidentes de entrega
+    description: |
+      Comunicação com os clientes sobre incidentes de entrega e respetiva
+      recuperação.
+    source_hash: sha256-7119ca6e7f08338c
+  BC-5470.80.30:
+    name: Mecanismos de continuidade da entrega
+    description: |
+      Rotas e locais de entrega alternativos que asseguram as entregas aos
+      clientes.
+    source_hash: sha256-48f24348097b85ac
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

@@ -1,0 +1,255 @@
+locale: fr
+source: L1-commercial-data-product-management.yaml
+entries:
+  BC-5460:
+    name: Gestion des produits de données commerciaux
+    description: |
+      Définition et cycle de vie des produits de données que le fournisseur vend
+      ou publie, y compris le portefeuille, la définition du contenu, le schéma et
+      les versions, la profondeur historique, le conditionnement, les essais, les
+      jeux de données ouverts et le retrait.
+    source_hash: sha256-8ac7673f52f3f5f0
+  BC-5460.10:
+    name: Stratégie du portefeuille de produits de données
+    description: |
+      Portefeuille de produits de données aligné sur les cas d'usage des clients,
+      les opportunités de marché et les actifs de contenu du fournisseur.
+    in_scope:
+      - Planification du portefeuille
+      - Recherche sur les cas d'usage des clients
+      - Priorisation des investissements produits
+    out_of_scope:
+      - Stratégie de l'entreprise (couverte par la gestion stratégique)
+      - Cycle de vie des produits physiques (couvert par la gestion du cycle de vie produit)
+    source_hash: sha256-99363179b36ad4cd
+  BC-5460.10.10:
+    name: Planification du portefeuille de données
+    description: |
+      Planification du portefeuille de produits de données et de son évolution.
+    source_hash: sha256-ee6cda4c2bc83e4c
+  BC-5460.10.20:
+    name: Recherche sur les cas d'usage des clients
+    description: |
+      Recherche sur la manière dont les clients utilisent les données et sur
+      leurs besoins futurs.
+    source_hash: sha256-e4ecf6d78e1f3414
+  BC-5460.10.30:
+    name: Priorisation des investissements produits
+    description: |
+      Priorisation des investissements entre les produits de données.
+    source_hash: sha256-4fc9ed50735ed117
+  BC-5460.20:
+    name: Définition des produits de données
+    description: |
+      Définition claire de ce que chaque produit contient, couvre et signifie.
+    in_scope:
+      - Spécification du contenu et des champs
+      - Définition de la couverture et de l'univers
+      - Dictionnaires de données et documentation produit
+    out_of_scope:
+      - Documentation méthodologique des résultats dérivés (couverte par la gestion des données évaluées et dérivées)
+      - Catalogue de données interne (couvert par la gestion de l'information et des données)
+    source_hash: sha256-b50f575d87d2b0a9
+  BC-5460.20.10:
+    name: Spécification du contenu des jeux de données
+    description: |
+      Spécification des champs, de la granularité et de la fréquence d'un
+      produit.
+    source_hash: sha256-751ea36b11b4187c
+  BC-5460.20.20:
+    name: Définition de la couverture et de l'univers
+    description: |
+      Définition des entités, des instruments ou des zones couverts par un
+      produit.
+    source_hash: sha256-ef6bca8a27c51417
+  BC-5460.20.30:
+    name: Gestion des dictionnaires de données
+    description: |
+      Maintenance des définitions de champs et des valeurs autorisées à
+      l'intention des clients.
+    source_hash: sha256-d0e36f5d908ec2a9
+  BC-5460.20.40:
+    name: Gestion de la documentation produit
+    description: |
+      Maintenance des guides utilisateur et des notes de version des produits de
+      données.
+    source_hash: sha256-65abd548c5373544
+  BC-5460.30:
+    name: Gestion des schémas et des versions des produits
+    description: |
+      Évolution contrôlée des structures des produits afin que les clients
+      puissent absorber les changements sans perturbation.
+    in_scope:
+      - Versionnage des schémas
+      - Notification des changements
+      - Rétrocompatibilité
+    out_of_scope:
+      - Versionnage à un instant donné au niveau de l'enregistrement (couvert par la gestion des opérations de contenu de données)
+      - Versionnage des API publiques des plateformes logicielles (couvert par la gestion de la plateforme développeur et de l'écosystème API)
+    source_hash: sha256-ad71c87640afa867
+  BC-5460.30.10:
+    name: Versionnage des schémas produits
+    description: |
+      Versionnage des schémas et des formats des produits.
+    source_hash: sha256-b99d46c83c9e44e6
+  BC-5460.30.20:
+    name: Notification des changements de produits
+    description: |
+      Préavis aux clients des changements de produits et de schémas.
+    source_hash: sha256-d7c9ddd911896a91
+  BC-5460.30.30:
+    name: Gestion de la rétrocompatibilité
+    description: |
+      Garantie de périodes de compatibilité pour les versions remplacées.
+    source_hash: sha256-1f5dc242dfa68e55
+  BC-5460.40:
+    name: Gestion de la profondeur historique
+    description: |
+      Produits offrant la profondeur historique et les fonds historiques dont les
+      clients ont besoin pour la recherche, les backtests et l'analyse.
+    in_scope:
+      - Produits de fonds historiques
+      - Engagements de profondeur historique
+      - Conditionnement de jeux de données d'archives
+    out_of_scope:
+      - Production de contenu à un instant donné (couverte par la gestion des opérations de contenu de données)
+      - Conservation des archives de l'entreprise (couverte par la gestion de l'information et des données)
+    source_hash: sha256-1e65b99f8851ca44
+  BC-5460.40.10:
+    name: Gestion des produits de fonds historiques
+    description: |
+      Définition et maintenance des produits de fonds historiques.
+    source_hash: sha256-594051ebe9f6c1d6
+  BC-5460.40.20:
+    name: Engagements de profondeur historique
+    description: |
+      Définition et garantie de la profondeur historique promise par chaque
+      produit.
+    source_hash: sha256-b56705efab90e5d6
+  BC-5460.40.30:
+    name: Conditionnement de jeux de données d'archives
+    description: |
+      Conditionnement du contenu archivé en jeux de données que les clients
+      peuvent évaluer et acheter.
+    source_hash: sha256-df2552b33b2a939e
+  BC-5460.50:
+    name: Conditionnement des produits de données
+    description: |
+      Produits conditionnés en modules, niveaux et extractions correspondant à la
+      manière dont les clients achètent et utilisent les données.
+    in_scope:
+      - Composition des offres et des bouquets
+      - Niveaux de produits
+      - Spécification des extractions sur mesure
+    out_of_scope:
+      - Fixation des prix (couverte par la gestion de la tarification)
+      - Conditions de licence (couvertes par la gestion des licences de données et des droits d'accès)
+    source_hash: sha256-62104fee6b152828
+  BC-5460.50.10:
+    name: Composition des offres de données
+    description: |
+      Composition d'offres et de bouquets à partir de modules de contenu.
+    source_hash: sha256-0119eb8e5ada9981
+  BC-5460.50.20:
+    name: Définition des niveaux de produits
+    description: |
+      Définition des niveaux selon la profondeur, la fraîcheur et la couverture.
+    source_hash: sha256-94af37f3577d4611
+  BC-5460.50.30:
+    name: Spécification des extractions sur mesure
+    description: |
+      Spécification d'extractions propres à un client à partir des produits
+      standard.
+    source_hash: sha256-590b2d995ecdc234
+  BC-5460.60:
+    name: Essai et évaluation des produits
+    description: |
+      Prospects en mesure d'évaluer les produits de données rapidement et à des
+      conditions équitables.
+    in_scope:
+      - Jeux de données d'échantillon
+      - Essais et preuves de concept
+      - Suivi des résultats des essais
+    out_of_scope:
+      - Pipeline commercial et gestion des opportunités (couverts par la gestion des ventes)
+      - Conditions des licences d'évaluation (couvertes par la gestion des licences de données et des droits d'accès)
+    source_hash: sha256-7870a8826314026f
+  BC-5460.60.10:
+    name: Mise à disposition de jeux de données d'échantillon
+    description: |
+      Mise à disposition d'échantillons représentatifs du contenu des produits.
+    source_hash: sha256-3cf739010803e325
+  BC-5460.60.20:
+    name: Gestion des essais de produits
+    description: |
+      Mise en place et accompagnement des essais de produits à durée limitée.
+    source_hash: sha256-01f884558b1d6f35
+  BC-5460.60.30:
+    name: Suivi des résultats des essais
+    description: |
+      Suivi de l'utilisation et des résultats des essais pour éclairer les
+      décisions produits.
+    source_hash: sha256-f7477e353b8c8796
+  BC-5460.70:
+    name: Gestion des jeux de données ouverts
+    description: |
+      Jeux de données publiés en vue d'une réutilisation gratuite, y compris les
+      données relevant d'une mission de service public et les séries de données
+      de forte valeur, qui sont trouvables, documentés et réutilisables.
+    in_scope:
+      - Offre de séries de données de forte valeur
+      - Catalogage des jeux de données ouverts
+      - Retours des réutilisateurs
+    out_of_scope:
+      - Obligations légales de réutilisation et de redevances (couvertes par la gestion de la conformité réglementaire des services d'information)
+      - Attribution des licences ouvertes (couverte par la gestion des licences de données et des droits d'accès)
+    source_hash: sha256-58e284657adef69b
+  BC-5460.70.10:
+    name: Offre de séries de données de forte valeur
+    description: |
+      Définition et mise à jour des jeux de données proposés en tant que séries
+      de données de forte valeur ou de données relevant d'une mission de service
+      public.
+    source_hash: sha256-a181f4efe6c60fd5
+  BC-5460.70.20:
+    name: Catalogage des jeux de données ouverts
+    description: |
+      Description des jeux de données ouverts au moyen de métadonnées de
+      catalogue standard.
+    source_hash: sha256-6b04fda72890dbfe
+  BC-5460.70.30:
+    name: Gestion des retours des réutilisateurs
+    description: |
+      Collecte des retours des réutilisateurs de jeux de données ouverts et
+      réponse à ceux-ci.
+    source_hash: sha256-49d0db6eca5705f0
+  BC-5460.80:
+    name: Retrait des produits de données
+    description: |
+      Retrait ordonné des produits de données avec un préavis équitable et des
+      parcours de migration pour les clients.
+    in_scope:
+      - Planification de la fin de vie
+      - Migration des clients
+      - Décommissionnement des produits obsolètes
+    out_of_scope:
+      - Cessation des indices de référence (couverte par la gestion de l'administration des indices et des indices de référence)
+    source_hash: sha256-b2f75f253812f4a6
+  BC-5460.80.10:
+    name: Planification de la fin de vie des produits
+    description: |
+      Planification et annonce du retrait des produits.
+    source_hash: sha256-fc334c0a563122ad
+  BC-5460.80.20:
+    name: Accompagnement de la migration des clients
+    description: |
+      Accompagnement des clients qui migrent vers des produits de remplacement.
+    source_hash: sha256-1929f20533b5d54f
+  BC-5460.80.30:
+    name: Décommissionnement des produits obsolètes
+    description: |
+      Décommissionnement des produits retirés et de leurs livraisons.
+    source_hash: sha256-6f5c8a71eb272c4f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

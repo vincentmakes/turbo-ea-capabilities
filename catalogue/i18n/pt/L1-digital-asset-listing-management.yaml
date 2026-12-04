@@ -1,0 +1,181 @@
+locale: pt
+source: L1-digital-asset-listing-management.yaml
+entries:
+  BC-5810:
+    name: Gestão de listagem de ativos digitais
+    description: |
+      Governação dos tokens e redes que a empresa suporta para negociação, conversão ou custódia, para que os clientes fiquem expostos apenas a ativos que cumprem critérios jurídicos, técnicos e de integridade do mercado, e da sua remoção ordenada.
+    source_hash: sha256-811ca51857e1e750
+  BC-5810.10:
+    name: Governação da listagem
+    description: |
+      Política, critérios e fórum de decisão para o suporte de ativos digitais, com os conflitos de interesses geridos e divulgados.
+    in_scope:
+      - Política de listagem e critérios de admissão
+      - Comité de listagem
+      - Controlos de comissões de listagem e de conflitos de interesses
+    out_of_scope:
+      - Aprovação de novos produtos em moeda fiduciária (Gestão de produtos bancários)
+      - Regras de funcionamento da plataforma de negociação (Gestão de plataformas de negociação de ativos digitais)
+    source_hash: sha256-18ea746cad28e873
+  BC-5810.10.10:
+    name: Política e critérios de listagem
+    description: |
+      Política e critérios publicados para o suporte de um ativo digital.
+    source_hash: sha256-761ce335156b5a8d
+  BC-5810.10.20:
+    name: Governação do comité de listagem
+    description: |
+      Composição, mandato e registos do órgão que aprova e remove ativos.
+    source_hash: sha256-a54c50ab179f7021
+  BC-5810.10.30:
+    name: Controlos de conflitos na listagem
+    description: |
+      Identificação e mitigação de conflitos quando a empresa ou entidades afiliadas detêm ou emitem um ativo.
+    source_hash: sha256-2dd07d227d5292e0
+  BC-5810.10.40:
+    name: Governação das comissões de listagem
+    description: |
+      Política sobre as comissões recebidas dos emitentes e a sua divulgação.
+    source_hash: sha256-c7c89a04cfbda25a
+  BC-5810.20:
+    name: Diligência devida de tokens
+    description: |
+      Avaliação da natureza jurídica, do emitente, da economia, da documentação e dos riscos de integridade de um token candidato antes do seu suporte.
+    in_scope:
+      - Classificação jurídica e regulatória
+      - Avaliação do emitente e do projeto
+      - Análise da economia do token
+      - Análise do livro branco
+      - Avaliação da integridade do mercado
+    out_of_scope:
+      - Auditoria de contratos inteligentes e avaliação da segurança de protocolos (Gestão de risco de protocolos e contratos inteligentes)
+      - Exposição a crime financeiro dos fluxos do ativo (Gestão de crime financeiro em ativos digitais)
+    source_hash: sha256-48ab9b5337438d73
+  BC-5810.20.10:
+    name: Classificação jurídica de tokens
+    description: |
+      Determinação de se um token é um instrumento financeiro, moeda eletrónica, um token referenciado a ativos ou outro criptoativo.
+    source_hash: sha256-cdfb82e2a338d503
+  BC-5810.20.20:
+    name: Avaliação do emitente e do projeto
+    description: |
+      Avaliação do emitente, da equipa, da governação e do historial por detrás de um token.
+    source_hash: sha256-5a67a8b03476cc1c
+  BC-5810.20.30:
+    name: Avaliação da economia de tokens
+    description: |
+      Análise da oferta, distribuição, concentração e conceção de incentivos.
+    source_hash: sha256-d8c842f110f56f3b
+  BC-5810.20.40:
+    name: Análise do livro branco
+    description: |
+      Análise do documento de oferta quanto à completude, exatidão e divulgações obrigatórias.
+    source_hash: sha256-a9d23a569b6f5f5d
+  BC-5810.20.50:
+    name: Avaliação da integridade do mercado
+    description: |
+      Avaliação dos riscos de manipulação, liquidez e concentração nos mercados de um token.
+    source_hash: sha256-3109c00ad39aa768
+  BC-5810.30:
+    name: Admissão e integração de ativos
+    description: |
+      Decisão de admitir um token e verificações de prontidão que permitem que a negociação, a transferência e a custódia o suportem desde o primeiro dia.
+    in_scope:
+      - Decisão formal de admissão
+      - Prontidão da integração da rede
+      - Dados de referência e identificadores de tokens
+      - Aprovação da prontidão para lançamento
+    out_of_scope:
+      - Configuração de pares de negociação e livros de ordens (Gestão de plataformas de negociação de ativos digitais)
+      - Aprovisionamento de carteiras (Gestão de custódia de ativos digitais)
+    source_hash: sha256-9ad9838e9cd01104
+  BC-5810.30.10:
+    name: Registo da decisão de admissão
+    description: |
+      Decisão documentada e condições para a admissão de um token.
+    source_hash: sha256-5be64804cece4eed
+  BC-5810.30.20:
+    name: Prontidão da integração da rede
+    description: |
+      Confirmação de que a rede do token é suportada pelas capacidades de transferência, custódia e monitorização.
+    source_hash: sha256-c0111356694d55b2
+  BC-5810.30.30:
+    name: Dados de referência de tokens
+    description: |
+      Identificadores de referência, referências de contratos e atributos de cada token suportado.
+    source_hash: sha256-22afdb1e92c2f73e
+  BC-5810.30.40:
+    name: Prontidão para lançamento de ativos
+    description: |
+      Aprovação transversal de que um ativo admitido pode ser oferecido aos clientes.
+    source_hash: sha256-086e33a6619d58b2
+  BC-5810.40:
+    name: Monitorização de ativos listados
+    description: |
+      Revisão contínua dos ativos suportados, para que alterações de risco, eventos de rede ou do estatuto jurídico conduzam a decisões atempadas.
+    in_scope:
+      - Revisão periódica de ativos
+      - Decisões de suporte a forks, airdrops e migrações
+      - Alterações do estatuto regulatório
+      - Indicadores de saúde dos ativos
+    out_of_scope:
+      - Distribuição aos clientes dos direitos resultantes de forks e airdrops (Gestão de custódia de ativos digitais)
+      - Vigilância da plataforma de negociação (Gestão de plataformas de negociação de ativos digitais)
+    source_hash: sha256-74e7c9a8ef2a10c9
+  BC-5810.40.10:
+    name: Revisão periódica de ativos
+    description: |
+      Reavaliação programada de cada ativo suportado face aos critérios de listagem.
+    source_hash: sha256-620450a5baa43ef6
+  BC-5810.40.20:
+    name: Decisões de suporte a eventos de rede
+    description: |
+      Decisões sobre se devem ser suportados forks, airdrops e migrações de tokens.
+    source_hash: sha256-dde979180abf205a
+  BC-5810.40.30:
+    name: Acompanhamento do estatuto regulatório
+    description: |
+      Acompanhamento de alterações na classificação jurídica ou na autorização de um ativo.
+    source_hash: sha256-699e070db100286e
+  BC-5810.40.40:
+    name: Indicadores de saúde dos ativos
+    description: |
+      Indicadores de liquidez, atividade de desenvolvimento e incidentes de segurança por ativo.
+    source_hash: sha256-a796f94d876750ab
+  BC-5810.50:
+    name: Retirada de listagem e descontinuação de ativos
+    description: |
+      Remoção ordenada do suporte a um ativo, com aviso prévio adequado e uma via para os clientes saírem das suas detenções.
+    in_scope:
+      - Decisões de retirada de listagem
+      - Prazos de aviso aos clientes
+      - Transição para modo apenas de levantamento
+      - Resolução de saldos residuais
+    out_of_scope:
+      - Encerramento de contas (Gestão de clientes de ativos digitais)
+      - Suspensões por perturbação do mercado (Gestão de plataformas de negociação de ativos digitais)
+    source_hash: sha256-61a27ac606478510
+  BC-5810.50.10:
+    name: Governação das decisões de retirada de listagem
+    description: |
+      Critérios e aprovação para a remoção do suporte a um ativo.
+    source_hash: sha256-dbb296103e95b82b
+  BC-5810.50.20:
+    name: Aviso aos clientes sobre retirada de listagem
+    description: |
+      Aviso antecipado aos clientes da retirada de listagem e das opções ao seu dispor.
+    source_hash: sha256-c8a2c57a6afc9c17
+  BC-5810.50.30:
+    name: Transição para modo apenas de levantamento
+    description: |
+      Transição de um ativo retirado da listagem para suporte apenas a levantamentos.
+    source_hash: sha256-48540575069c2556
+  BC-5810.50.40:
+    name: Resolução de saldos residuais
+    description: |
+      Conversão ou devolução dos saldos remanescentes após o período de saída.
+    source_hash: sha256-e0104d1993f1291f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

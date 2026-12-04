@@ -1,0 +1,224 @@
+locale: es
+source: L1-digital-asset-financial-crime-management.yaml
+entries:
+  BC-5920:
+    name: Gestión de delitos financieros con activos digitales
+    description: |
+      Prevención y detección del blanqueo de capitales, la financiación del terrorismo, la
+      elusión de sanciones y el fraude a través de servicios de activos digitales: analítica de
+      riesgo de direcciones y transacciones, intercambio de información de la regla de viaje
+      (Travel Rule), prevención del fraude, congelación y cooperación con las fuerzas del orden,
+      e investigaciones y comunicación.
+    source_hash: sha256-2ca138efc57a8a82
+  BC-5920.10:
+    name: Monitorización de transacciones en blockchain
+    description: |
+      Analítica de riesgo de los flujos en cadena hacia y desde las direcciones de la empresa.
+    in_scope:
+      - "Puntuación de riesgo de direcciones"
+      - "Exposición a fuentes ilícitas"
+      - "Tipologías en cadena"
+      - "Triaje de alertas"
+    out_of_scope:
+      - "Monitorización de transacciones en moneda fiduciaria (Gestión de delitos financieros)"
+      - "Supervisión del abuso de mercado (Gestión de plataformas de negociación de activos digitales)"
+    source_hash: sha256-2a784b203461202b
+  BC-5920.10.10:
+    name: Puntuación de riesgo de direcciones
+    description: |
+      Puntuaciones de riesgo de las direcciones y agrupaciones de direcciones de las
+      contrapartes.
+    source_hash: sha256-92eaf13f777fa29d
+  BC-5920.10.20:
+    name: Detección de exposición ilícita
+    description: |
+      Detección de la exposición directa e indirecta a fuentes ilícitas.
+    source_hash: sha256-ec2bea29a1524d85
+  BC-5920.10.30:
+    name: Diseño de tipologías en cadena
+    description: |
+      Diseño de escenarios de detección para las tipologías de blanqueo con activos digitales.
+    source_hash: sha256-34e5b3fb04a95bfe
+  BC-5920.10.40:
+    name: Triaje de alertas en cadena
+    description: |
+      Priorización y resolución de las alertas de monitorización en cadena.
+    source_hash: sha256-16be1b96cae5e5d8
+  BC-5920.20:
+    name: Verificación de sanciones de direcciones
+    description: |
+      Prevención de transferencias hacia o desde direcciones y entidades sancionadas.
+    in_scope:
+      - "Listas de direcciones sancionadas"
+      - "Verificación previa a la transferencia"
+      - "Exposición indirecta a sanciones"
+      - "Resolución de coincidencias"
+    out_of_scope:
+      - "Filtrado de nombres de clientes (Gestión de clientes de activos digitales)"
+      - "Verificación de sanciones bancaria (Gestión de delitos financieros)"
+    source_hash: sha256-b840e8b87f7a33d2
+  BC-5920.20.10:
+    name: Listas de direcciones sancionadas
+    description: |
+      Mantenimiento de las listas de direcciones sancionadas.
+    source_hash: sha256-d373bd0e9a304a16
+  BC-5920.20.20:
+    name: Verificación de direcciones previa a la transferencia
+    description: |
+      Verificación de las direcciones de destino y de origen antes de la liberación o el abono.
+    source_hash: sha256-b419505ff48f90d4
+  BC-5920.20.30:
+    name: Exposición indirecta a sanciones
+    description: |
+      Evaluación de la exposición a partes sancionadas a través de intermediarios.
+    source_hash: sha256-bf9357cb008693f9
+  BC-5920.20.40:
+    name: Resolución de coincidencias de sanciones de direcciones
+    description: |
+      Investigación y decisión sobre las coincidencias de sanciones de direcciones.
+    source_hash: sha256-d314691df020fe0b
+  BC-5920.30:
+    name: Cumplimiento de la regla de viaje
+    description: |
+      Intercambio de la información del ordenante y del beneficiario con otros proveedores de
+      servicios en las transferencias de activos digitales.
+    in_scope:
+      - "Identificación y diligencia debida de los proveedores de contraparte"
+      - "Intercambio de datos del ordenante y del beneficiario"
+      - "Transferencias en las que intervienen direcciones autoalojadas"
+      - "Subsanación de información faltante"
+    out_of_scope:
+      - "Mensajería de transferencias bancarias (Gestión de pagos y tarjetas)"
+      - "Prueba de control de direcciones autoalojadas (Gestión de clientes de activos digitales)"
+    source_hash: sha256-4334cb00d000c974
+  BC-5920.30.10:
+    name: Identificación del proveedor de contraparte
+    description: |
+      Identificación del proveedor de servicios situado al otro lado de una transferencia.
+    source_hash: sha256-6f1ecf13c228b3fd
+  BC-5920.30.20:
+    name: Diligencia debida del proveedor de contraparte
+    description: |
+      Diligencia debida sobre los proveedores de contraparte antes de intercambiar datos.
+    source_hash: sha256-3807a55f2964796d
+  BC-5920.30.30:
+    name: Intercambio de datos del ordenante y del beneficiario
+    description: |
+      Transmisión y recepción de la información obligatoria de las transferencias.
+    source_hash: sha256-53a14596e03616e1
+  BC-5920.30.40:
+    name: Controles de transferencias autoalojadas
+    description: |
+      Controles adicionales para las transferencias hacia o desde direcciones autoalojadas.
+    source_hash: sha256-d29c533665ddff94
+  BC-5920.30.50:
+    name: Subsanación de información faltante
+    description: |
+      Actuaciones cuando la información obligatoria de la transferencia falta o está
+      incompleta.
+    source_hash: sha256-76e27b3d5c146f21
+  BC-5920.40:
+    name: Prevención del fraude con activos digitales
+    description: |
+      Protección de los clientes y de la empresa frente al fraude propio de las cuentas y
+      transferencias de activos digitales.
+    in_scope:
+      - "Usurpación de cuentas"
+      - "Retiradas inducidas por estafas"
+      - "Envenenamiento de direcciones"
+      - "Recuperación de pérdidas por fraude"
+    out_of_scope:
+      - "Fraude con tarjetas y pagos (Gestión de pagos y tarjetas)"
+      - "Seguridad de identidades y accesos de la empresa (Gestión de ciberseguridad)"
+    source_hash: sha256-fb854aebc1177000
+  BC-5920.40.10:
+    name: Prevención de la usurpación de cuentas de clientes
+    description: |
+      Detección y prevención del acceso no autorizado a las cuentas.
+    source_hash: sha256-347b9ce557512f56
+  BC-5920.40.20:
+    name: Intervención en retiradas por estafas
+    description: |
+      Intervención en las retiradas probablemente inducidas por estafas.
+    source_hash: sha256-c6d096bb301ec52a
+  BC-5920.40.30:
+    name: Detección del envenenamiento de direcciones
+    description: |
+      Detección de direcciones similares insertadas para desviar transferencias.
+    source_hash: sha256-6f6d3584ba90f2e7
+  BC-5920.40.40:
+    name: Recuperación de pérdidas por fraude
+    description: |
+      Decisiones de recuperación y reembolso de las pérdidas por fraude.
+    source_hash: sha256-2483cf541d9fa78d
+  BC-5920.50:
+    name: Congelación de activos y fuerzas del orden
+    description: |
+      Inmovilización de activos digitales y cooperación con las autoridades en incautaciones y
+      requerimientos.
+    in_scope:
+      - "Congelación de activos de clientes"
+      - "Congelación de tokens por el emisor"
+      - "Cumplimiento de órdenes de incautación"
+      - "Requerimientos de las fuerzas del orden"
+    out_of_scope:
+      - "Decisiones de negocio de pausar un token (Gestión de emisión y ciclo de vida de tokens)"
+      - "Gestión de litigios (Gestión jurídica)"
+    source_hash: sha256-bf953440cada26ba
+  BC-5920.50.10:
+    name: Congelación de activos de clientes
+    description: |
+      Congelación de los saldos de clientes por motivos legales o de riesgo.
+    source_hash: sha256-284f447b727a1397
+  BC-5920.50.20:
+    name: Congelación de tokens por el emisor
+    description: |
+      Congelación de tokens a nivel de contrato por parte de un emisor.
+    source_hash: sha256-4aead3ee57bb36ff
+  BC-5920.50.30:
+    name: Cumplimiento de órdenes de incautación
+    description: |
+      Transferencia de los activos incautados a las autoridades en virtud de órdenes judiciales.
+    source_hash: sha256-3b596dafa0c213a8
+  BC-5920.50.40:
+    name: Requerimientos de las fuerzas del orden sobre activos digitales
+    description: |
+      Respuesta a las solicitudes de información y asistencia de las autoridades.
+    source_hash: sha256-0a31e1bd2ef40f34
+  BC-5920.60:
+    name: Investigación y comunicación de delitos financieros
+    description: |
+      Investigación de presuntos delitos financieros y comunicación a las autoridades.
+    in_scope:
+      - "Rastreo de fondos entre cadenas"
+      - "Investigación de casos"
+      - "Comunicaciones de operaciones sospechosas"
+      - "Intercambio de inteligencia sobre tipologías"
+    out_of_scope:
+      - "Comunicación bancaria de actividades sospechosas (Gestión de delitos financieros)"
+      - "Comunicación del abuso de mercado (Gestión de plataformas de negociación de activos digitales)"
+    source_hash: sha256-a4780a84c22c99b7
+  BC-5920.60.10:
+    name: Rastreo de fondos entre cadenas
+    description: |
+      Rastreo de fondos entre direcciones, redes y servicios.
+    source_hash: sha256-556c0146679724c8
+  BC-5920.60.20:
+    name: Investigación de casos de delitos financieros
+    description: |
+      Investigación y documentación de los casos de delitos financieros.
+    source_hash: sha256-eaf5b1f0886189c9
+  BC-5920.60.30:
+    name: Comunicación de operaciones sospechosas
+    description: |
+      Presentación de comunicaciones de operaciones sospechosas ante las unidades de
+      inteligencia financiera.
+    source_hash: sha256-575ce263f5ed1955
+  BC-5920.60.40:
+    name: Intercambio de inteligencia sobre tipologías
+    description: |
+      Intercambio de tipologías e indicadores con entidades homólogas y autoridades.
+    source_hash: sha256-20133d2e6c8efa01
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

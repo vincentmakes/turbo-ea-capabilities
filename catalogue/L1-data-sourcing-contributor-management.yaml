@@ -1,0 +1,296 @@
+# Data Sourcing & Contributor Management
+id: BC-5400
+name: "Data Sourcing & Contributor Management"
+level: 1
+industry: Data & Information Services
+description: |
+  Secured, rights-cleared supply of third-party data inputs for the provider's
+  products, from commercial sources, data contributors, credit data
+  furnishers, and public records, with contributor obligations and source
+  rights tracked through to outbound use.
+references:
+  - https://www.worldbank.org/en/topic/financialsector/publication/general-principles-for-credit-reporting
+  - https://www.cdiaonline.org/resources/furnishers-of-data-overview/metro2-information/
+  - https://fisd.net/best-practices-recommendations/
+  - https://www.w3.org/TR/prov-overview/
+  - https://eur-lex.europa.eu/eli/dir/2019/1024/oj
+children:
+  - id: BC-5400.10
+    name: Source Coverage Planning
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Assurance that the provider's portfolio of external data sources covers
+      the universe, geography, history, and timeliness its products promise.
+    in_scope:
+      - Source landscape and alternatives assessment
+      - Coverage gap identification against product commitments
+      - Single-source dependency reduction
+    out_of_scope:
+      - Product coverage definition (covered under Commercial Data Product Management)
+      - Provider-owned observation and survey collection (covered under Primary Data Collection Management)
+    children:
+      - id: BC-5400.10.10
+        name: Source Landscape Assessment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assessment of available external sources for a data domain by
+          coverage, quality, cost, and rights.
+        children: []
+      - id: BC-5400.10.20
+        name: Coverage Gap Analysis
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Identification of gaps between source coverage and the coverage
+          promised by data products.
+        children: []
+      - id: BC-5400.10.30
+        name: Source Dependency Planning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Planning of alternative and back-up sources to reduce reliance on
+          any single supplier of input data.
+        children: []
+  - id: BC-5400.20
+    name: Commercial Source Agreement Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Contracting and commercial administration of data obtained from
+      commercial suppliers and trading venues for use in the provider's
+      products.
+    in_scope:
+      - Inbound data agreement negotiation and renewal
+      - Source fee and royalty administration
+      - Usage reporting owed to upstream sources
+    out_of_scope:
+      - General purchasing of goods and services (covered under Procurement Management)
+      - Supplier performance and risk outside data inputs (covered under Supplier Management)
+      - Patent and trademark in-licensing (covered under Intellectual Property Management)
+    children:
+      - id: BC-5400.20.10
+        name: Source Agreement Negotiation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Negotiation of inbound data agreements, permitted uses, and
+          commercial terms with data suppliers and trading venues.
+        children: []
+      - id: BC-5400.20.20
+        name: Source Fee Administration
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Calculation, validation, and settlement of fees and royalties owed
+          to upstream data sources.
+        children: []
+      - id: BC-5400.20.30
+        name: Upstream Usage Reporting
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Reporting of the provider's own use and redistribution of source
+          data back to upstream sources as contracts require.
+        children: []
+      - id: BC-5400.20.40
+        name: Source Agreement Exit
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Orderly termination of inbound agreements, including content purge
+          and transition to replacement sources.
+        children: []
+  - id: BC-5400.30
+    name: Data Contributor Programme Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      A healthy network of organisations that contribute data voluntarily or
+      on a reciprocal basis, such as price, transaction, and trade-payment
+      contributors.
+    in_scope:
+      - Contributor recruitment and onboarding
+      - Reciprocal give-to-get arrangements
+      - Contributor submission performance
+    out_of_scope:
+      - Benchmark submitters under a benchmark regulation (covered under Index & Benchmark Administration Management)
+      - Consumer credit data furnishers (covered under Data Furnisher Management)
+    children:
+      - id: BC-5400.30.10
+        name: "Contributor Recruitment & Onboarding"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Recruitment, agreement, and technical onboarding of new data
+          contributors.
+        children: []
+      - id: BC-5400.30.20
+        name: Reciprocal Access Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Design and administration of give-to-get arrangements that grant
+          contributors access in return for their data.
+        children: []
+      - id: BC-5400.30.30
+        name: Contributor Submission Monitoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Monitoring of contributor submission completeness, timeliness, and
+          consistency.
+        children: []
+      - id: BC-5400.30.40
+        name: Contributor Confidentiality Safeguards
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Protection of contributor identity and submitted data in line with
+          contributor agreements.
+        children: []
+  - id: BC-5400.40
+    name: Data Furnisher Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Accurate, complete, and regularly refreshed credit and payment data from
+      furnishers such as lenders, utilities, and trade creditors.
+    in_scope:
+      - Furnisher accreditation and permissioning
+      - Standard reporting format conformance
+      - Furnisher data accuracy assurance
+    out_of_scope:
+      - Consumer dispute reinvestigation (covered under Information Services Regulatory Compliance Management)
+      - Lender-side credit reporting obligations (covered under Credit & Lending Management)
+    children:
+      - id: BC-5400.40.10
+        name: Furnisher Accreditation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Vetting and approval of organisations wishing to furnish credit or
+          payment data.
+        children: []
+      - id: BC-5400.40.20
+        name: Furnisher Format Conformance
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assurance that furnisher files conform to the agreed industry
+          reporting format.
+        children: []
+      - id: BC-5400.40.30
+        name: Furnisher Accuracy Assurance
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Measurement and feedback of furnisher data accuracy and
+          completeness.
+        children: []
+      - id: BC-5400.40.40
+        name: Furnisher Relationship Oversight
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Ongoing oversight of furnisher obligations, onboarding changes, and
+          exits.
+        children: []
+  - id: BC-5400.50
+    name: Public Record Sourcing
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Timely, lawful acquisition of information published by public bodies,
+      including company registers, courts, land and property records, official
+      gazettes, and open government datasets.
+    in_scope:
+      - Public register access arrangements
+      - Court and insolvency record acquisition
+      - Official publication and open dataset monitoring
+    out_of_scope:
+      - The provider's own duties as a public-sector publisher (covered under Information Services Regulatory Compliance Management)
+      - Regulatory horizon scanning for the enterprise (covered under Compliance Management)
+    children:
+      - id: BC-5400.50.10
+        name: Public Register Access
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Arrangements for bulk or on-demand access to company, property, and
+          other public registers.
+        children: []
+      - id: BC-5400.50.20
+        name: "Court & Insolvency Records"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Acquisition of court judgments, filings, and insolvency notices
+          relevant to data products.
+        children: []
+      - id: BC-5400.50.30
+        name: Official Gazette Monitoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Monitoring of official gazettes and notices for events that change
+          product content.
+        children: []
+      - id: BC-5400.50.40
+        name: Open Government Dataset Intake
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Identification and intake of open government datasets under their
+          published re-use terms.
+        children: []
+  - id: BC-5400.60
+    name: "Source Rights & Provenance Management"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Knowledge, for every input, of where it came from and what the provider
+      may do with it, so that downstream products respect upstream rights.
+    in_scope:
+      - Inbound rights register
+      - Permitted-use flow-down to products and licences
+      - Source attribution obligations
+    out_of_scope:
+      - Outbound licence policy (covered under Data Licensing & Entitlement Management)
+      - Record-level lineage within production (covered under Data Content Operations Management)
+      - Enterprise data cataloguing and lineage (covered under Information & Data Management)
+    children:
+      - id: BC-5400.60.10
+        name: Inbound Rights Register
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Register of the rights, restrictions, and expiry dates attached to
+          each data source.
+        children: []
+      - id: BC-5400.60.20
+        name: Permitted Use Flow-Down
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Translation of source restrictions into constraints on products,
+          delivery, and client licences.
+        children: []
+      - id: BC-5400.60.30
+        name: Source Attribution Compliance
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Fulfilment of attribution and notice obligations owed to data
+          sources.
+        children: []
+      - id: BC-5400.60.40
+        name: Source Provenance Attestation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Evidence of the origin and lawful acquisition of source data for
+          clients and regulators.
+        children: []

@@ -1,0 +1,255 @@
+# Digital Asset Margin & Lending Management
+id: BC-5840
+name: "Digital Asset Margin & Lending Management"
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Provision of leverage and credit against digital-asset collateral: margin
+  trading, automated liquidation, collateralised lending and borrowing, and
+  the default resources that absorb shortfalls.
+references:
+  - https://www.iosco.org/library/pubdocs/pdf/IOSCOPD747.pdf
+  - https://www.fsb.org/work-of-the-fsb/policy-development/additional-policy-areas/crypto-assets-and-global-stablecoins/
+  - https://www.bis.org/press/p240703.htm
+children:
+  - id: BC-5840.10
+    name: Margin Account Management
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Terms and requirements under which clients hold leveraged digital-asset
+      positions.
+    in_scope:
+      - Initial and maintenance margin
+      - Leverage limits
+      - Cross and isolated margin modes
+      - Margin call notification
+    out_of_scope:
+      - Clearing-house margin (Capital Markets Operations Management)
+      - Client eligibility for leverage (Digital Asset Client Management)
+    children:
+      - id: BC-5840.10.10
+        name: Margin Model Calibration
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Calibration of initial and maintenance margin requirements.
+        children: []
+      - id: BC-5840.10.20
+        name: Leverage Limit Setting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Maximum leverage by product, asset and client category.
+        children: []
+      - id: BC-5840.10.30
+        name: "Cross & Isolated Margin"
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Rules for sharing or ring-fencing collateral across positions.
+        children: []
+      - id: BC-5840.10.40
+        name: Margin Call Notification
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Timely notice to clients approaching margin thresholds.
+        children: []
+  - id: BC-5840.20
+    name: "Collateral Valuation & Haircuts"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Eligibility, valuation and haircuts of digital-asset and fiat
+      collateral.
+    in_scope:
+      - Eligible collateral schedule
+      - Haircuts
+      - Concentration limits
+      - Collateral price sources
+    out_of_scope:
+      - Venue data publication (Digital Asset Trading Platform Management)
+      - Bank collateral optimisation (Capital Markets Operations Management)
+    children:
+      - id: BC-5840.20.10
+        name: Eligible Collateral Schedule
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          List of assets accepted as collateral and their conditions.
+        children: []
+      - id: BC-5840.20.20
+        name: Collateral Haircut Calibration
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Haircuts reflecting volatility and liquidity of each collateral
+          asset.
+        children: []
+      - id: BC-5840.20.30
+        name: Collateral Concentration Limits
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Limits on reliance on any single collateral asset.
+        children: []
+      - id: BC-5840.20.40
+        name: Collateral Price Sourcing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Robust reference prices used to value collateral.
+        children: []
+  - id: BC-5840.30
+    name: "Liquidation & Default Management"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Close-out of under-collateralised positions and allocation of resulting
+      losses.
+    in_scope:
+      - Liquidation thresholds
+      - Position liquidation
+      - Auto-deleveraging
+      - Insurance funds
+      - Loss socialisation
+    out_of_scope:
+      - Trading halts (Digital Asset Trading Platform Management)
+      - Enterprise credit collections (Financial Management)
+    children:
+      - id: BC-5840.30.10
+        name: Liquidation Threshold Monitoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Continuous monitoring of positions against liquidation thresholds.
+        children: []
+      - id: BC-5840.30.20
+        name: Position Liquidation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Orderly close-out of positions that breach maintenance requirements.
+        children: []
+      - id: BC-5840.30.30
+        name: Auto-Deleveraging Governance
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Rules for reducing opposing positions when default resources are
+          exhausted.
+        children: []
+      - id: BC-5840.30.40
+        name: Insurance Fund Management
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Funding, use and disclosure of the default insurance fund.
+        children: []
+      - id: BC-5840.30.50
+        name: Loss Socialisation Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Policy for allocating residual losses among participants.
+        children: []
+  - id: BC-5840.40
+    name: Digital Asset Lending
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Lending and borrowing of digital assets and fiat secured by digital-
+      asset collateral.
+    in_scope:
+      - Crypto-collateralised loans to clients
+      - Borrowing of client assets under lending programmes
+      - Institutional digital-asset lending
+      - Rehypothecation consent
+    out_of_scope:
+      - "Fiat credit underwriting (Credit & Lending Management)"
+      - Securities lending (Capital Markets Operations Management)
+      - Staking programmes (Digital Asset Staking Management)
+    children:
+      - id: BC-5840.40.10
+        name: Crypto-Collateralised Loan Origination
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Origination of loans secured by digital-asset collateral.
+        children: []
+      - id: BC-5840.40.20
+        name: Loan Collateral Monitoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Monitoring of loan-to-value and collateral top-ups over the loan
+          term.
+        children: []
+      - id: BC-5840.40.30
+        name: Institutional Asset Borrowing
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Borrowing of digital assets from institutional lenders.
+        children: []
+      - id: BC-5840.40.40
+        name: Client Lending Programme
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Programmes under which clients lend their assets to the firm or
+          others.
+        children: []
+      - id: BC-5840.40.50
+        name: Rehypothecation Consent
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Client consent and limits for re-use of pledged assets.
+        children: []
+  - id: BC-5840.50
+    name: "Credit Exposure & Limits"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Measurement and limitation of credit exposure to digital-asset
+      counterparties and clients.
+    in_scope:
+      - Counterparty credit assessment
+      - Credit lines
+      - Exposure aggregation
+      - Limit breach escalation
+    out_of_scope:
+      - Bank counterparty credit risk (Banking Risk Management)
+      - Enterprise risk appetite (Enterprise Risk Management)
+    children:
+      - id: BC-5840.50.10
+        name: Counterparty Credit Assessment
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Assessment of creditworthiness of institutional clients and
+          counterparties.
+        children: []
+      - id: BC-5840.50.20
+        name: Credit Line Administration
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Approval and maintenance of credit lines and pre-funding waivers.
+        children: []
+      - id: BC-5840.50.30
+        name: Exposure Aggregation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Aggregation of exposure across venues, products and legal entities.
+        children: []
+      - id: BC-5840.50.40
+        name: Limit Breach Escalation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Escalation and remediation of credit limit breaches.
+        children: []

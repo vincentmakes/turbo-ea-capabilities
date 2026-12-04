@@ -1,0 +1,229 @@
+locale: fr
+source: L1-ai-model-inference-operations-management.yaml
+entries:
+  BC-5260:
+    name: Gestion des opérations d'inférence des modèles d'IA
+    description: |
+      Exploitation des modèles publiés en tant que service d'inférence de production, offrant la capacité, la latence, le débit, la disponibilité et l'efficience économique dont dépendent les clients et les produits.
+    source_hash: sha256-83f50ec6393b69a5
+  BC-5260.10:
+    name: Gestion de la capacité d'inférence
+    description: |
+      Capacité d'inférence pour chaque modèle, région et type de déploiement, qui suit le rythme de la demande.
+    in_scope:
+      - Prévision de la demande d'inférence
+      - Provisionnement de la capacité par modèle
+      - Politique de mise à l'échelle automatique
+      - Capacité d'inférence régionale
+    out_of_scope:
+      - Allocation du parc entre recherche, entraînement et inférence (relève de la Gestion de l'infrastructure de calcul pour l'IA)
+    source_hash: sha256-ad739aa5fea646fe
+  BC-5260.10.10:
+    name: Prévision de la demande d'inférence
+    description: |
+      Prévision de la demande en requêtes et en jetons par modèle, niveau de clientèle et région.
+    source_hash: sha256-fd910a56ab9aad85
+  BC-5260.10.20:
+    name: Provisionnement de la capacité des modèles
+    description: |
+      Provisionnement de la capacité d'inférence pour chaque modèle et chaque version.
+    source_hash: sha256-073f18f54d406d39
+  BC-5260.10.30:
+    name: Politique de mise à l'échelle automatique de l'inférence
+    description: |
+      Règles d'ajustement de la capacité d'inférence en fonction de la demande.
+    source_hash: sha256-85f51fafc06c2815
+  BC-5260.10.40:
+    name: Capacité d'inférence régionale
+    description: |
+      Répartition de la capacité d'inférence entre les régions pour répondre aux besoins de latence et de résidence des données.
+    source_hash: sha256-aa9d24428c4a1e07
+  BC-5260.20:
+    name: Ingénierie du service des modèles
+    description: |
+      Exécution efficace et correcte des modèles en production, packagés pour la plateforme d'inférence.
+    in_scope:
+      - Environnement d'exécution d'inférence
+      - Optimisation du débit
+      - Mise en cache du contexte
+      - Packaging pour le déploiement
+    out_of_scope:
+      - Compression hors ligne des modèles (relève de la Gestion du développement des modèles d'IA)
+      - Ingénierie générique des versions (relève de la Gestion des versions et du déploiement logiciel)
+    source_hash: sha256-ddacc3c3f3115109
+  BC-5260.20.10:
+    name: Gestion de l'environnement d'exécution d'inférence
+    description: |
+      Maintenance de l'environnement d'exécution qui fait tourner les modèles en production.
+    source_hash: sha256-e813a07a4f4391bd
+  BC-5260.20.20:
+    name: Optimisation du débit d'inférence
+    description: |
+      Augmentation du nombre de jetons servis par accélérateur sans perte de qualité.
+    source_hash: sha256-8c9e863a4323f4e3
+  BC-5260.20.30:
+    name: Gestion du cache de contexte
+    description: |
+      Réutilisation du contexte calculé d'une requête à l'autre pour réduire la latence et les coûts.
+    source_hash: sha256-b6ed6c057cbef264
+  BC-5260.20.40:
+    name: Packaging des modèles pour le déploiement
+    description: |
+      Packaging des modèles publiés en artefacts d'inférence déployables.
+    source_hash: sha256-adfcfbf337918c8b
+  BC-5260.30:
+    name: Gestion du trafic d'inférence
+    description: |
+      Routage et admission des requêtes afin que chacune atteigne le bon modèle et la bonne région et que la capacité soit partagée selon le niveau de clientèle et la priorité.
+    in_scope:
+      - Routage des requêtes
+      - Application des limites de débit
+      - Niveaux de priorité
+      - Délestage de charge
+    out_of_scope:
+      - Définition commerciale des niveaux et des limites (relève de la Gestion de l'offre de services d'IA)
+      - Clés API et identifiants des développeurs (relève de la Gestion de la plateforme développeur et de l'écosystème API)
+    source_hash: sha256-1400aab743cc0086
+  BC-5260.30.10:
+    name: Routage des requêtes vers les modèles
+    description: |
+      Routage des requêtes entre les modèles, les versions et les régions.
+    source_hash: sha256-c96243a3029a2eb8
+  BC-5260.30.20:
+    name: Application des limites de débit
+    description: |
+      Application des limites de requêtes et de jetons par client et par niveau.
+    source_hash: sha256-86983688b99e3f57
+  BC-5260.30.30:
+    name: Gestion des priorités de trafic
+    description: |
+      Priorisation des classes de trafic lorsque la capacité est contrainte.
+    source_hash: sha256-b694fa01234ce6f3
+  BC-5260.30.40:
+    name: Gestion du délestage de charge
+    description: |
+      Rejet contrôlé de la charge excédentaire afin de préserver la santé globale du service.
+    source_hash: sha256-ed190efc319ec8b5
+  BC-5260.40:
+    name: Gestion de la fiabilité de l'inférence
+    description: |
+      Service d'inférence fiable qui atteint ses objectifs, déploie les changements de modèles en toute sécurité et se rétablit rapidement après une défaillance.
+    in_scope:
+      - Objectifs de niveau de service de l'inférence
+      - Déploiement des modèles en inférence
+      - Basculement
+      - Réponse aux incidents d'inférence
+    out_of_scope:
+      - Pratique générique de SRE et d'observabilité (relève de la Gestion des opérations de la plateforme SaaS)
+      - Incidents de sûreté (relève de la Gestion de la sûreté et de l'alignement de l'IA)
+    source_hash: sha256-71d9ea8fd694535d
+  BC-5260.40.10:
+    name: Objectifs de niveau de service de l'inférence
+    description: |
+      Définition et suivi des objectifs de disponibilité et de latence de l'inférence.
+    source_hash: sha256-b6d9e39e1ee677f2
+  BC-5260.40.20:
+    name: Gestion du déploiement des modèles
+    description: |
+      Déploiement progressif et retour arrière des versions de modèles en inférence.
+    source_hash: sha256-679337332d8d0365
+  BC-5260.40.30:
+    name: Gestion du basculement de l'inférence
+    description: |
+      Basculement du trafic entre clusters et régions en cas de perturbation.
+    source_hash: sha256-31add75c98566eca
+  BC-5260.40.40:
+    name: Réponse aux incidents d'inférence
+    description: |
+      Réponse aux incidents du service d'inférence et rétablissement après ceux-ci.
+    source_hash: sha256-16f751fe641ae3b8
+  BC-5260.50:
+    name: Surveillance de la qualité de l'inférence
+    description: |
+      Assurance que les sorties servies correspondent à la qualité du modèle publié et ne régressent pas en production.
+    in_scope:
+      - Vérification de l'exactitude du service
+      - Surveillance de la qualité des sorties
+      - Détection des régressions
+    out_of_scope:
+      - Évaluation avant publication (relève de la Gestion de l'évaluation des modèles d'IA)
+      - Détection des usages abusifs (relève de la Gestion de la politique d'utilisation et des usages abusifs de l'IA)
+    source_hash: sha256-3c871559af85df8b
+  BC-5260.50.10:
+    name: Vérification de l'exactitude du service
+    description: |
+      Vérification que l'inférence en production reproduit les sorties du modèle de référence.
+    source_hash: sha256-5c9b57144d3a7486
+  BC-5260.50.20:
+    name: Surveillance de la qualité des sorties
+    description: |
+      Surveillance dans le temps des signaux de qualité des sorties en production.
+    source_hash: sha256-9bda109dd0be3bc5
+  BC-5260.50.30:
+    name: Détection des régressions d'inférence
+    description: |
+      Détection des régressions de qualité introduites par des modifications du service d'inférence.
+    source_hash: sha256-f149ab2968f94a31
+  BC-5260.60:
+    name: Efficience économique de l'inférence
+    description: |
+      Coût d'inférence par unité de sortie qui garantit la viabilité économique des offres du fournisseur.
+    in_scope:
+      - Coût par jeton
+      - Utilisation des ressources d'inférence
+      - Programme d'efficience de l'inférence
+    out_of_scope:
+      - Fixation des prix (relève de la Gestion de la tarification et de la Gestion de l'offre de services d'IA)
+      - Facturation (relève de la Gestion de la facturation et des revenus d'abonnement)
+    source_hash: sha256-1980622b1431c9df
+  BC-5260.60.10:
+    name: Gestion du coût par jeton
+    description: |
+      Mesure et gestion du coût d'inférence par jeton par modèle et par déploiement.
+    source_hash: sha256-d28420ccdd80c025
+  BC-5260.60.20:
+    name: Gestion de l'utilisation des ressources d'inférence
+    description: |
+      Gestion de l'utilisation des accélérateurs dans les clusters d'inférence.
+    source_hash: sha256-dd100e4447e9e428
+  BC-5260.60.30:
+    name: Programme d'efficience de l'inférence
+    description: |
+      Portefeuille d'améliorations qui réduisent le coût d'inférence.
+    source_hash: sha256-1ab78ec902706630
+  BC-5260.70:
+    name: Environnements de déploiement de l'inférence
+    description: |
+      Exploitation des modèles dans chaque environnement proposé par le fournisseur, de l'inférence mutualisée multi-tenant aux déploiements dédiés, hébergés par des partenaires et soumis à des exigences de résidence.
+    in_scope:
+      - Environnement d'inférence mutualisé
+      - Environnements à capacité dédiée
+      - Déploiements dans les clouds partenaires
+      - Résidence des données d'inférence
+    out_of_scope:
+      - Conception contractuelle des offres de déploiement (relève de la Gestion de l'offre de services d'IA)
+      - Configuration des tenants des applications SaaS (relève de la Gestion des tenants SaaS)
+    source_hash: sha256-eb2e3b20890ec962
+  BC-5260.70.10:
+    name: Environnement d'inférence mutualisé
+    description: |
+      Exploitation de l'environnement d'inférence multi-tenant.
+    source_hash: sha256-69812fd624e0d27f
+  BC-5260.70.20:
+    name: Environnements à capacité dédiée
+    description: |
+      Exploitation de la capacité réservée à des clients individuels.
+    source_hash: sha256-36e163c872eb0568
+  BC-5260.70.30:
+    name: Exploitation des déploiements dans les clouds partenaires
+    description: |
+      Exploitation des modèles hébergés sur les plateformes cloud des partenaires.
+    source_hash: sha256-849712144fe78c7b
+  BC-5260.70.40:
+    name: Résidence des données d'inférence
+    description: |
+      Maintien du traitement d'inférence et des données dans les juridictions requises.
+    source_hash: sha256-8e61aecf6f94933f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

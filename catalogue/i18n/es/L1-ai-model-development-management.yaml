@@ -1,0 +1,273 @@
+locale: es
+source: L1-ai-model-development-management.yaml
+entries:
+  BC-5220:
+    name: Gestión del desarrollo de modelos de IA
+    description: |
+      Investigación, diseño y entrenamiento de los modelos del proveedor, desde la
+      investigación de arquitecturas y escalado, pasando por el preentrenamiento y
+      el postentrenamiento, hasta un modelo candidato a lanzamiento que cumple su
+      especificación de capacidades y comportamiento.
+    source_hash: sha256-db00fa3e822d7ac5
+  BC-5220.10:
+    name: Investigación fundamental de modelos
+    description: |
+      Investigación que amplía la capacidad del proveedor para construir modelos
+      más capaces y eficientes, desde las arquitecturas y el comportamiento de
+      escalado hasta los algoritmos de entrenamiento.
+    in_scope:
+      - Investigación de arquitecturas de modelos
+      - Investigación de escalado
+      - Investigación de algoritmos de entrenamiento
+      - Agenda de investigación y decisiones de publicación
+    out_of_scope:
+      - Cartera genérica de I+D, subvenciones y créditos fiscales (cubiertos por Gestión de investigación y desarrollo)
+      - Investigación de alineación e interpretabilidad (cubierta por Gestión de la seguridad y la alineación de la IA)
+      - Solicitud de patentes (cubierta por Gestión de la propiedad intelectual)
+    source_hash: sha256-d2982f605e024d56
+  BC-5220.10.10:
+    name: Investigación de arquitecturas de modelos
+    description: |
+      Investigación sobre arquitecturas, modalidades y componentes de modelos.
+    source_hash: sha256-e9eae201a9b75662
+  BC-5220.10.20:
+    name: Investigación de escalado
+    description: |
+      Estudio de cómo cambian la capacidad y la eficiencia en función de los
+      datos, los parámetros y el cómputo.
+    source_hash: sha256-9cb3b0557fbd9473
+  BC-5220.10.30:
+    name: Investigación de algoritmos de entrenamiento
+    description: |
+      Investigación sobre optimización, objetivos de aprendizaje y métodos de
+      entrenamiento.
+    source_hash: sha256-c74161be05cdbe2b
+  BC-5220.10.40:
+    name: Agenda de investigación de modelos
+    description: |
+      Priorización de las líneas de investigación frente a la estrategia de
+      modelos del proveedor.
+    source_hash: sha256-0cdfa8f92d210937
+  BC-5220.10.50:
+    name: Publicación de investigación de modelos
+    description: |
+      Decisiones sobre la publicación externa de resultados de investigación y
+      su preparación.
+    source_hash: sha256-ce84aacd2cce7025
+  BC-5220.20:
+    name: Gestión de la especificación de modelos
+    description: |
+      Definición de lo que debe ser cada modelo o familia de modelos, incluidas
+      sus capacidades objetivo, el comportamiento previsto, las variantes de
+      tamaño y el plan de entrenamiento para alcanzarlos.
+    in_scope:
+      - Planificación de familias y tamaños de modelos
+      - Objetivos de capacidad
+      - Especificación de comportamiento
+      - Planes de ejecuciones de entrenamiento
+    out_of_scope:
+      - Diseño y posicionamiento de la oferta comercial (cubiertos por Gestión de la oferta de servicios de IA)
+      - Umbrales de riesgo y salvaguardas requeridas (cubiertos por Gestión de la seguridad y la alineación de la IA)
+    source_hash: sha256-36d0ae4cfb3b060c
+  BC-5220.20.10:
+    name: Planificación de familias de modelos
+    description: |
+      Planificación de familias de modelos, variantes de tamaño y modalidades a
+      lo largo de una generación.
+    source_hash: sha256-5b0de5c205cf63ab
+  BC-5220.20.20:
+    name: Definición de objetivos de capacidad
+    description: |
+      Definición de los objetivos de capacidad que debe alcanzar un modelo en
+      desarrollo.
+    source_hash: sha256-4860375f8c17ddc5
+  BC-5220.20.30:
+    name: Especificación del comportamiento de modelos
+    description: |
+      Especificación escrita de cómo debe comportarse el modelo, incluidos sus
+      valores, su tono y sus prioridades.
+    source_hash: sha256-6da9b33f1921242b
+  BC-5220.20.40:
+    name: Planificación de ejecuciones de entrenamiento
+    description: |
+      Planificación de datos, cómputo y calendario para cada ejecución de
+      entrenamiento importante.
+    source_hash: sha256-9ed0aacc3779cbea
+  BC-5220.30:
+    name: Preentrenamiento de modelos
+    description: |
+      Ejecuciones de preentrenamiento a gran escala que convierten datos curados
+      y cómputo asignado en modelos base, llevadas hasta su finalización pese a
+      inestabilidades y fallos.
+    in_scope:
+      - Realización de ejecuciones de preentrenamiento
+      - Monitoreo de ejecuciones
+      - Gestión de puntos de control
+      - Recuperación de ejecuciones
+    out_of_scope:
+      - Asignación y planificación de clústeres (cubiertas por Gestión de la infraestructura de cómputo de IA)
+      - Diseño de la mezcla de datos de entrenamiento (cubierto por Gestión de los datos de entrenamiento de IA)
+    source_hash: sha256-b972c0692c8021d0
+  BC-5220.30.10:
+    name: Realización de ejecuciones de preentrenamiento
+    description: |
+      Realización de las ejecuciones de preentrenamiento según lo planificado, desde
+      el lanzamiento hasta el punto de control final.
+    source_hash: sha256-7215a59e10952613
+  BC-5220.30.20:
+    name: Monitoreo de ejecuciones de entrenamiento
+    description: |
+      Monitoreo de las señales de pérdida, estabilidad y rendimiento durante las
+      ejecuciones de entrenamiento.
+    source_hash: sha256-55a77c3e6292e3a4
+  BC-5220.30.30:
+    name: Gestión de puntos de control
+    description: |
+      Creación, conservación y selección de puntos de control (checkpoints)
+      intermedios y finales.
+    source_hash: sha256-47bb30779e5f81e8
+  BC-5220.30.40:
+    name: Recuperación de ejecuciones de entrenamiento
+    description: |
+      Recuperación de ejecuciones tras fallos de hardware, divergencias o
+      problemas de datos.
+    source_hash: sha256-71eee0be09112840
+  BC-5220.40:
+    name: Postentrenamiento de modelos
+    description: |
+      Transformación de modelos base en modelos útiles y de buen comportamiento
+      mediante ajuste por instrucciones, aprendizaje por refuerzo y
+      entrenamiento dirigido de capacidades.
+    in_scope:
+      - Ajuste fino supervisado
+      - Aprendizaje por refuerzo a partir de retroalimentación humana y automatizada
+      - Desarrollo de modelos de recompensa
+      - Entrenamiento en uso de herramientas y tareas de varios pasos
+    out_of_scope:
+      - Servicios de ajuste fino específicos para clientes (cubiertos por Gestión de la oferta de servicios de IA)
+      - Definición de los objetivos de entrenamiento de seguridad (cubierta por Gestión de la seguridad y la alineación de la IA)
+    source_hash: sha256-26cd86913d5ef1d5
+  BC-5220.40.10:
+    name: Ajuste fino supervisado
+    description: |
+      Ajuste fino de modelos base con demostraciones e instrucciones curadas.
+    source_hash: sha256-23ce0a228ff5c0a5
+  BC-5220.40.20:
+    name: Entrenamiento por aprendizaje por refuerzo
+    description: |
+      Entrenamiento de modelos con aprendizaje por refuerzo a partir de
+      retroalimentación humana, de modelos o del entorno.
+    source_hash: sha256-094e75438eb5f8ef
+  BC-5220.40.30:
+    name: Desarrollo de modelos de recompensa
+    description: |
+      Desarrollo de modelos de recompensa y calificadores que puntúan las
+      salidas de los modelos.
+    source_hash: sha256-2f9a5b78316dc8cc
+  BC-5220.40.40:
+    name: Entrenamiento en uso de herramientas
+    description: |
+      Entrenamiento de modelos para usar herramientas y completar tareas de
+      varios pasos de forma fiable.
+    source_hash: sha256-4264078440a1e755
+  BC-5220.50:
+    name: Optimización y compresión de modelos
+    description: |
+      Variantes de modelos más pequeñas, rápidas y económicas que conservan la
+      capacidad requerida, obtenidas mediante destilación, cuantización y
+      técnicas afines.
+    in_scope:
+      - Destilación de modelos
+      - Cuantización
+      - Dispersión y poda
+      - Diseño orientado a la eficiencia de inferencia
+    out_of_scope:
+      - Optimización del entorno de ejecución en el servicio de inferencia (cubierta por Gestión de operaciones de inferencia de modelos de IA)
+    source_hash: sha256-592518012a7a7da2
+  BC-5220.50.10:
+    name: Destilación de modelos
+    description: |
+      Transferencia de capacidad de modelos más grandes a modelos alumno más
+      pequeños.
+    source_hash: sha256-f14e6cc954b3e7d6
+  BC-5220.50.20:
+    name: Cuantización de modelos
+    description: |
+      Reducción de la precisión numérica preservando la calidad del modelo.
+    source_hash: sha256-2309d5991831c144
+  BC-5220.50.30:
+    name: Dispersión y poda de modelos
+    description: |
+      Eliminación de parámetros o cálculos redundantes de modelos entrenados.
+    source_hash: sha256-eb18a8f009fad9b6
+  BC-5220.50.40:
+    name: Codiseño para la eficiencia de inferencia
+    description: |
+      Orientación de las decisiones de diseño del modelo en función de los
+      objetivos de coste de servicio y latencia.
+    source_hash: sha256-b792f30f119b3cbb
+  BC-5220.60:
+    name: Herramientas de desarrollo de modelos
+    description: |
+      Software y entornos compartidos que hacen que la investigación y el
+      entrenamiento de modelos sean productivos, reproducibles y escalables.
+    in_scope:
+      - Marcos de entrenamiento distribuido
+      - Seguimiento de experimentos
+      - Entornos de investigación
+    out_of_scope:
+      - Herramientas genéricas de CI y entrega de software (cubiertas por Gestión de lanzamiento e implantación de software)
+      - Arneses de evaluación (cubiertos por Gestión de la evaluación de modelos de IA)
+    source_hash: sha256-1c7f109f6a3a9f3d
+  BC-5220.60.10:
+    name: Marcos de entrenamiento distribuido
+    description: |
+      Marcos que paralelizan el entrenamiento en miles de aceleradores.
+    source_hash: sha256-9c7be04771775427
+  BC-5220.60.20:
+    name: Seguimiento de experimentos de entrenamiento
+    description: |
+      Registro de configuraciones, métricas y resultados de los experimentos de
+      entrenamiento.
+    source_hash: sha256-5f225b2f4a80004a
+  BC-5220.60.30:
+    name: Gestión de entornos de investigación
+    description: |
+      Provisión de entornos interactivos para que los investigadores desarrollen
+      y depuren modelos.
+    source_hash: sha256-14f3d5f1d9bf55be
+  BC-5220.70:
+    name: Gestión de candidatos a lanzamiento de modelos
+    description: |
+      Versionado y selección controlados de los artefactos de modelos entrenados
+      para entregar un único candidato bien identificado a evaluación, revisión
+      de seguridad y lanzamiento.
+    in_scope:
+      - Registro de artefactos de modelos
+      - Linaje de versiones
+      - Selección de candidatos a lanzamiento
+    out_of_scope:
+      - Decisiones de seguridad del despliegue (cubiertas por Gestión de la seguridad y la alineación de la IA)
+      - Disponibilidad pública y obsolescencia de modelos (cubiertas por Gestión de la oferta de servicios de IA)
+    source_hash: sha256-93a0aadd5d267054
+  BC-5220.70.10:
+    name: Registro de artefactos de modelos
+    description: |
+      Registro de los artefactos de modelos entrenados con su identidad,
+      metadatos y control de acceso.
+    source_hash: sha256-4ac29d60d538b086
+  BC-5220.70.20:
+    name: Linaje de versiones de modelos
+    description: |
+      Registro de los datos, el código y los puntos de control de origen que
+      sustentan cada versión del modelo.
+    source_hash: sha256-dcd253b63a7fcedb
+  BC-5220.70.30:
+    name: Selección de candidatos a lanzamiento
+    description: |
+      Selección de la versión del modelo que se propone para la revisión de
+      lanzamiento.
+    source_hash: sha256-8d2707cea6482d47
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

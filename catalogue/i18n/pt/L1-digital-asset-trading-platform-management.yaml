@@ -1,0 +1,252 @@
+locale: pt
+source: L1-digital-asset-trading-platform-management.yaml
+entries:
+  BC-5820:
+    name: Gestão de plataformas de negociação de ativos digitais
+    description: |
+      Operação de plataformas de negociação multilaterais contínuas de ativos digitais, incluindo mercados à vista e, quando autorizados, mercados de derivados e de instrumentos tokenizados, para que a negociação seja equitativa, ordenada, transparente e vigiada.
+    source_hash: sha256-d6b3b6d10d00c7bb
+  BC-5820.10:
+    name: Regulamento e participação na plataforma de negociação
+    description: |
+      Regras de funcionamento da plataforma de negociação e condições em que os participantes lhe acedem.
+    in_scope:
+      - Regras de funcionamento da plataforma de negociação
+      - Admissão de participantes e acordos de acesso
+      - Tabela de comissões da plataforma de negociação
+      - Calendário de disponibilidade do mercado e janelas de manutenção
+    out_of_scope:
+      - Integração de clientes de retalho (Gestão de clientes de ativos digitais)
+      - Decisões sobre os ativos negociados (Gestão de listagem de ativos digitais)
+    source_hash: sha256-29ea9ddc6e3c3b35
+  BC-5820.10.10:
+    name: Regras de funcionamento da plataforma de negociação
+    description: |
+      Regras não discricionárias que regem a negociação na plataforma.
+    source_hash: sha256-efbe5302dbde3c3b
+  BC-5820.10.20:
+    name: Admissão de participantes na plataforma
+    description: |
+      Condições de admissão e de acesso para corretores, criadores de mercado e participantes diretos.
+    source_hash: sha256-9f2652105e672067
+  BC-5820.10.30:
+    name: Tabela de comissões da plataforma de negociação
+    description: |
+      Comissões maker e taker, outras comissões da plataforma de negociação e descontos.
+    source_hash: sha256-e7383c08c60ecb72
+  BC-5820.10.40:
+    name: Calendário de disponibilidade do mercado
+    description: |
+      Disponibilidade planeada, janelas de manutenção e respetiva notificação para um mercado contínuo.
+    source_hash: sha256-fd0ef966b2b6b038
+  BC-5820.20:
+    name: Livro de ordens e correspondência
+    description: |
+      Aceitação, correspondência e proteção de ordens nos livros de ordens da plataforma de negociação.
+    in_scope:
+      - Tipos de ordens
+      - Correspondência contínua
+      - Controlos de risco pré-negociação
+      - Prevenção de autonegociação
+      - Leilões de abertura e de reabertura
+    out_of_scope:
+      - Encaminhamento de ordens de clientes entre plataformas de negociação (Gestão de corretagem de ativos digitais)
+      - Verificações de margem em ordens alavancadas (Gestão de margem e empréstimo de ativos digitais)
+    source_hash: sha256-820c092563a53583
+  BC-5820.20.10:
+    name: Configuração de tipos de ordens
+    description: |
+      Definição dos tipos de ordens e parâmetros que a plataforma de negociação aceita.
+    source_hash: sha256-0af0dfb0c033e680
+  BC-5820.20.20:
+    name: Correspondência contínua de ordens
+    description: |
+      Correspondência de ordens por prioridade preço-tempo na negociação contínua.
+    source_hash: sha256-fe8d6f20d2e5c7a7
+  BC-5820.20.30:
+    name: Controlos de risco pré-negociação
+    description: |
+      Bandas de preço, limites de dimensão e limitadores de débito aplicados antes de as ordens chegarem ao livro.
+    source_hash: sha256-c16be31d3b395d15
+  BC-5820.20.40:
+    name: Prevenção de autonegociação
+    description: |
+      Prevenção de negócios entre ordens do mesmo beneficiário efetivo.
+    source_hash: sha256-b2969496ba47d5fd
+  BC-5820.20.50:
+    name: Leilões de abertura e de reabertura
+    description: |
+      Leilões utilizados para iniciar ou retomar a negociação de um instrumento.
+    source_hash: sha256-3106e5ac31953e3b
+  BC-5820.30:
+    name: Programas de qualidade do mercado e liquidez
+    description: |
+      Medição e estímulo da liquidez e da qualidade dos preços na plataforma de negociação.
+    in_scope:
+      - Programas e obrigações de criadores de mercado
+      - Incentivos à liquidez
+      - Métricas de spread e profundidade
+    out_of_scope:
+      - Inventário de negociação próprio da empresa (Gestão de corretagem de ativos digitais)
+      - Distribuição de dados de mercado da plataforma de negociação (Dados de mercado da plataforma de negociação)
+    source_hash: sha256-322331516d0ed8bb
+  BC-5820.30.10:
+    name: Programa de criadores de mercado
+    description: |
+      Condições, obrigações e benefícios dos criadores de mercado designados.
+    source_hash: sha256-f6ec62e25151d1ed
+  BC-5820.30.20:
+    name: Monitorização das obrigações de liquidez
+    description: |
+      Monitorização do cumprimento das obrigações de cotação pelos criadores de mercado.
+    source_hash: sha256-64eddfee8b011791
+  BC-5820.30.30:
+    name: Métricas de qualidade do mercado
+    description: |
+      Medidas de spread, profundidade e resiliência por instrumento.
+    source_hash: sha256-080484441638ec79
+  BC-5820.30.40:
+    name: Regimes de incentivo à liquidez
+    description: |
+      Escalões de comissões e descontos concebidos para atrair liquidez.
+    source_hash: sha256-1735f783f456e881
+  BC-5820.40:
+    name: Controlos e resiliência do mercado
+    description: |
+      Controlos que mantêm a plataforma de negociação ordenada em situações de tensão e a recuperam após perturbações.
+    in_scope:
+      - Mecanismos de interrupção por volatilidade
+      - Suspensões da negociação de instrumentos e da plataforma
+      - Política de negócios erróneos
+      - Recuperação de interrupções da plataforma de negociação
+    out_of_scope:
+      - Incidentes ao nível da rede (Gestão de operações de redes blockchain)
+      - Continuidade de negócio da empresa (Gestão da continuidade de negócio)
+    source_hash: sha256-11bc64c6dde44dc0
+  BC-5820.40.10:
+    name: Mecanismos de interrupção por volatilidade
+    description: |
+      Pausas automáticas desencadeadas por movimentos extremos de preços.
+    source_hash: sha256-188fde14bdd091c2
+  BC-5820.40.20:
+    name: Gestão de suspensões da negociação
+    description: |
+      Decisões e comunicação de suspensões da negociação de instrumentos ou da plataforma.
+    source_hash: sha256-e6bec52a5ff68984
+  BC-5820.40.30:
+    name: Política de negócios erróneos
+    description: |
+      Regras para rever, ajustar ou anular negócios executados por erro.
+    source_hash: sha256-ec308010859b2b1f
+  BC-5820.40.40:
+    name: Recuperação de interrupções da plataforma de negociação
+    description: |
+      Restabelecimento da negociação ordenada e do estado do livro de ordens após uma interrupção.
+    source_hash: sha256-a0dc85cc1a783155
+  BC-5820.50:
+    name: Dados de mercado da plataforma de negociação
+    description: |
+      Publicação e licenciamento dos dados pré e pós-negociação da própria plataforma de negociação.
+    in_scope:
+      - Transparência pré-negociação do livro de ordens
+      - Publicação pós-negociação dos negócios
+      - Fluxos de dados da plataforma de negociação
+      - Licenciamento de dados da plataforma de negociação
+    out_of_scope:
+      - Produtos comerciais de índices e dados de referência (setor de Serviços de Dados e Informação)
+      - Obtenção de preços de colateral (Gestão de margem e empréstimo de ativos digitais)
+    source_hash: sha256-f757a38cc2df7aa7
+  BC-5820.50.10:
+    name: Transparência pré-negociação
+    description: |
+      Publicação das ofertas de compra e de venda correntes e da profundidade.
+    source_hash: sha256-f1b16c6a16ee2aab
+  BC-5820.50.20:
+    name: Transparência pós-negociação
+    description: |
+      Publicação dos preços, volumes e horas dos negócios executados.
+    source_hash: sha256-70e626cc6fe91c50
+  BC-5820.50.30:
+    name: Distribuição de dados da plataforma de negociação
+    description: |
+      Disponibilização de fluxos de dados da plataforma de negociação aos participantes e ao público.
+    source_hash: sha256-14c823b22da5bfda
+  BC-5820.50.40:
+    name: Licenciamento de dados da plataforma de negociação
+    description: |
+      Condições comerciais e direitos de redistribuição dos dados da plataforma de negociação.
+    source_hash: sha256-b91c6f20fb37a932
+  BC-5820.60:
+    name: Vigilância de mercado da plataforma de negociação
+    description: |
+      Deteção e comunicação de abuso de mercado na plataforma de negociação.
+    in_scope:
+      - Deteção de negociação fictícia e de manipulação
+      - Abuso de informação privilegiada em torno de listagens e anúncios
+      - Comunicações de ordens e transações suspeitas
+      - Revisão de casos de vigilância
+    out_of_scope:
+      - Monitorização do branqueamento de capitais (Gestão de crime financeiro em ativos digitais)
+      - Vigilância das mesas de negociação bancárias (Gestão de negociação nos mercados de capitais)
+    source_hash: sha256-0dd3cfb71e5491ea
+  BC-5820.60.10:
+    name: Deteção de negociação fictícia
+    description: |
+      Deteção de negócios sem alteração do beneficiário efetivo.
+    source_hash: sha256-9d7290f6b0e7ef9c
+  BC-5820.60.20:
+    name: Deteção de ordens manipuladoras
+    description: |
+      Deteção de padrões de spoofing, layering e pump-and-dump.
+    source_hash: sha256-34f1d8b592ec496d
+  BC-5820.60.30:
+    name: Deteção de abuso de informação privilegiada
+    description: |
+      Deteção de negociação com base em informação privilegiada, como listagens pendentes.
+    source_hash: sha256-93686e59d0d4b0b1
+  BC-5820.60.40:
+    name: Comunicação de ordens suspeitas
+    description: |
+      Comunicação de suspeitas de abuso de mercado às autoridades competentes.
+    source_hash: sha256-8c9811f299f5fd9e
+  BC-5820.60.50:
+    name: Revisão de casos de vigilância
+    description: |
+      Investigação e decisão sobre alertas de vigilância.
+    source_hash: sha256-942d391e591a7e16
+  BC-5820.70:
+    name: Mercados de derivados e de instrumentos tokenizados
+    description: |
+      Conceção e operação de segmentos de derivados e de instrumentos tokenizados da plataforma de negociação, quando autorizados.
+    in_scope:
+      - Especificações de contratos de derivados
+      - Administração das taxas de financiamento de contratos perpétuos
+      - Preços de liquidação e de marcação
+      - Segmentos de negociação de instrumentos tokenizados
+    out_of_scope:
+      - Margens e liquidação forçada de posições (Gestão de margem e empréstimo de ativos digitais)
+      - Serviços pós-negociação de valores mobiliários tokenizados (Gestão de operações dos mercados de capitais)
+    source_hash: sha256-520f93d4acca17f4
+  BC-5820.70.10:
+    name: Especificação de contratos de derivados
+    description: |
+      Condições dos futuros, opções e contratos perpétuos listados na plataforma de negociação.
+    source_hash: sha256-2daa10dcb6d5574c
+  BC-5820.70.20:
+    name: Administração das taxas de financiamento
+    description: |
+      Cálculo e publicação das taxas de financiamento periódicas dos contratos perpétuos.
+    source_hash: sha256-7191478e85139d19
+  BC-5820.70.30:
+    name: Determinação de preços de liquidação
+    description: |
+      Metodologia e publicação dos preços de marcação, de índice e de liquidação.
+    source_hash: sha256-54e404d98dd54f3d
+  BC-5820.70.40:
+    name: Segmento de instrumentos tokenizados
+    description: |
+      Segmento de negociação para valores mobiliários tokenizados e outros instrumentos tokenizados.
+    source_hash: sha256-f2a3150ccf7f3a38
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

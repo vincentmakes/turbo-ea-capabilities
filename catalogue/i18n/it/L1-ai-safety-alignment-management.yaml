@@ -1,0 +1,266 @@
+# Gestione della sicurezza e dell'allineamento dell'AI (it) — translations for L1-ai-safety-alignment-management.yaml
+locale: it
+source: L1-ai-safety-alignment-management.yaml
+entries:
+  BC-5240:
+    name: Gestione della sicurezza e dell'allineamento dell'AI
+    description: |
+      Identificazione, valutazione e mitigazione dei rischi gravi e sistemici derivanti dai modelli del fornitore,
+      e garanzia che il comportamento dei modelli resti allineato ai valori previsti, tramite quadri di rischio,
+      valutazione delle capacità pericolose, salvaguardie, decisioni di sicurezza sul deployment e risposta agli incidenti.
+    source_hash: sha256-b16396f76f0a6e39
+  BC-5240.10:
+    name: Quadro di sicurezza per i modelli di frontiera
+    description: |
+      Quadro di governo del fornitore per i rischi gravi dei modelli, che stabilisce quali rischi contano,
+      a quali livelli di capacità diventano rilevanti e quali salvaguardie richiede ciascun livello.
+    in_scope:
+      - Tassonomia dei rischi sistemici
+      - Soglie di capacità
+      - Requisiti di salvaguardia per soglia
+      - Governance e revisione del quadro
+    out_of_scope:
+      - Aggregazione dei rischi aziendali (coperta da Gestione del rischio d'impresa)
+      - Pubblicazione del quadro (coperta da Gestione della conformità normativa e della trasparenza dell'AI)
+    source_hash: sha256-d1478c08aedc1168
+  BC-5240.10.10:
+    name: Tassonomia dei rischi sistemici
+    description: |
+      Catalogo delle categorie di rischio grave e sistemico gestite dal fornitore.
+    source_hash: sha256-ee41f5efef6b9aec
+  BC-5240.10.20:
+    name: Definizione delle soglie di capacità
+    description: |
+      Definizione dei livelli di capacità ai quali ciascun rischio diventa rilevante.
+    source_hash: sha256-2316ed9d272c5238
+  BC-5240.10.30:
+    name: Requisiti dei livelli di salvaguardia
+    description: |
+      Specifica delle salvaguardie richieste prima del deployment di un modello che raggiunge ciascuna soglia.
+    source_hash: sha256-f0b6855bdb5120ba
+  BC-5240.10.40:
+    name: Governance del quadro di sicurezza
+    description: |
+      Responsabilità, ciclo di revisione e diritti decisionali relativi al quadro di sicurezza.
+    source_hash: sha256-dcbb8fde711cb2c9
+  BC-5240.20:
+    name: Valutazione delle capacità pericolose
+    description: |
+      Evidenze sul fatto che un modello raggiunga le soglie di capacità nei domini di rischio di massima gravità.
+    in_scope:
+      - Incremento delle capacità in ambito chimico, biologico, radiologico e nucleare
+      - Capacità cyber offensive
+      - Autonomia e auto-proliferazione
+      - Manipolazione e persuasione
+      - Studi sull'incremento delle capacità umane
+    out_of_scope:
+      - Benchmark generali delle capacità (coperti da Gestione della valutazione dei modelli AI)
+    source_hash: sha256-430894ecf448fc3d
+  BC-5240.20.10:
+    name: Valutazione dei rischi chimici e biologici
+    description: |
+      Valutazione dell'incremento di capacità che un modello potrebbe fornire verso danni chimici,
+      biologici, radiologici o nucleari.
+    source_hash: sha256-fc4dff12744c1c65
+  BC-5240.20.20:
+    name: Valutazione delle capacità cyber offensive
+    description: |
+      Valutazione della capacità del modello di consentire o automatizzare attacchi informatici.
+    source_hash: sha256-b5e57f9048c2d62e
+  BC-5240.20.30:
+    name: Valutazione delle capacità autonome
+    description: |
+      Valutazione di replicazione autonoma, acquisizione di risorse e accelerazione della ricerca.
+    source_hash: sha256-bb5722f30c46b842
+  BC-5240.20.40:
+    name: Valutazione del rischio di manipolazione
+    description: |
+      Valutazione della capacità di inganno, persuasione e manipolazione su larga scala.
+    source_hash: sha256-c226695420e34635
+  BC-5240.20.50:
+    name: Gestione degli studi sull'incremento delle capacità
+    description: |
+      Studi controllati che misurano di quanto un modello accresce la capacità umana di causare danni.
+    source_hash: sha256-e70120ee87c20465
+  BC-5240.30:
+    name: Gestione del red teaming
+    description: |
+      Sondaggio avversario dei modelli e delle relative salvaguardie da parte di tester interni, esterni
+      e governativi, per scoprire comportamenti dannosi prima e dopo il rilascio.
+    in_scope:
+      - Operazioni del red team interno
+      - Programma di red team esterno
+      - Collaborazione nei test con gli istituti governativi per la sicurezza dell'AI
+      - Risoluzione dei risultati del red teaming
+    out_of_scope:
+      - Penetration test dell'infrastruttura (coperti da Gestione della sicurezza informatica)
+      - Attacchi ai pesi e alle pipeline dei modelli (coperti da Gestione della sicurezza informatica dei modelli AI)
+    source_hash: sha256-1370129e0c7d45ba
+  BC-5240.30.10:
+    name: Operazioni del red team interno
+    description: |
+      Team interni permanenti che sondano in modo avversario i modelli alla ricerca di comportamenti dannosi.
+    source_hash: sha256-679f153be5503256
+  BC-5240.30.20:
+    name: Programma di red team esterno
+    description: |
+      Ingaggio e gestione di esperti di dominio esterni in qualità di red teamer.
+    source_hash: sha256-970aee7dd0937e64
+  BC-5240.30.30:
+    name: Collaborazione nei test di sicurezza con enti governativi
+    description: |
+      Accordi di test pre-deployment con gli istituti governativi per la sicurezza dell'AI.
+    source_hash: sha256-99c8e05e6859935b
+  BC-5240.30.40:
+    name: Risoluzione dei risultati del red teaming
+    description: |
+      Monitoraggio dei risultati del red teaming fino alla mitigazione e al nuovo test.
+    source_hash: sha256-478b6d4653ade816
+  BC-5240.40:
+    name: Scienza dell'allineamento
+    description: |
+      Ricerca e obiettivi di addestramento che fanno sì che i modelli perseguano in modo affidabile gli scopi previsti,
+      siano onesti e restino supervisionabili, inclusa la capacità di comprendere perché i modelli si comportano come fanno.
+    in_scope:
+      - Ricerca sull'interpretabilità
+      - Ricerca sulla supervisione scalabile
+      - Obiettivi di addestramento per l'allineamento
+      - Audit dei comportamenti non allineati
+    out_of_scope:
+      - Ricerca sulle capacità (coperta da Gestione dello sviluppo dei modelli AI)
+      - Esecuzione dei cicli di post-addestramento (coperta da Gestione dello sviluppo dei modelli AI)
+    source_hash: sha256-e20804b959593fac
+  BC-5240.40.10:
+    name: Ricerca sull'interpretabilità
+    description: |
+      Ricerca sui meccanismi interni che producono il comportamento dei modelli.
+    source_hash: sha256-e7e76c36fe46c84c
+  BC-5240.40.20:
+    name: Ricerca sulla supervisione scalabile
+    description: |
+      Metodi che consentono alle persone di supervisionare i modelli su task che vanno oltre
+      la valutazione umana diretta.
+    source_hash: sha256-38a27c6b9b42b4b1
+  BC-5240.40.30:
+    name: Obiettivi di addestramento per l'allineamento
+    description: |
+      Specifica degli obiettivi e dei dati che addestrano i modelli verso i valori previsti.
+    source_hash: sha256-3ef287f5b68aa401
+  BC-5240.40.40:
+    name: Audit dei comportamenti non allineati
+    description: |
+      Audit che verificano nei modelli inganno, sabotaggio e altri comportamenti non allineati.
+    source_hash: sha256-d14d0596154b91f5
+  BC-5240.50:
+    name: Gestione delle salvaguardie dei modelli
+    description: |
+      Salvaguardie tecniche nel modello e attorno a esso che prevengono output dannosi,
+      con evidenze della loro efficacia.
+    in_scope:
+      - Comportamento di rifiuto del modello
+      - Classificatori di sicurezza
+      - Filtraggio degli output
+      - Test di efficacia delle salvaguardie
+    out_of_scope:
+      - Applicazione delle misure contro l'uso improprio a livello di account (coperta da Gestione delle policy d'uso e dell'uso improprio dell'AI)
+      - Difesa da prompt injection e attacchi di estrazione (coperta da Gestione della sicurezza informatica dei modelli AI)
+    source_hash: sha256-7349ac5f1a5cdcac
+  BC-5240.50.10:
+    name: Policy sul comportamento di rifiuto
+    description: |
+      Specifica di quali richieste un modello deve rifiutare e in che modo.
+    source_hash: sha256-161aa0969d56b8e5
+  BC-5240.50.20:
+    name: Gestione dei classificatori di sicurezza
+    description: |
+      Sviluppo e messa a punto dei classificatori che rilevano input e output dannosi.
+    source_hash: sha256-56691321061673c7
+  BC-5240.50.30:
+    name: Salvaguardie di filtraggio degli output
+    description: |
+      Filtri a livello di sistema che bloccano o modificano gli output dannosi dei modelli.
+    source_hash: sha256-0c8921d293853542
+  BC-5240.50.40:
+    name: Test di efficacia delle salvaguardie
+    description: |
+      Misurazione dell'affidabilità con cui le salvaguardie prevengono i danni a cui sono destinate.
+    source_hash: sha256-8f602be617ef42e4
+  BC-5240.60:
+    name: Decisioni di sicurezza sul deployment
+    description: |
+      Decisioni basate su evidenze sul se, come e a chi un modello possa essere reso disponibile,
+      con un monitoraggio continuo che la decisione resti valida dopo il rilascio.
+    in_scope:
+      - Safety case
+      - Revisione dei rischi pre-deployment
+      - Decisioni di accesso graduale e condizionato
+      - Valutazione dei rischi del rilascio a pesi aperti
+      - Monitoraggio della sicurezza post-deployment
+    out_of_scope:
+      - Tempistiche e packaging del lancio commerciale (coperti da Gestione dell'offerta di servizi AI)
+      - Meccanica del rollout in erogazione (coperta da Gestione dell'esercizio dell'inferenza dei modelli AI)
+    source_hash: sha256-b6312a903a9f50fc
+  BC-5240.60.10:
+    name: Sviluppo del safety case del modello
+    description: |
+      Argomentazioni strutturate ed evidenze che un modello è sufficientemente sicuro per il deployment.
+    source_hash: sha256-86ebd4f4c53c0ee2
+  BC-5240.60.20:
+    name: Revisione dei rischi pre-deployment
+    description: |
+      Revisione formale e decisione sul deployment rispetto al quadro di sicurezza.
+    source_hash: sha256-d9ad43a218368286
+  BC-5240.60.30:
+    name: Decisioni di accesso graduale
+    description: |
+      Decisioni sulle fasi di accesso ristretto, riservato a tester di fiducia e di disponibilità generale.
+    source_hash: sha256-6b5c0b87bd09e98a
+  BC-5240.60.40:
+    name: Valutazione del rilascio a pesi aperti
+    description: |
+      Valutazione dei rischi irreversibili legati al rilascio pubblico dei pesi del modello.
+    source_hash: sha256-0dd6517ce024db9f
+  BC-5240.60.50:
+    name: Monitoraggio della sicurezza post-deployment
+    description: |
+      Monitoraggio dei modelli rilasciati per individuare rischi emergenti che modificano la decisione di deployment.
+    source_hash: sha256-c1baf0153324126e
+  BC-5240.70:
+    name: Gestione degli incidenti di sicurezza
+    description: |
+      Rilevamento, indagine, notifica e apprendimento dagli incidenti in cui un modello causa o rischia
+      di causare danni gravi.
+    in_scope:
+      - Rilevamento degli incidenti di sicurezza
+      - Indagine sugli incidenti
+      - Notifica alle autorità degli incidenti critici
+      - Lezioni apprese
+    out_of_scope:
+      - Interruzioni del servizio (coperte da Gestione dell'esercizio dell'inferenza dei modelli AI)
+      - Incidenti informatici (coperti da Gestione della sicurezza informatica e Gestione della sicurezza informatica dei modelli AI)
+      - Inventario degli obblighi normativi (coperto da Gestione della conformità normativa e della trasparenza dell'AI)
+    source_hash: sha256-b2a272320e62b801
+  BC-5240.70.10:
+    name: Rilevamento degli incidenti di sicurezza
+    description: |
+      Individuazione degli eventi in cui il comportamento del modello causa o rischia di causare danni gravi.
+    source_hash: sha256-a825ebf443e0db21
+  BC-5240.70.20:
+    name: Indagine sugli incidenti di sicurezza
+    description: |
+      Indagine sulle cause profonde degli incidenti di sicurezza e dei quasi incidenti.
+    source_hash: sha256-b1d44514bec6b29c
+  BC-5240.70.30:
+    name: Notifica degli incidenti critici
+    description: |
+      Notifica alle autorità degli incidenti di sicurezza gravi o critici entro i tempi prescritti.
+    source_hash: sha256-9013003da6a31c96
+  BC-5240.70.40:
+    name: Apprendimento dagli incidenti di sicurezza
+    description: |
+      Integrazione delle lezioni apprese dagli incidenti nel quadro di sicurezza, nelle salvaguardie
+      e nell'addestramento.
+    source_hash: sha256-43c7111bf36952c2
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

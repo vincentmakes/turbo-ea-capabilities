@@ -1,0 +1,242 @@
+locale: fr
+source: L1-data-sourcing-contributor-management.yaml
+entries:
+  BC-5400:
+    name: Gestion de l'approvisionnement en données et des contributeurs
+    description: |
+      Approvisionnement sécurisé et libre de droits en données tierces pour les
+      produits du fournisseur, auprès de sources commerciales, de contributeurs de
+      données, d'établissements déclarants de données de crédit et de registres
+      publics, avec suivi des obligations des contributeurs et des droits des
+      sources jusqu'à l'usage en aval.
+    source_hash: sha256-8cc2d4eb4429e9b1
+  BC-5400.10:
+    name: Planification de la couverture des sources
+    description: |
+      Assurance que le portefeuille de sources de données externes du fournisseur
+      couvre l'univers, la géographie, l'historique et la fraîcheur promis par ses
+      produits.
+    in_scope:
+      - Évaluation du paysage des sources et des alternatives
+      - Identification des lacunes de couverture au regard des engagements produits
+      - Réduction de la dépendance à une source unique
+    out_of_scope:
+      - Définition de la couverture des produits (couverte par la gestion des produits de données commerciaux)
+      - Collecte d'observations et d'enquêtes propres au fournisseur (couverte par la gestion de la collecte de données primaires)
+    source_hash: sha256-43e7475dd236190d
+  BC-5400.10.10:
+    name: Évaluation du paysage des sources
+    description: |
+      Évaluation des sources externes disponibles pour un domaine de données selon
+      leur couverture, leur qualité, leur coût et leurs droits.
+    source_hash: sha256-9c5afbf03d47a7f0
+  BC-5400.10.20:
+    name: Analyse des lacunes de couverture
+    description: |
+      Identification des écarts entre la couverture des sources et la couverture
+      promise par les produits de données.
+    source_hash: sha256-edbf1443e983e9e0
+  BC-5400.10.30:
+    name: Planification de la dépendance aux sources
+    description: |
+      Planification de sources alternatives et de secours afin de réduire la
+      dépendance à l'égard d'un fournisseur unique de données d'entrée.
+    source_hash: sha256-bb1d8af0ef364c58
+  BC-5400.20:
+    name: Gestion des accords avec les sources commerciales
+    description: |
+      Contractualisation et administration commerciale des données obtenues auprès
+      de fournisseurs commerciaux et de plateformes de négociation pour être
+      utilisées dans les produits du fournisseur.
+    in_scope:
+      - Négociation et renouvellement des accords de données entrants
+      - Administration des frais et redevances des sources
+      - Déclarations d'usage dues aux sources en amont
+    out_of_scope:
+      - Achats généraux de biens et services (couverts par la gestion des achats)
+      - Performance et risques fournisseurs hors données d'entrée (couverts par la gestion des fournisseurs)
+      - Licences entrantes de brevets et de marques (couvertes par la gestion de la propriété intellectuelle)
+    source_hash: sha256-e6b498d6d166c21c
+  BC-5400.20.10:
+    name: Négociation des accords avec les sources
+    description: |
+      Négociation des accords de données entrants, des usages autorisés et des
+      conditions commerciales avec les fournisseurs de données et les plateformes
+      de négociation.
+    source_hash: sha256-5add6a798582df10
+  BC-5400.20.20:
+    name: Administration des frais de sources
+    description: |
+      Calcul, validation et règlement des frais et redevances dus aux sources de
+      données en amont.
+    source_hash: sha256-39b3be955a814ebb
+  BC-5400.20.30:
+    name: Déclaration d'usage aux sources en amont
+    description: |
+      Déclaration aux sources en amont de l'usage et de la redistribution des
+      données sources par le fournisseur, conformément aux exigences
+      contractuelles.
+    source_hash: sha256-1d5af958328850ad
+  BC-5400.20.40:
+    name: Sortie des accords avec les sources
+    description: |
+      Résiliation ordonnée des accords entrants, y compris la purge des contenus
+      et la transition vers des sources de remplacement.
+    source_hash: sha256-3fef35868c40e565
+  BC-5400.30:
+    name: Gestion des programmes de contributeurs de données
+    description: |
+      Réseau sain d'organisations qui contribuent des données de manière
+      volontaire ou réciproque, comme les contributeurs de prix, de transactions
+      et d'historiques de paiements commerciaux.
+    in_scope:
+      - Recrutement et intégration des contributeurs
+      - Dispositifs de réciprocité donnant-donnant
+      - Performance des soumissions des contributeurs
+    out_of_scope:
+      - Contributeurs aux indices de référence soumis à une réglementation des indices de référence (couverts par la gestion de l'administration des indices et des indices de référence)
+      - Établissements déclarants de données de crédit à la consommation (couverts par la gestion des établissements déclarants)
+    source_hash: sha256-5c3c908fcaf80d00
+  BC-5400.30.10:
+    name: Recrutement et intégration des contributeurs
+    description: |
+      Recrutement, contractualisation et intégration technique des nouveaux
+      contributeurs de données.
+    source_hash: sha256-35ad766a926ce012
+  BC-5400.30.20:
+    name: Gestion de l'accès réciproque
+    description: |
+      Conception et administration des dispositifs donnant-donnant qui accordent
+      un accès aux contributeurs en échange de leurs données.
+    source_hash: sha256-c76cae37cb5de5cb
+  BC-5400.30.30:
+    name: Suivi des soumissions des contributeurs
+    description: |
+      Suivi de l'exhaustivité, de la ponctualité et de la cohérence des
+      soumissions des contributeurs.
+    source_hash: sha256-cf200b53d0cd2368
+  BC-5400.30.40:
+    name: Garanties de confidentialité des contributeurs
+    description: |
+      Protection de l'identité des contributeurs et des données soumises
+      conformément aux accords de contribution.
+    source_hash: sha256-27d5a65d8cf6f76c
+  BC-5400.40:
+    name: Gestion des établissements déclarants
+    description: |
+      Données de crédit et de paiement exactes, complètes et régulièrement
+      actualisées provenant d'établissements déclarants tels que les prêteurs, les
+      entreprises de services publics et les créanciers commerciaux.
+    in_scope:
+      - Accréditation et habilitation des établissements déclarants
+      - Conformité aux formats de déclaration standard
+      - Assurance de l'exactitude des données déclarées
+    out_of_scope:
+      - Réexamen des contestations des consommateurs (couvert par la gestion de la conformité réglementaire des services d'information)
+      - Obligations de déclaration de crédit côté prêteur (couvertes par la gestion du crédit et de l'octroi de crédit)
+    source_hash: sha256-70ccb4579e879784
+  BC-5400.40.10:
+    name: Accréditation des établissements déclarants
+    description: |
+      Contrôle et approbation des organisations souhaitant déclarer des données
+      de crédit ou de paiement.
+    source_hash: sha256-6881f818b47e6e9b
+  BC-5400.40.20:
+    name: Conformité des formats des établissements déclarants
+    description: |
+      Assurance que les fichiers des établissements déclarants respectent le
+      format de déclaration sectoriel convenu.
+    source_hash: sha256-31d8a86e2dad2d8a
+  BC-5400.40.30:
+    name: Assurance de l'exactitude des établissements déclarants
+    description: |
+      Mesure de l'exactitude et de l'exhaustivité des données des établissements
+      déclarants et retour d'information à ceux-ci.
+    source_hash: sha256-b03b8bf7206a125b
+  BC-5400.40.40:
+    name: Supervision de la relation avec les établissements déclarants
+    description: |
+      Supervision continue des obligations des établissements déclarants, des
+      changements d'intégration et des sorties.
+    source_hash: sha256-b92d8071dc305652
+  BC-5400.50:
+    name: Approvisionnement en registres publics
+    description: |
+      Acquisition ponctuelle et licite des informations publiées par les
+      organismes publics, notamment les registres des sociétés, les tribunaux, les
+      registres fonciers et immobiliers, les journaux officiels et les jeux de
+      données publics ouverts.
+    in_scope:
+      - Dispositifs d'accès aux registres publics
+      - Acquisition des décisions de justice et des avis d'insolvabilité
+      - Veille sur les publications officielles et les jeux de données ouverts
+    out_of_scope:
+      - Obligations propres du fournisseur en tant qu'éditeur du secteur public (couvertes par la gestion de la conformité réglementaire des services d'information)
+      - Veille réglementaire de l'entreprise (couverte par la gestion de la conformité)
+    source_hash: sha256-4012cf856c947787
+  BC-5400.50.10:
+    name: Accès aux registres publics
+    description: |
+      Dispositifs d'accès en masse ou à la demande aux registres des sociétés,
+      registres immobiliers et autres registres publics.
+    source_hash: sha256-e9556d88f8c3c9c4
+  BC-5400.50.20:
+    name: Décisions de justice et procédures d'insolvabilité
+    description: |
+      Acquisition des décisions de justice, des actes de procédure et des avis
+      d'insolvabilité pertinents pour les produits de données.
+    source_hash: sha256-b9581b87b00a8b3c
+  BC-5400.50.30:
+    name: Veille sur les journaux officiels
+    description: |
+      Veille sur les journaux officiels et les annonces légales afin de détecter
+      les événements qui modifient le contenu des produits.
+    source_hash: sha256-f6106f178e5f9e1d
+  BC-5400.50.40:
+    name: Intégration des jeux de données publics ouverts
+    description: |
+      Identification et intégration des jeux de données publics ouverts selon
+      leurs conditions de réutilisation publiées.
+    source_hash: sha256-25c523597e5e9529
+  BC-5400.60:
+    name: Gestion des droits et de la provenance des sources
+    description: |
+      Connaissance, pour chaque donnée d'entrée, de son origine et de ce que le
+      fournisseur est autorisé à en faire, afin que les produits en aval
+      respectent les droits en amont.
+    in_scope:
+      - Registre des droits entrants
+      - Répercussion des usages autorisés sur les produits et les licences
+      - Obligations d'attribution envers les sources
+    out_of_scope:
+      - Politique de licences sortantes (couverte par la gestion des licences de données et des droits d'accès)
+      - Traçabilité au niveau de l'enregistrement dans la production (couverte par la gestion des opérations de contenu de données)
+      - Catalogage et traçabilité des données de l'entreprise (couverts par la gestion de l'information et des données)
+    source_hash: sha256-4a25974ca60e2af7
+  BC-5400.60.10:
+    name: Registre des droits entrants
+    description: |
+      Registre des droits, restrictions et dates d'expiration associés à chaque
+      source de données.
+    source_hash: sha256-0083a4c71851d1b5
+  BC-5400.60.20:
+    name: Répercussion des usages autorisés
+    description: |
+      Traduction des restrictions des sources en contraintes sur les produits, la
+      livraison et les licences clients.
+    source_hash: sha256-25bb4bf14238b497
+  BC-5400.60.30:
+    name: Conformité de l'attribution des sources
+    description: |
+      Respect des obligations d'attribution et de mention dues aux sources de
+      données.
+    source_hash: sha256-d863284954442b22
+  BC-5400.60.40:
+    name: Attestation de provenance des sources
+    description: |
+      Preuves de l'origine et de l'acquisition licite des données sources à
+      l'intention des clients et des régulateurs.
+    source_hash: sha256-43e6a18d92916296
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

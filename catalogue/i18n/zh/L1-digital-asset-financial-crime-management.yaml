@@ -1,0 +1,214 @@
+locale: zh
+source: L1-digital-asset-financial-crime-management.yaml
+entries:
+  BC-5920:
+    name: 数字资产金融犯罪管理
+    description: |
+      防范和发现借助数字资产服务实施的洗钱、恐怖融资、规避制裁和欺诈行为：地址与交易风险分析、旅行规则信息交换、欺诈防范、冻结与执法协作，以及调查与报告。
+    source_hash: sha256-2ca138efc57a8a82
+  BC-5920.10:
+    name: 区块链交易监控
+    description: |
+      对进出本机构地址的链上资金流进行风险分析。
+    in_scope:
+      - 地址风险评分
+      - 非法来源风险敞口
+      - 链上犯罪类型
+      - 告警分拣
+    out_of_scope:
+      - 法币交易监控（由金融犯罪管理负责）
+      - 市场滥用监控（由数字资产交易平台管理负责）
+    source_hash: sha256-2a784b203461202b
+  BC-5920.10.10:
+    name: 地址风险评分
+    description: |
+      对交易对手地址及地址集群进行风险评分。
+    source_hash: sha256-92eaf13f777fa29d
+  BC-5920.10.20:
+    name: 非法风险敞口识别
+    description: |
+      识别对非法来源的直接和间接风险敞口。
+    source_hash: sha256-ec2bea29a1524d85
+  BC-5920.10.30:
+    name: 链上犯罪类型场景设计
+    description: |
+      针对数字资产洗钱类型设计检测场景。
+    source_hash: sha256-34e5b3fb04a95bfe
+  BC-5920.10.40:
+    name: 链上告警分拣
+    description: |
+      对链上监控告警进行优先级排序和处置。
+    source_hash: sha256-16be1b96cae5e5d8
+  BC-5920.20:
+    name: 地址制裁筛查
+    description: |
+      防止与受制裁地址和实体之间的转账。
+    in_scope:
+      - 受制裁地址名单
+      - 转账前筛查
+      - 间接制裁风险敞口
+      - 命中处置
+    out_of_scope:
+      - 客户名称筛查（由数字资产客户管理负责）
+      - 银行制裁筛查（由金融犯罪管理负责）
+    source_hash: sha256-b840e8b87f7a33d2
+  BC-5920.20.10:
+    name: 受制裁地址名单
+    description: |
+      维护受制裁地址名单。
+    source_hash: sha256-d373bd0e9a304a16
+  BC-5920.20.20:
+    name: 转账前地址筛查
+    description: |
+      在放行或入账前筛查目标地址和来源地址。
+    source_hash: sha256-b419505ff48f90d4
+  BC-5920.20.30:
+    name: 间接制裁风险敞口
+    description: |
+      评估通过中间方与受制裁方之间的风险敞口。
+    source_hash: sha256-bf9357cb008693f9
+  BC-5920.20.40:
+    name: 地址制裁命中处置
+    description: |
+      调查地址制裁命中并作出决定。
+    source_hash: sha256-d314691df020fe0b
+  BC-5920.30:
+    name: 旅行规则合规
+    description: |
+      在数字资产转账中与其他服务提供商交换发起人和受益人信息。
+    in_scope:
+      - 对手方服务提供商识别与尽职调查
+      - 发起人与受益人数据交换
+      - 涉及自托管地址的转账
+      - 缺失信息补救
+    out_of_scope:
+      - 电汇报文（由支付与卡管理负责）
+      - 自托管地址控制权证明（由数字资产客户管理负责）
+    source_hash: sha256-4334cb00d000c974
+  BC-5920.30.10:
+    name: 对手方服务提供商识别
+    description: |
+      识别转账另一方的服务提供商。
+    source_hash: sha256-6f1ecf13c228b3fd
+  BC-5920.30.20:
+    name: 对手方服务提供商尽职调查
+    description: |
+      在交换数据前对对手方服务提供商进行尽职调查。
+    source_hash: sha256-3807a55f2964796d
+  BC-5920.30.30:
+    name: 发起人与受益人数据交换
+    description: |
+      发送和接收规定的转账信息。
+    source_hash: sha256-53a14596e03616e1
+  BC-5920.30.40:
+    name: 自托管转账控制
+    description: |
+      针对转入或转出自托管地址的转账实施额外控制。
+    source_hash: sha256-d29c533665ddff94
+  BC-5920.30.50:
+    name: 缺失信息补救
+    description: |
+      在规定的转账信息缺失或不完整时采取的措施。
+    source_hash: sha256-76e27b3d5c146f21
+  BC-5920.40:
+    name: 数字资产欺诈防范
+    description: |
+      保护客户和本机构免受数字资产账户和转账特有的欺诈。
+    in_scope:
+      - 账户盗用
+      - 受诈骗诱导的提现
+      - 地址投毒
+      - 欺诈损失追回
+    out_of_scope:
+      - 卡片与支付欺诈（由支付与卡管理负责）
+      - 企业身份与访问安全（由网络安全管理负责）
+    source_hash: sha256-fb854aebc1177000
+  BC-5920.40.10:
+    name: 客户账户盗用防范
+    description: |
+      发现并防止未经授权的账户访问。
+    source_hash: sha256-347b9ce557512f56
+  BC-5920.40.20:
+    name: 诈骗提现干预
+    description: |
+      对可能受诈骗诱导的提现进行干预。
+    source_hash: sha256-c6d096bb301ec52a
+  BC-5920.40.30:
+    name: 地址投毒识别
+    description: |
+      识别为转移转账而植入的相似地址。
+    source_hash: sha256-6f6d3584ba90f2e7
+  BC-5920.40.40:
+    name: 欺诈损失追回
+    description: |
+      对欺诈损失作出追回和赔付决定。
+    source_hash: sha256-2483cf541d9fa78d
+  BC-5920.50:
+    name: 资产冻结与执法协作
+    description: |
+      限制数字资产处置，并在扣押和请求方面与主管机关合作。
+    in_scope:
+      - 冻结客户资产
+      - 发行方冻结代币
+      - 执行扣押令
+      - 执法机构请求
+    out_of_scope:
+      - 暂停代币的业务决策（由代币发行与生命周期管理负责）
+      - 诉讼管理（由法律管理负责）
+    source_hash: sha256-bf953440cada26ba
+  BC-5920.50.10:
+    name: 客户资产冻结
+    description: |
+      基于法律或风险理由冻结客户余额。
+    source_hash: sha256-284f447b727a1397
+  BC-5920.50.20:
+    name: 发行方代币冻结
+    description: |
+      由发行方在合约层面冻结代币。
+    source_hash: sha256-4aead3ee57bb36ff
+  BC-5920.50.30:
+    name: 扣押令执行
+    description: |
+      根据法院命令将被扣押资产移交主管机关。
+    source_hash: sha256-3b596dafa0c213a8
+  BC-5920.50.40:
+    name: 数字资产执法请求
+    description: |
+      响应主管机关的信息和协助请求。
+    source_hash: sha256-0a31e1bd2ef40f34
+  BC-5920.60:
+    name: 金融犯罪调查与报告
+    description: |
+      调查涉嫌金融犯罪行为并向主管机关报告。
+    in_scope:
+      - 跨链资金追踪
+      - 案件调查
+      - 可疑交易报告
+      - 犯罪类型情报共享
+    out_of_scope:
+      - 银行可疑活动报告（由金融犯罪管理负责）
+      - 市场滥用报告（由数字资产交易平台管理负责）
+    source_hash: sha256-a4780a84c22c99b7
+  BC-5920.60.10:
+    name: 跨链资金追踪
+    description: |
+      跨地址、网络和服务追踪资金。
+    source_hash: sha256-556c0146679724c8
+  BC-5920.60.20:
+    name: 金融犯罪案件调查
+    description: |
+      调查金融犯罪案件并形成记录。
+    source_hash: sha256-eaf5b1f0886189c9
+  BC-5920.60.30:
+    name: 可疑交易报告
+    description: |
+      向金融情报机构提交可疑交易报告。
+    source_hash: sha256-575ce263f5ed1955
+  BC-5920.60.40:
+    name: 犯罪类型情报共享
+    description: |
+      与同业和主管机关共享犯罪类型和风险指标。
+    source_hash: sha256-20133d2e6c8efa01
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

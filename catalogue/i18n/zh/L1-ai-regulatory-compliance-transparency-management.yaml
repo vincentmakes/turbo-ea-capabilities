@@ -1,0 +1,203 @@
+locale: zh
+source: L1-ai-regulatory-compliance-transparency-management.yaml
+entries:
+  BC-5290:
+    name: AI 监管合规与透明度管理
+    description: |
+      履行适用于 AI 模型及服务提供商的监管义务，并依据这些义务及自愿承诺的要求，面向公众、客户及监管机构提供有关模型、训练内容及 AI 生成输出的透明度信息。
+    source_hash: sha256-3a01826c6d29dc30
+  BC-5290.10:
+    name: AI 监管义务管理
+    description: |
+      全面、及时地掌握适用于本提供商及其模型的 AI 监管制度及各制度的具体要求。
+    in_scope:
+      - 监管制度适用性评估
+      - AI 义务登记册
+      - 监管动态前瞻扫描
+      - 模型的监管分类
+    out_of_scope:
+      - 通用合规计划及隐私（由合规管理负责）
+      - 模型风险阈值（由 AI 安全与对齐管理负责）
+    source_hash: sha256-73a0577501d4abfb
+  BC-5290.10.10:
+    name: AI 监管制度适用性评估
+    description: |
+      评估哪些 AI 法律及准则适用于每个模型及产品。
+    source_hash: sha256-ede32b04774e2c20
+  BC-5290.10.20:
+    name: AI 义务登记册
+    description: |
+      登记 AI 特有的义务、责任人及证据。
+    source_hash: sha256-25917e8e2d98b5f7
+  BC-5290.10.30:
+    name: AI 监管前瞻扫描
+    description: |
+      监测新出现的 AI 法律、指引及标准。
+    source_hash: sha256-4644841f35fac26c
+  BC-5290.10.40:
+    name: 模型监管分类
+    description: |
+      确定每个模型的监管类别，包括是否具有系统性风险及是否属于前沿模型。
+    source_hash: sha256-2c9aee825a2c157e
+  BC-5290.20:
+    name: 模型技术文档
+    description: |
+      为监管机关及基于模型进行开发的下游提供商编制每个模型的完整技术文档。
+    in_scope:
+      - 面向监管机关的文档
+      - 面向下游提供商的信息
+      - 按版本维护文档
+    out_of_scope:
+      - 内部评估报告（由 AI 模型评估管理负责）
+      - API 开发者文档（由开发者平台与API生态系统管理负责）
+    source_hash: sha256-41d9ea5f29d19cbf
+  BC-5290.20.10:
+    name: 监管机关技术文档
+    description: |
+      为监管机关编制模型技术文档。
+    source_hash: sha256-69df161bed477150
+  BC-5290.20.20:
+    name: 下游提供商信息
+    description: |
+      提供信息包，使下游提供商能够履行其自身义务。
+    source_hash: sha256-d7d934b792eb6856
+  BC-5290.20.30:
+    name: 文档版本维护
+    description: |
+      使文档随每个模型版本保持最新。
+    source_hash: sha256-b365b7ea76b7e001
+  BC-5290.30:
+    name: 模型公开披露
+    description: |
+      准确公开披露本提供商的模型、训练内容及安全实践。
+    in_scope:
+      - 模型卡与系统卡
+      - 训练内容摘要
+      - 前沿框架及透明度报告
+      - 自愿承诺报告
+    out_of_scope:
+      - 安全框架的内容（由 AI 安全与对齐管理负责）
+      - 安全鉴证及信任门户（由SaaS信任与服务合规管理负责）
+    source_hash: sha256-63d2c71d0fe11376
+  BC-5290.30.10:
+    name: 模型卡发布
+    description: |
+      发布描述能力、局限及评估结果的模型卡和系统卡。
+    source_hash: sha256-fe4bdcf20d234e22
+  BC-5290.30.20:
+    name: 训练内容摘要发布
+    description: |
+      发布法规要求的训练内容公开摘要。
+    source_hash: sha256-f1bfb7eb09370b9f
+  BC-5290.30.30:
+    name: 前沿透明度报告
+    description: |
+      发布法律要求的前沿安全框架及透明度报告。
+    source_hash: sha256-1a8cf04fca6e98e0
+  BC-5290.30.40:
+    name: 自愿承诺报告
+    description: |
+      对照自愿性准则及国际报告框架进行报告。
+    source_hash: sha256-8fd9c955b3836b52
+  BC-5290.40:
+    name: AI 内容透明度
+    description: |
+      在人们与 AI 交互以及内容由 AI 生成时向其进行清晰披露。
+    in_scope:
+      - AI 交互披露
+      - 合成内容标识
+      - 内容来源凭证
+      - 合成内容检测服务
+    out_of_scope:
+      - 训练数据集的溯源（由 AI 训练数据管理负责）
+      - 编辑内容标准（由内容合规与标准管理负责）
+    source_hash: sha256-b0e0423a2b26c5ab
+  BC-5290.40.10:
+    name: AI 交互披露
+    description: |
+      告知用户其正在与 AI 系统交互。
+    source_hash: sha256-ae446f1dc7525111
+  BC-5290.40.20:
+    name: 合成内容标识
+    description: |
+      对 AI 生成内容进行显式及机器可读的标识。
+    source_hash: sha256-565f402c01bcb0ae
+  BC-5290.40.30:
+    name: 内容来源凭证
+    description: |
+      为生成的媒体附加可验证的来源凭证。
+    source_hash: sha256-ffbe029deec18803
+  BC-5290.40.40:
+    name: 合成内容检测服务
+    description: |
+      提供工具，供他人核查内容是否由本提供商的模型生成。
+    source_hash: sha256-3774f3e4ee1f55b6
+  BC-5290.50:
+    name: AI 监管机构沟通
+    description: |
+      与 AI 监管机构及政策机构建立建设性且管理良好的关系并开展正式互动。
+    in_scope:
+      - 登记与备案
+      - 监管问询响应
+      - 行为准则参与
+      - 政策咨询
+    out_of_scope:
+      - 通用监管机构沟通（由合规管理负责）
+      - 企业公共事务宣传（由企业传播管理负责）
+    source_hash: sha256-85ec6c2c47d5e58c
+  BC-5290.50.10:
+    name: AI 登记与备案
+    description: |
+      在规定的数据库中登记模型及服务，并完成算法备案。
+    source_hash: sha256-22d02ce1fb7abe0d
+  BC-5290.50.20:
+    name: 监管问询响应
+    description: |
+      响应 AI 主管机关的信息要求及问询。
+    source_hash: sha256-782b197114b8804c
+  BC-5290.50.30:
+    name: 行为准则参与
+    description: |
+      参与并遵守 AI 行为准则。
+    source_hash: sha256-a3323bb3a2098557
+  BC-5290.50.40:
+    name: AI 政策咨询参与
+    description: |
+      为 AI 政策咨询及标准制定作出贡献。
+    source_hash: sha256-9bd08d89f74fff86
+  BC-5290.60:
+    name: AI 合规鉴证
+    description: |
+      通过独立及内部鉴证确认 AI 义务得到履行，包括 AI 管理体系认证及影响评估。
+    in_scope:
+      - AI 管理体系认证
+      - AI 影响评估
+      - AI 合规测试
+      - 符合性评估支持
+    out_of_scope:
+      - 内部审计（由内部审计管理负责）
+      - SOC 2 等服务鉴证（由SaaS信任与服务合规管理负责）
+    source_hash: sha256-7dcf2316fa9ea3e1
+  BC-5290.60.10:
+    name: AI 管理体系认证
+    description: |
+      运行 AI 管理体系并获得认证。
+    source_hash: sha256-2f830ec920b6d5c9
+  BC-5290.60.20:
+    name: AI 影响评估
+    description: |
+      评估 AI 系统对个人及社会的影响。
+    source_hash: sha256-91aa4567be490128
+  BC-5290.60.30:
+    name: AI 合规测试
+    description: |
+      对照 AI 义务测试控制措施及证据。
+    source_hash: sha256-827c48126af07bb1
+  BC-5290.60.40:
+    name: 符合性评估支持
+    description: |
+      为本提供商或客户的 AI 系统的符合性评估提供支持。
+    source_hash: sha256-cacaa397bb627425
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

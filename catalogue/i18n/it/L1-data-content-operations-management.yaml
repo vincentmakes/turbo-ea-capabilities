@@ -1,0 +1,205 @@
+# Gestione delle operazioni sui contenuti dei dati (it) — translations for L1-data-content-operations-management.yaml
+locale: it
+source: L1-data-content-operations-management.yaml
+entries:
+  BC-5420:
+    name: Gestione delle operazioni sui contenuti dei dati
+    description: |
+      Produzione di contenuti di prodotto validati, coerenti e tempestivi a partire dai dati
+      grezzi, inclusi acquisizione, normalizzazione, controllo qualità, correzione,
+      pianificazione della produzione e lineage dei contenuti.
+    source_hash: sha256-25963b481b87fba1
+  BC-5420.10:
+    name: Gestione dell'acquisizione dei contenuti
+    description: |
+      Acquisizione completa e tempestiva dei dati di origine e raccolti nell'ambiente di
+      produzione.
+    in_scope:
+      - Monitoraggio dell'acquisizione di feed e file
+      - Caricamento massivo delle fonti
+      - Risoluzione delle eccezioni di acquisizione
+    out_of_scope:
+      - Contrattualizzazione delle fonti (coperta da Gestione delle fonti dati e dei contributori)
+      - Piattaforme di integrazione per i sistemi dell'impresa (coperte da Gestione della tecnologia informatica)
+    source_hash: sha256-066228a5274d88dc
+  BC-5420.10.10:
+    name: Monitoraggio dell'acquisizione dei feed
+    description: |
+      Monitoraggio dei feed in entrata per completezza, lacune di sequenza e latenza.
+    source_hash: sha256-5ca6e052f121e20d
+  BC-5420.10.20:
+    name: Caricamento massivo delle fonti
+    description: |
+      Caricamento in produzione di file di origine periodici e storici.
+    source_hash: sha256-ce95be3ab5c8640d
+  BC-5420.10.30:
+    name: Risoluzione delle eccezioni di acquisizione
+    description: |
+      Risoluzione delle consegne delle fonti rifiutate, in ritardo o malformate.
+    source_hash: sha256-7dbcb8aecd65a6bb
+  BC-5420.20:
+    name: Normalizzazione e mappatura dei contenuti
+    description: |
+      Contenuti di prodotto coerenti da fonti eterogenee tramite schemi, unità, convenzioni e
+      sistemi di riferimento comuni.
+    in_scope:
+      - Mappatura degli schemi dalla fonte al prodotto
+      - Armonizzazione di unità, valute e convenzioni
+      - Trasformazione dei sistemi di riferimento delle coordinate
+    out_of_scope:
+      - Riferimenti incrociati degli identificativi (coperti da Gestione degli identificativi e delle entità di riferimento)
+      - Modellazione dei dati aziendali (coperta da Gestione delle informazioni e dei dati)
+    source_hash: sha256-0ebc4618b66a6ba8
+  BC-5420.20.10:
+    name: Gestione della mappatura degli schemi
+    description: |
+      Manutenzione delle mappature da ciascuno schema di origine agli schemi di prodotto.
+    source_hash: sha256-2c4ac5d2e8d8e5d6
+  BC-5420.20.20:
+    name: Armonizzazione di unità e convenzioni
+    description: |
+      Armonizzazione di unità, valute, fusi orari e convenzioni di calendario.
+    source_hash: sha256-3eaaf5c2757cd97e
+  BC-5420.20.30:
+    name: Trasformazione dei sistemi di riferimento delle coordinate
+    description: |
+      Trasformazione dei contenuti geospaziali tra sistemi di riferimento delle coordinate.
+    source_hash: sha256-afb9b10f35c68563
+  BC-5420.20.40:
+    name: Mappatura degli elenchi di codici delle fonti
+    description: |
+      Mappatura dei codici specifici delle fonti sugli elenchi di codici di prodotto.
+    source_hash: sha256-359fb1a095bdcc95
+  BC-5420.30:
+    name: Controllo qualità dei contenuti
+    description: |
+      Contenuti di prodotto che soddisfano, prima del rilascio, gli obiettivi di qualità
+      pubblicati in termini di accuratezza, completezza, coerenza e plausibilità.
+    in_scope:
+      - Regole di validazione automatizzate
+      - Rilevamento di anomalie e valori anomali
+      - Revisione esperta dei contenuti
+      - Misurazione della qualità dei contenuti
+    out_of_scope:
+      - Qualità dei dati interni dell'impresa (coperta da Gestione delle informazioni e dei dati)
+      - Validazione degli output di modelli e metodologie (coperta da Gestione dei dati valutati e derivati)
+    source_hash: sha256-30320749dd8c0b75
+  BC-5420.30.10:
+    name: Regole di validazione dei contenuti
+    description: |
+      Definizione ed esecuzione di regole che verificano i contenuti rispetto a valori e
+      relazioni attesi.
+    source_hash: sha256-ad61c76a38035711
+  BC-5420.30.20:
+    name: Rilevamento di anomalie e valori anomali
+    description: |
+      Rilevamento di valori improbabili e di variazioni inattese nei contenuti.
+    source_hash: sha256-daede9ff470388b3
+  BC-5420.30.30:
+    name: Revisione esperta dei contenuti
+    description: |
+      Revisione dei contenuti segnalati da parte di specialisti di dominio prima del rilascio.
+    source_hash: sha256-cdda58d483613bbd
+  BC-5420.30.40:
+    name: Misurazione della qualità dei contenuti
+    description: |
+      Misurazione dei contenuti rispetto alle dimensioni e agli obiettivi di qualità pubblicati.
+    source_hash: sha256-eee2e6c48479c6af
+  BC-5420.40:
+    name: Correzione e riesposizione dei contenuti
+    description: |
+      Correzione tempestiva e trasparente degli errori pubblicati e riesposizione dello storico
+      quando i fatti o le fonti cambiano.
+    in_scope:
+      - Correzione degli errori
+      - Riesposizione storica
+      - Avvisi di correzione ai clienti
+      - Richieste dei clienti sui contenuti
+    out_of_scope:
+      - Contestazioni dei consumatori sui fascicoli creditizi (coperte da Gestione della conformità normativa dei servizi informativi)
+      - Contestazioni dei prezzi valutati (coperte da Gestione dei dati valutati e derivati)
+    source_hash: sha256-6f3e1420be439dc4
+  BC-5420.40.10:
+    name: Gestione della correzione degli errori
+    description: |
+      Correzione degli errori di contenuto confermati in tutti i prodotti e le consegne
+      interessati.
+    source_hash: sha256-ca65e9f4fd450ec5
+  BC-5420.40.20:
+    name: Gestione della riesposizione storica
+    description: |
+      Riesposizione controllata dei contenuti storici a seguito di modifiche delle fonti o della
+      metodologia.
+    source_hash: sha256-826fcb6c0f9853d1
+  BC-5420.40.30:
+    name: Pubblicazione degli avvisi di correzione
+    description: |
+      Notifica ai clienti delle correzioni e della loro portata.
+    source_hash: sha256-6fe3f1746f4672b6
+  BC-5420.40.40:
+    name: Risoluzione delle richieste dei clienti sui contenuti
+    description: |
+      Analisi e risposta alle domande dei clienti su contenuti specifici.
+    source_hash: sha256-d3c924e15b28fa46
+  BC-5420.50:
+    name: Pianificazione della produzione dei contenuti
+    description: |
+      Contenuti prodotti e rilasciati nei tempi previsti, con cicli di produzione e orari di
+      cut-off che rispettano gli impegni di tempestività.
+    in_scope:
+      - Pianificazione dei cicli di produzione e dei cut-off
+      - Monitoraggio della latenza dei contenuti
+      - Ripristino dopo interruzioni della produzione
+    out_of_scope:
+      - Calendari di rilascio ed embarghi (coperti da Gestione della consegna e distribuzione dei dati)
+      - Risposta agli incidenti infrastrutturali (coperta da Gestione della tecnologia informatica)
+    source_hash: sha256-2159a165b96bf873
+  BC-5420.50.10:
+    name: Pianificazione dei cicli di produzione
+    description: |
+      Pianificazione delle esecuzioni di produzione e dei cut-off attraverso fusi orari e
+      fonti.
+    source_hash: sha256-7b51dc338380991f
+  BC-5420.50.20:
+    name: Monitoraggio della latenza dei contenuti
+    description: |
+      Monitoraggio della latenza end-to-end dei contenuti rispetto agli impegni di tempestività.
+    source_hash: sha256-ff62e3f9d60144d1
+  BC-5420.50.30:
+    name: Ripristino dopo interruzioni della produzione
+    description: |
+      Ripristino della produzione dei contenuti dopo interruzioni delle fonti o della
+      produzione.
+    source_hash: sha256-eb9577c7127fa6f4
+  BC-5420.60:
+    name: Lineage e versionamento dei contenuti
+    description: |
+      Capacità di mostrare, per qualsiasi valore pubblicato, le sue fonti, le trasformazioni
+      subite e ciò che era noto in un dato momento.
+    in_scope:
+      - Lineage a livello di record
+      - Versionamento point-in-time
+      - Audit trail della produzione
+    out_of_scope:
+      - Diritti e provenienza delle fonti (coperti da Gestione delle fonti dati e dei contributori)
+      - Versionamento degli schemi di prodotto (coperto da Gestione dei prodotti di dati commerciali)
+    source_hash: sha256-855bb882a65fefdb
+  BC-5420.60.10:
+    name: Acquisizione del lineage dei record
+    description: |
+      Registrazione delle fonti e delle trasformazioni alla base di ciascun record pubblicato.
+    source_hash: sha256-da75621158454c1a
+  BC-5420.60.20:
+    name: Versionamento point-in-time
+    description: |
+      Conservazione dei contenuti così come noti in ciascun momento, separatamente dalle
+      correzioni successive.
+    source_hash: sha256-6d7ba654838591ce
+  BC-5420.60.30:
+    name: Audit trail della produzione
+    description: |
+      Registro a prova di manomissione di chi ha modificato i contenuti, quando e perché.
+    source_hash: sha256-064cc5204f7a444a
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

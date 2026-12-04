@@ -1,0 +1,292 @@
+# AI Regulatory Compliance & Transparency Management
+id: BC-5290
+name: "AI Regulatory Compliance & Transparency Management"
+level: 1
+industry: Artificial Intelligence Services
+description: |
+  Fulfilment of the regulatory obligations that apply to AI model and service
+  providers, and production of the public, customer, and regulator-facing
+  transparency about models, training content, and AI-generated output that
+  those obligations and voluntary commitments require.
+references:
+  - https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+  - https://eur-lex.europa.eu/eli/reg/2026/1744/oj
+  - https://digital-strategy.ec.europa.eu/en/policies/ai-code-practice
+  - https://digital-strategy.ec.europa.eu/en/news/commission-presents-template-general-purpose-ai-model-providers-summarise-data-used-train-their
+  - https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53
+  - https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm
+  - https://www.iso.org/standard/42001
+  - https://www.iso.org/standard/42005
+  - https://www.iso.org/standard/42006
+  - https://www.iso.org/standard/84111.html
+  - https://spec.c2pa.org/specifications/
+  - https://oecd.ai/en/transparency
+  - https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence
+children:
+  - id: BC-5290.10
+    name: AI Regulatory Obligation Management
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Complete and current understanding of which AI regimes apply to the
+      provider and its models, and what each requires.
+    in_scope:
+      - Regime applicability assessment
+      - AI obligation register
+      - Horizon scanning
+      - Regulatory classification of models
+    out_of_scope:
+      - Generic compliance programme and privacy (covered by Compliance Management)
+      - Model risk thresholds (covered by AI Safety & Alignment Management)
+    children:
+      - id: BC-5290.10.10
+        name: AI Regime Applicability Assessment
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Assessment of which AI laws and codes apply to each model and
+          offering.
+        children: []
+      - id: BC-5290.10.20
+        name: AI Obligation Register
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Register of AI-specific obligations, owners, and evidence.
+        children: []
+      - id: BC-5290.10.30
+        name: AI Regulatory Horizon Scanning
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Monitoring of emerging AI laws, guidance, and standards.
+        children: []
+      - id: BC-5290.10.40
+        name: Model Regulatory Classification
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Determination of each model's regulatory class, including systemic-
+          risk and frontier status.
+        children: []
+  - id: BC-5290.20
+    name: Model Technical Documentation
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Complete technical documentation of each model for authorities and for
+      downstream providers who build on it.
+    in_scope:
+      - Documentation for authorities
+      - Information for downstream providers
+      - Documentation maintenance per version
+    out_of_scope:
+      - Internal evaluation reports (covered by AI Model Evaluation Management)
+      - Developer documentation for APIs (covered by Developer Platform & API Ecosystem Management)
+    children:
+      - id: BC-5290.20.10
+        name: Regulator Technical Documentation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Technical documentation of models prepared for supervisory
+          authorities.
+        children: []
+      - id: BC-5290.20.20
+        name: Downstream Provider Information
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Information packages that let downstream providers meet their own
+          obligations.
+        children: []
+      - id: BC-5290.20.30
+        name: Documentation Version Maintenance
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Keeping documentation current with each model version.
+        children: []
+  - id: BC-5290.30
+    name: Public Model Disclosure
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Accurate public disclosure about the provider's models, training
+      content, and safety practices.
+    in_scope:
+      - Model and system cards
+      - Training-content summaries
+      - Frontier framework and transparency reports
+      - Voluntary commitment reporting
+    out_of_scope:
+      - Content of the safety framework (covered by AI Safety & Alignment Management)
+      - Security attestations and trust portal (covered by SaaS Trust & Service Compliance Management)
+    children:
+      - id: BC-5290.30.10
+        name: Model Card Publication
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Publication of model and system cards describing capabilities,
+          limits, and evaluations.
+        children: []
+      - id: BC-5290.30.20
+        name: Training Content Summary Publication
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Publication of the required public summaries of training content.
+        children: []
+      - id: BC-5290.30.30
+        name: Frontier Transparency Reporting
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Publication of frontier safety frameworks and transparency reports
+          required by law.
+        children: []
+      - id: BC-5290.30.40
+        name: Voluntary Commitment Reporting
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Reporting against voluntary codes and international reporting
+          frameworks.
+        children: []
+  - id: BC-5290.40
+    name: AI Content Transparency
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Clear disclosure to people when they interact with AI and when content
+      is AI-generated.
+    in_scope:
+      - AI interaction disclosure
+      - Synthetic content labelling
+      - Content provenance credentials
+      - Synthetic content detection services
+    out_of_scope:
+      - Provenance of training datasets (covered by AI Training Data Management)
+      - Editorial content standards (covered by Content Compliance & Standards Management)
+    children:
+      - id: BC-5290.40.10
+        name: AI Interaction Disclosure
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Disclosure to users that they are interacting with an AI system.
+        children: []
+      - id: BC-5290.40.20
+        name: Synthetic Content Labelling
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Explicit and machine-readable labelling of AI-generated content.
+        children: []
+      - id: BC-5290.40.30
+        name: Content Provenance Credentials
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Attachment of verifiable provenance credentials to generated media.
+        children: []
+      - id: BC-5290.40.40
+        name: Synthetic Content Detection Services
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Tools that let others check whether content was generated by the
+          provider's models.
+        children: []
+  - id: BC-5290.50
+    name: AI Regulator Engagement
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Constructive, well-managed relationships and formal interactions with AI
+      regulators and policy bodies.
+    in_scope:
+      - Registrations and filings
+      - Supervisory inquiry response
+      - Code of practice participation
+      - Policy consultations
+    out_of_scope:
+      - Generic regulator engagement (covered by Compliance Management)
+      - Corporate public affairs messaging (covered by Corporate Communications Management)
+    children:
+      - id: BC-5290.50.10
+        name: "AI Registration & Filing"
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Registration of models and services in required databases and
+          algorithm filings.
+        children: []
+      - id: BC-5290.50.20
+        name: Supervisory Inquiry Response
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Response to information requests and inquiries from AI authorities.
+        children: []
+      - id: BC-5290.50.30
+        name: Code of Practice Participation
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Participation in and adherence to AI codes of practice.
+        children: []
+      - id: BC-5290.50.40
+        name: AI Policy Consultation Engagement
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Contribution to AI policy consultations and standards development.
+        children: []
+  - id: BC-5290.60
+    name: AI Compliance Assurance
+    level: 2
+    industry: Artificial Intelligence Services
+    description: |
+      Independent and internal assurance that AI obligations are met,
+      including certification of the AI management system and impact
+      assessments.
+    in_scope:
+      - AI management system certification
+      - AI impact assessments
+      - AI compliance testing
+      - Conformity assessment support
+    out_of_scope:
+      - Internal audit (covered by Internal Audit Management)
+      - Service attestations such as SOC 2 (covered by SaaS Trust & Service Compliance Management)
+    children:
+      - id: BC-5290.60.10
+        name: AI Management System Certification
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Operation and certification of the AI management system.
+        children: []
+      - id: BC-5290.60.20
+        name: AI Impact Assessment
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Assessment of the impact of AI systems on individuals and society.
+        children: []
+      - id: BC-5290.60.30
+        name: AI Compliance Testing
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Testing of controls and evidence against AI obligations.
+        children: []
+      - id: BC-5290.60.40
+        name: Conformity Assessment Support
+        level: 3
+        industry: Artificial Intelligence Services
+        description: |
+          Support for conformity assessment of the provider's or customers' AI
+          systems.
+        children: []

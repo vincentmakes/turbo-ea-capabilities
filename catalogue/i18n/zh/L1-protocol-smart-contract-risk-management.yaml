@@ -1,0 +1,201 @@
+locale: zh
+source: L1-protocol-smart-contract-risk-management.yaml
+entries:
+  BC-5910:
+    name: 协议与智能合约风险管理
+    description: |
+      识别、评估和控制分布式账本技术特有的风险：协议与共识风险、智能合约缺陷、特权角色与升级风险、跨链桥与预言机风险、外部协议风险敞口，以及链上漏洞攻击应对。
+    source_hash: sha256-a7f0b5d8b0f476b5
+  BC-5910.10:
+    name: 协议风险评估
+    description: |
+      评估本机构所用网络的安全性和韧性。
+    in_scope:
+      - 共识安全
+      - 验证者与算力集中度
+      - 协议成熟度评分
+      - 协议风险登记册
+    out_of_scope:
+      - 代币市场诚信（由数字资产上架管理负责）
+      - 企业风险框架（由企业风险管理负责）
+    source_hash: sha256-1e57b101032e50d8
+  BC-5910.10.10:
+    name: 共识安全评估
+    description: |
+      评估针对共识的攻击成本和可能性。
+    source_hash: sha256-ff6d5c3fed35be28
+  BC-5910.10.20:
+    name: 网络集中度分析
+    description: |
+      分析验证者、挖矿或客户端软件的集中度。
+    source_hash: sha256-7342f250fdcf964a
+  BC-5910.10.30:
+    name: 协议成熟度评分
+    description: |
+      对协议成熟度、治理和事件历史进行评分。
+    source_hash: sha256-ab99b7f0c9891161
+  BC-5910.10.40:
+    name: 协议风险登记册
+    description: |
+      登记协议风险及其处置措施。
+    source_hash: sha256-1a9119e5fdb3e9fc
+  BC-5910.20:
+    name: 智能合约保障
+    description: |
+      确保本机构部署或依赖的智能合约安全并按预期运行。
+    in_scope:
+      - 合约安全标准
+      - 独立审计
+      - 形式化验证
+      - 漏洞赏金
+      - 认证跟踪
+    out_of_scope:
+      - 合约开发（由软件产品工程管理负责）
+      - 链下系统的应用安全（由网络安全管理负责）
+    source_hash: sha256-b5b4305f845f9351
+  BC-5910.20.10:
+    name: 合约安全标准
+    description: |
+      适用于智能合约的安全要求。
+    source_hash: sha256-beae85e758335a95
+  BC-5910.20.20:
+    name: 独立合约审计
+    description: |
+      部署前后由第三方进行的安全审计。
+    source_hash: sha256-a680d76a722f1cab
+  BC-5910.20.30:
+    name: 形式化验证
+    description: |
+      以数学方法验证关键合约属性。
+    source_hash: sha256-231784db99e74b3d
+  BC-5910.20.40:
+    name: 漏洞赏金计划
+    description: |
+      奖励负责任地披露合约漏洞的行为。
+    source_hash: sha256-b6a1e64841eba853
+  BC-5910.20.50:
+    name: 合约认证跟踪
+    description: |
+      跟踪合约获得的安全认证等级。
+    source_hash: sha256-a428d7e5df2f410c
+  BC-5910.30:
+    name: 合约升级与特权访问
+    description: |
+      控制谁可以更改已部署合约或行使特权角色。
+    in_scope:
+      - 可升级性政策
+      - 特权角色治理
+      - 时间锁
+      - 部署审批
+    out_of_scope:
+      - 铸造、销毁或暂停的业务决策（由代币发行与生命周期管理负责）
+      - 托管签名法定人数（由数字资产托管管理负责）
+    source_hash: sha256-3101cd4095f882c4
+  BC-5910.30.10:
+    name: 可升级性政策
+    description: |
+      规定已部署合约是否以及如何升级的政策。
+    source_hash: sha256-fdcc1be25e76fcdc
+  BC-5910.30.20:
+    name: 特权角色治理
+    description: |
+      分配合约管理角色并实施多方控制。
+    source_hash: sha256-a08a07eeb3712fff
+  BC-5910.30.30:
+    name: 升级时间锁控制
+    description: |
+      合约变更生效前的强制延迟和通知。
+    source_hash: sha256-073799fbe9746f35
+  BC-5910.30.40:
+    name: 合约部署审批
+    description: |
+      合约部署到生产网络前的审批关口。
+    source_hash: sha256-6ae25afc1e0ca0b7
+  BC-5910.40:
+    name: 跨链桥与预言机风险
+    description: |
+      评估并限制对跨链桥和外部数据源的依赖。
+    in_scope:
+      - 跨链桥安全评估
+      - 预言机依赖评估
+      - 跨链风险敞口限额
+    out_of_scope:
+      - 跨链转移操作（由数字资产转移与结算管理负责）
+    source_hash: sha256-ce4bf0c5394c13c8
+  BC-5910.40.10:
+    name: 跨链桥安全评估
+    description: |
+      评估跨链桥的设计、托管和验证者安全。
+    source_hash: sha256-774689fe5a65649d
+  BC-5910.40.20:
+    name: 预言机依赖评估
+    description: |
+      评估对外部价格和数据源的依赖程度。
+    source_hash: sha256-16f0a8299cd5f167
+  BC-5910.40.30:
+    name: 跨链风险敞口限额
+    description: |
+      对存放于跨链桥或依赖跨链桥的资产设定限额。
+    source_hash: sha256-c0fe8647b66d75a0
+  BC-5910.50:
+    name: 外部协议风险敞口
+    description: |
+      控制本机构或客户资产与第三方协议交互时产生的风险敞口。
+    in_scope:
+      - 外部协议尽职调查
+      - 协议风险敞口限额
+      - 封装资产支持审查
+    out_of_scope:
+      - 对法律意义上交易对手的信用敞口（由数字资产保证金与借贷管理负责）
+    source_hash: sha256-6bb70fcc05dbc01a
+  BC-5910.50.10:
+    name: 外部协议尽职调查
+    description: |
+      在使用前对第三方协议进行尽职调查。
+    source_hash: sha256-f1705613718645c1
+  BC-5910.50.20:
+    name: 协议风险敞口限额
+    description: |
+      对投入第三方协议的资产设定限额。
+    source_hash: sha256-225e3fd515552f43
+  BC-5910.50.30:
+    name: 封装资产支持审查
+    description: |
+      审查所持封装资产和跨链资产的底层支持。
+    source_hash: sha256-420e74de1be74173
+  BC-5910.60:
+    name: 链上漏洞攻击应对
+    description: |
+      发现、遏制本机构所依赖合约或协议遭受的漏洞攻击并从中恢复。
+    in_scope:
+      - 合约活动监控
+      - 漏洞攻击遏制
+      - 被盗资金追回
+      - 攻击后复盘
+    out_of_scope:
+      - 企业网络安全事件响应（由网络安全管理负责）
+      - 用于调查的资金追踪（由数字资产金融犯罪管理负责）
+    source_hash: sha256-df9afd2961a08d0e
+  BC-5910.60.10:
+    name: 合约活动监控
+    description: |
+      实时监控合约的异常活动。
+    source_hash: sha256-3e557489c465375b
+  BC-5910.60.20:
+    name: 漏洞攻击遏制
+    description: |
+      暂停、限制或隔离受影响的合约和资产。
+    source_hash: sha256-50b709f627ae770d
+  BC-5910.60.30:
+    name: 被盗资金追回
+    description: |
+      协同追回或冻结被攻击窃取的资金。
+    source_hash: sha256-d3be03cbfad2da07
+  BC-5910.60.40:
+    name: 攻击后复盘
+    description: |
+      漏洞攻击后的根因复盘与整改。
+    source_hash: sha256-639b59d56f2b0ed3
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

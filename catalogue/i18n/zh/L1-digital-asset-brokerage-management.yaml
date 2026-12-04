@@ -1,0 +1,176 @@
+locale: zh
+source: L1-digital-asset-brokerage-management.yaml
+entries:
+  BC-5830:
+    name: 数字资产经纪管理
+    description: |
+      面向客户的数字资产交易：与法币或其他数字资产之间的兑换、跨交易场所执行和传递客户订单，以及询价交易和场外交易，并受最佳执行和利益冲突控制约束。
+    source_hash: sha256-c5458a61c5383909
+  BC-5830.10:
+    name: 数字资产订单执行
+    description: |
+      在本机构自有及第三方交易场所中，以最优可得条件执行客户订单。
+    in_scope:
+      - 客户订单受理
+      - 跨交易场所路由
+      - 最佳执行政策
+      - 执行质量审查
+    out_of_scope:
+      - 本机构交易场所的订单撮合（由数字资产交易平台管理负责）
+      - 银行前台订单管理（由资本市场交易管理负责）
+    source_hash: sha256-9dc41d7aa192d4b4
+  BC-5830.10.10:
+    name: 客户订单受理
+    description: |
+      受理并验证客户订单和指令。
+    source_hash: sha256-c18b14993c36ec48
+  BC-5830.10.20:
+    name: 多交易场所订单路由
+    description: |
+      将客户订单路由至能提供最佳结果的交易场所。
+    source_hash: sha256-c0e7feca37eb9e14
+  BC-5830.10.30:
+    name: 最佳执行政策
+    description: |
+      规定客户订单执行要素和交易场所选择的政策。
+    source_hash: sha256-fc3eca74c2015ecb
+  BC-5830.10.40:
+    name: 执行质量审查
+    description: |
+      对照最佳执行政策定期审查执行结果。
+    source_hash: sha256-e54e1c075d57fa0a
+  BC-5830.20:
+    name: 法币与加密资产兑换
+    description: |
+      按报价为客户进行数字资产与法币或其他数字资产之间的兑换。
+    in_scope:
+      - 以法币买入和卖出
+      - 加密资产间兑换
+      - 兑换报价价差
+      - 定期定额购买计划
+    out_of_scope:
+      - 法币支付通道（由支付与卡管理负责）
+      - 企业外汇风险（由资金管理负责）
+    source_hash: sha256-5d604a52ec19d650
+  BC-5830.20.10:
+    name: 即时兑换报价
+    description: |
+      向客户提供用于即时兑换的确定报价。
+    source_hash: sha256-e3f563a96f01cab8
+  BC-5830.20.20:
+    name: 兑换价差管理
+    description: |
+      设定并监控兑换所适用的价差。
+    source_hash: sha256-06a142084d0ddd58
+  BC-5830.20.30:
+    name: 加密资产间兑换
+    description: |
+      为客户在两种数字资产之间直接兑换。
+    source_hash: sha256-9a674489ec2f9e34
+  BC-5830.20.40:
+    name: 定期定额购买计划
+    description: |
+      客户按计划定期购买数字资产。
+    source_hash: sha256-280b51134a6e2779
+  BC-5830.30:
+    name: 场外交易
+    description: |
+      在订单簿之外与机构客户和高净值客户进行双边交易。
+    in_scope:
+      - 询价交易
+      - 大宗交易
+      - 机构交易台客户覆盖
+      - 双边结算条款
+    out_of_scope:
+      - 交易场所订单簿（由数字资产交易平台管理负责）
+      - 已达成场外交易的结算（由数字资产转移与结算管理负责）
+    source_hash: sha256-dedfbe77b926a057
+  BC-5830.30.10:
+    name: 询价交易
+    description: |
+      响应客户请求提供确定的双边报价。
+    source_hash: sha256-951d865e1d5e0396
+  BC-5830.30.20:
+    name: 大宗交易协商
+    description: |
+      以最小市场冲击协商大额交易。
+    source_hash: sha256-6d9a0436666fc5ed
+  BC-5830.30.30:
+    name: 机构交易台客户覆盖
+    description: |
+      对机构交易客户的关系维护与覆盖。
+    source_hash: sha256-8ed1c26904ffec13
+  BC-5830.30.40:
+    name: 双边结算条款
+    description: |
+      约定场外交易的结算时间、预注资和信用条款。
+    source_hash: sha256-82038a35cc80a115
+  BC-5830.40:
+    name: 自营流动性与库存
+    description: |
+      管理本机构用于完成客户交易的交易库存和流动性来源。
+    in_scope:
+      - 交易库存
+      - 客户交易流对冲
+      - 外部流动性提供商
+      - 库存风险限额
+    out_of_scope:
+      - 本机构资金持仓（由资金管理负责）
+      - 交易场所做市商计划（由数字资产交易平台管理负责）
+    source_hash: sha256-528c4fb8de35eee7
+  BC-5830.40.10:
+    name: 交易商库存管理
+    description: |
+      为便利客户交易而持有并再平衡数字资产库存。
+    source_hash: sha256-017fe3a636408dc5
+  BC-5830.40.20:
+    name: 客户交易流对冲
+    description: |
+      对冲客户交易产生的风险敞口。
+    source_hash: sha256-dbaf514911a79251
+  BC-5830.40.30:
+    name: 流动性提供商关系
+    description: |
+      选择并监督外部流动性提供商。
+    source_hash: sha256-f547f69c7cb72827
+  BC-5830.40.40:
+    name: 库存风险限额
+    description: |
+      设定交易头寸限额并对其进行监控。
+    source_hash: sha256-01496ddd090bbbc4
+  BC-5830.50:
+    name: 经纪行为控制
+    description: |
+      在本机构以多重身份行事时确保客户交易公平的控制措施。
+    in_scope:
+      - 利益冲突控制
+      - 公平订单处理与优先级
+      - 诱因控制
+      - 交易重构记录
+    out_of_scope:
+      - 企业道德与行为规范计划（由合规管理负责）
+      - 市场滥用监控（由数字资产交易平台管理负责）
+    source_hash: sha256-beb0df03d051098f
+  BC-5830.50.10:
+    name: 交易利益冲突控制
+    description: |
+      管理自营交易与客户订单之间的利益冲突。
+    source_hash: sha256-f75570d911e7bcb1
+  BC-5830.50.20:
+    name: 公平订单优先级
+    description: |
+      在客户订单之间以及客户订单与本机构之间公平排序。
+    source_hash: sha256-f09ff55fd61d469f
+  BC-5830.50.30:
+    name: 诱因控制
+    description: |
+      限制因路由客户订单而收取的付款和利益。
+    source_hash: sha256-632bfcf00153766d
+  BC-5830.50.40:
+    name: 交易重构记录
+    description: |
+      保存足以重构每笔客户订单及其执行情况的记录。
+    source_hash: sha256-9b4818f4fc2629dc
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

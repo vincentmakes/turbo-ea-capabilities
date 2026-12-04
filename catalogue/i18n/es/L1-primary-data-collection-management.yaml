@@ -1,0 +1,224 @@
+locale: es
+source: L1-primary-data-collection-management.yaml
+entries:
+  BC-5410:
+    name: Gestión de la recopilación de datos primarios
+    description: |
+      Captura propia del proveedor de observaciones y hechos en bruto a escala
+      de red, mediante redes de observación, teledetección, levantamientos de
+      campo, investigación empresarial, encuestas estadísticas y contribución
+      comunitaria.
+    source_hash: sha256-c9f7d7948afebcc8
+  BC-5410.10:
+    name: Gestión de redes de observación
+    description: |
+      Redes fiables y bien descritas de sensores meteorológicos, ambientales y
+      de otro tipo que producen observaciones aptas para productos e
+      intercambio.
+    in_scope:
+      - Diseño y emplazamiento de redes de observación
+      - Calibración y trazabilidad de instrumentos
+      - Metadatos de estaciones y observaciones
+    out_of_scope:
+      - Servicios de observación meteorológica para la aviación (cubiertos por Gestión de meteorología aeronáutica)
+      - Mantenimiento de instalaciones y equipos generales (cubierto por Gestión de activos físicos)
+    source_hash: sha256-43b26ff036c45857
+  BC-5410.10.10:
+    name: Diseño de redes de observación
+    description: |
+      Diseño de la densidad de la red, el emplazamiento y la combinación de
+      instrumentos para cumplir los requisitos de producto e intercambio.
+    source_hash: sha256-7fc2b59f93082792
+  BC-5410.10.20:
+    name: Gestión de la calibración de instrumentos
+    description: |
+      Calibración de los instrumentos de observación con trazabilidad a
+      patrones de medida reconocidos.
+    source_hash: sha256-fa8c538d372bf541
+  BC-5410.10.30:
+    name: Mantenimiento de estaciones de observación
+    description: |
+      Inspección y mantenimiento de las estaciones de observación para mantener
+      la disponibilidad de observaciones dentro del objetivo.
+    source_hash: sha256-68263a897c8c2fd0
+  BC-5410.10.40:
+    name: Registro de metadatos de observación
+    description: |
+      Registro de los metadatos de estaciones y observaciones en los formatos
+      exigidos para el intercambio.
+    source_hash: sha256-de793c3373572921
+  BC-5410.20:
+    name: Adquisición por teledetección
+    description: |
+      Captura de datos de sensores satelitales, aéreos y aerotransportados que
+      el propio proveedor planifica y controla.
+    in_scope:
+      - Programación de satélites y planificación de adquisiciones
+      - Campañas de levantamiento aéreo y aerotransportado
+      - Recepción en tierra de datos de observación de la Tierra
+    out_of_scope:
+      - Compra de imágenes de terceros (cubierta por Gestión de fuentes de datos y contribuidores)
+      - Productos derivados de elevación y cobertura del suelo (cubiertos por Gestión de datos evaluados y derivados)
+    source_hash: sha256-1eaa1210078c6f89
+  BC-5410.20.10:
+    name: Gestión de la programación de satélites
+    description: |
+      Planificación y priorización de las solicitudes de captura satelital en
+      función de la demanda de productos.
+    source_hash: sha256-5419da196ff03c51
+  BC-5410.20.20:
+    name: Campañas de levantamiento aéreo
+    description: |
+      Planificación y supervisión de la ejecución de campañas de imágenes
+      aéreas y de sensores aerotransportados.
+    source_hash: sha256-26d32d8a7a9cce89
+  BC-5410.20.30:
+    name: Recepción de observación de la Tierra
+    description: |
+      Recepción, catalogación y controles de primer nivel de los datos de
+      observación de la Tierra descargados.
+    source_hash: sha256-7b9ebd375f7d9ccb
+  BC-5410.30:
+    name: Levantamiento de campo y captura cartográfica
+    description: |
+      Captura sobre el terreno de elementos geográficos, direcciones y puntos
+      de interés que mantiene actualizados los datos cartográficos y de
+      localización.
+    in_scope:
+      - Levantamiento terrestre y cartografía móvil
+      - Verificación de direcciones y puntos de interés
+      - Seguimiento de la detección de cambios
+    out_of_scope:
+      - Levantamiento de los activos de infraestructura propios de la empresa (cubierto por Ingeniería digital y gestión de la información de activos)
+      - Levantamiento catastral por registros públicos (cubierto por Gestión de registro civil e identidad)
+    source_hash: sha256-b8e56506ac7a2bb7
+  BC-5410.30.10:
+    name: Operaciones de levantamiento terrestre
+    description: |
+      Levantamiento de campo de elementos geográficos con la precisión
+      posicional acordada.
+    source_hash: sha256-c7c6afc5e2160a62
+  BC-5410.30.20:
+    name: Captura de cartografía móvil
+    description: |
+      Captura desde vehículos y dispositivos de imágenes a pie de calle y de
+      elementos geográficos.
+    source_hash: sha256-08b3c47e066c215c
+  BC-5410.30.30:
+    name: Verificación de atributos en campo
+    description: |
+      Verificación in situ de direcciones, puntos de interés y atributos de
+      elementos geográficos.
+    source_hash: sha256-0f462325adab51e7
+  BC-5410.30.40:
+    name: Seguimiento de la detección de cambios
+    description: |
+      Seguimiento de campo específico de los cambios reales señalados por otras
+      fuentes.
+    source_hash: sha256-ba386f763abace91
+  BC-5410.40:
+    name: Recopilación de investigación empresarial
+    description: |
+      Obtención de primera mano de hechos empresariales y comerciales mediante
+      investigación de analistas, entrevistas y referencias comerciales.
+    in_scope:
+      - Investigación mediante entrevistas y cuestionarios a empresas
+      - Recopilación de referencias comerciales
+      - Investigaciones solicitadas por clientes
+    out_of_scope:
+      - Encargos de investigación de consultoría a medida (cubiertos por Gestión de la prestación de servicios profesionales)
+      - Análisis de los mercados propios de la empresa (cubierto por Gestión de marketing)
+    source_hash: sha256-fff77e31de2fec52
+  BC-5410.40.10:
+    name: Investigación mediante entrevistas a empresas
+    description: |
+      Obtención de hechos empresariales directamente de las empresas
+      afectadas.
+    source_hash: sha256-a7649ccee388f93b
+  BC-5410.40.20:
+    name: Recopilación de referencias comerciales
+    description: |
+      Recopilación de referencias sobre experiencias de pago procedentes de
+      socios comerciales.
+    source_hash: sha256-35a6b7fc95f102de
+  BC-5410.40.30:
+    name: Investigaciones solicitadas por clientes
+    description: |
+      Investigación actualizada sobre entidades concretas a petición de los
+      clientes.
+    source_hash: sha256-6013f50d4ea6657f
+  BC-5410.40.40:
+    name: Documentación de fuentes de investigación
+    description: |
+      Registro de las fuentes y fechas que respaldan cada hecho investigado.
+    source_hash: sha256-a715e6a999622f4f
+  BC-5410.50:
+    name: Gestión de encuestas estadísticas
+    description: |
+      Encuestas estadísticamente sólidas a empresas, hogares o mercados que
+      generan datos de entrada para estadísticas oficiales y comerciales.
+    in_scope:
+      - Marco muestral y diseño de la muestra
+      - Diseño y prueba de cuestionarios
+      - Trabajo de campo de encuestas y gestión de respuestas
+    out_of_scope:
+      - Paneles de medición de audiencia (cubiertos por Gestión de medición de audiencia e insights)
+      - Encuestas de satisfacción de clientes (cubiertas por Gestión del servicio al cliente)
+    source_hash: sha256-7717c735740cbfde
+  BC-5410.50.10:
+    name: Gestión del marco muestral
+    description: |
+      Mantenimiento de los registros y marcos de los que se extraen las
+      muestras de las encuestas.
+    source_hash: sha256-3fd494dcc6a4a580
+  BC-5410.50.20:
+    name: Diseño de cuestionarios
+    description: |
+      Diseño y prueba de los instrumentos de encuesta para asegurar su validez
+      y su claridad para los encuestados.
+    source_hash: sha256-fa8f50699a0882b8
+  BC-5410.50.30:
+    name: Gestión del trabajo de campo de encuestas
+    description: |
+      Ejecución de las oleadas de recogida de encuestas en distintos modos para
+      alcanzar la tasa de respuesta objetivo.
+    source_hash: sha256-1d36368e155a94dc
+  BC-5410.50.40:
+    name: Gestión de la carga de respuesta
+    description: |
+      Medición y reducción de la carga que las encuestas suponen para los
+      encuestados.
+    source_hash: sha256-2c462e872d51b2a1
+  BC-5410.60:
+    name: Gestión de la contribución comunitaria
+    description: |
+      Datos útiles y fiables procedentes de observadores voluntarios, ediciones
+      de usuarios y aportaciones colectivas.
+    in_scope:
+      - Programas de observadores voluntarios
+      - Revisión de ediciones de la comunidad
+      - Implicación y reconocimiento de colaboradores
+    out_of_scope:
+      - Contribuidores de datos institucionales con acuerdo (cubiertos por Gestión de fuentes de datos y contribuidores)
+      - Moderación de contenidos multimedia generados por usuarios (cubierta por Gestión de cumplimiento y estándares de contenidos)
+    source_hash: sha256-c170a5c23b6aca76
+  BC-5410.60.10:
+    name: Programa de observadores voluntarios
+    description: |
+      Captación, orientación y apoyo de observadores voluntarios.
+    source_hash: sha256-320f8f28ba94b9e6
+  BC-5410.60.20:
+    name: Revisión de ediciones de la comunidad
+    description: |
+      Revisión y aceptación de las ediciones aportadas por la comunidad a los
+      conjuntos de datos del proveedor.
+    source_hash: sha256-ce3188ff3e3c4a38
+  BC-5410.60.30:
+    name: Implicación de colaboradores colectivos
+    description: |
+      Implicación, reconocimiento y retención de los colaboradores de
+      aportaciones colectivas.
+    source_hash: sha256-7384ff90b03cf8fc
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

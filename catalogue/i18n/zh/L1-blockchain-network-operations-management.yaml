@@ -1,0 +1,215 @@
+locale: zh
+source: L1-blockchain-network-operations-management.yaml
+entries:
+  BC-5900:
+    name: 区块链网络运营管理
+    description: |
+      运营本机构对分布式账本网络的参与：节点、验证者和排序器、账本数据访问服务、客户端软件与网络升级、协议治理参与，以及网络层面的韧性。
+    source_hash: sha256-ab39f5be880620c1
+  BC-5900.10:
+    name: 节点基础设施运营
+    description: |
+      运营全节点和归档节点，使本机构对每个受支持的账本拥有独立视图。
+    in_scope:
+      - 节点部署
+      - 节点健康
+      - 账本同步
+      - 跨地点和服务商的节点多样性
+    out_of_scope:
+      - 通用托管与云运营（由信息技术管理负责）
+      - SaaS 服务可靠性（由SaaS平台运营管理负责）
+    source_hash: sha256-66402e9affd4c433
+  BC-5900.10.10:
+    name: 节点集群部署
+    description: |
+      按受支持网络部署和配置节点。
+    source_hash: sha256-4e17ea9b94a04c66
+  BC-5900.10.20:
+    name: 节点健康监控
+    description: |
+      监控节点的可用性、同步状态和性能。
+    source_hash: sha256-55d3ae915a481986
+  BC-5900.10.30:
+    name: 账本数据同步
+    description: |
+      账本状态的初始同步和持续同步。
+    source_hash: sha256-baf1b78d11dc0d39
+  BC-5900.10.40:
+    name: 节点多样性管理
+    description: |
+      节点托管地点和服务商的多样性。
+    source_hash: sha256-62c5e08b987a6d30
+  BC-5900.20:
+    name: 验证者与排序器运营
+    description: |
+      以本机构自有及受托质押参与区块生产和交易排序。
+    in_scope:
+      - 验证者签名操作
+      - 区块生产参与
+      - 罚没防范
+      - 排序器运营
+      - 验证者绩效
+    out_of_scope:
+      - 客户质押条款与奖励（由数字资产质押管理负责）
+      - 托管签名密钥（由数字资产托管管理负责）
+    source_hash: sha256-93379294eaeba8d1
+  BC-5900.20.10:
+    name: 验证者密钥操作
+    description: |
+      安全操作验证者签名密钥。
+    source_hash: sha256-c8289311e17cb881
+  BC-5900.20.20:
+    name: 区块生产参与
+    description: |
+      提议和证明区块。
+    source_hash: sha256-9da7b566cdf1baf3
+  BC-5900.20.30:
+    name: 罚没防范控制
+    description: |
+      防止双重签名及其他受罚行为的控制措施。
+    source_hash: sha256-3dca8f9ed495b390
+  BC-5900.20.40:
+    name: 排序器运营
+    description: |
+      为本机构运营的网络进行交易排序。
+    source_hash: sha256-d6300c64e5aa24a8
+  BC-5900.20.50:
+    name: 验证者绩效监控
+    description: |
+      监控在线时间、遗漏职责和奖励。
+    source_hash: sha256-9bfb2eb247006973
+  BC-5900.30:
+    name: 网络数据访问服务
+    description: |
+      为内部系统和外部使用者提供可靠的账本数据访问。
+    in_scope:
+      - 远程过程调用端点
+      - 账本数据索引
+      - 历史归档
+      - 数据访问服务水平
+    out_of_scope:
+      - 商业分析与数据产品（由数据与信息服务行业负责）
+      - 公共 API 计划（由开发者平台与API生态系统管理负责）
+    source_hash: sha256-de74807bcfa99a29
+  BC-5900.30.10:
+    name: 远程过程调用端点
+    description: |
+      用于读取账本状态和提交交易的端点。
+    source_hash: sha256-f1ffdd16bc8762ff
+  BC-5900.30.20:
+    name: 账本数据索引
+    description: |
+      为高效查询而对账本数据建立索引。
+    source_hash: sha256-1063c51575bdee86
+  BC-5900.30.30:
+    name: 历史账本归档
+    description: |
+      保留完整的历史账本数据。
+    source_hash: sha256-11b513866cda940d
+  BC-5900.30.40:
+    name: 数据访问服务水平
+    description: |
+      账本数据访问的服务水平。
+    source_hash: sha256-de4fc64a82a75166
+  BC-5900.40:
+    name: 客户端软件与网络升级
+    description: |
+      选择节点客户端软件并及时升级，包括计划内的网络升级。
+    in_scope:
+      - 客户端软件多样性
+      - 版本管理
+      - 硬分叉就绪
+      - 测试网参与
+    out_of_scope:
+      - 本机构自有软件发布（由信息技术管理负责）
+      - 争议性分叉的支持决策（由数字资产上架管理负责）
+    source_hash: sha256-b6503ce93ef70d48
+  BC-5900.40.10:
+    name: 客户端软件多样性
+    description: |
+      使用多个相互独立的客户端实现。
+    source_hash: sha256-305f314df8fafbfc
+  BC-5900.40.20:
+    name: 客户端版本管理
+    description: |
+      跟踪并升级客户端软件版本。
+    source_hash: sha256-24e0ca40537eb89f
+  BC-5900.40.30:
+    name: 硬分叉就绪
+    description: |
+      为计划内的协议升级做好准备。
+    source_hash: sha256-20890894871f1b46
+  BC-5900.40.40:
+    name: 测试网参与
+    description: |
+      在升级前参与测试网络。
+    source_hash: sha256-78fce8b7adaf306c
+  BC-5900.50:
+    name: 协议治理参与
+    description: |
+      本机构在其所依赖协议的演进中发出自己的声音。
+    in_scope:
+      - 改进提案跟踪
+      - 以本机构自有持仓投票
+      - 协议社区参与
+      - 生态系统资助计划
+    out_of_scope:
+      - 代客户投票（由数字资产托管管理负责）
+      - 行业协会游说（由企业传播管理负责）
+    source_hash: sha256-5d85f9a696ee1946
+  BC-5900.50.10:
+    name: 改进提案跟踪
+    description: |
+      跟踪协议变更提案并评估其影响。
+    source_hash: sha256-87e4056241b030f0
+  BC-5900.50.20:
+    name: 自营治理投票
+    description: |
+      以本机构自有代币对协议决策进行投票。
+    source_hash: sha256-7d6ed2241534257b
+  BC-5900.50.30:
+    name: 协议社区参与
+    description: |
+      参与开发者和验证者社区。
+    source_hash: sha256-f9433010af1a1c8b
+  BC-5900.50.40:
+    name: 生态系统资助计划
+    description: |
+      资助本机构所依赖协议开发的资助计划。
+    source_hash: sha256-3e1b93ecbce9af45
+  BC-5900.60:
+    name: 网络事件与韧性
+    description: |
+      发现影响本机构的网络层面故障并进行协同应对。
+    in_scope:
+      - 网络健康监测
+      - 共识故障应对
+      - 网络协同恢复
+      - 节点韧性测试
+    out_of_scope:
+      - 企业网络安全事件响应（由网络安全管理负责）
+      - 智能合约漏洞攻击（由协议与智能合约风险管理负责）
+    source_hash: sha256-87f6c68c3ca838ca
+  BC-5900.60.10:
+    name: 网络健康监测
+    description: |
+      监测最终性延迟和停链等全网指标。
+    source_hash: sha256-7ff12e93b3a17759
+  BC-5900.60.20:
+    name: 共识故障应对
+    description: |
+      应对停链、分叉和共识故障。
+    source_hash: sha256-9965a02bda36b2f3
+  BC-5900.60.30:
+    name: 网络协同恢复
+    description: |
+      与其他运营方协同恢复网络。
+    source_hash: sha256-e84f4d5631dedd6c
+  BC-5900.60.40:
+    name: 节点韧性测试
+    description: |
+      测试节点基础设施的故障切换和恢复能力。
+    source_hash: sha256-0edd76ab1b07845a
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

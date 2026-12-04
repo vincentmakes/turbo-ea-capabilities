@@ -1,0 +1,227 @@
+locale: es
+source: L1-identifier-reference-entity-management.yaml
+entries:
+  BC-5430:
+    name: Gestión de identificadores y entidades de referencia
+    description: |
+      Identificación autorizada de los objetos que describen los datos, como
+      instrumentos financieros, personas jurídicas, lugares y esquemas de
+      clasificación, ya sea porque el proveedor emite los identificadores o
+      porque mantiene entidades de referencia y referencias cruzadas para el
+      mercado.
+    source_hash: sha256-b2d3d1b3bff8cb40
+  BC-5430.10:
+    name: Gestión de la emisión de identificadores
+    description: |
+      Identificadores equitativos, únicos y persistentes emitidos al mercado
+      por el proveedor como agencia de codificación, organización emisora o
+      autoridad de registro.
+    in_scope:
+      - Reglas de asignación de identificadores
+      - Asignación y registro de identificadores
+      - Mantenimiento del ciclo de vida y del estado de los identificadores
+      - Obligaciones como autoridad de registro
+    out_of_scope:
+      - Uso de identificadores dentro de la empresa (cubierto por Gestión de la información y los datos)
+      - Identificadores de obras audiovisuales (cubiertos por Gestión de activos multimedia)
+    source_hash: sha256-529370c4729b8e41
+  BC-5430.10.10:
+    name: Reglas de asignación de identificadores
+    description: |
+      Reglas que rigen la elegibilidad, la unicidad y la estructura de los
+      identificadores emitidos.
+    source_hash: sha256-8531dc997bda3195
+  BC-5430.10.20:
+    name: Asignación de identificadores
+    description: |
+      Asignación y registro de identificadores a petición o ante eventos de
+      emisión.
+    source_hash: sha256-9008937df22b3925
+  BC-5430.10.30:
+    name: Mantenimiento del ciclo de vida de identificadores
+    description: |
+      Estado de renovación, caducidad, fusión y retirada de los
+      identificadores emitidos.
+    source_hash: sha256-936881199047e5cf
+  BC-5430.10.40:
+    name: Cumplimiento como autoridad de registro
+    description: |
+      Cumplimiento de las obligaciones como emisor ante organismos de
+      normalización y comités de supervisión.
+    source_hash: sha256-0c2f3813e04c41fe
+  BC-5430.20:
+    name: Datos de referencia de instrumentos financieros
+    description: |
+      Condiciones, clasificación y datos de eventos completos y exactos de los
+      instrumentos financieros suministrados al mercado.
+    in_scope:
+      - Términos y condiciones de instrumentos
+      - Clasificación de instrumentos
+      - Datos de eventos corporativos
+      - Datos de referencia de centros de negociación
+    out_of_scope:
+      - Procesamiento de eventos corporativos por custodios (cubierto por Operaciones en mercados de capitales)
+      - Precios evaluados (cubiertos por Gestión de datos evaluados y derivados)
+    source_hash: sha256-fe8a47f8b1e4e883
+  BC-5430.20.10:
+    name: Términos y condiciones de instrumentos
+    description: |
+      Captura y mantenimiento de las condiciones descriptivas de los
+      instrumentos emitidos.
+    source_hash: sha256-6472ba9071ed8782
+  BC-5430.20.20:
+    name: Asignación de clasificación de instrumentos
+    description: |
+      Asignación de códigos de clasificación estándar y nombres abreviados a
+      los instrumentos.
+    source_hash: sha256-f3efa3fe9cf1d69e
+  BC-5430.20.30:
+    name: Datos de eventos corporativos
+    description: |
+      Captura de anuncios y mantenimiento de los detalles de los eventos
+      corporativos.
+    source_hash: sha256-15631a89c1bdb10e
+  BC-5430.20.40:
+    name: Datos de referencia de centros de negociación
+    description: |
+      Datos de referencia sobre bolsas, plataformas de negociación y sus
+      admisiones a cotización.
+    source_hash: sha256-a61eefcdfd892c93
+  BC-5430.30:
+    name: Personas jurídicas y vínculos societarios
+    description: |
+      Una identidad única y verificada para cada organización y su árbol
+      societario de matrices, filiales y titulares reales.
+    in_scope:
+      - Resolución de la identidad de entidades
+      - Vinculación de jerarquías societarias
+      - Datos de titularidad real
+      - Seguimiento del estado de las entidades
+    out_of_scope:
+      - Datos maestros de clientes y proveedores de la propia empresa (cubiertos por Gestión de la información y los datos)
+      - Controles de conocimiento del cliente por parte de los bancos (cubiertos por Gestión de clientes bancarios)
+    source_hash: sha256-02b090bdb9473a33
+  BC-5430.30.10:
+    name: Resolución de la identidad de entidades
+    description: |
+      Asociación de registros de múltiples fuentes a una única persona
+      jurídica verificada.
+    source_hash: sha256-25ddc15df0a9a304
+  BC-5430.30.20:
+    name: Vinculación de jerarquías societarias
+    description: |
+      Mantenimiento de las relaciones de matriz, filial y sucursal entre
+      entidades.
+    source_hash: sha256-0d092b018821b136
+  BC-5430.30.30:
+    name: Datos de titularidad real
+    description: |
+      Captura y mantenimiento de la información sobre la titularidad real
+      última.
+    source_hash: sha256-8b9d2848fb0354a3
+  BC-5430.30.40:
+    name: Seguimiento del estado de las entidades
+    description: |
+      Seguimiento de constituciones, disoluciones, insolvencias y cambios de
+      denominación.
+    source_hash: sha256-55bf6fb6b795249c
+  BC-5430.40:
+    name: Referencias de lugares y ubicaciones
+    description: |
+      Datos de referencia autorizados de lugares, direcciones, áreas
+      administrativas y emplazamientos de observación.
+    in_scope:
+      - Nomenclátores y topónimos
+      - Datos de referencia de direcciones
+      - Límites administrativos
+      - Registro de estaciones de observación
+    out_of_scope:
+      - Captura de elementos cartográficos (cubierta por Gestión de la recopilación de datos primarios)
+      - Conjuntos de datos aeronáuticos (cubiertos por Gestión de información aeronáutica)
+    source_hash: sha256-a5ff4615e235e170
+  BC-5430.40.10:
+    name: Gestión del nomenclátor
+    description: |
+      Mantenimiento de los topónimos autorizados y sus ubicaciones.
+    source_hash: sha256-5fd6368ed45cfa8d
+  BC-5430.40.20:
+    name: Gestión de referencias de direcciones
+    description: |
+      Mantenimiento de registros de direcciones autorizados y sus
+      geocódigos.
+    source_hash: sha256-383f67455999977b
+  BC-5430.40.30:
+    name: Datos de límites administrativos
+    description: |
+      Mantenimiento a lo largo del tiempo de los datos de límites
+      administrativos y estadísticos.
+    source_hash: sha256-1604b3c117743a3b
+  BC-5430.40.40:
+    name: Registro de estaciones de observación
+    description: |
+      Registro de las estaciones de observación con sus identificadores y
+      características.
+    source_hash: sha256-059617d89b0f5fb2
+  BC-5430.50:
+    name: Referencias cruzadas y mapeo de simbología
+    description: |
+      Traducción fiable entre los múltiples identificadores y símbolos que se
+      usan para un mismo instrumento, entidad o lugar.
+    in_scope:
+      - Tablas de referencias cruzadas de identificadores
+      - Mapeo de tickers y símbolos
+      - Puntuación de la confianza de los vínculos
+    out_of_scope:
+      - Mapeo de esquemas de fuentes (cubierto por Gestión de operaciones de contenidos de datos)
+    source_hash: sha256-12dd0b3cbf13e276
+  BC-5430.50.10:
+    name: Mantenimiento de referencias cruzadas de identificadores
+    description: |
+      Mantenimiento de las correspondencias entre identificadores emitidos,
+      públicos y propietarios.
+    source_hash: sha256-60913630b9a95229
+  BC-5430.50.20:
+    name: Mapeo de simbología de tickers
+    description: |
+      Mapeo de los tickers de los centros de negociación y de los símbolos de
+      visualización a identificadores estables.
+    source_hash: sha256-cd8ef60ae2b89385
+  BC-5430.50.30:
+    name: Puntuación de la confianza de los vínculos
+    description: |
+      Puntuación del grado de confianza de cada vínculo de referencia
+      cruzada.
+    source_hash: sha256-bcf4a5d4d3e748a1
+  BC-5430.60:
+    name: Gestión de esquemas de clasificación
+    description: |
+      Esquemas de clasificación estables y versionados de industrias,
+      productos y sectores, y su asignación coherente a entidades e
+      instrumentos.
+    in_scope:
+      - Clasificación de industrias y sectores
+      - Versionado de clasificaciones
+      - Correspondencia entre esquemas
+    out_of_scope:
+      - Taxonomías de la empresa para contenidos de conocimiento (cubiertas por Gestión del conocimiento)
+      - Clasificación de productos minoristas (cubierta por Gestión de información de producto)
+    source_hash: sha256-40c72f5b4891e5ca
+  BC-5430.60.10:
+    name: Asignación de clasificación sectorial
+    description: |
+      Asignación de códigos de industria y sector a las entidades.
+    source_hash: sha256-a9112ff1d9137c37
+  BC-5430.60.20:
+    name: Gestión de versiones de clasificación
+    description: |
+      Versionado y control de cambios de los esquemas de clasificación.
+    source_hash: sha256-787cd24362592baa
+  BC-5430.60.30:
+    name: Gestión de correspondencias entre clasificaciones
+    description: |
+      Mantenimiento de las correspondencias entre esquemas de clasificación y
+      sus versiones.
+    source_hash: sha256-86972513fd6441e1
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

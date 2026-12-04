@@ -1,0 +1,218 @@
+locale: de
+source: L1-digital-asset-client-management.yaml
+entries:
+  BC-5800:
+    name: Digital-Asset-Kundenmanagement
+    description: |
+      Onboarding, Sorgfaltsprüfung, Angemessenheit, Offenlegung und Betreuung von Kunden digitaler Vermögenswertdienstleistungen, einschließlich des Nachweises der Kontrolle über vom Kunden gehaltene externe Adressen.
+    source_hash: sha256-d39ed062042b38d2
+  BC-5800.10:
+    name: Digital-Asset-Kunden-Onboarding
+    description: |
+      Aufnahme von Privat- und institutionellen Kunden in Dienstleistungen für digitale Vermögenswerte mit verifizierter Identität und bestätigter rechtsraumbezogener Zulässigkeit.
+    in_scope:
+      - Kontoeröffnung für Privat- und institutionelle Kunden
+      - Identitätsprüfung beim Onboarding
+      - Entscheidungen zur rechtsraumbezogenen Zulässigkeit und zu Geo-Beschränkungen
+    out_of_scope:
+      - Onboarding für Bankkonten (Bankkunden-Management)
+      - Laufende Transaktionsüberwachung (Digital-Asset-Finanzkriminalitäts-Management)
+    source_hash: sha256-5f776d5576a2a15b
+  BC-5800.10.10:
+    name: Kundenantragserfassung
+    description: |
+      Erfassung und Validierung von Kundenanträgen für Dienstleistungen mit digitalen Vermögenswerten.
+    source_hash: sha256-a3c8bcc1a3fe3b32
+  BC-5800.10.20:
+    name: Kunden-Identitätsprüfung
+    description: |
+      Prüfung der Identität natürlicher Personen und juristischer Personen bei Kunden digitaler Vermögenswerte.
+    source_hash: sha256-357e7d6b64107094
+  BC-5800.10.30:
+    name: Prüfung der rechtsraumbezogenen Zulässigkeit
+    description: |
+      Feststellung, ob ein Kunde angesichts seines Wohnsitzes und des Lizenzumfangs bedient werden darf.
+    source_hash: sha256-e81568b78bd7910a
+  BC-5800.10.40:
+    name: Onboarding institutioneller Kunden
+    description: |
+      Onboarding von Fonds, Unternehmen und anderen Institutionen, einschließlich der Einrichtung von Zeichnungsberechtigten.
+    source_hash: sha256-5c0a93121da4cf47
+  BC-5800.20:
+    name: Kundensorgfaltspflichten und Risikoprofilierung
+    description: |
+      Bewertung des Geldwäsche- und Integritätsrisikos von Kunden, einschließlich der Herkunft des Vermögens in digitalen Vermögenswerten, beim Onboarding und während der gesamten Geschäftsbeziehung.
+    in_scope:
+      - Kundenrisikoeinstufung
+      - Mittel- und Vermögensherkunft, einschließlich der Herkunft digitaler Vermögenswerte
+      - Namensabgleich mit Sanktionslisten und Listen politisch exponierter Personen
+      - Regelmäßige und anlassbezogene Überprüfung
+    out_of_scope:
+      - Adress- und Transaktionsscreening (Digital-Asset-Finanzkriminalitäts-Management)
+      - Bank-KYC und Kundensorgfaltspflichten (Bankkunden-Management)
+    source_hash: sha256-f5f46ac4d7ca114e
+  BC-5800.20.10:
+    name: Digital-Asset-Kundenrisikoeinstufung
+    description: |
+      Vergabe und Pflege einer Geldwäsche-Risikoeinstufung für jeden Kunden.
+    source_hash: sha256-13530f776db3759c
+  BC-5800.20.20:
+    name: Prüfung der Mittel- und Vermögensherkunft
+    description: |
+      Nachweis, dass Kundengelder und Bestände an digitalen Vermögenswerten aus legitimen Quellen stammen.
+    source_hash: sha256-0378d456e07387eb
+  BC-5800.20.30:
+    name: Sanktions- und PEP-Screening von Kunden
+    description: |
+      Abgleich von Kunden und verbundenen Parteien mit Sanktionslisten und Listen politisch exponierter Personen.
+    source_hash: sha256-14a04f7cabaedbe8
+  BC-5800.20.40:
+    name: Verstärkte Kundensorgfaltspflichten
+    description: |
+      Zusätzliche Sorgfaltsprüfung bei Kunden und Geschäftsbeziehungen mit erhöhtem Risiko.
+    source_hash: sha256-e57303b066dcadb1
+  BC-5800.20.50:
+    name: Regelmäßige Kundenüberprüfung
+    description: |
+      Planmäßige und anlassbezogene Aktualisierung der Informationen aus der Kundensorgfaltsprüfung.
+    source_hash: sha256-6e380dca30042d8f
+  BC-5800.30:
+    name: Prüfung selbstverwahrter Adressen
+    description: |
+      Bestätigung, dass von Kunden genutzte externe Adressen von ihnen kontrolliert werden, damit Ein- und Auszahlungen den vorgesehenen Eigentümer erreichen.
+    in_scope:
+      - Eigentumsnachweis für selbstverwahrte Adressen
+      - Allow-Lists für Auszahlungsadressen
+      - Register verifizierter externer Adressen je Kunde
+    out_of_scope:
+      - Travel-Rule-Datenaustausch mit anderen Anbietern (Digital-Asset-Finanzkriminalitäts-Management)
+      - Vom Unternehmen betriebene Wallets (Digital-Asset-Verwahrungs-Management)
+    source_hash: sha256-2e167d11aa0518bf
+  BC-5800.30.10:
+    name: Adresseigentumsnachweis
+    description: |
+      Nachweis, dass ein Kunde eine angegebene selbstverwahrte Adresse kontrolliert.
+    source_hash: sha256-b688b13bcbcaad54
+  BC-5800.30.20:
+    name: Allow-Listing von Auszahlungsadressen
+    description: |
+      Beschränkung von Auszahlungen auf vorab genehmigte Kundenadressen.
+    source_hash: sha256-0a83063d2075d94b
+  BC-5800.30.30:
+    name: Register externer Adressen
+    description: |
+      Maßgebliche Aufzeichnung der jedem Kunden zugeordneten verifizierten externen Adressen.
+    source_hash: sha256-f56f99d47b2e989c
+  BC-5800.40:
+    name: Kundenangemessenheits-Management
+    description: |
+      Sicherstellung, dass Kunden nur auf Produkte mit digitalen Vermögenswerten zugreifen, deren Risiken sie verstehen und die zu ihrem Status passen.
+    in_scope:
+      - Bewertung von Kenntnissen und Erfahrungen
+      - Zugangsbeschränkungen für Privatkunden
+      - Zulässigkeit für gehebelte Produkte
+      - Bestätigung von Produktrisikohinweisen
+    out_of_scope:
+      - Geeignetheit für klassische Anlageberatung (Vermögensverwaltungs-Betriebsmanagement)
+      - Hebelgrenzen und Margin-Modelle (Digital-Asset-Margin- und Kreditvergabe-Management)
+    source_hash: sha256-0b4daffa26113249
+  BC-5800.40.10:
+    name: Bewertung von Kryptokenntnissen
+    description: |
+      Bewertung der Kenntnisse und Erfahrungen des Kunden mit digitalen Vermögenswerten vor der Zugangsgewährung.
+    source_hash: sha256-4316d666eff88a54
+  BC-5800.40.20:
+    name: Zugangsbeschränkung für Privatkunden
+    description: |
+      Beschränkung komplexer oder risikoreicher Produkte für Privatkunden.
+    source_hash: sha256-41a896c9795b315b
+  BC-5800.40.30:
+    name: Bewertung der Hebelzulässigkeit
+    description: |
+      Feststellung, ob ein Kunde Zugang zu gehebelten oder Margin-Produkten erhalten darf.
+    source_hash: sha256-0b788015f10093f5
+  BC-5800.40.40:
+    name: Bestätigung von Risikohinweisen
+    description: |
+      Dokumentierte Bestätigung produktspezifischer Risikohinweise durch den Kunden.
+    source_hash: sha256-c64377160f4a1ace
+  BC-5800.50:
+    name: Kundenoffenlegung und -kommunikation
+    description: |
+      Bereitstellung der Informationen, die Kunden zu Dienstleistungen, Kosten, Beständen und Vorfällen im Bereich digitaler Vermögenswerte zustehen.
+    in_scope:
+      - Risikohinweise zu Kryptowerten
+      - Offenlegung von Gebühren und Kosten
+      - Kundenaufstellungen über Bestände und Aktivitäten
+      - Benachrichtigung über kundenrelevante Servicevorfälle
+    out_of_scope:
+      - Marketingkampagnen (Marketing-Management)
+      - Erstellung von Token-Whitepapers (Token-Emissions- und Lebenszyklus-Management)
+    source_hash: sha256-70bca66d067db524
+  BC-5800.50.10:
+    name: Offenlegung von Dienstleistungsrisiken
+    description: |
+      Offenlegung der Risiken von Dienstleistungen mit digitalen Vermögenswerten und des Haltens digitaler Vermögenswerte.
+    source_hash: sha256-dbe22ebbdb266bc8
+  BC-5800.50.20:
+    name: Gebühren- und Kostenoffenlegung
+    description: |
+      Offenlegung von Handels-, Umtausch-, Netzwerk- und Verwahrungsgebühren und -kosten.
+    source_hash: sha256-41ba86a54cf4139f
+  BC-5800.50.30:
+    name: Bereitstellung von Kundenaufstellungen
+    description: |
+      Regelmäßige Aufstellungen über Bestände und Transaktionen der Kunden in digitalen Vermögenswerten.
+    source_hash: sha256-a86af16def401a74
+  BC-5800.50.40:
+    name: Benachrichtigung von Kunden über Vorfälle
+    description: |
+      Zeitnahe Benachrichtigung von Kunden über Vorfälle, Ausfälle und Verluste, die ihre Vermögenswerte betreffen.
+    source_hash: sha256-ca70bb20aee31523
+  BC-5800.60:
+    name: Kundenkontobetreuung
+    description: |
+      Pflege von Kundenkonten für digitale Vermögenswerte über ihren gesamten Lebenszyklus, einschließlich spezifischer Serviceanfragen und Beschwerden zu digitalen Vermögenswerten.
+    in_scope:
+      - Kontopflege und Kontostufen
+      - Ansprüche aus fehlgeleiteten oder nicht unterstützten Einzahlungen
+      - Kontobeschränkungen und -schließung
+      - Bestände ruhender Konten und aus Nachlässen
+      - Beschwerden und Abhilfe
+    out_of_scope:
+      - Allgemeiner Contact-Center-Betrieb (Kundenservicemanagement)
+      - Technische Rückholung fehlgeleiteter Vermögenswerte (Digital-Asset-Verwahrungs-Management)
+    source_hash: sha256-4ab71f1b7e0565c7
+  BC-5800.60.10:
+    name: Kontoprofilpflege
+    description: |
+      Pflege von Kundenkontodaten, Präferenzen und berechtigten Nutzern.
+    source_hash: sha256-62c9ed5a03e3106b
+  BC-5800.60.20:
+    name: Kontolimit- und Stufenmanagement
+    description: |
+      Zuordnung von Kontostufen und der jeweils geltenden Limits.
+    source_hash: sha256-02aff9422b70a82c
+  BC-5800.60.30:
+    name: Ansprüche aus fehlgeleiteten Einzahlungen
+    description: |
+      Annahme und Klärung von Kundenansprüchen für Einzahlungen, die an falsche oder nicht unterstützte Netzwerke gesendet wurden.
+    source_hash: sha256-b9a3d2568259d2a6
+  BC-5800.60.40:
+    name: Kontobeschränkung und -schließung
+    description: |
+      Beschränkung, Offboarding und Schließung von Kundenkonten mit Rückgabe verbleibender Vermögenswerte.
+    source_hash: sha256-7d0ff30248ee2f5b
+  BC-5800.60.50:
+    name: Vermögenswerte ruhender Konten und Nachlässe
+    description: |
+      Schutz und Freigabe digitaler Vermögenswerte in ruhenden Konten und in Nachlässen verstorbener Kunden.
+    source_hash: sha256-a79f5c69cdf231be
+  BC-5800.60.60:
+    name: Kundenbeschwerdebearbeitung
+    description: |
+      Erfassung, Untersuchung und Abhilfe von Kundenbeschwerden zu Dienstleistungen mit digitalen Vermögenswerten.
+    source_hash: sha256-3bce3a47c29bcf57
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

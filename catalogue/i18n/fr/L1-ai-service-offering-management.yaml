@@ -1,0 +1,225 @@
+locale: fr
+source: L1-ai-service-offering-management.yaml
+entries:
+  BC-5270:
+    name: Gestion de l'offre de services d'IA
+    description: |
+      Définition, packaging et cycle de vie des offres d'IA du fournisseur, couvrant les familles et versions de modèles, les niveaux d'accès, les options de personnalisation et de déploiement, les conditions de licence et les canaux de distribution, du lancement jusqu'à la dépréciation et au retrait.
+    source_hash: sha256-359747970d309628
+  BC-5270.10:
+    name: Gestion du portefeuille d'offres d'IA
+    description: |
+      Portefeuille cohérent d'offres d'IA positionné au regard des besoins des clients et du marché.
+    in_scope:
+      - Stratégie du portefeuille d'offres
+      - Positionnement des lignes de modèles
+      - Feuille de route des offres
+      - Analyse du positionnement sur le marché
+    out_of_scope:
+      - Stratégie d'entreprise (relève de la Gestion stratégique)
+      - Fixation des prix (relève de la Gestion de la tarification)
+      - Objectifs de capacités des modèles (relève de la Gestion du développement des modèles d'IA)
+    source_hash: sha256-7d455353a2d32efc
+  BC-5270.10.10:
+    name: Stratégie du portefeuille d'offres
+    description: |
+      Stratégie relative à la combinaison de modèles, de niveaux et d'options de déploiement proposés.
+    source_hash: sha256-b2a616e0dc809a3a
+  BC-5270.10.20:
+    name: Positionnement des lignes de modèles
+    description: |
+      Positionnement de chaque ligne de modèles selon ses capacités, sa vitesse et son coût.
+    source_hash: sha256-43d3927be9111da2
+  BC-5270.10.30:
+    name: Gestion de la feuille de route des offres
+    description: |
+      Feuille de route des lancements, mises à niveau et retraits prévus.
+    source_hash: sha256-a1e4bae732776520
+  BC-5270.10.40:
+    name: Analyse du positionnement sur le marché
+    description: |
+      Analyse des offres du fournisseur au regard des alternatives du marché.
+    source_hash: sha256-c71692d880843bec
+  BC-5270.20:
+    name: Cycle de vie de la disponibilité des modèles
+    description: |
+      Disponibilité prévisible de chaque version de modèle pour les clients, du lancement au retrait, avec une migration ordonnée lorsque les modèles sont remplacés.
+    in_scope:
+      - Préparation au lancement
+      - Disponibilité des versions et alias
+      - Calendriers de dépréciation
+      - Retrait et migration des clients
+    out_of_scope:
+      - Décisions de sûreté du déploiement (relève de la Gestion de la sûreté et de l'alignement de l'IA)
+      - Mécanique de déploiement en inférence (relève de la Gestion des opérations d'inférence des modèles d'IA)
+    source_hash: sha256-10df525a0ff74fbb
+  BC-5270.20.10:
+    name: Préparation au lancement des modèles
+    description: |
+      Vérifications de préparation commerciale avant qu'un modèle ne soit mis à la disposition des clients.
+    source_hash: sha256-a23478c43aebc3a6
+  BC-5270.20.20:
+    name: Disponibilité des versions de modèles
+    description: |
+      Gestion des versions et des alias disponibles sur chaque canal.
+    source_hash: sha256-991bc4bc1155f0c3
+  BC-5270.20.30:
+    name: Planification de la dépréciation des modèles
+    description: |
+      Annonce et planification des dépréciations de modèles avec le préavis requis.
+    source_hash: sha256-56bf6a4c94b9c3fd
+  BC-5270.20.40:
+    name: Retrait et migration des modèles
+    description: |
+      Retrait des modèles et accompagnement des clients qui migrent vers les modèles successeurs.
+    source_hash: sha256-57e9a6b617293168
+  BC-5270.30:
+    name: Conception des niveaux d'accès et des droits
+    description: |
+      Définition des niveaux d'accès par lesquels les clients utilisent les modèles et des droits conférés par chaque niveau.
+    in_scope:
+      - Définition des niveaux d'accès
+      - Conception des limites d'utilisation
+      - Droits d'accès aux fonctionnalités des modèles
+    out_of_scope:
+      - Contractualisation des abonnements et application des droits à l'exécution (relève de la Gestion du cycle de vie de l'abonnement)
+      - Mesure de l'utilisation et facturation (relève de la Gestion de la facturation et des revenus d'abonnement)
+    source_hash: sha256-7118fea0f3e03232
+  BC-5270.30.10:
+    name: Définition des niveaux d'accès
+    description: |
+      Définition des niveaux d'accès grand public, développeur et entreprise.
+    source_hash: sha256-887e024add62748b
+  BC-5270.30.20:
+    name: Conception des limites d'utilisation
+    description: |
+      Conception des limites et des quotas d'utilisation par niveau.
+    source_hash: sha256-339021a546189e39
+  BC-5270.30.30:
+    name: Droits d'accès aux fonctionnalités des modèles
+    description: |
+      Définition des modèles et des fonctionnalités de modèles inclus dans chaque niveau.
+    source_hash: sha256-c2adea67dbab94ee
+  BC-5270.40:
+    name: Services de personnalisation des modèles
+    description: |
+      Offres qui adaptent les modèles du fournisseur au domaine, aux données et aux tâches d'un client.
+    in_scope:
+      - Affinage pour les clients
+      - Programmes de modèles sur mesure
+      - Ancrage dans les connaissances des clients
+      - Accompagnement des clients pour l'évaluation
+    out_of_scope:
+      - Post-entraînement propre au fournisseur (relève de la Gestion du développement des modèles d'IA)
+      - Adoption et santé des clients (relève de la Gestion du succès client)
+    source_hash: sha256-24922fd08f2bfeee
+  BC-5270.40.10:
+    name: Service d'affinage pour les clients
+    description: |
+      Offre permettant aux clients d'affiner les modèles sur leurs propres données.
+    source_hash: sha256-e590d25632abbe16
+  BC-5270.40.20:
+    name: Programme de modèles sur mesure
+    description: |
+      Missions de développement de modèles sur mesure pour des clients stratégiques.
+    source_hash: sha256-92d13fbb143489e9
+  BC-5270.40.30:
+    name: Ancrage dans les connaissances de l'entreprise
+    description: |
+      Offres qui ancrent les réponses des modèles dans les contenus du client.
+    source_hash: sha256-b635225a74b61c8b
+  BC-5270.40.40:
+    name: Accompagnement des clients pour l'évaluation
+    description: |
+      Accompagnement des clients dans l'évaluation des modèles sur leurs propres tâches.
+    source_hash: sha256-8dc57ed7907d5896
+  BC-5270.50:
+    name: Déploiement privé et souverain
+    description: |
+      Offres de déploiement destinées aux clients qui ont besoin d'une utilisation dédiée, isolée ou circonscrite à une juridiction des modèles du fournisseur.
+    in_scope:
+      - Offres de déploiement dédié
+      - Offres de déploiement souverain et gouvernemental
+      - Options d'engagement sur la conservation des données
+    out_of_scope:
+      - Exploitation de ces environnements (relève de la Gestion des opérations d'inférence des modèles d'IA)
+      - Isolation des tenants dans les applications SaaS (relève de la Gestion des tenants SaaS)
+    source_hash: sha256-4af2dd045f7511b5
+  BC-5270.50.10:
+    name: Offre de déploiement dédié
+    description: |
+      Offres qui fournissent aux clients une capacité de modèles isolée et dédiée.
+    source_hash: sha256-a3f31d04da362e72
+  BC-5270.50.20:
+    name: Offre de déploiement souverain
+    description: |
+      Offres qui répondent aux exigences de souveraineté nationale et de sécurité gouvernementale.
+    source_hash: sha256-7db43f7ed5ed84a3
+  BC-5270.50.30:
+    name: Options d'engagement sur la conservation des données
+    description: |
+      Options contractuelles limitant la conservation et l'utilisation des entrées et sorties des clients.
+    source_hash: sha256-24429c4b60642bd9
+  BC-5270.60:
+    name: Gestion des licences de modèles
+    description: |
+      Conditions de licence régissant l'utilisation des modèles et de leurs sorties, et assurance que les licenciés les respectent.
+    in_scope:
+      - Conception des licences à poids ouverts
+      - Licences commerciales de poids
+      - Conditions relatives aux droits sur les sorties et à l'indemnisation
+      - Conformité des licenciés
+    out_of_scope:
+      - Brevets et marques (relève de la Gestion de la propriété intellectuelle)
+      - Licences entrantes de contenus d'entraînement (relève de la Gestion des données d'entraînement de l'IA)
+    source_hash: sha256-7cf642934eee309d
+  BC-5270.60.10:
+    name: Conception des licences à poids ouverts
+    description: |
+      Conception de la licence et des restrictions d'utilisation associées aux poids publiés en accès ouvert.
+    source_hash: sha256-dc7bb8c19315b710
+  BC-5270.60.20:
+    name: Licences commerciales de poids
+    description: |
+      Concession de licences de poids de modèles à des partenaires pour une utilisation sur site ou embarquée.
+    source_hash: sha256-4f14cb3cca8ac2cd
+  BC-5270.60.30:
+    name: Conditions relatives aux droits sur les sorties et à l'indemnisation
+    description: |
+      Conditions régissant la propriété des sorties et les indemnisations offertes aux clients.
+    source_hash: sha256-32282f0f3bca5728
+  BC-5270.60.40:
+    name: Surveillance de la conformité des licenciés
+    description: |
+      Surveillance de l'utilisation des modèles par les licenciés dans le respect des conditions de licence.
+    source_hash: sha256-a4eb763a2f40c1f3
+  BC-5270.70:
+    name: Gestion des canaux de distribution de l'IA
+    description: |
+      Disponibilité des modèles du fournisseur via des plateformes partenaires et des accords d'intégration embarquée.
+    in_scope:
+      - Distribution via les plateformes cloud
+      - Partenariats d'intégration de modèles
+      - Habilitation des partenaires de distribution
+    out_of_scope:
+      - Portail développeur, SDK et référencement sur les places de marché logicielles (relève de la Gestion de la plateforme développeur et de l'écosystème API)
+      - Vente directe (relève de la Gestion des ventes)
+    source_hash: sha256-7e73e82d4b8044fb
+  BC-5270.70.10:
+    name: Distribution via les plateformes cloud
+    description: |
+      Disponibilité des modèles via des plateformes cloud tierces.
+    source_hash: sha256-1c3f1ee12d393cb8
+  BC-5270.70.20:
+    name: Partenariats d'intégration de modèles
+    description: |
+      Partenariats qui intègrent les modèles du fournisseur dans les produits et appareils des partenaires.
+    source_hash: sha256-5cabe5473b0048fa
+  BC-5270.70.30:
+    name: Habilitation des partenaires de distribution de l'IA
+    description: |
+      Habilitation des partenaires de distribution à vendre et à prendre en charge les offres.
+    source_hash: sha256-589e1575cf76966d
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

@@ -1,0 +1,188 @@
+locale: pt
+source: L1-digital-asset-margin-lending-management.yaml
+entries:
+  BC-5840:
+    name: Gestão de margem e empréstimo de ativos digitais
+    description: |
+      Concessão de alavancagem e crédito contra colateral em ativos digitais: negociação com margem, liquidação forçada automatizada, empréstimos e financiamentos colateralizados, e os recursos em caso de incumprimento que absorvem défices.
+    source_hash: sha256-3fe15a0f6227aa07
+  BC-5840.10:
+    name: Gestão de contas de margem
+    description: |
+      Condições e requisitos ao abrigo dos quais os clientes detêm posições alavancadas em ativos digitais.
+    in_scope:
+      - Margem inicial e de manutenção
+      - Limites de alavancagem
+      - Modos de margem cruzada e isolada
+      - Notificação de chamadas de margem
+    out_of_scope:
+      - Margem da câmara de compensação (Gestão de operações dos mercados de capitais)
+      - Elegibilidade de clientes para alavancagem (Gestão de clientes de ativos digitais)
+    source_hash: sha256-8bee4e304c436c81
+  BC-5840.10.10:
+    name: Calibração do modelo de margem
+    description: |
+      Calibração dos requisitos de margem inicial e de manutenção.
+    source_hash: sha256-4d511d03eccd287c
+  BC-5840.10.20:
+    name: Definição de limites de alavancagem
+    description: |
+      Alavancagem máxima por produto, ativo e categoria de cliente.
+    source_hash: sha256-469952fa9a5a4ce6
+  BC-5840.10.30:
+    name: Margem cruzada e isolada
+    description: |
+      Regras para partilhar ou isolar colateral entre posições.
+    source_hash: sha256-aa4e5a08333bbd05
+  BC-5840.10.40:
+    name: Notificação de chamadas de margem
+    description: |
+      Aviso atempado aos clientes que se aproximam dos limiares de margem.
+    source_hash: sha256-d88f01c51f3da362
+  BC-5840.20:
+    name: Avaliação e haircuts de colateral
+    description: |
+      Elegibilidade, avaliação e haircuts do colateral em ativos digitais e em moeda fiduciária.
+    in_scope:
+      - Lista de colateral elegível
+      - Haircuts
+      - Limites de concentração
+      - Fontes de preços do colateral
+    out_of_scope:
+      - Publicação de dados da plataforma de negociação (Gestão de plataformas de negociação de ativos digitais)
+      - Otimização de colateral bancário (Gestão de operações dos mercados de capitais)
+    source_hash: sha256-7dc96287580e6184
+  BC-5840.20.10:
+    name: Lista de colateral elegível
+    description: |
+      Lista dos ativos aceites como colateral e respetivas condições.
+    source_hash: sha256-050f4e3e6ca77d22
+  BC-5840.20.20:
+    name: Calibração de haircuts de colateral
+    description: |
+      Haircuts que refletem a volatilidade e a liquidez de cada ativo de colateral.
+    source_hash: sha256-0f2e4d3d50d98c7f
+  BC-5840.20.30:
+    name: Limites de concentração de colateral
+    description: |
+      Limites à dependência de um único ativo de colateral.
+    source_hash: sha256-6848c35ac88a2d64
+  BC-5840.20.40:
+    name: Obtenção de preços de colateral
+    description: |
+      Preços de referência robustos utilizados para avaliar o colateral.
+    source_hash: sha256-e1b4d79d9d6e2365
+  BC-5840.30:
+    name: Gestão de liquidação forçada e incumprimento
+    description: |
+      Encerramento de posições com colateral insuficiente e imputação das perdas resultantes.
+    in_scope:
+      - Limiares de liquidação forçada
+      - Liquidação forçada de posições
+      - Desalavancagem automática
+      - Fundos de seguro
+      - Socialização de perdas
+    out_of_scope:
+      - Suspensões da negociação (Gestão de plataformas de negociação de ativos digitais)
+      - Cobrança de créditos da empresa (Gestão financeira)
+    source_hash: sha256-ecc2f4f9f0bb822c
+  BC-5840.30.10:
+    name: Monitorização de limiares de liquidação forçada
+    description: |
+      Monitorização contínua das posições face aos limiares de liquidação forçada.
+    source_hash: sha256-89ad2660c060ccc7
+  BC-5840.30.20:
+    name: Liquidação forçada de posições
+    description: |
+      Encerramento ordenado das posições que violam os requisitos de manutenção.
+    source_hash: sha256-e7ab05e5c4eb6bd7
+  BC-5840.30.30:
+    name: Governação da desalavancagem automática
+    description: |
+      Regras para reduzir posições contrárias quando os recursos em caso de incumprimento se esgotam.
+    source_hash: sha256-6fc35dc041e707d1
+  BC-5840.30.40:
+    name: Gestão do fundo de seguro
+    description: |
+      Financiamento, utilização e divulgação do fundo de seguro para incumprimentos.
+    source_hash: sha256-e374dac6db9006f0
+  BC-5840.30.50:
+    name: Política de socialização de perdas
+    description: |
+      Política de imputação das perdas residuais entre os participantes.
+    source_hash: sha256-7b3935668feee5b7
+  BC-5840.40:
+    name: Empréstimo de ativos digitais
+    description: |
+      Empréstimo e obtenção de empréstimos de ativos digitais e de moeda fiduciária garantidos por colateral em ativos digitais.
+    in_scope:
+      - Empréstimos a clientes colateralizados com criptoativos
+      - Obtenção de empréstimos de ativos de clientes ao abrigo de programas de empréstimo
+      - Empréstimo institucional de ativos digitais
+      - Consentimento para reutilização de garantias
+    out_of_scope:
+      - Subscrição de crédito em moeda fiduciária (Gestão de crédito e financiamento)
+      - Empréstimo de valores mobiliários (Gestão de operações dos mercados de capitais)
+      - Programas de staking (Gestão de staking de ativos digitais)
+    source_hash: sha256-d4e4aeef45927386
+  BC-5840.40.10:
+    name: Originação de empréstimos colateralizados com criptoativos
+    description: |
+      Originação de empréstimos garantidos por colateral em ativos digitais.
+    source_hash: sha256-9697087c59bd0157
+  BC-5840.40.20:
+    name: Monitorização do colateral de empréstimos
+    description: |
+      Monitorização do rácio empréstimo-valor e dos reforços de colateral durante o prazo do empréstimo.
+    source_hash: sha256-6bb6b770a000159d
+  BC-5840.40.30:
+    name: Obtenção de empréstimos de ativos institucionais
+    description: |
+      Obtenção de empréstimos de ativos digitais junto de mutuantes institucionais.
+    source_hash: sha256-46ba6bab94724577
+  BC-5840.40.40:
+    name: Programa de empréstimo de clientes
+    description: |
+      Programas ao abrigo dos quais os clientes emprestam os seus ativos à empresa ou a terceiros.
+    source_hash: sha256-4d72eb39aa9f5fad
+  BC-5840.40.50:
+    name: Consentimento para reutilização de garantias
+    description: |
+      Consentimento dos clientes e limites para a reutilização de ativos dados em garantia.
+    source_hash: sha256-25993d885b2c6111
+  BC-5840.50:
+    name: Exposição e limites de crédito
+    description: |
+      Medição e limitação da exposição de crédito a contrapartes e clientes de ativos digitais.
+    in_scope:
+      - Avaliação de crédito de contrapartes
+      - Linhas de crédito
+      - Agregação de exposições
+      - Escalonamento de violações de limites
+    out_of_scope:
+      - Risco de crédito de contraparte bancário (Gestão de risco bancário)
+      - Apetência pelo risco da empresa (Gestão de risco empresarial)
+    source_hash: sha256-0548c99a1d4f1704
+  BC-5840.50.10:
+    name: Avaliação de crédito de contrapartes
+    description: |
+      Avaliação da qualidade creditícia de clientes institucionais e contrapartes.
+    source_hash: sha256-05944a67024d89d4
+  BC-5840.50.20:
+    name: Administração de linhas de crédito
+    description: |
+      Aprovação e manutenção de linhas de crédito e de dispensas de pré-financiamento.
+    source_hash: sha256-4a3ef63af7055371
+  BC-5840.50.30:
+    name: Agregação de exposições
+    description: |
+      Agregação das exposições entre plataformas de negociação, produtos e entidades jurídicas.
+    source_hash: sha256-f853a5a0eec5d555
+  BC-5840.50.40:
+    name: Escalonamento de violações de limites
+    description: |
+      Escalonamento e correção de violações dos limites de crédito.
+    source_hash: sha256-4332fb4e8f6646f5
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

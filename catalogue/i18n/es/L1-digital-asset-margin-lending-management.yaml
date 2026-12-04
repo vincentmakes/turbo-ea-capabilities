@@ -1,0 +1,199 @@
+locale: es
+source: L1-digital-asset-margin-lending-management.yaml
+entries:
+  BC-5840:
+    name: Gestión de margen y préstamos de activos digitales
+    description: |
+      Concesión de apalancamiento y crédito contra garantías en activos digitales: negociación
+      con margen, liquidación forzosa automatizada, préstamos y tomas en préstamo garantizados y
+      los recursos ante incumplimientos que absorben los déficits.
+    source_hash: sha256-3fe15a0f6227aa07
+  BC-5840.10:
+    name: Gestión de cuentas de margen
+    description: |
+      Condiciones y requisitos con arreglo a los cuales los clientes mantienen posiciones
+      apalancadas en activos digitales.
+    in_scope:
+      - "Margen inicial y de mantenimiento"
+      - "Límites de apalancamiento"
+      - "Modalidades de margen cruzado y aislado"
+      - "Notificación de llamadas de margen"
+    out_of_scope:
+      - "Margen de la cámara de compensación (Operaciones en mercados de capitales)"
+      - "Elegibilidad de los clientes para el apalancamiento (Gestión de clientes de activos digitales)"
+    source_hash: sha256-8bee4e304c436c81
+  BC-5840.10.10:
+    name: Calibración del modelo de margen
+    description: |
+      Calibración de los requisitos de margen inicial y de mantenimiento.
+    source_hash: sha256-4d511d03eccd287c
+  BC-5840.10.20:
+    name: Fijación de límites de apalancamiento
+    description: |
+      Apalancamiento máximo por producto, activo y categoría de cliente.
+    source_hash: sha256-469952fa9a5a4ce6
+  BC-5840.10.30:
+    name: Margen cruzado y aislado
+    description: |
+      Normas para compartir o aislar las garantías entre posiciones.
+    source_hash: sha256-aa4e5a08333bbd05
+  BC-5840.10.40:
+    name: Notificación de llamadas de margen
+    description: |
+      Aviso oportuno a los clientes que se aproximan a los umbrales de margen.
+    source_hash: sha256-d88f01c51f3da362
+  BC-5840.20:
+    name: Valoración de garantías y recortes
+    description: |
+      Elegibilidad, valoración y recortes de las garantías en activos digitales y en moneda
+      fiduciaria.
+    in_scope:
+      - "Lista de garantías admisibles"
+      - "Recortes"
+      - "Límites de concentración"
+      - "Fuentes de precios de las garantías"
+    out_of_scope:
+      - "Publicación de datos del centro de negociación (Gestión de plataformas de negociación de activos digitales)"
+      - "Optimización de garantías bancarias (Operaciones en mercados de capitales)"
+    source_hash: sha256-7dc96287580e6184
+  BC-5840.20.10:
+    name: Lista de garantías admisibles
+    description: |
+      Relación de activos aceptados como garantía y sus condiciones.
+    source_hash: sha256-050f4e3e6ca77d22
+  BC-5840.20.20:
+    name: Calibración de recortes de garantías
+    description: |
+      Recortes que reflejan la volatilidad y la liquidez de cada activo de garantía.
+    source_hash: sha256-0f2e4d3d50d98c7f
+  BC-5840.20.30:
+    name: Límites de concentración de garantías
+    description: |
+      Límites a la dependencia de un único activo de garantía.
+    source_hash: sha256-6848c35ac88a2d64
+  BC-5840.20.40:
+    name: Obtención de precios de garantías
+    description: |
+      Precios de referencia robustos utilizados para valorar las garantías.
+    source_hash: sha256-e1b4d79d9d6e2365
+  BC-5840.30:
+    name: Gestión de liquidaciones forzosas e incumplimientos
+    description: |
+      Cierre de las posiciones con garantía insuficiente y asignación de las pérdidas
+      resultantes.
+    in_scope:
+      - "Umbrales de liquidación forzosa"
+      - "Liquidación forzosa de posiciones"
+      - "Desapalancamiento automático"
+      - "Fondos de seguro"
+      - "Socialización de pérdidas"
+    out_of_scope:
+      - "Suspensiones de negociación (Gestión de plataformas de negociación de activos digitales)"
+      - "Cobro de créditos de la empresa (Gestión financiera)"
+    source_hash: sha256-ecc2f4f9f0bb822c
+  BC-5840.30.10:
+    name: Seguimiento de umbrales de liquidación forzosa
+    description: |
+      Seguimiento continuo de las posiciones frente a los umbrales de liquidación forzosa.
+    source_hash: sha256-89ad2660c060ccc7
+  BC-5840.30.20:
+    name: Liquidación forzosa de posiciones
+    description: |
+      Cierre ordenado de las posiciones que incumplen los requisitos de mantenimiento.
+    source_hash: sha256-e7ab05e5c4eb6bd7
+  BC-5840.30.30:
+    name: Gobierno del desapalancamiento automático
+    description: |
+      Normas para reducir las posiciones contrarias cuando se agotan los recursos ante
+      incumplimientos.
+    source_hash: sha256-6fc35dc041e707d1
+  BC-5840.30.40:
+    name: Gestión del fondo de seguro
+    description: |
+      Dotación, uso y divulgación del fondo de seguro ante incumplimientos.
+    source_hash: sha256-e374dac6db9006f0
+  BC-5840.30.50:
+    name: Política de socialización de pérdidas
+    description: |
+      Política de asignación de las pérdidas residuales entre los participantes.
+    source_hash: sha256-7b3935668feee5b7
+  BC-5840.40:
+    name: Préstamos de activos digitales
+    description: |
+      Préstamo y toma en préstamo de activos digitales y de moneda fiduciaria garantizados con
+      activos digitales.
+    in_scope:
+      - "Préstamos a clientes con garantía en criptoactivos"
+      - "Toma en préstamo de activos de clientes en programas de préstamo"
+      - "Préstamo institucional de activos digitales"
+      - "Consentimiento para la reutilización de garantías"
+    out_of_scope:
+      - "Análisis de crédito en moneda fiduciaria (Gestión de crédito y préstamos)"
+      - "Préstamo de valores (Operaciones en mercados de capitales)"
+      - "Programas de staking (Gestión de staking de activos digitales)"
+    source_hash: sha256-d4e4aeef45927386
+  BC-5840.40.10:
+    name: Originación de préstamos con garantía en criptoactivos
+    description: |
+      Originación de préstamos garantizados con activos digitales.
+    source_hash: sha256-9697087c59bd0157
+  BC-5840.40.20:
+    name: Seguimiento de garantías de préstamos
+    description: |
+      Seguimiento de la relación préstamo-valor y de las aportaciones adicionales de garantía
+      durante la vida del préstamo.
+    source_hash: sha256-6bb6b770a000159d
+  BC-5840.40.30:
+    name: Toma en préstamo de activos institucionales
+    description: |
+      Toma en préstamo de activos digitales de prestamistas institucionales.
+    source_hash: sha256-46ba6bab94724577
+  BC-5840.40.40:
+    name: Programa de préstamo de clientes
+    description: |
+      Programas mediante los cuales los clientes prestan sus activos a la empresa o a terceros.
+    source_hash: sha256-4d72eb39aa9f5fad
+  BC-5840.40.50:
+    name: Consentimiento para la reutilización de garantías
+    description: |
+      Consentimiento del cliente y límites para la reutilización de los activos pignorados.
+    source_hash: sha256-25993d885b2c6111
+  BC-5840.50:
+    name: Exposición crediticia y límites
+    description: |
+      Medición y limitación de la exposición crediticia frente a contrapartes y clientes de
+      activos digitales.
+    in_scope:
+      - "Evaluación crediticia de contrapartes"
+      - "Líneas de crédito"
+      - "Agregación de exposiciones"
+      - "Escalado de excesos de límites"
+    out_of_scope:
+      - "Riesgo de crédito de contraparte bancario (Gestión del riesgo bancario)"
+      - "Apetito de riesgo de la empresa (Gestión del riesgo empresarial)"
+    source_hash: sha256-0548c99a1d4f1704
+  BC-5840.50.10:
+    name: Evaluación crediticia de contrapartes
+    description: |
+      Evaluación de la solvencia de los clientes institucionales y las contrapartes.
+    source_hash: sha256-05944a67024d89d4
+  BC-5840.50.20:
+    name: Administración de líneas de crédito
+    description: |
+      Aprobación y mantenimiento de las líneas de crédito y de las exenciones de
+      prefinanciación.
+    source_hash: sha256-4a3ef63af7055371
+  BC-5840.50.30:
+    name: Agregación de exposiciones
+    description: |
+      Agregación de la exposición entre centros de negociación, productos y entidades
+      jurídicas.
+    source_hash: sha256-f853a5a0eec5d555
+  BC-5840.50.40:
+    name: Escalado de excesos de límites
+    description: |
+      Escalado y corrección de los excesos de los límites de crédito.
+    source_hash: sha256-4332fb4e8f6646f5
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

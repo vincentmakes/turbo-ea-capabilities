@@ -1,0 +1,287 @@
+locale: fr
+source: L1-game-integrity-player-safety-management.yaml
+entries:
+  BC-5680:
+    name: Gestion de l'intégrité du jeu et de la sécurité des joueurs
+    description: |
+      Politique de conduite des joueurs, signalement et sanctions, modération des communications, anti-triche, prévention des abus de comptes et d'économie, protection des mineurs, bien-être des joueurs et conformité en matière de sécurité en ligne qui garantissent un jeu équitable et sûr.
+    source_hash: sha256-94bd05c9f9afca62
+  BC-5680.10:
+    name: Gestion de la politique de conduite des joueurs
+    description: |
+      Définition de la manière dont les joueurs doivent se comporter les uns envers les autres et des sanctions proportionnées en cas d'infraction à ces règles.
+    in_scope:
+      - Code de conduite des joueurs
+      - Barème des sanctions
+      - Adaptation régionale des politiques
+    out_of_scope:
+      - Politique de contenu de la plateforme (Gestion des politiques et exigences de la plateforme, BC-5630.20)
+      - Éthique de l'entreprise (Gestion de la conformité, BC-130)
+    source_hash: sha256-ddf78e019728e951
+  BC-5680.10.10:
+    name: Code de conduite des joueurs
+    description: |
+      Règles publiées de comportement acceptable des joueurs.
+    source_hash: sha256-8c5d4a549756a60b
+  BC-5680.10.20:
+    name: Conception du barème des sanctions
+    description: |
+      Sanctions graduées, de l'avertissement au bannissement définitif.
+    source_hash: sha256-dc0885b6c48bdedb
+  BC-5680.10.30:
+    name: Adaptation régionale des politiques
+    description: |
+      Adaptation des règles de conduite à la législation et à la culture locales.
+    source_hash: sha256-483c295f86a1870b
+  BC-5680.20:
+    name: Signalement et sanctions des joueurs
+    description: |
+      Application cohérente et rapide des règles de conduite en réponse aux signalements des joueurs, avec une voie de recours équitable.
+    in_scope:
+      - Réception des signalements
+      - Enquête
+      - Sanctions
+      - Recours
+      - Récidivistes
+    out_of_scope:
+      - Détection proactive de la triche (Gestion de l'anti-triche, BC-5680.40)
+      - Notifications de contenus illicites (Conformité réglementaire en matière de sécurité en ligne, BC-5680.80)
+    source_hash: sha256-f900d410535add2f
+  BC-5680.20.10:
+    name: Réception des signalements des joueurs
+    description: |
+      Réception et priorisation des signalements des joueurs.
+    source_hash: sha256-21adf230e55adf7f
+  BC-5680.20.20:
+    name: Enquête sur les signalements
+    description: |
+      Enquête sur les comportements signalés à partir des éléments de preuve disponibles.
+    source_hash: sha256-22d62aebcd3dbac3
+  BC-5680.20.30:
+    name: Prononcé des sanctions
+    description: |
+      Émission d'avertissements, de restrictions, de suspensions et de bannissements.
+    source_hash: sha256-dd0110f2a96488aa
+  BC-5680.20.40:
+    name: Examen des recours contre les sanctions
+    description: |
+      Examen des recours des joueurs contre les sanctions.
+    source_hash: sha256-6179de4f92e37476
+  BC-5680.20.50:
+    name: Gestion des récidivistes
+    description: |
+      Détection et escalade des récidivistes et des contournements de bannissement.
+    source_hash: sha256-a898ea5a9f8a7892
+  BC-5680.30:
+    name: Modération des communications en temps réel
+    description: |
+      Modération du chat, de la voix et des contenus créés par les joueurs au sein des jeux.
+    in_scope:
+      - Filtrage du chat textuel
+      - Modération du chat vocal
+      - Contrôle des contenus créés par les joueurs
+      - Qualité de la modération
+    out_of_scope:
+      - Modération éditoriale des contenus des services médias (Gestion de la conformité et des normes de contenu, BC-3780)
+      - Fourniture du service de chat (Services sociaux pour les joueurs, BC-5640.50)
+    source_hash: sha256-ad8cf481e41e4b52
+  BC-5680.30.10:
+    name: Filtrage du chat textuel
+    description: |
+      Filtrage des textes préjudiciables dans le chat et les pseudonymes.
+    source_hash: sha256-382efb129690409a
+  BC-5680.30.20:
+    name: Modération du chat vocal
+    description: |
+      Détection et traitement des communications vocales préjudiciables.
+    source_hash: sha256-188e09f9b5b686ae
+  BC-5680.30.30:
+    name: Contrôle des contenus créés par les joueurs
+    description: |
+      Contrôle des pseudonymes, emblèmes et niveaux créés par les joueurs.
+    source_hash: sha256-c302817b717188f7
+  BC-5680.30.40:
+    name: Assurance qualité de la modération
+    description: |
+      Exactitude et cohérence des décisions de modération.
+    source_hash: sha256-f748fca6ae27a440
+  BC-5680.40:
+    name: Gestion de l'anti-triche
+    description: |
+      Prévention, détection et élimination de la triche qui compromet l'équité du jeu.
+    in_scope:
+      - Détection de la triche
+      - Intégrité du client
+      - Renseignement sur l'écosystème de la triche
+      - Vagues de bannissements
+      - Exploitation abusive de failles
+    out_of_scope:
+      - Opérations de sécurité de l'entreprise (Gestion de la cybersécurité, BC-620)
+      - Enquêtes sur la triche en esport (Gestion de l'intégrité des compétitions, BC-5690.60)
+    source_hash: sha256-866b08a3d55c56a5
+  BC-5680.40.10:
+    name: Détection de la triche
+    description: |
+      Détection de la triche à partir de signaux côté client, côté serveur et comportementaux.
+    source_hash: sha256-c67cf64d5d5a36c6
+  BC-5680.40.20:
+    name: Protection de l'intégrité du client
+    description: |
+      Protection des clients de jeu contre les altérations.
+    source_hash: sha256-fe9aa2a980d37062
+  BC-5680.40.30:
+    name: Renseignement sur l'écosystème de la triche
+    description: |
+      Renseignement sur les fournisseurs de triches et les triches émergentes.
+    source_hash: sha256-7e939970a61b0912
+  BC-5680.40.40:
+    name: Coordination des vagues de bannissements
+    description: |
+      Calendrier et coordination des mesures à grande échelle contre la triche.
+    source_hash: sha256-5fe25094f84e2c2b
+  BC-5680.40.50:
+    name: Correction de l'exploitation abusive de failles
+    description: |
+      Mesures correctives à l'encontre des joueurs ayant exploité abusivement des bugs et des failles.
+    source_hash: sha256-adf4ee2375cec7bd
+  BC-5680.50:
+    name: Prévention des abus de comptes et d'économie de jeu
+    description: |
+      Protection des comptes joueurs et de l'économie du jeu contre la fraude et les abus.
+    in_scope:
+      - Prise de contrôle de comptes
+      - Bots
+      - Abus liés au commerce en argent réel
+      - Fraude à l'achat
+      - Boosting de comptes
+    out_of_scope:
+      - Fraude télécom (Gestion de la fraude télécom, BC-2690)
+      - Cybersécurité de l'entreprise (Gestion de la cybersécurité, BC-620)
+    source_hash: sha256-c798547535884298
+  BC-5680.50.10:
+    name: Prévention des prises de contrôle de comptes joueurs
+    description: |
+      Prévention et correction des compromissions de comptes joueurs.
+    source_hash: sha256-40dcb0a1063628a2
+  BC-5680.50.20:
+    name: Détection des bots et de l'automatisation
+    description: |
+      Détection du jeu automatisé et du farming.
+    source_hash: sha256-dc7d8b1b7fa47c4c
+  BC-5680.50.30:
+    name: Contrôle des abus liés au commerce en argent réel
+    description: |
+      Contrôle de la vente non autorisée de comptes, d'objets et de monnaie contre de l'argent réel.
+    source_hash: sha256-1505231b6e8b198e
+  BC-5680.50.40:
+    name: Détection de la fraude à l'achat
+    description: |
+      Détection des achats frauduleux et des abus de rétrofacturation.
+    source_hash: sha256-7c81ee61301be83f
+  BC-5680.50.50:
+    name: Détection du boosting de comptes
+    description: |
+      Détection du boosting de comptes rémunéré et du partage de comptes.
+    source_hash: sha256-a95b3b4e5f922dba
+  BC-5680.60:
+    name: Gestion de la protection des mineurs
+    description: |
+      Protections intégrées aux jeux afin que les enfants et les jeunes joueurs puissent jouer en sécurité, conformément à la législation sur la protection de l'enfance.
+    in_scope:
+      - Vérification de l'âge
+      - Consentement parental
+      - Limites de temps de jeu des mineurs
+      - Paramètres par défaut adaptés aux enfants
+      - Prévention de l'exploitation des enfants
+    out_of_scope:
+      - Contrôles familiaux de la plateforme (Contrôles parentaux et familiaux de la plateforme, BC-5630.90)
+      - Classification par âge (Gestion de la classification par âge des jeux, BC-5620.10)
+    source_hash: sha256-191a7020d769e5bd
+  BC-5680.60.10:
+    name: Vérification de l'âge
+    description: |
+      Estimation ou vérification de l'âge des joueurs.
+    source_hash: sha256-a910eea6b2a78d35
+  BC-5680.60.20:
+    name: Gestion du consentement parental
+    description: |
+      Recueil et gestion d'un consentement parental vérifiable.
+    source_hash: sha256-79bf9c304f6b4417
+  BC-5680.60.30:
+    name: Limites de temps de jeu des mineurs
+    description: |
+      Limites de temps de jeu pour les mineurs lorsque la loi les impose.
+    source_hash: sha256-6e2cf6e4871a3861
+  BC-5680.60.40:
+    name: Paramètres par défaut adaptés aux enfants
+    description: |
+      Paramètres par défaut à haut niveau de confidentialité et à contacts limités pour les joueurs enfants.
+    source_hash: sha256-a21d37f65f878ca0
+  BC-5680.60.50:
+    name: Prévention de l'exploitation des enfants
+    description: |
+      Prévention, détection et signalement du pédopiégeage et de l'exploitation.
+    source_hash: sha256-3e7d8201990e56ef
+  BC-5680.70:
+    name: Gestion du bien-être des joueurs
+    description: |
+      Soutien à des habitudes de jeu saines et aide rapide aux joueurs présentant des signes de préjudice liés à un jeu ou à des dépenses excessifs.
+    in_scope:
+      - Outils de jeu sain
+      - Identification des risques pour le bien-être
+      - Orientation vers des services d'aide
+    out_of_scope:
+      - Bien-être des collaborateurs (Gestion du capital humain, BC-300)
+      - Services de prévention des méfaits des jeux d'argent (hors périmètre de ce secteur)
+    source_hash: sha256-3768ba22e4bdc78a
+  BC-5680.70.10:
+    name: Outils de jeu sain
+    description: |
+      Rappels de pause, récapitulatifs de session et limites autodéfinies.
+    source_hash: sha256-d6ed297fa2491139
+  BC-5680.70.20:
+    name: Identification des risques pour le bien-être
+    description: |
+      Identification des joueurs présentant des signes de préjudice.
+    source_hash: sha256-9a2487cea74c43a0
+  BC-5680.70.30:
+    name: Orientation des joueurs vers des services d'aide
+    description: |
+      Orientation des joueurs vers des services d'aide externes.
+    source_hash: sha256-900ed1c0a50266cc
+  BC-5680.80:
+    name: Conformité réglementaire en matière de sécurité en ligne
+    description: |
+      Respect des obligations imposées par les lois sur la sécurité en ligne aux jeux comportant des interactions entre joueurs.
+    in_scope:
+      - Évaluation des risques de sécurité en ligne
+      - Rapports de transparence
+      - Notifications de contenus illicites
+      - Liaison avec les forces de l'ordre
+    out_of_scope:
+      - Traitement des retraits et des notifications pour les médias (Gestion de la conformité et des normes de contenu, BC-3780)
+      - Conformité réglementaire générale (Gestion de la conformité, BC-130)
+    source_hash: sha256-ef8d18c1a14ec4c2
+  BC-5680.80.10:
+    name: Évaluation des risques de sécurité en ligne
+    description: |
+      Évaluation des risques liés aux contenus illicites et à la sécurité des enfants dans les services de jeu.
+    source_hash: sha256-f1b9f50c14dca51c
+  BC-5680.80.20:
+    name: Rapports de transparence sur la sécurité
+    description: |
+      Rapports de transparence périodiques destinés aux régulateurs et au public.
+    source_hash: sha256-924f774ae0b7511c
+  BC-5680.80.30:
+    name: Gestion des notifications de contenus illicites
+    description: |
+      Traitement des notifications relatives à des contenus illicites.
+    source_hash: sha256-5bfa915c59255ad5
+  BC-5680.80.40:
+    name: Liaison avec les forces de l'ordre en matière de sécurité
+    description: |
+      Coopération avec les forces de l'ordre pour les réquisitions et les signalements.
+    source_hash: sha256-0413f15a653bfebf
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

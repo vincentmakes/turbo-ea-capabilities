@@ -1,0 +1,172 @@
+locale: de
+source: L1-digital-asset-staking-management.yaml
+entries:
+  BC-5870:
+    name: Digital-Asset-Staking-Management
+    description: |
+      Staking-Programme für Kunden: Programmbedingungen, Delegation von Kundenvermögen, Berechnung und Verteilung von Erträgen, Unbonding sowie Zuordnung von Slashing-Verlusten.
+    source_hash: sha256-b00b02a535eb9229
+  BC-5870.10:
+    name: Staking-Programm-Governance
+    description: |
+      Bedingungen, zulässige Netzwerke und Anbieterregelungen, unter denen Kunden staken können.
+    in_scope:
+      - Programmbedingungen
+      - Zulässige Netzwerke
+      - Provision
+      - Wahl eigener oder externer Validatoren
+    out_of_scope:
+      - Betrieb von Validatoren (Blockchain-Netzwerkbetriebs-Management)
+      - Verleihung von Kundenvermögen (Digital-Asset-Margin- und Kreditvergabe-Management)
+    source_hash: sha256-3b509caee20a8226
+  BC-5870.10.10:
+    name: Staking-Programmbedingungen
+    description: |
+      Vertragsbedingungen und Risikohinweise von Staking-Programmen.
+    source_hash: sha256-29679660c10ca22c
+  BC-5870.10.20:
+    name: Zulässigkeit von Staking-Netzwerken
+    description: |
+      Auswahl der für Staking angebotenen Netzwerke.
+    source_hash: sha256-d4840b5431e074aa
+  BC-5870.10.30:
+    name: Staking-Provisionsrichtlinie
+    description: |
+      Vom Unternehmen auf Staking-Erträge einbehaltene Provision.
+    source_hash: sha256-bb1a77c5eaf34254
+  BC-5870.10.40:
+    name: Auswahl von Validator-Anbietern
+    description: |
+      Auswahl und Überwachung der für Kunden-Stake genutzten Validatoren.
+    source_hash: sha256-e3c3a9ec9edf4c37
+  BC-5870.20:
+    name: Delegation von Kunden-Stake
+    description: |
+      Einbringung von Kundenvermögen in das Staking mit Zustimmung und Aufteilung auf Validatoren.
+    in_scope:
+      - Kundenzustimmung
+      - Stake-Aufteilung
+      - Staking-Receipt-Token
+      - Redelegation
+    out_of_scope:
+      - Verwahrung der zugrunde liegenden Vermögenswerte (Digital-Asset-Verwahrungs-Management)
+    source_hash: sha256-4474605555d41a3b
+  BC-5870.20.10:
+    name: Staking-Zustimmung des Kunden
+    description: |
+      Dokumentierte Zustimmung des Kunden zum Staking bestimmter Vermögenswerte.
+    source_hash: sha256-d7bb8da1a70399d1
+  BC-5870.20.20:
+    name: Stake-Aufteilung
+    description: |
+      Aufteilung des Kunden-Stakes auf Validatoren und Netzwerke.
+    source_hash: sha256-913702c8d1809532
+  BC-5870.20.30:
+    name: Staking-Receipt-Token
+    description: |
+      An Kunden ausgegebene Token, die gestakte Positionen repräsentieren.
+    source_hash: sha256-21158a872cdb2e2b
+  BC-5870.20.40:
+    name: Redelegations-Management
+    description: |
+      Verlagerung von Stake zwischen Validatoren.
+    source_hash: sha256-673b104655a7e443
+  BC-5870.30:
+    name: Verwaltung von Staking-Erträgen
+    description: |
+      Berechnung, Verteilung und Berichterstattung der auf gestakte Vermögenswerte erzielten Erträge.
+    in_scope:
+      - Ertragsabgrenzung
+      - Ertragsverteilung
+      - Ertragsaufstellungen
+      - Ertragsdaten für die Steuerberichterstattung
+    out_of_scope:
+      - Steuerliche Meldung von Kryptowerten an Behörden (Digital-Asset-Regulierungs-Compliance-Management)
+    source_hash: sha256-27e33e7be731b3cd
+  BC-5870.30.10:
+    name: Berechnung der Ertragsabgrenzung
+    description: |
+      Berechnung der jedem Kunden zuzurechnenden Erträge.
+    source_hash: sha256-089d86503760979f
+  BC-5870.30.20:
+    name: Ertragsverteilung
+    description: |
+      Gutschrift von Erträgen auf Kundensalden.
+    source_hash: sha256-a12056480351ba0f
+  BC-5870.30.30:
+    name: Bereitstellung von Ertragsaufstellungen
+    description: |
+      Aufstellungen über erzielte Erträge und berechnete Provisionen.
+    source_hash: sha256-34e082507067128e
+  BC-5870.30.40:
+    name: Steuerdaten zu Erträgen
+    description: |
+      Für die Steuerberichterstattung von Kunden und an Behörden aufbereitete Ertragsdaten.
+    source_hash: sha256-f09a7a88276d71c2
+  BC-5870.40:
+    name: Unbonding und Ausstieg
+    description: |
+      Rückgabe gestakter Vermögenswerte an Kunden, einschließlich Wartezeiten und Optionen für einen vorzeitigen Ausstieg.
+    in_scope:
+      - Unstaking-Anträge
+      - Verfolgung von Unbonding-Fristen
+      - Liquidität für vorzeitigen Ausstieg
+      - Rückgabe gestakter Vermögenswerte
+    out_of_scope:
+      - Auszahlungsfreigabe an externe Adressen (Digital-Asset-Transfer- und Abwicklungs-Management)
+    source_hash: sha256-350a7806a630664a
+  BC-5870.40.10:
+    name: Annahme von Unstaking-Anträgen
+    description: |
+      Annahme von Kundenanträgen auf Beendigung des Stakings.
+    source_hash: sha256-ff4ca0e68bed51af
+  BC-5870.40.20:
+    name: Verfolgung von Unbonding-Fristen
+    description: |
+      Verfolgung der Unbonding-Fristen im Netzwerk und Benachrichtigung der Kunden.
+    source_hash: sha256-0a3ed4dc0b7f5166
+  BC-5870.40.30:
+    name: Liquidität für vorzeitigen Ausstieg
+    description: |
+      Liquidität, die Kunden angeboten wird, die vor Abschluss des Unbondings aussteigen.
+    source_hash: sha256-e5901fcec98820f2
+  BC-5870.40.40:
+    name: Rückgabe gestakter Vermögenswerte
+    description: |
+      Rückbuchung entsperrter Vermögenswerte auf Kundensalden.
+    source_hash: sha256-38c3421abcc2f21c
+  BC-5870.50:
+    name: Slashing- und Strafzuordnung
+    description: |
+      Bewertung und faire Zuordnung von Verlusten aus Netzwerkstrafen auf gestakte Vermögenswerte.
+    in_scope:
+      - Bewertung von Slashing-Ereignissen
+      - Verlustzuordnung
+      - Deckungsregelungen
+      - Offenlegung von Strafereignissen gegenüber Kunden
+    out_of_scope:
+      - Verhinderung von Slashing im Validatorbetrieb (Blockchain-Netzwerkbetriebs-Management)
+    source_hash: sha256-63f119398778ee78
+  BC-5870.50.10:
+    name: Bewertung von Slashing-Ereignissen
+    description: |
+      Ermittlung von Ursache und Umfang von Strafereignissen.
+    source_hash: sha256-134fa3ba8f4b595d
+  BC-5870.50.20:
+    name: Zuordnung von Slashing-Verlusten
+    description: |
+      Aufteilung von Strafverlusten zwischen Kunden, Unternehmen und Anbietern.
+    source_hash: sha256-9a085c199817baef
+  BC-5870.50.30:
+    name: Deckungsregelungen für Slashing
+    description: |
+      Garantien oder Versicherungen zur Deckung von Strafverlusten.
+    source_hash: sha256-659be0c889c2457b
+  BC-5870.50.40:
+    name: Offenlegung von Strafereignissen
+    description: |
+      Offenlegung von Strafereignissen gegenüber betroffenen Kunden.
+    source_hash: sha256-849cc027647bbf07
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

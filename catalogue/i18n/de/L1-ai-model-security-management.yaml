@@ -1,0 +1,215 @@
+locale: de
+source: L1-ai-model-security-management.yaml
+entries:
+  BC-5250:
+    name: KI-Modell-Security-Management
+    description: |
+      Schutz von Modellgewichten, Trainingspipelines und der Modell-Lieferkette
+      sowie Abwehr adversarialer Angriffe, die auf Daten, Parameter oder
+      Verhalten der Modelle und KI-Services des Anbieters abzielen.
+    source_hash: sha256-92e49c2a647c782d
+  BC-5250.10:
+    name: Schutz der Modellgewichte
+    description: |
+      Vertraulichkeit und Integrität unveröffentlichter und proprietärer
+      Modellgewichte gegenüber externem Diebstahl und Insider-Risiken.
+    in_scope:
+      - Zugriffskontrolle auf Gewichte
+      - Sichere Speicherung von Gewichten
+      - Erkennung von Exfiltration
+      - Insider-Risiken beim Zugriff auf Gewichte
+    out_of_scope:
+      - Unternehmensweite Identitäten und privilegierte Zugriffe (abgedeckt durch Cybersicherheitsmanagement)
+      - Physische Sicherheit der Rechenzentren (abgedeckt durch KI-Recheninfrastruktur-Management)
+    source_hash: sha256-a459cd6c505bdade
+  BC-5250.10.10:
+    name: Zugriffskontrolle auf Gewichte
+    description: |
+      Kontrolle und Genehmigung jedes Zugriffspfads auf Modellgewichte nach dem
+      Least-Privilege-Prinzip.
+    source_hash: sha256-23e3c860145e7980
+  BC-5250.10.20:
+    name: Sicherheit der Gewichtsspeicherung
+    description: |
+      Verschlüsselung und Härtung der Systeme, die Gewichte speichern und
+      übertragen.
+    source_hash: sha256-4ca8ddcbfb586aa1
+  BC-5250.10.30:
+    name: Erkennung von Gewichtsexfiltration
+    description: |
+      Erkennung von Versuchen, Gewichte außerhalb autorisierter Grenzen zu
+      kopieren oder zu übertragen.
+    source_hash: sha256-4d65fe826066be76
+  BC-5250.10.40:
+    name: Management von Insider-Risiken bei Gewichten
+    description: |
+      Kontrollen, die die Möglichkeiten von Insidern zur Kompromittierung von
+      Gewichten begrenzen und überwachen.
+    source_hash: sha256-b5fec32c7648343c
+  BC-5250.20:
+    name: Integrität der Trainingspipeline
+    description: |
+      Sicherstellung, dass Trainingsdaten und -pipelines nicht manipuliert
+      wurden, um verborgenes Verhalten in Modelle einzuschleusen.
+    in_scope:
+      - Abwehr von Data Poisoning
+      - Manipulationsschutz der Pipeline
+      - Erkennung von Backdoors
+    out_of_scope:
+      - Datenqualität und Filterung schädlicher Inhalte (abgedeckt durch KI-Trainingsdaten-Management)
+    source_hash: sha256-230681b153a9ca3f
+  BC-5250.20.10:
+    name: Abwehr von Data Poisoning
+    description: |
+      Erkennung und Verhinderung absichtlich verfälschter Trainingsdaten.
+    source_hash: sha256-477e1f565fb25d92
+  BC-5250.20.20:
+    name: Manipulationsschutz der Trainingspipeline
+    description: |
+      Integritätskontrollen für Trainingscode, -konfiguration und -artefakte.
+    source_hash: sha256-b3badffe5933f477
+  BC-5250.20.30:
+    name: Erkennung von Modell-Backdoors
+    description: |
+      Prüfung trainierter Modelle auf eingeschleuste Trigger und verborgenes
+      Verhalten.
+    source_hash: sha256-2b219cf0f27020f9
+  BC-5250.30:
+    name: Sicherheit der Modell-Lieferkette
+    description: |
+      Vertrauenswürdige Übernahme, Zusammensetzung und Verteilung von Modellen,
+      Datensätzen und Machine-Learning-Komponenten mit überprüfbarer Herkunft.
+    in_scope:
+      - Prüfung bei der Übernahme von Drittanbietermodellen
+      - Signierung von Modellartefakten
+      - KI-Stücklisten
+      - Risiken von Machine-Learning-Abhängigkeiten
+    out_of_scope:
+      - Allgemeine Sicherheit der Software-Lieferkette (abgedeckt durch Software-Produktentwicklung Management)
+      - Lieferantenrisikomanagement (abgedeckt durch Lieferantenmanagement)
+      - Datensatzverzeichnisse (abgedeckt durch KI-Trainingsdaten-Management)
+    source_hash: sha256-363bdea481a8d4cf
+  BC-5250.30.10:
+    name: Übernahmeprüfung von Drittanbietermodellen
+    description: |
+      Sicherheitsprüfung externer Modelle und Checkpoints vor der internen
+      Nutzung.
+    source_hash: sha256-76c155cfad777954
+  BC-5250.30.20:
+    name: Signierung von Modellartefakten
+    description: |
+      Kryptografische Signierung und Verifizierung freigegebener
+      Modellartefakte.
+    source_hash: sha256-837dd2dafb53b27c
+  BC-5250.30.30:
+    name: KI-Stückliste
+    description: |
+      Maschinenlesbares Verzeichnis der Modelle, Datensätze und Komponenten,
+      aus denen sich ein KI-System zusammensetzt.
+    source_hash: sha256-eac6015fe7cce8b8
+  BC-5250.30.40:
+    name: Management von ML-Abhängigkeitsrisiken
+    description: |
+      Überwachung von Schwachstellen in Machine-Learning-Bibliotheken und
+      -Laufzeitumgebungen.
+    source_hash: sha256-ec34949344847087
+  BC-5250.40:
+    name: Engineering adversarialer Robustheit
+    description: |
+      Widerstandsfähigkeit von Modellen und KI-Services gegenüber Angriffen, die
+      Eingaben manipulieren, um das Verhalten zu unterlaufen oder geschützte
+      Informationen zu extrahieren.
+    in_scope:
+      - Abwehr von Prompt Injection
+      - Jailbreak-Resistenz
+      - Abwehr von Modellextraktion
+      - Abwehr von Membership-Inference- und Inversionsangriffen
+    out_of_scope:
+      - Festlegung von Ablehnungsverhalten und Schadensrichtlinie (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+    source_hash: sha256-2ea416c91a2eb0b3
+  BC-5250.40.10:
+    name: Abwehr von Prompt Injection
+    description: |
+      Schutz vor Anweisungen, die aus nicht vertrauenswürdigen Inhalten in
+      Modelleingaben eingeschleust werden.
+    source_hash: sha256-159a69a68cfaf9b2
+  BC-5250.40.20:
+    name: Jailbreak-Resistenz
+    description: |
+      Härtung von Modellen gegen Eingaben, die darauf ausgelegt sind, ihre
+      Schutzmaßnahmen zu umgehen.
+    source_hash: sha256-2de2c035c67cdac0
+  BC-5250.40.30:
+    name: Abwehr von Modellextraktion
+    description: |
+      Verhinderung der Replikation oder unautorisierten Destillation von
+      Modellen über Abfragen.
+    source_hash: sha256-0d03764c02608342
+  BC-5250.40.40:
+    name: Abwehr von Trainingsdaten-Inferenz
+    description: |
+      Schutz davor, dass Trainingsdaten oder deren Zugehörigkeit über
+      Modellausgaben rekonstruiert werden.
+    source_hash: sha256-9d457b563b39e890
+  BC-5250.50:
+    name: KI-Security-Tests
+    description: |
+      Unabhängige offensive Tests von KI-Systemen auf Sicherheitsschwächen,
+      auch durch externe Forschende.
+    in_scope:
+      - Tests auf adversariales Machine Learning
+      - Security-Tests von KI-Anwendungen
+      - Offenlegung von KI-Schwachstellen
+    out_of_scope:
+      - Penetrationstests der Infrastruktur (abgedeckt durch Cybersicherheitsmanagement)
+      - Sicherheits-Red-Teaming (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+    source_hash: sha256-c7f7fe37228824c4
+  BC-5250.50.10:
+    name: Tests auf adversariales Machine Learning
+    description: |
+      Prüfung von Modellen gegen Umgehungs-, Poisoning-, Extraktions- und
+      Datenschutzangriffe.
+    source_hash: sha256-c6460a49bafc48bc
+  BC-5250.50.20:
+    name: Security-Tests von KI-Anwendungen
+    description: |
+      Security-Tests KI-gestützter Anwendungen, Agenten und Integrationen.
+    source_hash: sha256-a441c7c1feb8a483
+  BC-5250.50.30:
+    name: Programm zur Offenlegung von KI-Schwachstellen
+    description: |
+      Entgegennahme und Belohnung extern gemeldeter KI-Sicherheitsschwachstellen.
+    source_hash: sha256-7988c64a14609a04
+  BC-5250.60:
+    name: KI-Bedrohungsabwehr
+    description: |
+      Verständnis der Akteure und Techniken, die KI-Systeme ins Visier nehmen,
+      und Reaktion bei KI-spezifischen Security-Vorfällen.
+    in_scope:
+      - KI-Bedrohungsaufklärung
+      - KI-Bedrohungsmodellierung
+      - Reaktion auf KI-Security-Vorfälle
+    out_of_scope:
+      - Missbrauch des Dienstes durch Kunden (abgedeckt durch KI-Nutzungsrichtlinien- und Missbrauchs-Management)
+      - Unternehmensweiter Sicherheitsbetrieb (abgedeckt durch Cybersicherheitsmanagement)
+    source_hash: sha256-cf8322b6a303a83c
+  BC-5250.60.10:
+    name: KI-Bedrohungsaufklärung
+    description: |
+      Erkenntnisse über Akteure und Techniken, die Modelle, Gewichte und
+      KI-Services ins Visier nehmen.
+    source_hash: sha256-089ca26361f675c3
+  BC-5250.60.20:
+    name: KI-Bedrohungsmodellierung
+    description: |
+      Bedrohungsmodellierung von KI-Systemen über ihren gesamten Lebenszyklus.
+    source_hash: sha256-346de58550bea820
+  BC-5250.60.30:
+    name: Reaktion auf KI-Security-Vorfälle
+    description: |
+      Eindämmung und Wiederherstellung bei Vorfällen, die Modelle, Gewichte oder
+      Pipelines betreffen.
+    source_hash: sha256-a020afc4a01fc69e
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

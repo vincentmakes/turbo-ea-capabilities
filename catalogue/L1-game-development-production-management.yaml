@@ -1,0 +1,503 @@
+# Game Development & Production Management
+id: BC-5610
+name: "Game Development & Production Management"
+level: 1
+industry: Gaming & Interactive Entertainment
+description: |
+  Pre-production, game design, content production, engine and technology,
+  build management, external development partners, localisation, quality
+  assurance, and playtesting that take a game from approved concept to gold-
+  ready build.
+references:
+  - https://www.iso.org/standard/78176.html
+  - https://gameaccessibilityguidelines.com/
+  - https://www.w3.org/TR/WCAG22/
+  - https://www.iso.org/standard/56350.html
+  - https://www.iso.org/standard/83990.html
+  - https://www.khronos.org/openxr/
+  - https://aousd.org/
+children:
+  - id: BC-5610.10
+    name: Game Pre-Production Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Definition of what will be built and how the production will be
+      resourced before full production begins.
+    in_scope:
+      - Game concept definition
+      - Vertical slice
+      - Production scope, schedule, and team plan
+    out_of_scope:
+      - "Investment approval (Title Greenlight & Investment Governance, BC-5600.10)"
+      - "Enterprise project methodology (Project & Portfolio Management, BC-900)"
+    children:
+      - id: BC-5610.10.10
+        name: Game Concept Definition
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Articulation of the core fantasy, target audience, pillars, and
+          unique selling points of the game.
+        children: []
+      - id: BC-5610.10.20
+        name: Vertical Slice Production
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Production of a representative, final-quality slice that proves the
+          core experience and pipeline.
+        children: []
+      - id: BC-5610.10.30
+        name: Production Scope Planning
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Definition of feature, content, and platform scope for full
+          production.
+        children: []
+      - id: BC-5610.10.40
+        name: "Development Schedule & Budget"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Schedule, milestone, and budget baseline for the development team.
+        children: []
+      - id: BC-5610.10.50
+        name: Team Composition Planning
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Planning of discipline mix, headcount ramp, and external capacity
+          needed for production.
+        children: []
+  - id: BC-5610.20
+    name: Game Design Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Ownership of the designed player experience: rules, systems, worlds,
+      narrative, interface, and inclusive design.
+    in_scope:
+      - Mechanics and systems design
+      - Level and world design
+      - Narrative design
+      - Interface and experience design
+      - Accessibility design
+    out_of_scope:
+      - "Post-launch balance tuning (Game Balance & Tuning, BC-5650.30)"
+      - "Monetisation and economy design (Monetisation Strategy & Design, BC-5660.10)"
+      - Non-game software product design (Software Product Engineering Management, BC-4200)
+    children:
+      - id: BC-5610.20.10
+        name: Game Mechanics Design
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Design of core loops, rules, controls, and gameplay systems.
+        children: []
+      - id: BC-5610.20.20
+        name: "Level & World Design"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Design of levels, maps, and world spaces, including pacing and
+          player flow.
+        children: []
+      - id: BC-5610.20.30
+        name: Narrative Design
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Design of story, characters, dialogue structure, and narrative
+          delivery within play.
+        children: []
+      - id: BC-5610.20.40
+        name: "Player Interface & Experience Design"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Design of menus, heads-up displays, onboarding, and overall
+          usability of the game.
+        children: []
+      - id: BC-5610.20.50
+        name: Pre-Launch Balance Design
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Initial tuning of difficulty, progression, and system balance before
+          release.
+        children: []
+      - id: BC-5610.20.60
+        name: Game Accessibility Design
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Design of options and features that make the game playable by
+          players with disabilities.
+        children: []
+  - id: BC-5610.30
+    name: Game Content Production
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Creation of the art, animation, audio, and written content that make up
+      the game.
+    in_scope:
+      - Visual art
+      - Animation and cinematics
+      - Audio and music
+      - Writing and voice recording
+    out_of_scope:
+      - "Linear audiovisual production (Content Origination & Production Management, BC-3700)"
+      - Outsourced content partners (External Development Partner Management, BC-5610.60)
+      - "Composer and performer contracts (Talent & Creative Workforce Management, BC-3790)"
+    children:
+      - id: BC-5610.30.10
+        name: Visual Art Production
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Production of concept art, characters, environments, props, and
+          visual effects.
+        children: []
+      - id: BC-5610.30.20
+        name: "Animation & Cinematics Production"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Production of in-game animation and cinematic sequences.
+        children: []
+      - id: BC-5610.30.30
+        name: Game Audio Production
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Production of sound effects, ambience, music, and interactive audio
+          implementation.
+        children: []
+      - id: BC-5610.30.40
+        name: "Writing & Voice Production"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Script writing, casting coordination, and voice recording for the
+          game.
+        children: []
+  - id: BC-5610.40
+    name: "Engine & Technology Management"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Stewardship of the game engine, middleware, tools, and content pipeline,
+      and of the technical performance of the game on each target platform.
+    in_scope:
+      - Engine selection and customisation
+      - Middleware and tools
+      - Content pipeline
+      - Platform porting
+      - Runtime performance
+    out_of_scope:
+      - Enterprise IT platforms (Information Technology Management, BC-600)
+      - Middleware licence procurement (Procurement Management, BC-500)
+      - Online backend services (Online Game Services Management, BC-5640)
+    children:
+      - id: BC-5610.40.10
+        name: Game Engine Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Selection, customisation, and upgrade of the engine used to build
+          titles.
+        children: []
+      - id: BC-5610.40.20
+        name: "Middleware & Toolchain Management"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Integration and maintenance of middleware, editors, and production
+          tools.
+        children: []
+      - id: BC-5610.40.30
+        name: Content Pipeline Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Pipelines that import, convert, and package art, audio, and data
+          into runtime-ready assets.
+        children: []
+      - id: BC-5610.40.40
+        name: Multi-Platform Porting
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Adaptation of the game to the hardware and system software of each
+          target platform.
+        children: []
+      - id: BC-5610.40.50
+        name: Runtime Performance Optimisation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Achievement of frame-rate, memory, load-time, and stability targets
+          on each platform.
+        children: []
+  - id: BC-5610.50
+    name: "Game Build & Version Management"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Version control of code and assets and the reliable production of
+      playable builds for internal use.
+    in_scope:
+      - Source and asset version control
+      - Build pipelines
+      - Internal build distribution
+      - Branch and release-candidate management
+    out_of_scope:
+      - "Release of builds to players and stores (Game Certification & Release Management, BC-5620)"
+      - "SaaS continuous integration and deployment (Software Release & Deployment Management, BC-4210)"
+    children:
+      - id: BC-5610.50.10
+        name: "Source & Asset Version Control"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Versioning and branching of code and large binary assets.
+        children: []
+      - id: BC-5610.50.20
+        name: Game Build Pipeline
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Automated, repeatable production of game builds for every target
+          platform.
+        children: []
+      - id: BC-5610.50.30
+        name: Internal Build Distribution
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Distribution of builds to development, testing, and partner teams.
+        children: []
+      - id: BC-5610.50.40
+        name: Release Candidate Branch Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Branch strategy and stabilisation of release-candidate builds.
+        children: []
+  - id: BC-5610.60
+    name: External Development Partner Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Engagement and integration of co-development studios and outsourced
+      content providers working on a title under the lead studio's direction.
+    in_scope:
+      - Co-development partners
+      - Outsourced art, animation, and audio
+      - Partner deliverable review and pipeline integration
+    out_of_scope:
+      - "Studios signed to develop whole titles (Developer Signing & Publishing Agreements, BC-5600.30)"
+      - Generic supplier management (Supplier Management, BC-510)
+    children:
+      - id: BC-5610.60.10
+        name: Co-Development Partner Engagement
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Scoping and coordination of work shared with co-development studios.
+        children: []
+      - id: BC-5610.60.20
+        name: Outsourced Content Production
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Specification and tracking of art, animation, and audio work
+          produced by outsourcing vendors.
+        children: []
+      - id: BC-5610.60.30
+        name: Partner Deliverable Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Quality review and acceptance of partner-produced content and code.
+        children: []
+      - id: BC-5610.60.40
+        name: Partner Pipeline Integration
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Access, tooling, and security arrangements that let partners work in
+          the studio pipeline.
+        children: []
+  - id: BC-5610.70
+    name: Game Localisation Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Adaptation of game text, audio, and content for each target language and
+      culture.
+    in_scope:
+      - Text and interface translation
+      - Voice-over localisation
+      - Culturalisation review
+      - Localisation asset management
+    out_of_scope:
+      - "Localisation of linear media (Content Origination & Production Management, BC-3700)"
+      - Localisation testing (Game Quality Assurance, BC-5610.80)
+    children:
+      - id: BC-5610.70.10
+        name: "Text & Interface Translation"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Translation of in-game text, interface strings, and supporting
+          materials.
+        children: []
+      - id: BC-5610.70.20
+        name: Voice-Over Localisation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Casting and recording of localised voice-over.
+        children: []
+      - id: BC-5610.70.30
+        name: Culturalisation Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Review of content for cultural, religious, and political
+          sensitivities in target markets.
+        children: []
+      - id: BC-5610.70.40
+        name: Localisation Asset Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Management of string tables, glossaries, and translation memory
+          across titles.
+        children: []
+  - id: BC-5610.80
+    name: Game Quality Assurance
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Verification that the game works as intended, performs on target
+      hardware, and meets accessibility and safety expectations before
+      release.
+    in_scope:
+      - Functional and regression testing
+      - Compatibility testing
+      - Localisation testing
+      - Performance testing
+      - Accessibility and photosensitivity testing
+    out_of_scope:
+      - Testing against platform requirements for certification (Platform Certification Management, BC-5620.30)
+      - "Player experience research (Playtesting & Player Research, BC-5610.90)"
+      - Enterprise quality management system (Quality Management, BC-720)
+    children:
+      - id: BC-5610.80.10
+        name: Functional Testing
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Testing of features, progression, and content for defects, including
+          regression testing.
+        children: []
+      - id: BC-5610.80.20
+        name: "Compatibility & Hardware Testing"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Testing across devices, hardware configurations, and peripherals.
+        children: []
+      - id: BC-5610.80.30
+        name: Localisation Quality Testing
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Testing of translated text and audio in context for accuracy and
+          fit.
+        children: []
+      - id: BC-5610.80.40
+        name: "Performance & Stability Testing"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Testing of frame rate, memory, load times, crashes, and soak
+          stability.
+        children: []
+      - id: BC-5610.80.50
+        name: Accessibility Conformance Testing
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Testing of accessibility features against the studio's accessibility
+          commitments.
+        children: []
+      - id: BC-5610.80.60
+        name: Photosensitivity Risk Testing
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Testing of visual content for flashing and pattern risks that can
+          trigger photosensitive seizures.
+        children: []
+  - id: BC-5610.90
+    name: "Playtesting & Player Research"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Structured observation of real players to understand whether the game is
+      understandable, enjoyable, and engaging before and around launch.
+    in_scope:
+      - Internal and external playtests
+      - Playtester panels
+      - Usability and experience research
+      - Closed and open betas
+    out_of_scope:
+      - Defect testing (Game Quality Assurance, BC-5610.80)
+      - Post-launch player analytics (Live Game Analytics, BC-5650.50)
+      - Generic market research (Marketing Management, BC-400)
+    children:
+      - id: BC-5610.90.10
+        name: Playtest Programme Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Planning and running of internal and external playtest sessions.
+        children: []
+      - id: BC-5610.90.20
+        name: Playtester Panel Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Recruitment, profiling, and confidentiality agreements for playtest
+          participants.
+        children: []
+      - id: BC-5610.90.30
+        name: "Usability & Experience Research"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Research into player comprehension, usability, and emotional
+          response.
+        children: []
+      - id: BC-5610.90.40
+        name: "Closed & Open Beta Programmes"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Pre-release beta tests that gather player feedback and validate
+          online readiness.
+        children: []
+      - id: BC-5610.90.50
+        name: Playtest Insight Synthesis
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Synthesis of playtest findings into prioritised design
+          recommendations.
+        children: []

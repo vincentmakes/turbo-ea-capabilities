@@ -1,0 +1,319 @@
+locale: fr
+source: L1-game-platform-storefront-management.yaml
+entries:
+  BC-5630:
+    name: Gestion de la plateforme de jeu et de la boutique numérique
+    description: |
+      Gestion par l'opérateur de plateforme de son programme pour développeurs tiers, de son autorité en matière de politiques et de certification, de sa boutique numérique grand public, de ses abonnements, du règlement des revenus avec les éditeurs et les créateurs, de ses programmes de jeux créés par les utilisateurs et de ses contrôles familiaux.
+    source_hash: sha256-b51a78d958291301
+  BC-5630.10:
+    name: Programme pour développeurs tiers
+    description: |
+      Permettre aux éditeurs et studios externes de développer et de sortir des titres sur la plateforme.
+    in_scope:
+      - Intégration et contrats des développeurs
+      - Fourniture des kits de développement
+      - Support technique aux développeurs
+    out_of_scope:
+      - API et SDK publics des produits SaaS (Gestion de la plateforme développeur et de l'écosystème API, BC-4270)
+      - Soumissions de certification côté éditeur (Gestion de la certification plateforme, BC-5620.30)
+    source_hash: sha256-0acc2397182918bf
+  BC-5630.10.10:
+    name: Intégration des développeurs partenaires
+    description: |
+      Vérification et intégration des éditeurs et des studios dans le programme de la plateforme.
+    source_hash: sha256-0530686cdb16809d
+  BC-5630.10.20:
+    name: Gestion des conditions du programme développeurs
+    description: |
+      Gestion des contrats de licence de la plateforme et des niveaux du programme.
+    source_hash: sha256-0669cff80e8a9858
+  BC-5630.10.30:
+    name: Fourniture des kits de développement
+    description: |
+      Attribution, suivi et restitution des kits de développement matériels et logiciels.
+    source_hash: sha256-4597c20ee4730694
+  BC-5630.10.40:
+    name: Support technique aux développeurs
+    description: |
+      Support technique et documentation pour les développeurs qui conçoivent pour la plateforme.
+    source_hash: sha256-26a72c1f4a8ca3bf
+  BC-5630.20:
+    name: Gestion des politiques et exigences de la plateforme
+    description: |
+      Définition et application des règles techniques, de contenu et commerciales que les titres doivent respecter sur la plateforme.
+    in_scope:
+      - Critères de certification
+      - Politique de contenu et de commerce de la plateforme
+      - Application des politiques et publication des changements
+    out_of_scope:
+      - Respect des exigences d'autres plateformes en tant qu'éditeur (Gestion de la certification plateforme, BC-5620.30)
+      - Gestion des politiques de l'entreprise (Gestion de la conformité, BC-130)
+    source_hash: sha256-1a2de219f9aa9a84
+  BC-5630.20.10:
+    name: Maîtrise des critères de certification
+    description: |
+      Rédaction et gestion des versions des exigences techniques auxquelles les titres doivent satisfaire.
+    source_hash: sha256-550ae255689c176f
+  BC-5630.20.20:
+    name: Politique de contenu de la plateforme
+    description: |
+      Règles relatives aux contenus autorisés, à la monétisation et aux pratiques en matière de données pour les titres de la plateforme.
+    source_hash: sha256-2aa46945c7286a53
+  BC-5630.20.30:
+    name: Application des politiques de la plateforme
+    description: |
+      Mesures prises contre les titres ou les partenaires qui enfreignent la politique de la plateforme après la sortie.
+    source_hash: sha256-3eff30884c380809
+  BC-5630.20.40:
+    name: Publication des évolutions des exigences
+    description: |
+      Communication aux développeurs des exigences nouvelles et modifiées, avec des périodes de transition.
+    source_hash: sha256-ca60f638e4944690
+  BC-5630.30:
+    name: Autorité de certification des titres
+    description: |
+      Examen des titres et mises à jour soumis au regard des exigences de la plateforme et émission des décisions de certification.
+    in_scope:
+      - Réception des soumissions
+      - Revue de conformité
+      - Décisions de certification
+      - Capacité de certification
+    out_of_scope:
+      - Préparation de la certification côté développeur (Gestion de la certification plateforme, BC-5620.30)
+    source_hash: sha256-9715fce9be3cceb4
+  BC-5630.30.10:
+    name: Réception des soumissions de certification
+    description: |
+      Réception, validation et mise en file d'attente des soumissions de titres et de mises à jour.
+    source_hash: sha256-039f3be7b8ad2bf5
+  BC-5630.30.20:
+    name: Revue de conformité pour la certification
+    description: |
+      Examen des builds soumis au regard de l'ensemble d'exigences applicable.
+    source_hash: sha256-710ad4adfa573b0d
+  BC-5630.30.30:
+    name: Gestion des verdicts de certification
+    description: |
+      Émission aux soumissionnaires de décisions de réussite, d'échec ou de réussite conditionnelle, accompagnées des constats.
+    source_hash: sha256-db0b71cd00e38471
+  BC-5630.30.40:
+    name: Planification de la capacité de certification
+    description: |
+      Planification de la capacité d'examen au regard des volumes de soumissions prévus et des pics de lancement.
+    source_hash: sha256-d92ac77839eae72a
+  BC-5630.40:
+    name: Catalogue et merchandising de la boutique numérique
+    description: |
+      Exploitation du catalogue de produits de la boutique numérique grand public, et découverte et promotion des titres.
+    in_scope:
+      - Ingestion du catalogue
+      - Curation et mise en avant
+      - Recherche et découverte
+      - Promotions à l'échelle de la boutique
+      - Gouvernance des pages produit
+    out_of_scope:
+      - Référencement par l'éditeur de ses propres titres (Gestion des sorties numériques, BC-5620.60)
+      - Boutiques intégrées à un titre (Gestion de la boutique en jeu, BC-5660.20)
+    source_hash: sha256-d9203d7d6770473d
+  BC-5630.40.10:
+    name: Ingestion des produits au catalogue
+    description: |
+      Ingestion et validation des métadonnées produit, des médias et des classifications fournis par les éditeurs.
+    source_hash: sha256-7341f0df7df2a6ad
+  BC-5630.40.20:
+    name: Curation et mise en avant sur la boutique numérique
+    description: |
+      Sélection éditoriale et mise en avant des titres sur les différents espaces de la boutique numérique.
+    source_hash: sha256-2d8c37780e9261ec
+  BC-5630.40.30:
+    name: Recherche et découverte sur la boutique numérique
+    description: |
+      Recherche, navigation et recommandation de titres aux consommateurs.
+    source_hash: sha256-04323eeac2fe3da5
+  BC-5630.40.40:
+    name: Événements promotionnels de la boutique numérique
+    description: |
+      Planification et exploitation des soldes et événements promotionnels à l'échelle de la boutique.
+    source_hash: sha256-b0ff81d2c9f8aae1
+  BC-5630.40.50:
+    name: Gouvernance des pages produit
+    description: |
+      Exactitude et conformité du contenu des pages produit, y compris les classifications et les informations relatives aux achats.
+    source_hash: sha256-c279e444207202f7
+  BC-5630.50:
+    name: Gestion des transactions de la boutique numérique
+    description: |
+      Finalisation des achats des consommateurs sur la boutique numérique et émission des licences numériques correspondantes.
+    in_scope:
+      - Paiement en caisse
+      - Émission des licences numériques
+      - Portefeuille de la plateforme et valeur stockée
+      - Remboursements et rétrofacturations
+      - Tarification régionale
+    out_of_scope:
+      - Traitement des paiements et comptabilité de règlement (Gestion financière, BC-200)
+      - Détermination des taxes indirectes (Gestion de la fiscalité, BC-220)
+      - Monnaie virtuelle propre à un titre (Gestion des monnaies virtuelles, BC-5660.30)
+    source_hash: sha256-b7a896f9f9e93fb9
+  BC-5630.50.10:
+    name: Gestion du processus d'achat de la boutique numérique
+    description: |
+      Parcours d'achat, acceptation des moyens de paiement et confirmation de commande sur la boutique numérique.
+    source_hash: sha256-413318b3ce067be1
+  BC-5630.50.20:
+    name: Émission des licences numériques
+    description: |
+      Émission, vérification et révocation des licences qui donnent aux consommateurs le droit de jouer aux contenus achetés.
+    source_hash: sha256-b9b720f98ee19aa5
+  BC-5630.50.30:
+    name: Gestion du portefeuille de la plateforme
+    description: |
+      Soldes du portefeuille à valeur stockée, rechargements et cartes cadeaux sur la plateforme.
+    source_hash: sha256-d5db271d7c22b008
+  BC-5630.50.40:
+    name: Gestion des remboursements et rétrofacturations de la boutique numérique
+    description: |
+      Remboursements des consommateurs et résolution des rétrofacturations de paiement.
+    source_hash: sha256-4dfcbcab752002c8
+  BC-5630.50.50:
+    name: Tarification régionale de la boutique numérique
+    description: |
+      Fixation des prix par région et conversion des devises pour les produits du catalogue.
+    source_hash: sha256-0b9056709c2538dd
+  BC-5630.60:
+    name: Gestion du service d'abonnement de la plateforme
+    description: |
+      Exploitation des services d'abonnement de jeux qui donnent aux membres accès à une bibliothèque tournante de titres et d'avantages.
+    in_scope:
+      - Bibliothèque de titres de l'abonnement
+      - Accords relatifs aux titres de l'abonnement
+      - Avantages des membres
+      - Rotation de la bibliothèque
+    out_of_scope:
+      - Cycle de vie et facturation génériques des abonnements (Gestion du cycle de vie de l'abonnement, BC-4240 ; Gestion de la facturation et des revenus d'abonnement, BC-4250)
+      - Passes de saison propres à un titre (Passes de saison et offres de progression, BC-5660.50)
+    source_hash: sha256-96079e5df8557eef
+  BC-5630.60.10:
+    name: Bibliothèque de titres de l'abonnement
+    description: |
+      Curation des titres mis à la disposition des membres de l'abonnement.
+    source_hash: sha256-aa8e4d2eda57df04
+  BC-5630.60.20:
+    name: Accords relatifs aux titres de l'abonnement
+    description: |
+      Accords commerciaux avec les éditeurs pour les titres inclus dans l'abonnement.
+    source_hash: sha256-4e79bd939f8a58a2
+  BC-5630.60.30:
+    name: Gestion des avantages des abonnés
+    description: |
+      Avantages des membres tels que le droit de jouer en ligne, les remises et les contenus bonus.
+    source_hash: sha256-5ffe2a31df3ed5ff
+  BC-5630.60.40:
+    name: Gestion de la rotation de la bibliothèque
+    description: |
+      Planification des entrées et sorties de titres de la bibliothèque de l'abonnement.
+    source_hash: sha256-395b67fe1a3f46ba
+  BC-5630.70:
+    name: Règlement des revenus des éditeurs et des créateurs
+    description: |
+      Calcul, déclaration et versement des parts de revenus dues aux éditeurs et aux créateurs qui vendent par l'intermédiaire de la plateforme.
+    in_scope:
+      - Calcul du partage des revenus
+      - Versements aux partenaires
+      - Rapports de ventes aux partenaires
+      - Demandes relatives aux règlements
+    out_of_scope:
+      - Redevances versées par l'éditeur à ses propres développeurs (Gestion des redevances développeurs et de la récupération des avances, BC-5600.60)
+      - Comptabilité fournisseurs et trésorerie (Gestion financière, BC-200 ; Gestion de la trésorerie, BC-210)
+    source_hash: sha256-aa1d03f03e263413
+  BC-5630.70.10:
+    name: Calcul du partage des revenus
+    description: |
+      Calcul des parts de revenus des partenaires par produit, région et canal de vente.
+    source_hash: sha256-610404f749da2599
+  BC-5630.70.20:
+    name: Gestion des versements aux partenaires
+    description: |
+      Planification et approbation des versements aux éditeurs et aux créateurs.
+    source_hash: sha256-0eb3e0b62801429c
+  BC-5630.70.30:
+    name: Rapports de ventes aux partenaires
+    description: |
+      Fourniture de rapports de ventes et de règlement aux éditeurs et aux créateurs.
+    source_hash: sha256-21425a60db8bba78
+  BC-5630.70.40:
+    name: Résolution des demandes relatives aux règlements
+    description: |
+      Résolution des questions et litiges des partenaires concernant les règlements.
+    source_hash: sha256-1171f52d602af03a
+  BC-5630.80:
+    name: Programmes de créateurs et de jeux créés par les utilisateurs
+    description: |
+      Programmes permettant aux joueurs et aux créateurs indépendants de concevoir et de publier des jeux ou des expériences au sein de la plateforme.
+    in_scope:
+      - Accès aux outils de création
+      - Revue des contenus des créateurs
+      - Monétisation des créateurs
+      - Éligibilité et vérification des créateurs
+    out_of_scope:
+      - Mods pour un titre unique (Programme de modding et de contenus de fans, BC-5670.50)
+      - Modération du comportement des joueurs (Modération des communications en temps réel, BC-5680.30)
+      - Versements aux créateurs (Règlement des revenus des éditeurs et des créateurs, BC-5630.70)
+    source_hash: sha256-909bc881f6d76718
+  BC-5630.80.10:
+    name: Mise à disposition des outils de création
+    description: |
+      Mise à disposition des créateurs d'outils de création, de modèles et de documentation.
+    source_hash: sha256-d0c362621cbcd009
+  BC-5630.80.20:
+    name: Revue des contenus des créateurs
+    description: |
+      Examen des expériences publiées par les créateurs au regard des règles de contenu et de sécurité de la plateforme.
+    source_hash: sha256-b49a6a98f54ad7e4
+  BC-5630.80.30:
+    name: Programme de monétisation des créateurs
+    description: |
+      Règles selon lesquelles les créateurs peuvent vendre des contenus ou percevoir des revenus liés à l'engagement.
+    source_hash: sha256-bf0d22df94e4fd32
+  BC-5630.80.40:
+    name: Éligibilité et vérification des créateurs
+    description: |
+      Contrôles d'âge, d'identité et de réputation des créateurs qui publient ou perçoivent des revenus.
+    source_hash: sha256-b6c09fa446534c3a
+  BC-5630.90:
+    name: Contrôles parentaux et familiaux de la plateforme
+    description: |
+      Contrôles à l'échelle de la plateforme permettant aux parents et tuteurs de gérer le jeu, les dépenses et les communications des enfants.
+    in_scope:
+      - Comptes familiaux
+      - Contrôle des dépenses et des achats
+      - Limites de temps de jeu
+      - Restrictions de contenu et de communication
+    out_of_scope:
+      - Protections intégrées aux titres individuels (Gestion de la protection des mineurs, BC-5680.60)
+      - Contrôles parentaux des services vidéo (Gestion de l'audience et des téléspectateurs, BC-3750)
+    source_hash: sha256-9d578419c578fafc
+  BC-5630.90.10:
+    name: Gestion des comptes familiaux
+    description: |
+      Rattachement des comptes enfants aux comptes des parents ou tuteurs et gestion des autorisations associées.
+    source_hash: sha256-69527ed0d5bc575c
+  BC-5630.90.20:
+    name: Contrôle familial des dépenses
+    description: |
+      Approbation parentale et plafonds applicables aux achats effectués par les comptes enfants.
+    source_hash: sha256-413b83ae5c03dc40
+  BC-5630.90.30:
+    name: Contrôle familial du temps de jeu
+    description: |
+      Limites et plages horaires de temps de jeu fixées par les parents pour l'ensemble des titres.
+    source_hash: sha256-0c637c51064f6b79
+  BC-5630.90.40:
+    name: Restrictions de contenu et de communication
+    description: |
+      Restrictions fondées sur l'âge applicables aux titres, à la communication en ligne et aux contenus créés par les utilisateurs.
+    source_hash: sha256-e6fd3d8242be8249
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

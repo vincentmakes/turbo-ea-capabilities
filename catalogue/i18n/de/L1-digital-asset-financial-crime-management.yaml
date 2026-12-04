@@ -1,0 +1,214 @@
+locale: de
+source: L1-digital-asset-financial-crime-management.yaml
+entries:
+  BC-5920:
+    name: Digital-Asset-Finanzkriminalitäts-Management
+    description: |
+      Prävention und Erkennung von Geldwäsche, Terrorismusfinanzierung, Sanktionsumgehung und Betrug über Dienstleistungen mit digitalen Vermögenswerten: Risikoanalysen zu Adressen und Transaktionen, Travel-Rule-Informationsaustausch, Betrugsprävention, Einfrieren von Vermögenswerten und Zusammenarbeit mit Strafverfolgungsbehörden sowie Ermittlungen und Meldungen.
+    source_hash: sha256-2ca138efc57a8a82
+  BC-5920.10:
+    name: Blockchain-Transaktionsüberwachung
+    description: |
+      Risikoanalysen zu On-Chain-Strömen zu und von den Adressen des Unternehmens.
+    in_scope:
+      - Adressrisikobewertung
+      - Exposition gegenüber illegalen Quellen
+      - On-Chain-Typologien
+      - Alarm-Triage
+    out_of_scope:
+      - Fiat-Transaktionsüberwachung (Finanzkriminalitäts-Management)
+      - Überwachung von Marktmissbrauch (Digital-Asset-Handelsplattform-Management)
+    source_hash: sha256-2a784b203461202b
+  BC-5920.10.10:
+    name: Adressrisikobewertung
+    description: |
+      Risikobewertungen für Adressen und Cluster von Gegenparteien.
+    source_hash: sha256-92eaf13f777fa29d
+  BC-5920.10.20:
+    name: Erkennung illegaler Exposition
+    description: |
+      Erkennung direkter und indirekter Exposition gegenüber illegalen Quellen.
+    source_hash: sha256-ec2bea29a1524d85
+  BC-5920.10.30:
+    name: Gestaltung von On-Chain-Typologien
+    description: |
+      Gestaltung von Erkennungsszenarien für Geldwäschetypologien mit digitalen Vermögenswerten.
+    source_hash: sha256-34e5b3fb04a95bfe
+  BC-5920.10.40:
+    name: On-Chain-Alarm-Triage
+    description: |
+      Priorisierung und Disposition von Alarmen aus der On-Chain-Überwachung.
+    source_hash: sha256-16be1b96cae5e5d8
+  BC-5920.20:
+    name: Adress-Sanktionsscreening
+    description: |
+      Verhinderung von Transfers an oder von sanktionierten Adressen und Einrichtungen.
+    in_scope:
+      - Listen sanktionierter Adressen
+      - Screening vor dem Transfer
+      - Indirekte Sanktionsexposition
+      - Trefferklärung
+    out_of_scope:
+      - Kunden-Namensscreening (Digital-Asset-Kundenmanagement)
+      - Sanktionsscreening von Banken (Finanzkriminalitäts-Management)
+    source_hash: sha256-b840e8b87f7a33d2
+  BC-5920.20.10:
+    name: Listen sanktionierter Adressen
+    description: |
+      Pflege von Listen sanktionierter Adressen.
+    source_hash: sha256-d373bd0e9a304a16
+  BC-5920.20.20:
+    name: Adressscreening vor dem Transfer
+    description: |
+      Screening von Ziel- und Herkunftsadressen vor Freigabe oder Gutschrift.
+    source_hash: sha256-b419505ff48f90d4
+  BC-5920.20.30:
+    name: Indirekte Sanktionsexposition
+    description: |
+      Bewertung der Exposition gegenüber sanktionierten Parteien über Intermediäre.
+    source_hash: sha256-bf9357cb008693f9
+  BC-5920.20.40:
+    name: Klärung von Adress-Sanktionstreffern
+    description: |
+      Untersuchung und Entscheidung über Sanktionstreffer bei Adressen.
+    source_hash: sha256-d314691df020fe0b
+  BC-5920.30:
+    name: Travel-Rule-Compliance
+    description: |
+      Austausch von Auftraggeber- und Begünstigteninformationen mit anderen Dienstleistern bei Transfers digitaler Vermögenswerte.
+    in_scope:
+      - Ermittlung und Due Diligence von Gegenpartei-Dienstleistern
+      - Austausch von Auftraggeber- und Begünstigtendaten
+      - Transfers mit selbstverwahrten Adressen
+      - Behebung fehlender Angaben
+    out_of_scope:
+      - Nachrichtenübermittlung bei Überweisungen (Zahlungsverkehrs- und Kartenmanagement)
+      - Kontrollnachweis für selbstverwahrte Adressen (Digital-Asset-Kundenmanagement)
+    source_hash: sha256-4334cb00d000c974
+  BC-5920.30.10:
+    name: Ermittlung von Gegenpartei-Dienstleistern
+    description: |
+      Identifizierung des Dienstleisters auf der Gegenseite eines Transfers.
+    source_hash: sha256-6f1ecf13c228b3fd
+  BC-5920.30.20:
+    name: Due Diligence von Gegenpartei-Dienstleistern
+    description: |
+      Due Diligence von Gegenpartei-Dienstleistern vor dem Datenaustausch.
+    source_hash: sha256-3807a55f2964796d
+  BC-5920.30.30:
+    name: Austausch von Auftraggeber- und Begünstigtendaten
+    description: |
+      Übermittlung und Empfang der erforderlichen Transferangaben.
+    source_hash: sha256-53a14596e03616e1
+  BC-5920.30.40:
+    name: Kontrollen für Transfers mit Selbstverwahrung
+    description: |
+      Zusätzliche Kontrollen für Transfers an oder von selbstverwahrten Adressen.
+    source_hash: sha256-d29c533665ddff94
+  BC-5920.30.50:
+    name: Behebung fehlender Angaben
+    description: |
+      Maßnahmen, wenn erforderliche Transferangaben fehlen oder unvollständig sind.
+    source_hash: sha256-76e27b3d5c146f21
+  BC-5920.40:
+    name: Digital-Asset-Betrugsprävention
+    description: |
+      Schutz von Kunden und Unternehmen vor Betrug, der für Konten und Transfers digitaler Vermögenswerte spezifisch ist.
+    in_scope:
+      - Kontoübernahme
+      - Durch Betrugsmaschen veranlasste Auszahlungen
+      - Address Poisoning
+      - Rückholung von Betrugsverlusten
+    out_of_scope:
+      - Karten- und Zahlungsbetrug (Zahlungsverkehrs- und Kartenmanagement)
+      - Unternehmensweite Identitäts- und Zugriffssicherheit (Cybersicherheitsmanagement)
+    source_hash: sha256-fb854aebc1177000
+  BC-5920.40.10:
+    name: Verhinderung von Kundenkontoübernahmen
+    description: |
+      Erkennung und Verhinderung unbefugter Kontozugriffe.
+    source_hash: sha256-347b9ce557512f56
+  BC-5920.40.20:
+    name: Intervention bei betrugsbedingten Auszahlungen
+    description: |
+      Eingreifen bei Auszahlungen, die wahrscheinlich durch Betrugsmaschen veranlasst wurden.
+    source_hash: sha256-c6d096bb301ec52a
+  BC-5920.40.30:
+    name: Erkennung von Address Poisoning
+    description: |
+      Erkennung eingeschleuster, zum Verwechseln ähnlicher Adressen, mit denen Transfers umgeleitet werden sollen.
+    source_hash: sha256-6f6d3584ba90f2e7
+  BC-5920.40.40:
+    name: Rückholung von Betrugsverlusten
+    description: |
+      Entscheidungen über Rückholung und Erstattung von Betrugsverlusten.
+    source_hash: sha256-2483cf541d9fa78d
+  BC-5920.50:
+    name: Einfrieren von Vermögenswerten und Strafverfolgung
+    description: |
+      Sperrung digitaler Vermögenswerte und Zusammenarbeit mit Behörden bei Beschlagnahmen und Anfragen.
+    in_scope:
+      - Einfrieren von Kundenvermögen
+      - Einfrieren von Token durch den Emittenten
+      - Befolgung von Beschlagnahmeanordnungen
+      - Anfragen von Strafverfolgungsbehörden
+    out_of_scope:
+      - Geschäftsentscheidungen zur Pausierung eines Tokens (Token-Emissions- und Lebenszyklus-Management)
+      - Prozessführung (Rechtsmanagement)
+    source_hash: sha256-bf953440cada26ba
+  BC-5920.50.10:
+    name: Einfrieren von Kundenvermögen
+    description: |
+      Einfrieren von Kundensalden aus rechtlichen oder Risikogründen.
+    source_hash: sha256-284f447b727a1397
+  BC-5920.50.20:
+    name: Einfrieren von Token durch den Emittenten
+    description: |
+      Einfrieren von Token auf Vertragsebene durch einen Emittenten.
+    source_hash: sha256-4aead3ee57bb36ff
+  BC-5920.50.30:
+    name: Befolgung von Beschlagnahmeanordnungen
+    description: |
+      Übertragung beschlagnahmter Vermögenswerte an Behörden aufgrund gerichtlicher Anordnungen.
+    source_hash: sha256-3b596dafa0c213a8
+  BC-5920.50.40:
+    name: Anfragen von Strafverfolgungsbehörden zu digitalen Vermögenswerten
+    description: |
+      Beantwortung von Auskunfts- und Unterstützungsersuchen von Behörden.
+    source_hash: sha256-0a31e1bd2ef40f34
+  BC-5920.60:
+    name: Ermittlung und Meldung von Finanzkriminalität
+    description: |
+      Untersuchung mutmaßlicher Finanzkriminalität und Meldung an die Behörden.
+    in_scope:
+      - Chainübergreifende Mittelverfolgung
+      - Fallermittlung
+      - Verdachtsmeldungen zu Transaktionen
+      - Austausch von Typologie-Erkenntnissen
+    out_of_scope:
+      - Verdachtsmeldungen von Banken (Finanzkriminalitäts-Management)
+      - Meldung von Marktmissbrauch (Digital-Asset-Handelsplattform-Management)
+    source_hash: sha256-a4780a84c22c99b7
+  BC-5920.60.10:
+    name: Chainübergreifende Mittelverfolgung
+    description: |
+      Verfolgung von Mitteln über Adressen, Netzwerke und Dienste hinweg.
+    source_hash: sha256-556c0146679724c8
+  BC-5920.60.20:
+    name: Ermittlung von Finanzkriminalitätsfällen
+    description: |
+      Untersuchung und Dokumentation von Finanzkriminalitätsfällen.
+    source_hash: sha256-eaf5b1f0886189c9
+  BC-5920.60.30:
+    name: Verdachtsmeldewesen
+    description: |
+      Abgabe von Verdachtsmeldungen an zentrale Meldestellen (Financial Intelligence Units).
+    source_hash: sha256-575ce263f5ed1955
+  BC-5920.60.40:
+    name: Austausch von Typologie-Erkenntnissen
+    description: |
+      Austausch von Typologien und Indikatoren mit anderen Instituten und Behörden.
+    source_hash: sha256-20133d2e6c8efa01
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

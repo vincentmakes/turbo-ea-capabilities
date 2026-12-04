@@ -1,0 +1,209 @@
+locale: fr
+source: L1-digital-asset-custody-management.yaml
+entries:
+  BC-5850:
+    name: Gestion de la conservation d'actifs numériques
+    description: |
+      Garde et administration des actifs numériques pour les clients et l'entreprise — contrôle des clés de signature, structure des portefeuilles, ségrégation, registres des actifs clients, rapprochement et preuve des réserves, et services aux actifs.
+    source_hash: sha256-913180fd808b6469
+  BC-5850.10:
+    name: Gestion du cycle de vie des clés
+    description: |
+      Génération, stockage, sauvegarde, rotation et destruction sécurisés des clés contrôlant les actifs numériques des clients et de l'entreprise.
+    in_scope:
+      - Cérémonies de génération de clés
+      - Sauvegarde et stockage des clés
+      - Dépositaires de fragments de clés
+      - Rotation et destruction des clés
+    out_of_scope:
+      - Cryptographie d'entreprise et PKI (Gestion de la cybersécurité)
+      - Clés de signature des validateurs (Gestion des opérations de réseau blockchain)
+    source_hash: sha256-d1f8d3c540fbc1a1
+  BC-5850.10.10:
+    name: Cérémonie de génération de clés
+    description: |
+      Génération contrôlée et sous témoins des clés de conservation.
+    source_hash: sha256-94a1ade12adf67fd
+  BC-5850.10.20:
+    name: Sauvegarde et stockage des clés
+    description: |
+      Sauvegarde géographiquement résiliente et stockage sécurisé du matériel cryptographique.
+    source_hash: sha256-2e63f47fb5471a97
+  BC-5850.10.30:
+    name: Garde des fragments de clés
+    description: |
+      Désignation et supervision des personnes détenant des fragments de clés.
+    source_hash: sha256-d138104768e75db2
+  BC-5850.10.40:
+    name: Rotation et destruction des clés
+    description: |
+      Rotation et destruction sécurisée du matériel cryptographique retiré.
+    source_hash: sha256-e7cac0357ebe317b
+  BC-5850.20:
+    name: Gouvernance des autorisations de signature
+    description: |
+      Règles définissant qui peut autoriser les mouvements d'actifs conservés et dans quelles conditions.
+    in_scope:
+      - Quorums de signature
+      - Politiques d'approbation des transactions
+      - Dispositifs de signature d'urgence
+      - Recertification des accès des signataires
+    out_of_scope:
+      - Limites et files d'attente de retrait (Gestion des transferts et du règlement d'actifs numériques)
+      - Gestion des accès de l'entreprise (Gestion de la cybersécurité)
+    source_hash: sha256-f1ccfdf728f6a5d0
+  BC-5850.20.10:
+    name: Politique de quorum de signature
+    description: |
+      Nombre et rôles des approbateurs requis pour signer les transferts.
+    source_hash: sha256-f08c2a5e25d115d3
+  BC-5850.20.20:
+    name: Politique d'approbation des transactions
+    description: |
+      Règles relatives aux montants, destinations et calendriers exigeant une approbation supplémentaire.
+    source_hash: sha256-ff88e9d08849f384
+  BC-5850.20.30:
+    name: Dispositifs de signature d'urgence
+    description: |
+      Dispositifs convenus à l'avance pour signer lorsque les approbateurs habituels sont indisponibles.
+    source_hash: sha256-406ee1dea047240f
+  BC-5850.20.40:
+    name: Recertification des accès des signataires
+    description: |
+      Revue périodique des détenteurs du pouvoir de signature.
+    source_hash: sha256-bb1e2c8ad2f72960
+  BC-5850.30:
+    name: Structure et hiérarchisation des portefeuilles
+    description: |
+      Conception et exploitation du parc de portefeuilles de l'entreprise entre niveaux en ligne et hors ligne.
+    in_scope:
+      - Politique des niveaux chaud, tiède et froid
+      - Rééquilibrage entre niveaux
+      - Génération d'adresses de dépôt
+      - Inventaire des portefeuilles
+    out_of_scope:
+      - Adresses externes des clients (Gestion de la clientèle d'actifs numériques)
+      - Construction et diffusion des transferts (Gestion des transferts et du règlement d'actifs numériques)
+    source_hash: sha256-9e2f81d50c698007
+  BC-5850.30.10:
+    name: Politique des niveaux de portefeuilles
+    description: |
+      Proportion des actifs détenus dans chaque niveau et contrôles applicables à chacun.
+    source_hash: sha256-b56d5421419589c4
+  BC-5850.30.20:
+    name: Seuils de rééquilibrage des portefeuilles
+    description: |
+      Seuils et approbations pour le transfert d'actifs entre niveaux.
+    source_hash: sha256-ac638b787fa9313d
+  BC-5850.30.30:
+    name: Génération d'adresses de dépôt
+    description: |
+      Attribution d'adresses de dépôt aux clients.
+    source_hash: sha256-1cc71185c35e0ca5
+  BC-5850.30.40:
+    name: Registre d'inventaire des portefeuilles
+    description: |
+      Registre de tous les portefeuilles, de leur finalité, de leur propriétaire et de leurs contrôles.
+    source_hash: sha256-0b8d85203b815c67
+  BC-5850.40:
+    name: Ségrégation et registres des actifs clients
+    description: |
+      Dispositifs juridiques et de tenue de registres qui maintiennent les actifs numériques des clients identifiables et protégés des créanciers de l'entreprise.
+    in_scope:
+      - Modèles omnibus et ségrégués
+      - Registre des droits des clients
+      - Dispositifs de protection en cas d'insolvabilité
+      - Supervision des sous-conservateurs
+    out_of_scope:
+      - Conservation de titres via les dépositaires centraux (Gestion des opérations sur les marchés des capitaux)
+      - Ségrégation des réserves des stablecoins (Gestion des réserves et du remboursement des stablecoins)
+    source_hash: sha256-74a161c8a73f5dec
+  BC-5850.40.10:
+    name: Conception du modèle de ségrégation
+    description: |
+      Choix entre des structures de détention omnibus ou ségréguées individuellement.
+    source_hash: sha256-eb8556e0ff653a3e
+  BC-5850.40.20:
+    name: Registre des droits des clients
+    description: |
+      Livres et registres des droits de chaque client sur les actifs numériques.
+    source_hash: sha256-68be34aa5262e467
+  BC-5850.40.30:
+    name: Dispositifs de protection des actifs clients
+    description: |
+      Protections fiduciaires, à l'abri de la faillite et contractuelles des actifs clients.
+    source_hash: sha256-5a8b60443db0f61c
+  BC-5850.40.40:
+    name: Supervision des sous-conservateurs
+    description: |
+      Diligence raisonnable et suivi des conservateurs tiers.
+    source_hash: sha256-e7e844ef827a1881
+  BC-5850.50:
+    name: Rapprochement de la conservation et réserves
+    description: |
+      Preuve que les avoirs enregistrés sur le registre distribué correspondent aux droits des clients et aux engagements de l'entreprise.
+    in_scope:
+      - Rapprochement entre on-chain et registre interne
+      - Résolution des écarts
+      - Preuve de réserves
+      - Exhaustivité des engagements envers les clients
+    out_of_scope:
+      - Attestation des réserves des stablecoins (Gestion des réserves et du remboursement des stablecoins)
+      - Rapprochement du grand livre (Gestion financière)
+    source_hash: sha256-76965f1aa1ca1a3a
+  BC-5850.50.10:
+    name: Rapprochement des soldes on-chain
+    description: |
+      Rapprochement des soldes on-chain avec les registres des clients et de l'entreprise.
+    source_hash: sha256-1ccdaa4e4f3d790a
+  BC-5850.50.20:
+    name: Résolution des écarts de rapprochement
+    description: |
+      Analyse et résolution des écarts de rapprochement.
+    source_hash: sha256-78d8fe9c00f12272
+  BC-5850.50.30:
+    name: Attestation de preuve de réserves
+    description: |
+      Preuve indépendante que les actifs détenus couvrent les engagements envers les clients.
+    source_hash: sha256-68b782a6f2aa2ed4
+  BC-5850.50.40:
+    name: Vérification de l'exhaustivité des engagements
+    description: |
+      Vérification que tous les engagements envers les clients sont inclus dans la preuve des réserves.
+    source_hash: sha256-cbeac3171230d71a
+  BC-5850.60:
+    name: Services aux actifs conservés
+    description: |
+      Administration des événements affectant les actifs conservés pour le compte de leurs propriétaires.
+    in_scope:
+      - Droits issus des forks et des airdrops
+      - Migrations de jetons
+      - Vote de gouvernance pour les clients
+      - Récupération technique des actifs mal acheminés
+    out_of_scope:
+      - Décisions de prise en charge des événements de réseau (Gestion de l'admission à la négociation des actifs numériques)
+      - Récompenses de staking (Gestion du staking d'actifs numériques)
+    source_hash: sha256-4a4fe733af9cf49f
+  BC-5850.60.10:
+    name: Droits issus des forks et des airdrops
+    description: |
+      Calcul et crédit des droits des clients issus des forks et des airdrops.
+    source_hash: sha256-8124e65b6d3f3925
+  BC-5850.60.20:
+    name: Traitement des migrations de jetons
+    description: |
+      Conversion des avoirs des clients lors des migrations de contrats ou de réseaux.
+    source_hash: sha256-a2c294f4395080cf
+  BC-5850.60.30:
+    name: Vote de gouvernance pour les clients
+    description: |
+      Exercice des votes de gouvernance on-chain sur instruction des clients.
+    source_hash: sha256-fd633cdec628bc50
+  BC-5850.60.40:
+    name: Récupération des actifs mal acheminés
+    description: |
+      Récupération technique des actifs envoyés vers des adresses ou réseaux non pris en charge.
+    source_hash: sha256-01e6b34b6288009d
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

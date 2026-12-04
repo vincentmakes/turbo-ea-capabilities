@@ -1,0 +1,333 @@
+# Evaluated & Derived Data Management
+id: BC-5440
+name: "Evaluated & Derived Data Management"
+level: 1
+industry: Data & Information Services
+description: |
+  Value-added published data created by methodology or model, such as
+  evaluated prices, credit and risk scores, ESG ratings, forecasts, derived
+  geospatial products, and statistical estimates, with governance of the
+  methodologies behind them.
+references:
+  - https://www.worldbank.org/en/topic/financialsector/publication/general-principles-for-credit-reporting
+  - https://eur-lex.europa.eu/eli/reg/2024/3005/oj
+  - https://www.iso.org/standard/78900.html
+  - https://cfconventions.org/
+  - https://ec.europa.eu/eurostat/web/products-catalogues/-/ks-02-18-142
+children:
+  - id: BC-5440.10
+    name: Evaluated Pricing Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Defensible prices for instruments that do not trade continuously, with
+      transparency on the inputs behind each evaluation.
+    in_scope:
+      - Fixed-income and derivatives evaluation
+      - Illiquid and private asset valuation
+      - Evaluation challenges from clients
+      - Valuation input transparency
+    out_of_scope:
+      - Index and benchmark values (covered under Index & Benchmark Administration Management)
+      - Valuation of the enterprise's own positions (covered under Financial Management)
+    children:
+      - id: BC-5440.10.10
+        name: Evaluated Bond Pricing
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Evaluation of bond and fixed-income prices from observed and
+          modelled inputs.
+        children: []
+      - id: BC-5440.10.20
+        name: Illiquid Asset Valuation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Valuation of thinly traded and private assets.
+        children: []
+      - id: BC-5440.10.30
+        name: Evaluation Challenge Review
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Review and response when clients challenge an evaluated price.
+        children: []
+      - id: BC-5440.10.40
+        name: Valuation Input Transparency
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Disclosure of input quality and observability behind each
+          evaluation.
+        children: []
+  - id: BC-5440.20
+    name: "Credit & Risk Scoring"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Predictive, explainable scores of credit, fraud, and identity risk for
+      consumers and businesses.
+    in_scope:
+      - Consumer credit scores
+      - Commercial credit and failure scores
+      - Fraud and identity risk scores
+      - Score reason codes
+    out_of_scope:
+      - Lenders' internal credit models (covered under Credit & Lending Management)
+      - Credit ratings by registered rating agencies (out of scope for this industry)
+    children:
+      - id: BC-5440.20.10
+        name: Consumer Credit Scoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Development and production of consumer credit risk scores.
+        children: []
+      - id: BC-5440.20.20
+        name: Commercial Credit Scoring
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Development and production of business credit and failure risk
+          scores.
+        children: []
+      - id: BC-5440.20.30
+        name: "Fraud & Identity Risk Scoring"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Development and production of fraud and identity risk scores.
+        children: []
+      - id: BC-5440.20.40
+        name: Score Reason Code Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of the reason codes that explain individual scores.
+        children: []
+  - id: BC-5440.30
+    name: "ESG Rating & Score Production"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Consistent ESG ratings, scores, and indicators based on disclosed
+      methodologies and evidence.
+    in_scope:
+      - ESG indicator estimation
+      - ESG rating assessment
+      - Controversy assessment
+    out_of_scope:
+      - Regulatory conduct obligations of ESG rating providers (covered under Information Services Regulatory Compliance Management)
+      - The enterprise's own sustainability disclosure (covered under Sustainability Management)
+    children:
+      - id: BC-5440.30.10
+        name: ESG Indicator Estimation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Estimation of ESG indicators where issuers do not disclose them.
+        children: []
+      - id: BC-5440.30.20
+        name: ESG Rating Assessment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assessment of issuers against ESG rating methodologies.
+        children: []
+      - id: BC-5440.30.30
+        name: Controversy Assessment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assessment of controversies and incidents that affect ESG ratings.
+        children: []
+  - id: BC-5440.40
+    name: "Forecast & Prediction Products"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Skilful forecasts, nowcasts, and projections of weather, climate, and
+      environmental conditions for commercial and public use.
+    in_scope:
+      - Numerical prediction
+      - Nowcasting
+      - Forecast calibration and downscaling
+      - Climate projection products
+      - Forecast verification
+    out_of_scope:
+      - Aviation weather forecasts (covered under Aeronautical Meteorology Management)
+      - Financial forecasting for the enterprise (covered under Financial Planning & Analysis)
+    children:
+      - id: BC-5440.40.10
+        name: Numerical Prediction Operations
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Operation of numerical prediction models that generate forecast
+          fields.
+        children: []
+      - id: BC-5440.40.20
+        name: Nowcast Production
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Production of very-short-range forecasts from latest observations.
+        children: []
+      - id: BC-5440.40.30
+        name: "Forecast Calibration & Downscaling"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Statistical calibration and downscaling of model output to local
+          conditions.
+        children: []
+      - id: BC-5440.40.40
+        name: Climate Projection Products
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Production of climate projections and scenario datasets.
+        children: []
+      - id: BC-5440.40.50
+        name: Forecast Verification
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Verification of forecast skill against observed outcomes.
+        children: []
+  - id: BC-5440.50
+    name: Derived Geospatial Products
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Geospatial products derived from captured and sourced data, such as
+      terrain models, land cover, navigable networks, and cartography.
+    in_scope:
+      - Elevation and terrain models
+      - Land cover and land use classification
+      - Navigable network data
+      - Cartographic products
+    out_of_scope:
+      - Primary capture of imagery and features (covered under Primary Data Collection Management)
+      - Building information models for owned assets (covered under Digital Engineering & Asset Information Management)
+    children:
+      - id: BC-5440.50.10
+        name: "Elevation & Terrain Models"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Production of elevation, surface, and terrain models.
+        children: []
+      - id: BC-5440.50.20
+        name: Land Cover Classification
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Classification of land cover and land use from imagery.
+        children: []
+      - id: BC-5440.50.30
+        name: Navigable Network Data
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Production of routable road, path, and transport network data.
+        children: []
+      - id: BC-5440.50.40
+        name: Cartographic Product Compilation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Compilation of maps and cartographic products at defined scales.
+        children: []
+  - id: BC-5440.60
+    name: "Statistical Estimation & Indicators"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Reliable statistical estimates, aggregates, and indicators compiled from
+      survey, administrative, and market data.
+    in_scope:
+      - Consensus and analyst estimates
+      - Imputation and estimation
+      - Seasonal adjustment
+      - Economic and social indicators
+    out_of_scope:
+      - Survey design and fieldwork (covered under Primary Data Collection Management)
+      - Internal management reporting (covered under Information & Data Management)
+    children:
+      - id: BC-5440.60.10
+        name: Consensus Estimate Compilation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Compilation of consensus forecasts from contributed analyst
+          estimates.
+        children: []
+      - id: BC-5440.60.20
+        name: Statistical Imputation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Estimation of missing values and non-response using documented
+          methods.
+        children: []
+      - id: BC-5440.60.30
+        name: Seasonal Adjustment
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Seasonal and calendar adjustment of time series.
+        children: []
+      - id: BC-5440.60.40
+        name: Indicator Compilation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Compilation of economic, social, and environmental indicators.
+        children: []
+  - id: BC-5440.70
+    name: "Methodology & Output Model Governance"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Methodologies and models behind published outputs that are documented,
+      validated, consulted on, and changed under control.
+    in_scope:
+      - Methodology documentation and approval
+      - Output model validation
+      - Methodology change consultation
+    out_of_scope:
+      - Index and benchmark methodology (covered under Index & Benchmark Administration Management)
+      - AI model governance for the enterprise's own use (covered under Information & Data Management)
+    children:
+      - id: BC-5440.70.10
+        name: "Methodology Documentation & Approval"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Documentation and formal approval of methodologies for published
+          outputs.
+        children: []
+      - id: BC-5440.70.20
+        name: Output Model Validation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Independent validation of models that generate published outputs.
+        children: []
+      - id: BC-5440.70.30
+        name: Methodology Change Consultation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Consultation of clients and stakeholders on material methodology
+          changes.
+        children: []
+      - id: BC-5440.70.40
+        name: Output Model Performance Review
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Periodic review of model performance against outcomes.
+        children: []

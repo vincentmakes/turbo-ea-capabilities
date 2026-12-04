@@ -1,0 +1,388 @@
+# Game Integrity & Player Safety Management
+id: BC-5680
+name: "Game Integrity & Player Safety Management"
+level: 1
+industry: Gaming & Interactive Entertainment
+description: |
+  Player conduct policy, reporting and enforcement, communication moderation,
+  anti-cheat, prevention of account and economy abuse, protection of minors,
+  player wellbeing, and online safety compliance that keep play fair and safe.
+references:
+  - https://thrivingingames.org/disruption-and-harms-in-gaming-framework/
+  - https://www.legislation.gov.uk/ukpga/2023/50
+  - https://www.ofcom.org.uk/online-safety/the-online-safety-act-and-gaming-know-the-risks-know-the-rules-know-how-to-comply
+  - https://eur-lex.europa.eu/eli/reg/2022/2065/oj
+  - https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312
+  - https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/
+  - https://english.www.gov.cn/statecouncil/ministries/202108/30/content_WS612ce08fc6d0df57f98df640.html
+children:
+  - id: BC-5680.10
+    name: Player Conduct Policy Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Definition of how players must behave towards one another and the
+      proportionate penalties for breaking those rules.
+    in_scope:
+      - Player code of conduct
+      - Penalty framework
+      - Regional policy calibration
+    out_of_scope:
+      - "Platform content policy (Platform Policy & Requirement Management, BC-5630.20)"
+      - Enterprise ethics (Compliance Management, BC-130)
+    children:
+      - id: BC-5680.10.10
+        name: Player Code of Conduct
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Published rules of acceptable player behaviour.
+        children: []
+      - id: BC-5680.10.20
+        name: Penalty Framework Design
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Graduated penalties from warnings to permanent bans.
+        children: []
+      - id: BC-5680.10.30
+        name: Regional Policy Calibration
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Adjustment of conduct rules for local law and culture.
+        children: []
+  - id: BC-5680.20
+    name: "Player Reporting & Enforcement"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Consistent and timely enforcement of conduct rules in response to player
+      reports, with a fair route of appeal.
+    in_scope:
+      - Report intake
+      - Investigation
+      - Sanctions
+      - Appeals
+      - Repeat offenders
+    out_of_scope:
+      - Proactive cheat detection (Anti-Cheat Management, BC-5680.40)
+      - Illegal content notices (Online Safety Regulatory Compliance, BC-5680.80)
+    children:
+      - id: BC-5680.20.10
+        name: Player Report Intake
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Intake and prioritisation of player reports.
+        children: []
+      - id: BC-5680.20.20
+        name: Report Investigation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Investigation of reported behaviour using available evidence.
+        children: []
+      - id: BC-5680.20.30
+        name: Sanction Issuance
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Issue of warnings, restrictions, suspensions, and bans.
+        children: []
+      - id: BC-5680.20.40
+        name: Sanction Appeal Review
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Review of player appeals against sanctions.
+        children: []
+      - id: BC-5680.20.50
+        name: Repeat Offender Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Detection and escalation for repeat and ban-evading offenders.
+        children: []
+  - id: BC-5680.30
+    name: Real-Time Communication Moderation
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Moderation of player chat, voice, and player-created content inside
+      games.
+    in_scope:
+      - Text chat filtering
+      - Voice chat moderation
+      - Player-created content screening
+      - Moderation quality
+    out_of_scope:
+      - "Editorial content moderation for media services (Content Compliance & Standards Management, BC-3780)"
+      - Chat service provision (Player Social Services, BC-5640.50)
+    children:
+      - id: BC-5680.30.10
+        name: Text Chat Filtering
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Filtering of harmful text in chat and names.
+        children: []
+      - id: BC-5680.30.20
+        name: Voice Chat Moderation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Detection and handling of harmful voice communication.
+        children: []
+      - id: BC-5680.30.30
+        name: Player-Created Content Screening
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Screening of player names, emblems, and created levels.
+        children: []
+      - id: BC-5680.30.40
+        name: Moderation Quality Assurance
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Accuracy and consistency of moderation decisions.
+        children: []
+  - id: BC-5680.40
+    name: Anti-Cheat Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Prevention, detection, and removal of cheating that undermines fair
+      play.
+    in_scope:
+      - Cheat detection
+      - Client integrity
+      - Cheat ecosystem intelligence
+      - Ban waves
+      - Exploit abuse
+    out_of_scope:
+      - Enterprise security operations (Cybersecurity Management, BC-620)
+      - Esports cheating investigations (Competitive Integrity Management, BC-5690.60)
+    children:
+      - id: BC-5680.40.10
+        name: Cheat Detection
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Detection of cheating through client, server, and behavioural
+          signals.
+        children: []
+      - id: BC-5680.40.20
+        name: Client Integrity Protection
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Protection of game clients against tampering.
+        children: []
+      - id: BC-5680.40.30
+        name: Cheat Ecosystem Intelligence
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Intelligence on cheat providers and emerging cheats.
+        children: []
+      - id: BC-5680.40.40
+        name: Ban Wave Coordination
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Timing and coordination of large-scale cheat enforcement.
+        children: []
+      - id: BC-5680.40.50
+        name: Exploit Abuse Remediation
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Remediation of players who abused bugs and exploits.
+        children: []
+  - id: BC-5680.50
+    name: "Game Account & Economy Abuse Prevention"
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Protection of player accounts and the game economy from fraud and abuse.
+    in_scope:
+      - Account takeover
+      - Bots
+      - Real-money trading abuse
+      - Purchase fraud
+      - Account boosting
+    out_of_scope:
+      - Telecom fraud (Telecom Fraud Management, BC-2690)
+      - Enterprise cybersecurity (Cybersecurity Management, BC-620)
+    children:
+      - id: BC-5680.50.10
+        name: Player Account Takeover Prevention
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Prevention and remediation of compromised player accounts.
+        children: []
+      - id: BC-5680.50.20
+        name: "Bot & Automation Detection"
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Detection of automated play and farming.
+        children: []
+      - id: BC-5680.50.30
+        name: Real-Money Trading Abuse Control
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Control of unauthorised sale of accounts, items, and currency for
+          real money.
+        children: []
+      - id: BC-5680.50.40
+        name: Purchase Fraud Detection
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Detection of fraudulent purchases and chargeback abuse.
+        children: []
+      - id: BC-5680.50.50
+        name: Account Boosting Detection
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Detection of paid account boosting and account sharing.
+        children: []
+  - id: BC-5680.60
+    name: Minor Protection Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Protections built into games so that children and young players can play
+      safely and in line with child-protection law.
+    in_scope:
+      - Age assurance
+      - Parental consent
+      - Minor play-time limits
+      - Child-appropriate defaults
+      - Child exploitation prevention
+    out_of_scope:
+      - "Platform family controls (Platform Parental & Family Controls, BC-5630.90)"
+      - Age rating (Game Age Rating Management, BC-5620.10)
+    children:
+      - id: BC-5680.60.10
+        name: Age Assurance
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Estimation or verification of player age.
+        children: []
+      - id: BC-5680.60.20
+        name: Parental Consent Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Collection and management of verifiable parental consent.
+        children: []
+      - id: BC-5680.60.30
+        name: Minor Play-Time Limits
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Play-time limits for minors where law requires them.
+        children: []
+      - id: BC-5680.60.40
+        name: Child-Appropriate Default Settings
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          High-privacy, low-contact defaults for child players.
+        children: []
+      - id: BC-5680.60.50
+        name: Child Exploitation Prevention
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Prevention, detection, and escalation of grooming and exploitation.
+        children: []
+  - id: BC-5680.70
+    name: Player Wellbeing Management
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Support for healthy play habits and timely help for players showing
+      signs of harm from excessive play or spending.
+    in_scope:
+      - Healthy play tools
+      - Wellbeing risk identification
+      - Support signposting
+    out_of_scope:
+      - Workforce wellbeing (Human Capital Management, BC-300)
+      - Gambling harm services (out of scope for this industry)
+    children:
+      - id: BC-5680.70.10
+        name: Healthy Play Tools
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Break reminders, session summaries, and self-set limits.
+        children: []
+      - id: BC-5680.70.20
+        name: Wellbeing Risk Identification
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Identification of players showing signs of harm.
+        children: []
+      - id: BC-5680.70.30
+        name: Player Support Signposting
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Signposting of players to external support services.
+        children: []
+  - id: BC-5680.80
+    name: Online Safety Regulatory Compliance
+    level: 2
+    industry: Gaming & Interactive Entertainment
+    description: |
+      Meeting the duties online safety laws place on games with player
+      interaction.
+    in_scope:
+      - Online safety risk assessment
+      - Transparency reporting
+      - Illegal content notices
+      - Law enforcement liaison
+    out_of_scope:
+      - "Media takedown and notice handling (Content Compliance & Standards Management, BC-3780)"
+      - General regulatory compliance (Compliance Management, BC-130)
+    children:
+      - id: BC-5680.80.10
+        name: Online Safety Risk Assessment
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Assessment of illegal-content and child-safety risks in game
+          services.
+        children: []
+      - id: BC-5680.80.20
+        name: Safety Transparency Reporting
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Periodic transparency reports to regulators and the public.
+        children: []
+      - id: BC-5680.80.30
+        name: Illegal Content Notice Management
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Handling of notices about illegal content.
+        children: []
+      - id: BC-5680.80.40
+        name: Safety Law Enforcement Liaison
+        level: 3
+        industry: Gaming & Interactive Entertainment
+        description: |
+          Cooperation with law enforcement requests and referrals.
+        children: []

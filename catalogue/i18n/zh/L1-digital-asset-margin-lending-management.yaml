@@ -1,0 +1,188 @@
+locale: zh
+source: L1-digital-asset-margin-lending-management.yaml
+entries:
+  BC-5840:
+    name: 数字资产保证金与借贷管理
+    description: |
+      以数字资产为抵押提供杠杆和信贷：保证金交易、自动强制平仓、抵押借贷，以及吸收资金缺口的违约资源。
+    source_hash: sha256-3fe15a0f6227aa07
+  BC-5840.10:
+    name: 保证金账户管理
+    description: |
+      规定客户持有杠杆数字资产头寸的条款和要求。
+    in_scope:
+      - 初始保证金与维持保证金
+      - 杠杆上限
+      - 全仓与逐仓保证金模式
+      - 追加保证金通知
+    out_of_scope:
+      - 清算所保证金（由资本市场运营管理负责）
+      - 客户杠杆资格（由数字资产客户管理负责）
+    source_hash: sha256-8bee4e304c436c81
+  BC-5840.10.10:
+    name: 保证金模型校准
+    description: |
+      校准初始保证金和维持保证金要求。
+    source_hash: sha256-4d511d03eccd287c
+  BC-5840.10.20:
+    name: 杠杆上限设定
+    description: |
+      按产品、资产和客户类别设定最高杠杆。
+    source_hash: sha256-469952fa9a5a4ce6
+  BC-5840.10.30:
+    name: 全仓与逐仓保证金
+    description: |
+      规定各头寸之间共享或隔离抵押品的规则。
+    source_hash: sha256-aa4e5a08333bbd05
+  BC-5840.10.40:
+    name: 追加保证金通知
+    description: |
+      及时通知接近保证金阈值的客户。
+    source_hash: sha256-d88f01c51f3da362
+  BC-5840.20:
+    name: 抵押品估值与折扣率
+    description: |
+      确定数字资产和法币抵押品的合格性、估值和折扣率。
+    in_scope:
+      - 合格抵押品清单
+      - 折扣率
+      - 集中度限额
+      - 抵押品价格来源
+    out_of_scope:
+      - 交易场所数据发布（由数字资产交易平台管理负责）
+      - 银行抵押品优化（由资本市场运营管理负责）
+    source_hash: sha256-7dc96287580e6184
+  BC-5840.20.10:
+    name: 合格抵押品清单
+    description: |
+      可接受为抵押品的资产及其条件清单。
+    source_hash: sha256-050f4e3e6ca77d22
+  BC-5840.20.20:
+    name: 抵押品折扣率校准
+    description: |
+      设定反映各抵押资产波动性和流动性的折扣率。
+    source_hash: sha256-0f2e4d3d50d98c7f
+  BC-5840.20.30:
+    name: 抵押品集中度限额
+    description: |
+      限制对任何单一抵押资产的依赖。
+    source_hash: sha256-6848c35ac88a2d64
+  BC-5840.20.40:
+    name: 抵押品价格获取
+    description: |
+      获取用于抵押品估值的稳健参考价格。
+    source_hash: sha256-e1b4d79d9d6e2365
+  BC-5840.30:
+    name: 强制平仓与违约管理
+    description: |
+      对抵押不足的头寸进行平仓，并分摊由此产生的损失。
+    in_scope:
+      - 强制平仓阈值
+      - 头寸强制平仓
+      - 自动减仓
+      - 保险基金
+      - 损失社会化分摊
+    out_of_scope:
+      - 暂停交易（由数字资产交易平台管理负责）
+      - 企业信用催收（由财务管理负责）
+    source_hash: sha256-ecc2f4f9f0bb822c
+  BC-5840.30.10:
+    name: 强制平仓阈值监控
+    description: |
+      对照强制平仓阈值持续监控头寸。
+    source_hash: sha256-89ad2660c060ccc7
+  BC-5840.30.20:
+    name: 头寸强制平仓
+    description: |
+      有序平掉违反维持保证金要求的头寸。
+    source_hash: sha256-e7ab05e5c4eb6bd7
+  BC-5840.30.30:
+    name: 自动减仓治理
+    description: |
+      规定违约资源耗尽时削减对手方头寸的规则。
+    source_hash: sha256-6fc35dc041e707d1
+  BC-5840.30.40:
+    name: 保险基金管理
+    description: |
+      违约保险基金的注资、使用和披露。
+    source_hash: sha256-e374dac6db9006f0
+  BC-5840.30.50:
+    name: 损失社会化分摊政策
+    description: |
+      在参与者之间分摊剩余损失的政策。
+    source_hash: sha256-7b3935668feee5b7
+  BC-5840.40:
+    name: 数字资产借贷
+    description: |
+      以数字资产为抵押的数字资产及法币借贷。
+    in_scope:
+      - 向客户发放的加密资产抵押贷款
+      - 根据出借计划借入客户资产
+      - 机构数字资产借贷
+      - 再抵押同意
+    out_of_scope:
+      - 法币信贷审批（由信贷与贷款管理负责）
+      - 证券借贷（由资本市场运营管理负责）
+      - 质押计划（由数字资产质押管理负责）
+    source_hash: sha256-d4e4aeef45927386
+  BC-5840.40.10:
+    name: 加密资产抵押贷款发放
+    description: |
+      发放以数字资产为抵押的贷款。
+    source_hash: sha256-9697087c59bd0157
+  BC-5840.40.20:
+    name: 贷款抵押品监控
+    description: |
+      在贷款期限内监控贷款价值比和抵押品补充。
+    source_hash: sha256-6bb6b770a000159d
+  BC-5840.40.30:
+    name: 机构资产借入
+    description: |
+      向机构出借方借入数字资产。
+    source_hash: sha256-46ba6bab94724577
+  BC-5840.40.40:
+    name: 客户出借计划
+    description: |
+      客户将其资产出借给本机构或他方的计划。
+    source_hash: sha256-4d72eb39aa9f5fad
+  BC-5840.40.50:
+    name: 再抵押同意
+    description: |
+      客户对再次使用已质押资产的同意及相关限制。
+    source_hash: sha256-25993d885b2c6111
+  BC-5840.50:
+    name: 信用敞口与限额
+    description: |
+      衡量并限制对数字资产交易对手和客户的信用敞口。
+    in_scope:
+      - 交易对手信用评估
+      - 授信额度
+      - 敞口汇总
+      - 超限升级处理
+    out_of_scope:
+      - 银行交易对手信用风险（由银行风险管理负责）
+      - 企业风险偏好（由企业风险管理负责）
+    source_hash: sha256-0548c99a1d4f1704
+  BC-5840.50.10:
+    name: 交易对手信用评估
+    description: |
+      评估机构客户和交易对手的信用状况。
+    source_hash: sha256-05944a67024d89d4
+  BC-5840.50.20:
+    name: 授信额度管理
+    description: |
+      审批并维护授信额度及预注资豁免。
+    source_hash: sha256-4a3ef63af7055371
+  BC-5840.50.30:
+    name: 敞口汇总
+    description: |
+      跨交易场所、产品和法人实体汇总敞口。
+    source_hash: sha256-f853a5a0eec5d555
+  BC-5840.50.40:
+    name: 超限升级处理
+    description: |
+      对信用限额突破进行升级处理和整改。
+    source_hash: sha256-4332fb4e8f6646f5
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

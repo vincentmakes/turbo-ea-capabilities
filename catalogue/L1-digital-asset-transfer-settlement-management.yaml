@@ -1,0 +1,278 @@
+# Digital Asset Transfer & Settlement Management
+id: BC-5860
+name: "Digital Asset Transfer & Settlement Management"
+level: 1
+industry: "Digital Assets & Blockchain"
+description: |
+  Movement of digital assets on and between ledgers for clients and the firm:
+  deposits, withdrawals, network fees, finality and exceptions, cross-chain
+  transfers, and settlement of trades and fiat legs.
+references:
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj
+  - https://eur-lex.europa.eu/eli/reg/2023/1113/oj
+  - https://www.fsb.org/work-of-the-fsb/policy-development/additional-policy-areas/crypto-assets-and-global-stablecoins/
+children:
+  - id: BC-5860.10
+    name: Deposit Crediting
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Recognition of inbound transfers and crediting of client balances once
+      settlement is sufficiently final.
+    in_scope:
+      - Inbound transfer detection
+      - Confirmation thresholds
+      - Client crediting
+      - Quarantine of unsupported deposits
+    out_of_scope:
+      - Client claims for misdirected deposits (Digital Asset Client Management)
+      - Screening of inbound funds (Digital Asset Financial Crime Management)
+    children:
+      - id: BC-5860.10.10
+        name: Inbound Transfer Detection
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Detection of transfers to firm-controlled addresses.
+        children: []
+      - id: BC-5860.10.20
+        name: Confirmation Threshold Policy
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Number of confirmations required per network before crediting.
+        children: []
+      - id: BC-5860.10.30
+        name: Client Deposit Crediting
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Crediting of confirmed deposits to client balances.
+        children: []
+      - id: BC-5860.10.40
+        name: Unsupported Deposit Quarantine
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Isolation of deposits in unsupported assets or networks.
+        children: []
+  - id: BC-5860.20
+    name: Withdrawal Release
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Release of outbound client transfers within limits and in an orderly
+      sequence.
+    in_scope:
+      - Withdrawal validation
+      - Withdrawal limits and velocity
+      - Batching
+      - Withdrawal queues
+    out_of_scope:
+      - Signing approvals (Digital Asset Custody Management)
+      - Allow-listed client addresses (Digital Asset Client Management)
+    children:
+      - id: BC-5860.20.10
+        name: Withdrawal Request Validation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Validation of balance, address and network for withdrawal requests.
+        children: []
+      - id: BC-5860.20.20
+        name: Withdrawal Limit Controls
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Per-client and aggregate limits on withdrawal amounts and frequency.
+        children: []
+      - id: BC-5860.20.30
+        name: Withdrawal Batching
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Grouping of withdrawals to optimise fees and signing.
+        children: []
+      - id: BC-5860.20.40
+        name: Withdrawal Queue Management
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Ordering and prioritisation of pending withdrawals.
+        children: []
+  - id: BC-5860.30
+    name: Network Fee Management
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Estimation, budgeting and recovery of fees paid to networks for
+      transfers.
+    in_scope:
+      - Fee estimation
+      - Acceleration of stuck transfers
+      - Recharging of fees to clients
+      - Fee budgets
+    out_of_scope:
+      - Client fee disclosure (Digital Asset Client Management)
+      - Enterprise cost accounting (Financial Management)
+    children:
+      - id: BC-5860.30.10
+        name: Network Fee Estimation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Estimation of fees needed for timely inclusion of transfers.
+        children: []
+      - id: BC-5860.30.20
+        name: Stuck Transfer Acceleration
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Replacement or acceleration of transfers that remain unconfirmed.
+        children: []
+      - id: BC-5860.30.30
+        name: Network Fee Recharging
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Recovery of network fees from clients.
+        children: []
+      - id: BC-5860.30.40
+        name: Fee Budget Monitoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Monitoring of network fee spend against budget.
+        children: []
+  - id: BC-5860.40
+    name: "Settlement Finality & Exceptions"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Assurance that transfers are final and resolution of transfers that fail
+      or are reversed.
+    in_scope:
+      - Finality monitoring
+      - Chain reorganisation response
+      - Failed and dropped transfers
+      - Exception queues
+    out_of_scope:
+      - Network-wide incidents (Blockchain Network Operations Management)
+      - Custody reconciliation breaks (Digital Asset Custody Management)
+    children:
+      - id: BC-5860.40.10
+        name: Finality Status Monitoring
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Tracking of transfers until they reach the required finality.
+        children: []
+      - id: BC-5860.40.20
+        name: Chain Reorganisation Response
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Correction of balances after a chain reorganisation.
+        children: []
+      - id: BC-5860.40.30
+        name: Failed Transfer Investigation
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Investigation of transfers that fail, revert or are dropped.
+        children: []
+      - id: BC-5860.40.40
+        name: Transfer Exception Queue
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Queue and ownership of unresolved transfer exceptions.
+        children: []
+  - id: BC-5860.50
+    name: Cross-Chain Transfer Management
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Movement of assets between distributed-ledger networks for clients and
+      the firm.
+    in_scope:
+      - Cross-chain route selection
+      - Wrapped asset conversion
+      - Bridge transfer tracking
+    out_of_scope:
+      - "Bridge security assessment (Protocol & Smart Contract Risk Management)"
+    children:
+      - id: BC-5860.50.10
+        name: Cross-Chain Route Selection
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Selection of the network and route used to move an asset.
+        children: []
+      - id: BC-5860.50.20
+        name: Wrapped Asset Conversion
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Conversion between native assets and their wrapped representations.
+        children: []
+      - id: BC-5860.50.30
+        name: Bridge Transfer Tracking
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Tracking of transfers in transit between networks.
+        children: []
+  - id: BC-5860.60
+    name: "Trade & Fiat Settlement"
+    level: 2
+    industry: "Digital Assets & Blockchain"
+    description: |
+      Settlement of digital-asset trades and of fiat legs entering and leaving
+      the platform.
+    in_scope:
+      - OTC and inter-venue trade settlement
+      - Off-exchange settlement arrangements
+      - Fiat on-ramp and off-ramp settlement
+      - Banking partner settlement
+    out_of_scope:
+      - "Fiat payment processing (Payments & Card Management)"
+      - Bank account management (Treasury Management)
+      - Securities settlement (Capital Markets Operations Management)
+    children:
+      - id: BC-5860.60.10
+        name: OTC Trade Settlement
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Delivery of assets and funds for agreed bilateral trades.
+        children: []
+      - id: BC-5860.60.20
+        name: Off-Exchange Settlement Arrangements
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Arrangements letting clients trade on venues while assets stay with
+          a custodian.
+        children: []
+      - id: BC-5860.60.30
+        name: Fiat On-Ramp Settlement
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Matching of incoming fiat to client balances.
+        children: []
+      - id: BC-5860.60.40
+        name: Fiat Off-Ramp Settlement
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Release of fiat proceeds to client bank accounts.
+        children: []
+      - id: BC-5860.60.50
+        name: Banking Partner Settlement
+        level: 3
+        industry: "Digital Assets & Blockchain"
+        description: |
+          Settlement and position agreement with fiat banking partners.
+        children: []

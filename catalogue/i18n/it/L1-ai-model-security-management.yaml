@@ -1,0 +1,201 @@
+# Gestione della sicurezza informatica dei modelli AI (it) — translations for L1-ai-model-security-management.yaml
+locale: it
+source: L1-ai-model-security-management.yaml
+entries:
+  BC-5250:
+    name: Gestione della sicurezza informatica dei modelli AI
+    description: |
+      Protezione dei pesi dei modelli, delle pipeline di addestramento e della supply chain dei modelli,
+      e difesa dei modelli e dei servizi AI del fornitore dagli attacchi avversari che ne prendono di mira
+      i dati, i parametri o il comportamento.
+    source_hash: sha256-92e49c2a647c782d
+  BC-5250.10:
+    name: Protezione dei pesi dei modelli
+    description: |
+      Riservatezza e integrità dei pesi dei modelli non rilasciati e proprietari contro il furto esterno
+      e il rischio interno.
+    in_scope:
+      - Controllo degli accessi ai pesi
+      - Archiviazione sicura dei pesi
+      - Rilevamento dell'esfiltrazione
+      - Rischio interno nell'accesso ai pesi
+    out_of_scope:
+      - Identità aziendale e accessi privilegiati (coperti da Gestione della sicurezza informatica)
+      - Sicurezza fisica dei data center (coperta da Gestione dell'infrastruttura di calcolo AI)
+    source_hash: sha256-a459cd6c505bdade
+  BC-5250.10.10:
+    name: Controllo degli accessi ai pesi
+    description: |
+      Controllo secondo il principio del privilegio minimo e approvazione di ogni percorso di accesso
+      ai pesi dei modelli.
+    source_hash: sha256-23e3c860145e7980
+  BC-5250.10.20:
+    name: Sicurezza dell'archiviazione dei pesi
+    description: |
+      Cifratura e hardening dei sistemi che archiviano e trasferiscono i pesi.
+    source_hash: sha256-4ca8ddcbfb586aa1
+  BC-5250.10.30:
+    name: Rilevamento dell'esfiltrazione dei pesi
+    description: |
+      Rilevamento dei tentativi di copiare o trasferire i pesi al di fuori dei perimetri autorizzati.
+    source_hash: sha256-4d65fe826066be76
+  BC-5250.10.40:
+    name: Gestione del rischio interno sui pesi
+    description: |
+      Controlli che limitano e monitorano le opportunità interne di compromettere i pesi.
+    source_hash: sha256-b5fec32c7648343c
+  BC-5250.20:
+    name: Integrità delle pipeline di addestramento
+    description: |
+      Garanzia che i dati e le pipeline di addestramento non siano stati manomessi per impiantare
+      comportamenti nascosti nei modelli.
+    in_scope:
+      - Difesa dall'avvelenamento dei dati
+      - Protezione delle pipeline dalla manomissione
+      - Rilevamento delle backdoor
+    out_of_scope:
+      - Qualità dei dati e filtraggio dei contenuti dannosi (coperti da Gestione dei dati di addestramento AI)
+    source_hash: sha256-230681b153a9ca3f
+  BC-5250.20.10:
+    name: Difesa dall'avvelenamento dei dati
+    description: |
+      Rilevamento e prevenzione di dati di addestramento deliberatamente corrotti.
+    source_hash: sha256-477e1f565fb25d92
+  BC-5250.20.20:
+    name: Protezione delle pipeline di addestramento dalla manomissione
+    description: |
+      Controlli di integrità sul codice, sulla configurazione e sugli artefatti di addestramento.
+    source_hash: sha256-b3badffe5933f477
+  BC-5250.20.30:
+    name: Rilevamento delle backdoor nei modelli
+    description: |
+      Test dei modelli addestrati alla ricerca di trigger impiantati e comportamenti nascosti.
+    source_hash: sha256-2b219cf0f27020f9
+  BC-5250.30:
+    name: Sicurezza della supply chain dei modelli
+    description: |
+      Acquisizione, composizione e distribuzione affidabili di modelli, dataset e componenti
+      di machine learning, con provenienza verificabile.
+    in_scope:
+      - Revisione dell'acquisizione di modelli di terze parti
+      - Firma degli artefatti dei modelli
+      - Distinte dei componenti AI
+      - Rischio delle dipendenze di machine learning
+    out_of_scope:
+      - Sicurezza generica della supply chain del software (coperta da Gestione dell'ingegneria del prodotto software)
+      - Gestione del rischio dei fornitori (coperta da Gestione dei fornitori)
+      - Inventari dei dataset (coperti da Gestione dei dati di addestramento AI)
+    source_hash: sha256-363bdea481a8d4cf
+  BC-5250.30.10:
+    name: Revisione dell'acquisizione di modelli di terze parti
+    description: |
+      Revisione di sicurezza dei modelli e dei checkpoint esterni prima dell'uso interno.
+    source_hash: sha256-76c155cfad777954
+  BC-5250.30.20:
+    name: Firma degli artefatti dei modelli
+    description: |
+      Firma crittografica e verifica degli artefatti dei modelli rilasciati.
+    source_hash: sha256-837dd2dafb53b27c
+  BC-5250.30.30:
+    name: Distinta dei componenti AI
+    description: |
+      Inventario leggibile da macchina dei modelli, dei dataset e dei componenti che compongono un sistema AI.
+    source_hash: sha256-eac6015fe7cce8b8
+  BC-5250.30.40:
+    name: Gestione del rischio delle dipendenze ML
+    description: |
+      Monitoraggio delle vulnerabilità nelle librerie e nei runtime di machine learning.
+    source_hash: sha256-ec34949344847087
+  BC-5250.40:
+    name: Ingegneria della robustezza avversaria
+    description: |
+      Resistenza dei modelli e dei servizi AI agli attacchi che manipolano gli input per sovvertirne
+      il comportamento o estrarre informazioni protette.
+    in_scope:
+      - Difesa dalla prompt injection
+      - Resistenza al jailbreak
+      - Difesa dall'estrazione dei modelli
+      - Difesa da membership inference e inversione del modello
+    out_of_scope:
+      - Definizione del comportamento di rifiuto e della policy sui danni (coperta da Gestione della sicurezza e dell'allineamento dell'AI)
+    source_hash: sha256-2ea416c91a2eb0b3
+  BC-5250.40.10:
+    name: Difesa dalla prompt injection
+    description: |
+      Protezione dalle istruzioni introdotte negli input del modello tramite contenuti non attendibili.
+    source_hash: sha256-159a69a68cfaf9b2
+  BC-5250.40.20:
+    name: Resistenza al jailbreak
+    description: |
+      Hardening dei modelli contro input costruiti per aggirarne le salvaguardie.
+    source_hash: sha256-2de2c035c67cdac0
+  BC-5250.40.30:
+    name: Difesa dall'estrazione dei modelli
+    description: |
+      Prevenzione della replica del modello o della distillazione non autorizzata tramite interrogazioni.
+    source_hash: sha256-0d03764c02608342
+  BC-5250.40.40:
+    name: Difesa dall'inferenza sui dati di addestramento
+    description: |
+      Protezione contro il recupero dei dati di addestramento o dell'appartenenza a essi
+      attraverso gli output del modello.
+    source_hash: sha256-9d457b563b39e890
+  BC-5250.50:
+    name: Test di sicurezza informatica dell'AI
+    description: |
+      Test offensivi indipendenti dei sistemi AI alla ricerca di debolezze di sicurezza,
+      anche tramite ricercatori esterni.
+    in_scope:
+      - Test di machine learning avversario
+      - Test di sicurezza delle applicazioni AI
+      - Divulgazione delle vulnerabilità AI
+    out_of_scope:
+      - Penetration test dell'infrastruttura (coperti da Gestione della sicurezza informatica)
+      - Red teaming per la sicurezza dell'AI (coperto da Gestione della sicurezza e dell'allineamento dell'AI)
+    source_hash: sha256-c7f7fe37228824c4
+  BC-5250.50.10:
+    name: Test di machine learning avversario
+    description: |
+      Test dei modelli contro attacchi di evasione, avvelenamento, estrazione e violazione della privacy.
+    source_hash: sha256-c6460a49bafc48bc
+  BC-5250.50.20:
+    name: Test di sicurezza delle applicazioni AI
+    description: |
+      Test di sicurezza delle applicazioni, degli agenti e delle integrazioni basati sull'AI.
+    source_hash: sha256-a441c7c1feb8a483
+  BC-5250.50.30:
+    name: Programma di divulgazione delle vulnerabilità AI
+    description: |
+      Ricezione e ricompensa delle vulnerabilità di sicurezza AI segnalate da soggetti esterni.
+    source_hash: sha256-7988c64a14609a04
+  BC-5250.60:
+    name: Risposta alle minacce AI
+    description: |
+      Comprensione degli attori e delle tecniche che prendono di mira i sistemi AI e risposta
+      quando si verifica un incidente di sicurezza informatica specifico dell'AI.
+    in_scope:
+      - Threat intelligence sull'AI
+      - Threat modelling dell'AI
+      - Risposta agli incidenti di sicurezza informatica dell'AI
+    out_of_scope:
+      - Uso improprio del servizio da parte dei clienti (coperto da Gestione delle policy d'uso e dell'uso improprio dell'AI)
+      - Security operations aziendali (coperte da Gestione della sicurezza informatica)
+    source_hash: sha256-cf8322b6a303a83c
+  BC-5250.60.10:
+    name: Threat intelligence sull'AI
+    description: |
+      Intelligence sugli attori e sulle tecniche che prendono di mira modelli, pesi e servizi AI.
+    source_hash: sha256-089ca26361f675c3
+  BC-5250.60.20:
+    name: Threat modelling dell'AI
+    description: |
+      Threat modelling dei sistemi AI lungo tutto il loro ciclo di vita.
+    source_hash: sha256-346de58550bea820
+  BC-5250.60.30:
+    name: Risposta agli incidenti di sicurezza informatica dell'AI
+    description: |
+      Contenimento e ripristino in caso di incidenti che interessano modelli, pesi o pipeline.
+    source_hash: sha256-a020afc4a01fc69e
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

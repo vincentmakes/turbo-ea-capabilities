@@ -1,0 +1,260 @@
+locale: es
+source: L1-ai-model-evaluation-management.yaml
+entries:
+  BC-5230:
+    name: Gestión de la evaluación de modelos de IA
+    description: |
+      Medición de la capacidad, la calidad, la fiabilidad y la eficiencia de los
+      modelos, aportando evidencias comparables y reproducibles para las
+      decisiones de desarrollo, lanzamiento y posicionamiento.
+    source_hash: sha256-9c727b0555513f2f
+  BC-5230.10:
+    name: Estrategia y estándares de evaluación
+    description: |
+      Marco común sobre qué se evalúa y cómo, para que los resultados sean
+      comparables entre modelos, equipos y a lo largo del tiempo.
+    in_scope:
+      - Taxonomía de evaluación
+      - Definiciones de métricas
+      - Estándares metodológicos
+      - Planificación de la cobertura de evaluación
+    out_of_scope:
+      - Umbrales de riesgo y criterios de capacidades peligrosas (cubiertos por Gestión de la seguridad y la alineación de la IA)
+      - Sistema de gestión de la calidad empresarial (cubierto por Gestión de calidad)
+    source_hash: sha256-b671156c7d6d027c
+  BC-5230.10.10:
+    name: Gestión de la taxonomía de evaluación
+    description: |
+      Mantenimiento de la taxonomía de capacidades y propiedades que evalúa el
+      proveedor.
+    source_hash: sha256-6a448be92507e30f
+  BC-5230.10.20:
+    name: Definición de métricas de evaluación
+    description: |
+      Definición de métricas, reglas de puntuación y criterios de aceptación.
+    source_hash: sha256-939c4ff0a97480b8
+  BC-5230.10.30:
+    name: Estándares de metodología de evaluación
+    description: |
+      Estándares de muestreo, significación estadística y reproducibilidad de
+      las evaluaciones.
+    source_hash: sha256-11326ef291c7cdcd
+  BC-5230.10.40:
+    name: Planificación de la cobertura de evaluación
+    description: |
+      Planificación de las evaluaciones que cada modelo debe superar en cada
+      etapa.
+    source_hash: sha256-8b4212cd39da0051
+  BC-5230.20:
+    name: Gestión de benchmarks
+    description: |
+      Conjuntos de benchmarks curados y fiables que siguen midiendo diferencias
+      significativas a medida que los modelos mejoran.
+    in_scope:
+      - Curación de benchmarks públicos
+      - Desarrollo de benchmarks propios
+      - Protección de los conjuntos de prueba reservados
+      - Retirada de benchmarks saturados
+    out_of_scope:
+      - Filtrado del contenido de benchmarks de los datos de entrenamiento (cubierto por Gestión de los datos de entrenamiento de IA)
+    source_hash: sha256-117e00888fab8209
+  BC-5230.20.10:
+    name: Curación de benchmarks públicos
+    description: |
+      Selección y validación de los benchmarks públicos utilizados para la
+      comparación.
+    source_hash: sha256-ce8f0001ff43a527
+  BC-5230.20.20:
+    name: Desarrollo de benchmarks propios
+    description: |
+      Creación de benchmarks internos para capacidades que los benchmarks
+      públicos no cubren.
+    source_hash: sha256-5632041c7e3d6a46
+  BC-5230.20.30:
+    name: Protección de conjuntos de prueba reservados
+    description: |
+      Control de acceso y prevención de filtraciones de los datos de evaluación
+      reservados.
+    source_hash: sha256-be1554cb9977d4bf
+  BC-5230.20.40:
+    name: Revisión de la saturación de benchmarks
+    description: |
+      Revisión y retirada de los benchmarks que ya no discriminan entre
+      modelos.
+    source_hash: sha256-c269fd8c93a89e9d
+  BC-5230.30:
+    name: Evaluación de capacidades
+    description: |
+      Medición de lo que pueden hacer los modelos en conocimiento, razonamiento,
+      programación, idiomas, modalidades y tareas de varios pasos.
+    in_scope:
+      - Razonamiento y conocimiento
+      - Programación
+      - Capacidad multilingüe
+      - Capacidad multimodal
+      - Rendimiento en tareas agénticas
+    out_of_scope:
+      - Evaluación de capacidades peligrosas (cubierta por Gestión de la seguridad y la alineación de la IA)
+      - Medición de la eficiencia y el coste (cubierta por Evaluación comparativa de eficiencia)
+    source_hash: sha256-d01f62fed1b9dfa3
+  BC-5230.30.10:
+    name: Evaluación de razonamiento y conocimiento
+    description: |
+      Evaluación del conocimiento factual, el razonamiento y la resolución de
+      problemas.
+    source_hash: sha256-52db2a46c983f4e2
+  BC-5230.30.20:
+    name: Evaluación de la capacidad de programación
+    description: |
+      Evaluación de la generación y comprensión de código y de la realización
+      de tareas de software.
+    source_hash: sha256-832fe2a18f31468b
+  BC-5230.30.30:
+    name: Evaluación de la capacidad multilingüe
+    description: |
+      Evaluación de la capacidad en distintos idiomas y configuraciones
+      regionales.
+    source_hash: sha256-7b74ae941d7535e1
+  BC-5230.30.40:
+    name: Evaluación de la capacidad multimodal
+    description: |
+      Evaluación de la comprensión y la generación de imágenes, audio y vídeo.
+    source_hash: sha256-30f212528b845121
+  BC-5230.30.50:
+    name: Evaluación de tareas agénticas
+    description: |
+      Evaluación de la realización de tareas de varios pasos con herramientas y
+      entornos.
+    source_hash: sha256-9f4c5c2739f16bb4
+  BC-5230.40:
+    name: Evaluación humana y experta
+    description: |
+      Valoración de la calidad de los modelos por personas, allí donde las
+      métricas automatizadas no captan lo que importa.
+    in_scope:
+      - Estudios de preferencias humanas
+      - Calificación por expertos del dominio
+      - Calibración de evaluadores
+    out_of_scope:
+      - Producción de anotaciones y preferencias de entrenamiento (cubierta por Gestión de los datos de entrenamiento de IA)
+    source_hash: sha256-760ddda3e51969da
+  BC-5230.40.10:
+    name: Estudios de preferencias humanas
+    description: |
+      Estudios comparativos a ciegas de salidas de modelos valoradas por
+      personas.
+    source_hash: sha256-a081ff2e19ff8f8a
+  BC-5230.40.20:
+    name: Calificación por expertos del dominio
+    description: |
+      Calificación de salidas en dominios especializados por expertos
+      cualificados.
+    source_hash: sha256-b53bba1c3151c72a
+  BC-5230.40.30:
+    name: Calibración de evaluadores
+    description: |
+      Calibración de los evaluadores humanos para garantizar coherencia y
+      fiabilidad.
+    source_hash: sha256-f0d8be7f0926e925
+  BC-5230.50:
+    name: Evaluación de la fiabilidad
+    description: |
+      Medición de la robustez, la equidad, la veracidad factual y la calibración
+      de los modelos en condiciones realistas y perturbadas.
+    in_scope:
+      - Robustez ante perturbaciones y cambios de distribución
+      - Sesgo y equidad
+      - Veracidad factual y alucinaciones
+      - Calibración de la incertidumbre
+    out_of_scope:
+      - Pruebas de ataques adversarios (cubiertas por Gestión de la ciberseguridad de modelos de IA)
+      - Red teaming para daños graves (cubierto por Gestión de la seguridad y la alineación de la IA)
+    source_hash: sha256-872b7b09f0bdb0df
+  BC-5230.50.10:
+    name: Evaluación de la robustez
+    description: |
+      Medición de la estabilidad del rendimiento ante perturbaciones y cambios
+      de distribución.
+    source_hash: sha256-c3b1eda4ab42ee5a
+  BC-5230.50.20:
+    name: Evaluación de sesgo y equidad
+    description: |
+      Medición del sesgo no deseado y de las diferencias de rendimiento entre
+      grupos.
+    source_hash: sha256-4de632d31c82d478
+  BC-5230.50.30:
+    name: Evaluación de la veracidad factual
+    description: |
+      Medición de la exactitud factual y de la tasa de afirmaciones sin
+      fundamento.
+    source_hash: sha256-5bb5a196feb72390
+  BC-5230.50.40:
+    name: Evaluación de la calibración de la incertidumbre
+    description: |
+      Medición del grado en que la confianza expresada se corresponde con la
+      corrección real.
+    source_hash: sha256-aaf90d02f0631bf4
+  BC-5230.60:
+    name: Evaluación comparativa de eficiencia
+    description: |
+      Medición comparable de la velocidad, el coste y la energía del
+      entrenamiento y la ejecución de modelos.
+    in_scope:
+      - Latencia y rendimiento de inferencia
+      - Eficiencia del entrenamiento
+      - Huella energética por modelo
+    out_of_scope:
+      - Monitoreo de niveles de servicio en producción (cubierto por Gestión de operaciones de inferencia de modelos de IA)
+      - Informes de energía de centros de datos (cubiertos por Gestión de la infraestructura de cómputo de IA)
+    source_hash: sha256-ca7ee87a7f19b316
+  BC-5230.60.10:
+    name: Evaluación comparativa de la eficiencia de inferencia
+    description: |
+      Evaluación comparativa de la latencia, el rendimiento y el coste por tarea
+      de los modelos candidatos.
+    source_hash: sha256-e2fc990b76c774eb
+  BC-5230.60.20:
+    name: Evaluación comparativa de la eficiencia de entrenamiento
+    description: |
+      Evaluación comparativa del cómputo y el tiempo necesarios para alcanzar
+      la calidad objetivo.
+    source_hash: sha256-f43a11509dac1db7
+  BC-5230.60.30:
+    name: Medición de la huella energética de modelos
+    description: |
+      Estimación de la energía consumida para entrenar y servir cada modelo.
+    source_hash: sha256-ba578cd44c2120a4
+  BC-5230.70:
+    name: Gestión de resultados de evaluación
+    description: |
+      Infraestructura y registros fiables que hacen que los resultados de
+      evaluación sean reproducibles, comparables y accesibles para quienes
+      toman decisiones.
+    in_scope:
+      - Arneses de evaluación
+      - Registro de resultados
+      - Informes comparativos de modelos
+    out_of_scope:
+      - Fichas de modelo y fichas de sistema públicas (cubiertas por Gestión del cumplimiento normativo y la transparencia de la IA)
+    source_hash: sha256-177b27f1f3973252
+  BC-5230.70.10:
+    name: Gestión de arneses de evaluación
+    description: |
+      Mantenimiento de los arneses que ejecutan evaluaciones de forma coherente
+      a escala.
+    source_hash: sha256-7d5c9800111bf695
+  BC-5230.70.20:
+    name: Registro de resultados de evaluación
+    description: |
+      Registro versionado de los resultados de evaluación por modelo, benchmark
+      y configuración.
+    source_hash: sha256-4267e2a186d69378
+  BC-5230.70.30:
+    name: Informes comparativos de modelos
+    description: |
+      Informes que comparan modelos candidatos para decisiones de lanzamiento e
+      inversión.
+    source_hash: sha256-87758d081388538f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

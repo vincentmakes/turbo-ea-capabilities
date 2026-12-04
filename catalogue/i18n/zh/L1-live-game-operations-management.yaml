@@ -1,0 +1,244 @@
+locale: zh
+source: L1-live-game-operations-management.yaml
+entries:
+  BC-5650:
+    name: 游戏实时运营管理
+    description: |
+      在游戏上线后将其作为实时服务进行规划和运营，涵盖内容路线图、游戏内活动、平衡调优、实时配置、实时运营数据分析、影响玩家的故障事件协调及游戏内玩家消息推送。
+    source_hash: sha256-86bfac352c37e30f
+  BC-5650.10:
+    name: 实时运营内容路线图管理
+    description: |
+      规划上线后持续推出的赛季、活动及内容更新，使实时运营中的游戏保持新鲜感。
+    in_scope:
+      - 赛季与内容日历
+      - 游戏内活动规划
+      - 内容更新排期
+      - 实时运营路线图优先级排序
+    out_of_scope:
+      - 上线前制作规划（由游戏前期制作管理负责，BC-5610.10）
+      - 系列IP规划（由游戏产品组合与系列IP战略负责，BC-5600.20）
+    source_hash: sha256-1b4133a5b155f624
+  BC-5650.10.10:
+    name: 赛季与内容日历
+    description: |
+      编制贯穿全年实时运营的赛季、更新及内容节点日历。
+    source_hash: sha256-3283a7d47bb7a3e5
+  BC-5650.10.20:
+    name: 游戏内活动规划
+    description: |
+      规划限时活动、联动合作及节庆庆典。
+    source_hash: sha256-c156578c232d3aac
+  BC-5650.10.30:
+    name: 内容更新排期
+    description: |
+      结合制作及认证所需提前期，安排新内容的发布时间。
+    source_hash: sha256-7cb8659b2fba8fd3
+  BC-5650.10.40:
+    name: 实时运营路线图优先级排序
+    description: |
+      依据玩家及商业数据，对实时运营内容和功能进行优先级排序。
+    source_hash: sha256-f67e4bdf4651588e
+  BC-5650.20:
+    name: 游戏内活动运营
+    description: |
+      在限时活动和模式上线后负责其运营。
+    in_scope:
+      - 活动配置
+      - 活动奖励
+      - 限时模式
+      - 活动效果复盘
+    out_of_scope:
+      - 电竞锦标赛（由联赛与锦标赛运营负责，BC-5690.20）
+      - 线下粉丝活动（由活动与团体运营管理负责，BC-4110）
+    source_hash: sha256-8329c620619b36fd
+  BC-5650.20.10:
+    name: 活动配置
+    description: |
+      在实时运营的游戏中设置活动规则、时间及内容。
+    source_hash: sha256-c031e0ccdc8b121c
+  BC-5650.20.20:
+    name: 活动奖励管理
+    description: |
+      确定并发放活动奖励，跟踪完成情况。
+    source_hash: sha256-208ec1148bc68ac4
+  BC-5650.20.30:
+    name: 限时模式管理
+    description: |
+      推出并下线临时游戏模式。
+    source_hash: sha256-39383b97aed7cdb1
+  BC-5650.20.40:
+    name: 活动效果复盘
+    description: |
+      在每次活动结束后复盘参与情况及成果。
+    source_hash: sha256-254f1831aa7cb300
+  BC-5650.30:
+    name: 游戏平衡与调优
+    description: |
+      在上线后持续调整游戏玩法平衡，使游戏保持公平且富有吸引力。
+    in_scope:
+      - 平衡性监测
+      - 平衡性调整
+      - 难度与成长进度调优
+      - 竞技环境（Meta）评估
+    out_of_scope:
+      - 上线前平衡（由游戏设计管理负责，BC-5610.20）
+      - 经济系统平衡（由虚拟经济平衡管理负责，BC-5660.70）
+      - 电竞规则集（由竞赛规则与裁判负责，BC-5690.50）
+    source_hash: sha256-0b7344f2d902c8a8
+  BC-5650.30.10:
+    name: 玩法平衡性监测
+    description: |
+      监测胜率、使用率及对局结果数据，以发现平衡性问题。
+    source_hash: sha256-4bb588f12dca5150
+  BC-5650.30.20:
+    name: 平衡性调整管理
+    description: |
+      对平衡性调整进行决策、测试和沟通。
+    source_hash: sha256-d64ecf9522b8be59
+  BC-5650.30.30:
+    name: 难度与成长进度调优
+    description: |
+      调整难度曲线及成长进度节奏。
+    source_hash: sha256-0db0d6bb311211d0
+  BC-5650.30.40:
+    name: 竞技环境评估
+    description: |
+      评估主流策略及其对竞技对战的影响。
+    source_hash: sha256-fc4af1c133a5f377
+  BC-5650.40:
+    name: 实时配置管理
+    description: |
+      管控无需发布客户端即可改变实时运营游戏的服务器端参数及内容。
+    in_scope:
+      - 实时参数
+      - 服务器端热修复
+      - 配置回滚
+    out_of_scope:
+      - 客户端补丁（由产品更新与补丁发布负责，BC-5620.70）
+      - SaaS功能开关（由软件发布与部署管理负责，BC-4210）
+    source_hash: sha256-7b2abeda712775df
+  BC-5650.40.10:
+    name: 实时参数管理
+    description: |
+      对服务器端的玩法、商城及活动参数进行变更控制。
+    source_hash: sha256-573b5b727385441e
+  BC-5650.40.20:
+    name: 服务器端热修复管理
+    description: |
+      针对玩法或内容问题实施紧急的服务器端修复。
+    source_hash: sha256-ff0647c3401fdc85
+  BC-5650.40.30:
+    name: 配置回滚管理
+    description: |
+      回滚造成玩家受影响问题的实时变更。
+    source_hash: sha256-26683cdabdef61b5
+  BC-5650.50:
+    name: 实时运营数据分析
+    description: |
+      衡量玩家在实时运营游戏中的参与度、留存及行为，为运营决策提供依据。
+    in_scope:
+      - 参与度与留存指标
+      - 玩家分群
+      - 实时运营内容表现
+      - 线上实验
+      - 流失预测
+    out_of_scope:
+      - 游戏事件采集（由玩家数据与存档服务负责，BC-5640.60）
+      - SaaS产品遥测（由产品遥测与实验管理负责，BC-4280）
+      - 产品损益（由产品财务绩效管理负责，BC-5600.70）
+    source_hash: sha256-3dd97ed07485bae8
+  BC-5650.50.10:
+    name: 参与度与留存指标
+    description: |
+      按日、周及同期群衡量玩家活跃度与留存情况。
+    source_hash: sha256-d2f195d00e2adfd8
+  BC-5650.50.20:
+    name: 玩家分群分析
+    description: |
+      按行为、消费及生命周期阶段对玩家进行分群。
+    source_hash: sha256-e2a3e166d3ad2b2b
+  BC-5650.50.30:
+    name: 实时运营内容表现分析
+    description: |
+      分析新内容、活动及模式在玩家中的表现。
+    source_hash: sha256-869792d9924e9dfe
+  BC-5650.50.40:
+    name: 线上实验管理
+    description: |
+      针对实时运营游戏的功能和参数开展对照实验。
+    source_hash: sha256-0e293579e4b5710c
+  BC-5650.50.50:
+    name: 玩家流失预测
+    description: |
+      预测存在流失风险的玩家，为留存措施提供依据。
+    source_hash: sha256-80ad58af8099c66f
+  BC-5650.60:
+    name: 实时服务故障事件协调
+    description: |
+      在服务中断或缺陷影响实时运营游戏时，开展面向玩家的协调工作。
+    in_scope:
+      - 玩家影响评估
+      - 服务状态沟通
+      - 补偿发放
+      - 故障事件经验复盘
+    out_of_scope:
+      - 技术故障事件响应及事后复盘（由SaaS平台运营管理负责，BC-4220）
+      - 企业危机管理（由业务连续性管理负责，BC-160）
+    source_hash: sha256-79edb6fe164df5b4
+  BC-5650.60.10:
+    name: 玩家影响评估
+    description: |
+      评估故障事件影响的玩家数量以及受影响的购买或进度。
+    source_hash: sha256-527f331654d67aba
+  BC-5650.60.20:
+    name: 服务状态沟通
+    description: |
+      在服务中断期间及时向玩家通报状态。
+    source_hash: sha256-0f8fd76ffa1396d0
+  BC-5650.60.30:
+    name: 故障事件补偿管理
+    description: |
+      决定并向受影响玩家发放补偿。
+    source_hash: sha256-851dcf3f6e15bcea
+  BC-5650.60.40:
+    name: 故障事件经验复盘
+    description: |
+      在故障事件后开展玩家影响复盘，防止再次发生。
+    source_hash: sha256-d977549f79ccc2bf
+  BC-5650.70:
+    name: 游戏内玩家消息推送
+    description: |
+      在游戏客户端内与玩家沟通，使其及时了解信息，同时避免信息过载或施加压力。
+    in_scope:
+      - 游戏内公告
+      - 分群消息推送
+      - 消息频次治理
+      - 游戏内问卷调查
+    out_of_scope:
+      - 游戏外沟通（由玩家沟通管理负责，BC-5670.30）
+      - 营销活动（由市场营销管理负责，BC-400）
+    source_hash: sha256-59ea0393976788b3
+  BC-5650.70.10:
+    name: 游戏内公告管理
+    description: |
+      管理在游戏客户端中展示的公告、新闻面板及通知。
+    source_hash: sha256-7efe28b45847fa3f
+  BC-5650.70.20:
+    name: 玩家分群消息推送
+    description: |
+      向特定玩家群体及生命周期阶段定向推送消息。
+    source_hash: sha256-fb4d75e5d7128504
+  BC-5650.70.30:
+    name: 消息频次治理
+    description: |
+      设定限制，防止过度或具有操纵性的游戏内消息推送。
+    source_hash: sha256-f12f46c091d9dc43
+  BC-5650.70.40:
+    name: 游戏内问卷管理
+    description: |
+      在游戏内向玩家展示问卷调查。
+    source_hash: sha256-be07fa3a8bd6b914
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

@@ -1,0 +1,215 @@
+locale: fr
+source: L1-blockchain-network-operations-management.yaml
+entries:
+  BC-5900:
+    name: Gestion des opérations de réseau blockchain
+    description: |
+      Exploitation de la participation de l'entreprise aux réseaux de registres distribués — nœuds, validateurs et séquenceurs, services d'accès aux données du registre, logiciels clients et mises à niveau du réseau, participation à la gouvernance des protocoles et résilience au niveau du réseau.
+    source_hash: sha256-ab39f5be880620c1
+  BC-5900.10:
+    name: Exploitation de l'infrastructure de nœuds
+    description: |
+      Exploitation de nœuds complets et d'archive qui donnent à l'entreprise une vue indépendante de chaque registre pris en charge.
+    in_scope:
+      - Provisionnement des nœuds
+      - Santé des nœuds
+      - Synchronisation du registre
+      - Diversité des nœuds entre sites et fournisseurs
+    out_of_scope:
+      - Hébergement général et opérations cloud (Gestion des technologies de l'information)
+      - Fiabilité des services SaaS (Gestion des opérations de la plateforme SaaS)
+    source_hash: sha256-66402e9affd4c433
+  BC-5900.10.10:
+    name: Provisionnement du parc de nœuds
+    description: |
+      Provisionnement et configuration des nœuds pour chaque réseau pris en charge.
+    source_hash: sha256-4e17ea9b94a04c66
+  BC-5900.10.20:
+    name: Surveillance de la santé des nœuds
+    description: |
+      Surveillance de la disponibilité, de la synchronisation et des performances des nœuds.
+    source_hash: sha256-55d3ae915a481986
+  BC-5900.10.30:
+    name: Synchronisation des données du registre
+    description: |
+      Synchronisation initiale et continue de l'état du registre.
+    source_hash: sha256-baf1b78d11dc0d39
+  BC-5900.10.40:
+    name: Gestion de la diversité des nœuds
+    description: |
+      Diversité des sites d'hébergement et des fournisseurs pour les nœuds.
+    source_hash: sha256-62c5e08b987a6d30
+  BC-5900.20:
+    name: Exploitation des validateurs et des séquenceurs
+    description: |
+      Participation à la production et à l'ordonnancement des blocs pour le stake propre de l'entreprise et le stake délégué.
+    in_scope:
+      - Opérations de signature des validateurs
+      - Participation à la production de blocs
+      - Prévention du slashing
+      - Exploitation des séquenceurs
+      - Performance des validateurs
+    out_of_scope:
+      - Conditions et récompenses de staking des clients (Gestion du staking d'actifs numériques)
+      - Clés de signature de conservation (Gestion de la conservation d'actifs numériques)
+    source_hash: sha256-93379294eaeba8d1
+  BC-5900.20.10:
+    name: Exploitation des clés de validateur
+    description: |
+      Exploitation sécurisée des clés de signature des validateurs.
+    source_hash: sha256-c8289311e17cb881
+  BC-5900.20.20:
+    name: Participation à la production de blocs
+    description: |
+      Proposition et attestation de blocs.
+    source_hash: sha256-9da7b566cdf1baf3
+  BC-5900.20.30:
+    name: Contrôles de prévention du slashing
+    description: |
+      Contrôles empêchant la double signature et les autres comportements sanctionnés.
+    source_hash: sha256-3dca8f9ed495b390
+  BC-5900.20.40:
+    name: Exploitation des séquenceurs
+    description: |
+      Ordonnancement des transactions pour les réseaux exploités par l'entreprise.
+    source_hash: sha256-d6300c64e5aa24a8
+  BC-5900.20.50:
+    name: Surveillance de la performance des validateurs
+    description: |
+      Surveillance de la disponibilité, des tâches manquées et des récompenses.
+    source_hash: sha256-9bfb2eb247006973
+  BC-5900.30:
+    name: Services d'accès aux données du réseau
+    description: |
+      Fourniture d'un accès fiable aux données du registre pour les systèmes internes et les consommateurs externes.
+    in_scope:
+      - Points de terminaison d'appel de procédure à distance (RPC)
+      - Indexation des données du registre
+      - Archives historiques
+      - Niveaux de service d'accès aux données
+    out_of_scope:
+      - Analytique commerciale et produits de données (secteur Données et services d'information)
+      - Programmes d'API publiques (Gestion de la plateforme développeur et de l'écosystème API)
+    source_hash: sha256-de74807bcfa99a29
+  BC-5900.30.10:
+    name: Points de terminaison RPC
+    description: |
+      Points de terminaison d'appel de procédure à distance pour lire l'état du registre et soumettre des transactions.
+    source_hash: sha256-f1ffdd16bc8762ff
+  BC-5900.30.20:
+    name: Indexation des données du registre
+    description: |
+      Indexation des données du registre pour des requêtes efficaces.
+    source_hash: sha256-1063c51575bdee86
+  BC-5900.30.30:
+    name: Archive historique du registre
+    description: |
+      Conservation de l'intégralité des données historiques du registre.
+    source_hash: sha256-11b513866cda940d
+  BC-5900.30.40:
+    name: Niveaux de service d'accès aux données
+    description: |
+      Niveaux de service pour l'accès aux données du registre.
+    source_hash: sha256-de4fc64a82a75166
+  BC-5900.40:
+    name: Logiciels clients et mises à niveau du réseau
+    description: |
+      Sélection et mise à niveau en temps utile des logiciels clients des nœuds, y compris les mises à niveau planifiées du réseau.
+    in_scope:
+      - Diversité des logiciels clients
+      - Gestion des versions
+      - Préparation aux hard forks
+      - Participation aux réseaux de test
+    out_of_scope:
+      - Mise en production des logiciels propres de l'entreprise (Gestion des technologies de l'information)
+      - Décisions de prise en charge des forks contestés (Gestion de l'admission à la négociation des actifs numériques)
+    source_hash: sha256-b6503ce93ef70d48
+  BC-5900.40.10:
+    name: Diversité des logiciels clients
+    description: |
+      Recours à plusieurs implémentations de clients indépendantes.
+    source_hash: sha256-305f314df8fafbfc
+  BC-5900.40.20:
+    name: Gestion des versions des clients
+    description: |
+      Suivi et mise à niveau des versions des logiciels clients.
+    source_hash: sha256-24e0ca40537eb89f
+  BC-5900.40.30:
+    name: Préparation aux hard forks
+    description: |
+      Préparation aux mises à niveau planifiées des protocoles.
+    source_hash: sha256-20890894871f1b46
+  BC-5900.40.40:
+    name: Participation aux réseaux de test
+    description: |
+      Participation aux réseaux de test en amont des mises à niveau.
+    source_hash: sha256-78fce8b7adaf306c
+  BC-5900.50:
+    name: Participation à la gouvernance des protocoles
+    description: |
+      Voix propre de l'entreprise dans l'évolution des protocoles dont elle dépend.
+    in_scope:
+      - Suivi des propositions d'amélioration
+      - Vote avec les avoirs propres de l'entreprise
+      - Engagement auprès des communautés de protocoles
+      - Programmes de subventions à l'écosystème
+    out_of_scope:
+      - Vote pour le compte des clients (Gestion de la conservation d'actifs numériques)
+      - Lobbying des associations professionnelles (Gestion de la communication d'entreprise)
+    source_hash: sha256-5d85f9a696ee1946
+  BC-5900.50.10:
+    name: Suivi des propositions d'amélioration
+    description: |
+      Suivi et évaluation d'impact des propositions de modification des protocoles.
+    source_hash: sha256-87e4056241b030f0
+  BC-5900.50.20:
+    name: Vote de gouvernance pour compte propre
+    description: |
+      Vote avec les jetons propres de l'entreprise sur les décisions relatives aux protocoles.
+    source_hash: sha256-7d6ed2241534257b
+  BC-5900.50.30:
+    name: Engagement auprès des communautés de protocoles
+    description: |
+      Participation aux communautés de développeurs et de validateurs.
+    source_hash: sha256-f9433010af1a1c8b
+  BC-5900.50.40:
+    name: Programmes de subventions à l'écosystème
+    description: |
+      Subventions finançant le développement des protocoles sur lesquels l'entreprise s'appuie.
+    source_hash: sha256-3e1b93ecbce9af45
+  BC-5900.60:
+    name: Incidents et résilience du réseau
+    description: |
+      Détection des défaillances au niveau du réseau affectant l'entreprise et réponse coordonnée à celles-ci.
+    in_scope:
+      - Surveillance de la santé du réseau
+      - Réponse aux défaillances du consensus
+      - Rétablissement coordonné du réseau
+      - Tests de résilience des nœuds
+    out_of_scope:
+      - Réponse aux cyberincidents de l'entreprise (Gestion de la cybersécurité)
+      - Exploits de contrats intelligents (Gestion des risques liés aux protocoles et aux contrats intelligents)
+    source_hash: sha256-87f6c68c3ca838ca
+  BC-5900.60.10:
+    name: Surveillance de la santé du réseau
+    description: |
+      Surveillance d'indicateurs à l'échelle du réseau, tels que les retards de finalité et les arrêts.
+    source_hash: sha256-7ff12e93b3a17759
+  BC-5900.60.20:
+    name: Réponse aux défaillances du consensus
+    description: |
+      Réponse aux arrêts, aux forks et aux défaillances du consensus.
+    source_hash: sha256-9965a02bda36b2f3
+  BC-5900.60.30:
+    name: Rétablissement coordonné du réseau
+    description: |
+      Coordination avec les autres opérateurs pour rétablir un réseau.
+    source_hash: sha256-e84f4d5631dedd6c
+  BC-5900.60.40:
+    name: Tests de résilience des nœuds
+    description: |
+      Tests de basculement et de reprise de l'infrastructure de nœuds.
+    source_hash: sha256-0edd76ab1b07845a
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

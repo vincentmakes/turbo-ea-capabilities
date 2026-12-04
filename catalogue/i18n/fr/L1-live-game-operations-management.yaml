@@ -1,0 +1,244 @@
+locale: fr
+source: L1-live-game-operations-management.yaml
+entries:
+  BC-5650:
+    name: Gestion des opérations live du jeu
+    description: |
+      Planification et exploitation d'un jeu après son lancement en tant que service live : feuille de route de contenu, événements en jeu, réglage de l'équilibrage, configuration live, analytique live, coordination des incidents affectant les joueurs et messages aux joueurs en jeu.
+    source_hash: sha256-86bfac352c37e30f
+  BC-5650.10:
+    name: Gestion de la feuille de route de contenu live
+    description: |
+      Planification du flux post-lancement de saisons, d'événements et de nouveaux contenus qui maintiennent l'intérêt d'un jeu live.
+    in_scope:
+      - Calendrier des saisons et des contenus
+      - Planification des événements en jeu
+      - Programmation des nouveaux contenus
+      - Priorisation de la feuille de route live
+    out_of_scope:
+      - Planification de la production avant lancement (Gestion de la pré-production de jeux, BC-5610.10)
+      - Planification des franchises (Stratégie de portefeuille et de franchise de jeux, BC-5600.20)
+    source_hash: sha256-1b4133a5b155f624
+  BC-5650.10.10:
+    name: Calendrier des saisons et des contenus
+    description: |
+      Calendrier des saisons, des mises à jour et des temps forts de contenu sur l'année d'exploitation live.
+    source_hash: sha256-3283a7d47bb7a3e5
+  BC-5650.10.20:
+    name: Planification des événements en jeu
+    description: |
+      Planification des événements à durée limitée, des collaborations et des célébrations.
+    source_hash: sha256-c156578c232d3aac
+  BC-5650.10.30:
+    name: Programmation des nouveaux contenus
+    description: |
+      Programmation des sorties de nouveaux contenus en fonction des délais de production et de certification.
+    source_hash: sha256-7cb8659b2fba8fd3
+  BC-5650.10.40:
+    name: Priorisation de la feuille de route live
+    description: |
+      Priorisation des contenus et fonctionnalités live à partir d'éléments probants relatifs aux joueurs et aux résultats commerciaux.
+    source_hash: sha256-f67e4bdf4651588e
+  BC-5650.20:
+    name: Exploitation des événements en jeu
+    description: |
+      Conduite des événements et modes à durée limitée une fois en ligne.
+    in_scope:
+      - Configuration des événements
+      - Récompenses des événements
+      - Modes à durée limitée
+      - Revue de la performance des événements
+    out_of_scope:
+      - Tournois d'esport (Exploitation des ligues et des tournois, BC-5690.20)
+      - Événements physiques pour les fans (Gestion des opérations MICE et groupes, BC-4110)
+    source_hash: sha256-8329c620619b36fd
+  BC-5650.20.10:
+    name: Configuration des événements
+    description: |
+      Paramétrage des règles, des horaires et des contenus des événements dans le jeu live.
+    source_hash: sha256-c031e0ccdc8b121c
+  BC-5650.20.20:
+    name: Gestion des récompenses des événements
+    description: |
+      Définition et attribution des récompenses des événements et suivi de leur accomplissement.
+    source_hash: sha256-208ec1148bc68ac4
+  BC-5650.20.30:
+    name: Gestion des modes à durée limitée
+    description: |
+      Introduction et retrait des modes de jeu temporaires.
+    source_hash: sha256-39383b97aed7cdb1
+  BC-5650.20.40:
+    name: Revue de la performance des événements
+    description: |
+      Revue de la participation et des résultats après chaque événement.
+    source_hash: sha256-254f1831aa7cb300
+  BC-5650.30:
+    name: Équilibrage et réglage du jeu
+    description: |
+      Ajustement continu de l'équilibrage du gameplay après le lancement pour que le jeu reste équitable et engageant.
+    in_scope:
+      - Surveillance de l'équilibrage
+      - Modifications d'équilibrage
+      - Réglage de la difficulté et de la progression
+      - Évaluation de la méta compétitive
+    out_of_scope:
+      - Équilibrage avant lancement (Gestion du game design, BC-5610.20)
+      - Équilibre de l'économie (Gestion de l'équilibre de l'économie virtuelle, BC-5660.70)
+      - Règlements de l'esport (Règles de compétition et arbitrage, BC-5690.50)
+    source_hash: sha256-0b7344f2d902c8a8
+  BC-5650.30.10:
+    name: Surveillance de l'équilibrage du gameplay
+    description: |
+      Surveillance des taux de victoire, des taux d'utilisation et des données de résultats pour détecter les problèmes d'équilibrage.
+    source_hash: sha256-4bb588f12dca5150
+  BC-5650.30.20:
+    name: Gestion des modifications d'équilibrage
+    description: |
+      Décision, test et communication des modifications d'équilibrage.
+    source_hash: sha256-d64ecf9522b8be59
+  BC-5650.30.30:
+    name: Réglage de la difficulté et de la progression
+    description: |
+      Ajustement des courbes de difficulté et du rythme de progression.
+    source_hash: sha256-0db0d6bb311211d0
+  BC-5650.30.40:
+    name: Évaluation de la méta compétitive
+    description: |
+      Évaluation des stratégies dominantes et de leur effet sur le jeu compétitif.
+    source_hash: sha256-fc4af1c133a5f377
+  BC-5650.40:
+    name: Gestion de la configuration live
+    description: |
+      Maîtrise des paramètres et contenus côté serveur qui modifient le jeu live sans nouvelle version du client.
+    in_scope:
+      - Paramètres live
+      - Correctifs urgents côté serveur
+      - Retour arrière de configuration
+    out_of_scope:
+      - Correctifs client (Sortie des mises à jour et des correctifs, BC-5620.70)
+      - Indicateurs de fonctionnalité SaaS (Gestion des versions et du déploiement logiciel, BC-4210)
+    source_hash: sha256-7b2abeda712775df
+  BC-5650.40.10:
+    name: Gestion des paramètres live
+    description: |
+      Contrôle des modifications des paramètres côté serveur du gameplay, de la boutique et des événements.
+    source_hash: sha256-573b5b727385441e
+  BC-5650.40.20:
+    name: Gestion des correctifs urgents côté serveur
+    description: |
+      Corrections urgentes côté serveur des problèmes de gameplay ou de contenu.
+    source_hash: sha256-ff0647c3401fdc85
+  BC-5650.40.30:
+    name: Gestion des retours arrière de configuration
+    description: |
+      Annulation des modifications live qui causent des problèmes affectant les joueurs.
+    source_hash: sha256-26683cdabdef61b5
+  BC-5650.50:
+    name: Analytique du jeu live
+    description: |
+      Mesure de l'engagement, de la rétention et du comportement des joueurs dans le jeu live pour éclairer les décisions d'exploitation.
+    in_scope:
+      - Indicateurs d'engagement et de rétention
+      - Segmentation des joueurs
+      - Performance des contenus live
+      - Expérimentations live
+      - Prédiction de l'attrition
+    out_of_scope:
+      - Collecte des événements de jeu (Services de données et de sauvegarde des joueurs, BC-5640.60)
+      - Télémétrie des produits SaaS (Gestion de la télémétrie produit et de l'expérimentation, BC-4280)
+      - Compte de résultat par titre (Gestion de la performance financière par titre, BC-5600.70)
+    source_hash: sha256-3dd97ed07485bae8
+  BC-5650.50.10:
+    name: Indicateurs d'engagement et de rétention
+    description: |
+      Mesures quotidiennes, hebdomadaires et par cohorte de l'activité et de la rétention des joueurs.
+    source_hash: sha256-d2f195d00e2adfd8
+  BC-5650.50.20:
+    name: Analytique de segmentation des joueurs
+    description: |
+      Segmentation des joueurs par comportement, dépenses et étape du cycle de vie.
+    source_hash: sha256-e2a3e166d3ad2b2b
+  BC-5650.50.30:
+    name: Analyse de la performance des contenus live
+    description: |
+      Analyse de la réception par les joueurs des nouveaux contenus, événements et modes.
+    source_hash: sha256-869792d9924e9dfe
+  BC-5650.50.40:
+    name: Gestion des expérimentations live
+    description: |
+      Expérimentations contrôlées sur les fonctionnalités et les paramètres du jeu live.
+    source_hash: sha256-0e293579e4b5710c
+  BC-5650.50.50:
+    name: Prédiction de l'attrition des joueurs
+    description: |
+      Prédiction des joueurs susceptibles de décrocher afin d'orienter les actions de rétention.
+    source_hash: sha256-80ad58af8099c66f
+  BC-5650.60:
+    name: Coordination des incidents du service live
+    description: |
+      Coordination tournée vers les joueurs lorsque des pannes ou des défauts perturbent le jeu live.
+    in_scope:
+      - Évaluation de l'impact sur les joueurs
+      - Communication sur l'état du service
+      - Compensations commerciales
+      - Revues d'enseignements des incidents
+    out_of_scope:
+      - Réponse technique aux incidents et post-mortems (Gestion des opérations de la plateforme SaaS, BC-4220)
+      - Gestion de crise de l'entreprise (Gestion de la continuité d'activité, BC-160)
+    source_hash: sha256-79edb6fe164df5b4
+  BC-5650.60.10:
+    name: Évaluation de l'impact sur les joueurs
+    description: |
+      Évaluation du nombre de joueurs et des achats ou de la progression affectés par un incident.
+    source_hash: sha256-527f331654d67aba
+  BC-5650.60.20:
+    name: Communication sur l'état du service
+    description: |
+      Informations rapides aux joueurs sur l'état du service pendant les perturbations.
+    source_hash: sha256-0f8fd76ffa1396d0
+  BC-5650.60.30:
+    name: Gestion des compensations après incident
+    description: |
+      Décision et attribution de compensations commerciales aux joueurs affectés.
+    source_hash: sha256-851dcf3f6e15bcea
+  BC-5650.60.40:
+    name: Revue d'enseignements des incidents
+    description: |
+      Revue de l'impact sur les joueurs après les incidents afin d'éviter leur répétition.
+    source_hash: sha256-d977549f79ccc2bf
+  BC-5650.70:
+    name: Messages aux joueurs en jeu
+    description: |
+      Communication avec les joueurs au sein du client de jeu qui les tient informés sans les submerger ni exercer de pression sur eux.
+    in_scope:
+      - Annonces en jeu
+      - Messages segmentés
+      - Encadrement de la fréquence des messages
+      - Enquêtes en jeu
+    out_of_scope:
+      - Communications hors du jeu (Gestion des communications aux joueurs, BC-5670.30)
+      - Campagnes marketing (Gestion du marketing, BC-400)
+    source_hash: sha256-59ea0393976788b3
+  BC-5650.70.10:
+    name: Gestion des annonces en jeu
+    description: |
+      Annonces, panneaux d'actualités et avis affichés dans le client de jeu.
+    source_hash: sha256-7efe28b45847fa3f
+  BC-5650.70.20:
+    name: Messages segmentés aux joueurs
+    description: |
+      Messages ciblés en fonction des segments de joueurs et des étapes du cycle de vie.
+    source_hash: sha256-fb4d75e5d7128504
+  BC-5650.70.30:
+    name: Encadrement de la fréquence des messages
+    description: |
+      Limites empêchant les messages en jeu excessifs ou manipulateurs.
+    source_hash: sha256-f12f46c091d9dc43
+  BC-5650.70.40:
+    name: Gestion des enquêtes en jeu
+    description: |
+      Enquêtes proposées aux joueurs au sein du jeu.
+    source_hash: sha256-be07fa3a8bd6b914
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

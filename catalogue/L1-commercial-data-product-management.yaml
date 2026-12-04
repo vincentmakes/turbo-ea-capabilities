@@ -1,0 +1,311 @@
+# Commercial Data Product Management
+id: BC-5460
+name: Commercial Data Product Management
+level: 1
+industry: Data & Information Services
+description: |
+  Definition and lifecycle of the data products the provider sells or
+  publishes, including portfolio, content definition, schema and versions,
+  history depth, packaging, trials, open datasets, and retirement.
+references:
+  - https://www.w3.org/TR/vocab-dcat-3/
+  - https://www.iso.org/standard/52500.html
+  - https://www.nature.com/articles/sdata201618
+  - https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj
+children:
+  - id: BC-5460.10
+    name: Data Product Portfolio Strategy
+    level: 2
+    industry: Data & Information Services
+    description: |
+      A portfolio of data products aligned to client use cases, market
+      opportunity, and the provider's content assets.
+    in_scope:
+      - Portfolio planning
+      - Client use case research
+      - Product investment prioritisation
+    out_of_scope:
+      - Enterprise strategy (covered under Strategic Management)
+      - Physical product lifecycle (covered under Product Lifecycle Management)
+    children:
+      - id: BC-5460.10.10
+        name: Data Portfolio Planning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Planning of the data product portfolio and its evolution.
+        children: []
+      - id: BC-5460.10.20
+        name: Client Use Case Research
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Research into how clients use data and what they need next.
+        children: []
+      - id: BC-5460.10.30
+        name: Product Investment Prioritisation
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Prioritisation of investment across data products.
+        children: []
+  - id: BC-5460.20
+    name: Data Product Definition
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Clear definition of what each product contains, covers, and means.
+    in_scope:
+      - Content and field specification
+      - Coverage and universe definition
+      - Data dictionaries and product documentation
+    out_of_scope:
+      - Methodology documentation for derived outputs (covered under Evaluated & Derived Data Management)
+      - Internal data catalogue (covered under Information & Data Management)
+    children:
+      - id: BC-5460.20.10
+        name: Dataset Content Specification
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Specification of the fields, granularity, and frequency of a
+          product.
+        children: []
+      - id: BC-5460.20.20
+        name: "Coverage & Universe Definition"
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Definition of the entities, instruments, or areas a product covers.
+        children: []
+      - id: BC-5460.20.30
+        name: Data Dictionary Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of field definitions and permitted values for clients.
+        children: []
+      - id: BC-5460.20.40
+        name: Product Documentation Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Maintenance of user guides and release notes for data products.
+        children: []
+  - id: BC-5460.30
+    name: "Product Schema & Version Management"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Controlled evolution of product structures so that clients can absorb
+      change without disruption.
+    in_scope:
+      - Schema versioning
+      - Change notification
+      - Backward compatibility
+    out_of_scope:
+      - Record-level point-in-time versioning (covered under Data Content Operations Management)
+      - Public API versioning for software platforms (covered under Developer Platform & API Ecosystem Management)
+    children:
+      - id: BC-5460.30.10
+        name: Product Schema Versioning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Versioning of product schemas and formats.
+        children: []
+      - id: BC-5460.30.20
+        name: Product Change Notification
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Advance notice to clients of product and schema changes.
+        children: []
+      - id: BC-5460.30.30
+        name: Backward Compatibility Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Assurance of compatibility windows for superseded versions.
+        children: []
+  - id: BC-5460.40
+    name: Historical Depth Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Products that offer the historical depth and back-files clients need for
+      research, back-testing, and analysis.
+    in_scope:
+      - Back-file products
+      - History depth commitments
+      - Archive dataset packaging
+    out_of_scope:
+      - Production of point-in-time content (covered under Data Content Operations Management)
+      - Records retention for the enterprise (covered under Information & Data Management)
+    children:
+      - id: BC-5460.40.10
+        name: Back-File Product Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Definition and maintenance of historical back-file products.
+        children: []
+      - id: BC-5460.40.20
+        name: History Depth Commitments
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Definition and assurance of the history depth each product promises.
+        children: []
+      - id: BC-5460.40.30
+        name: Archive Dataset Packaging
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Packaging of archived content into datasets clients can evaluate and
+          buy.
+        children: []
+  - id: BC-5460.50
+    name: Data Product Packaging
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Products packaged into modules, tiers, and extracts that match how
+      clients buy and use data.
+    in_scope:
+      - Package and bundle composition
+      - Product tiers
+      - Custom extract specification
+    out_of_scope:
+      - Price setting (covered under Pricing Management)
+      - Licence terms (covered under Data Licensing & Entitlement Management)
+    children:
+      - id: BC-5460.50.10
+        name: Data Package Composition
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Composition of packages and bundles from content modules.
+        children: []
+      - id: BC-5460.50.20
+        name: Product Tier Definition
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Definition of tiers by depth, timeliness, and coverage.
+        children: []
+      - id: BC-5460.50.30
+        name: Custom Extract Specification
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Specification of client-specific extracts from standard products.
+        children: []
+  - id: BC-5460.60
+    name: "Product Trial & Evaluation"
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Prospective clients able to evaluate data products quickly and on fair
+      terms.
+    in_scope:
+      - Sample datasets
+      - Trials and proofs of concept
+      - Trial outcome tracking
+    out_of_scope:
+      - Sales pipeline and opportunity management (covered under Sales Management)
+      - Evaluation licence terms (covered under Data Licensing & Entitlement Management)
+    children:
+      - id: BC-5460.60.10
+        name: Sample Dataset Provision
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Provision of representative samples of product content.
+        children: []
+      - id: BC-5460.60.20
+        name: Product Trial Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Set-up and support of time-limited product trials.
+        children: []
+      - id: BC-5460.60.30
+        name: Trial Outcome Tracking
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Tracking of trial usage and outcomes to inform product decisions.
+        children: []
+  - id: BC-5460.70
+    name: Open Dataset Management
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Datasets published for free re-use, including public-task and high-value
+      datasets, that are findable, documented, and reusable.
+    in_scope:
+      - High-value dataset offering
+      - Open dataset cataloguing
+      - Re-user feedback
+    out_of_scope:
+      - Statutory re-use and charging obligations (covered under Information Services Regulatory Compliance Management)
+      - Open licence assignment (covered under Data Licensing & Entitlement Management)
+    children:
+      - id: BC-5460.70.10
+        name: High-Value Dataset Offering
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Definition and upkeep of datasets offered as high-value or public-
+          task datasets.
+        children: []
+      - id: BC-5460.70.20
+        name: Open Dataset Cataloguing
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Description of open datasets in standard catalogue metadata.
+        children: []
+      - id: BC-5460.70.30
+        name: Re-User Feedback Management
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Collection and response to feedback from re-users of open datasets.
+        children: []
+  - id: BC-5460.80
+    name: Data Product Retirement
+    level: 2
+    industry: Data & Information Services
+    description: |
+      Orderly withdrawal of data products with fair notice and migration paths
+      for clients.
+    in_scope:
+      - Sunset planning
+      - Client migration
+      - Legacy product decommissioning
+    out_of_scope:
+      - Benchmark cessation (covered under Index & Benchmark Administration Management)
+    children:
+      - id: BC-5460.80.10
+        name: Product Sunset Planning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Planning and announcement of product withdrawal.
+        children: []
+      - id: BC-5460.80.20
+        name: Client Migration Support
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Support for clients moving to replacement products.
+        children: []
+      - id: BC-5460.80.30
+        name: Legacy Product Decommissioning
+        level: 3
+        industry: Data & Information Services
+        description: |
+          Decommissioning of withdrawn products and their deliveries.
+        children: []

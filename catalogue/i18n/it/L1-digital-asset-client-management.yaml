@@ -1,0 +1,230 @@
+# Gestione della clientela di asset digitali (it) — translations for L1-digital-asset-client-management.yaml
+locale: it
+source: L1-digital-asset-client-management.yaml
+entries:
+  BC-5800:
+    name: Gestione della clientela di asset digitali
+    description: |
+      Onboarding, due diligence, adeguatezza, informativa e servicing della clientela dei servizi
+      su asset digitali, inclusa la prova del controllo degli indirizzi esterni detenuti dalla clientela.
+    source_hash: sha256-d39ed062042b38d2
+  BC-5800.10:
+    name: Onboarding della clientela di asset digitali
+    description: |
+      Accettazione della clientela retail e istituzionale nei servizi su asset digitali con identità
+      verificata e idoneità giurisdizionale confermata.
+    in_scope:
+      - Apertura di conti retail e istituzionali
+      - Verifica dell'identità in fase di onboarding
+      - Decisioni di idoneità giurisdizionale e di restrizione geografica
+    out_of_scope:
+      - Onboarding dei conti bancari (Gestione della clientela bancaria)
+      - Monitoraggio continuo delle transazioni (Gestione della criminalità finanziaria negli asset digitali)
+    source_hash: sha256-5f776d5576a2a15b
+  BC-5800.10.10:
+    name: Raccolta delle domande della clientela
+    description: |
+      Acquisizione e validazione delle domande della clientela per i servizi su asset digitali.
+    source_hash: sha256-a3c8bcc1a3fe3b32
+  BC-5800.10.20:
+    name: Verifica dell'identità della clientela
+    description: |
+      Verifica dell'identità di persone fisiche e giuridiche clienti di asset digitali.
+    source_hash: sha256-357e7d6b64107094
+  BC-5800.10.30:
+    name: Screening dell'idoneità giurisdizionale
+    description: |
+      Determinazione della possibilità di servire un cliente in base alla residenza e al perimetro
+      autorizzativo.
+    source_hash: sha256-e81568b78bd7910a
+  BC-5800.10.40:
+    name: Onboarding della clientela istituzionale
+    description: |
+      Onboarding di fondi, imprese e altre istituzioni, inclusa la configurazione dei firmatari autorizzati.
+    source_hash: sha256-5c0a93121da4cf47
+  BC-5800.20:
+    name: Due diligence e profilazione del rischio della clientela
+    description: |
+      Valutazione del rischio di riciclaggio e di integrità della clientela, inclusa l'origine del
+      patrimonio in asset digitali, in fase di onboarding e nel corso del rapporto.
+    in_scope:
+      - Classificazione del rischio del cliente
+      - Origine dei fondi e del patrimonio, inclusa l'origine degli asset digitali
+      - Screening nominativo rispetto alle liste delle sanzioni e delle persone politicamente esposte
+      - Revisione periodica e su evento
+    out_of_scope:
+      - Screening degli indirizzi e delle transazioni (Gestione della criminalità finanziaria negli asset digitali)
+      - KYC bancario e customer due diligence (Gestione della clientela bancaria)
+    source_hash: sha256-f5f46ac4d7ca114e
+  BC-5800.20.10:
+    name: Classificazione del rischio della clientela di asset digitali
+    description: |
+      Attribuzione e mantenimento di una classe di rischio di riciclaggio per ciascun cliente.
+    source_hash: sha256-13530f776db3759c
+  BC-5800.20.20:
+    name: Verifica dell'origine dei fondi e del patrimonio
+    description: |
+      Evidenza che i fondi e le disponibilità in asset digitali della clientela derivano da fonti lecite.
+    source_hash: sha256-0378d456e07387eb
+  BC-5800.20.30:
+    name: Screening delle sanzioni e delle PEP sulla clientela
+    description: |
+      Screening della clientela e delle parti correlate rispetto alle liste delle sanzioni e delle
+      persone politicamente esposte.
+    source_hash: sha256-14a04f7cabaedbe8
+  BC-5800.20.40:
+    name: Due diligence rafforzata sulla clientela
+    description: |
+      Due diligence aggiuntiva applicata a clienti e rapporti a rischio più elevato.
+    source_hash: sha256-e57303b066dcadb1
+  BC-5800.20.50:
+    name: Revisione periodica della clientela
+    description: |
+      Aggiornamento programmato e su evento delle informazioni di due diligence sulla clientela.
+    source_hash: sha256-6e380dca30042d8f
+  BC-5800.30:
+    name: Verifica degli indirizzi self-hosted
+    description: |
+      Conferma che gli indirizzi esterni utilizzati dalla clientela siano da essa controllati, affinché
+      depositi e prelievi raggiungano il titolare previsto.
+    in_scope:
+      - Prova della titolarità degli indirizzi self-hosted
+      - Allow-list degli indirizzi di prelievo
+      - Registro degli indirizzi esterni verificati per cliente
+    out_of_scope:
+      - Scambio di dati Travel Rule con altri prestatori (Gestione della criminalità finanziaria negli asset digitali)
+      - Wallet gestiti dall'impresa (Gestione della custodia di asset digitali)
+    source_hash: sha256-2e167d11aa0518bf
+  BC-5800.30.10:
+    name: Prova della titolarità degli indirizzi
+    description: |
+      Evidenza che un cliente controlla un indirizzo self-hosted dichiarato.
+    source_hash: sha256-b688b13bcbcaad54
+  BC-5800.30.20:
+    name: Allow-list degli indirizzi di prelievo
+    description: |
+      Limitazione dei prelievi agli indirizzi della clientela preventivamente approvati.
+    source_hash: sha256-0a83063d2075d94b
+  BC-5800.30.30:
+    name: Registro degli indirizzi esterni
+    description: |
+      Registro autorevole degli indirizzi esterni verificati collegati a ciascun cliente.
+    source_hash: sha256-f56f99d47b2e989c
+  BC-5800.40:
+    name: Gestione dell'adeguatezza della clientela
+    description: |
+      Garanzia che la clientela acceda solo a prodotti su asset digitali di cui comprende i rischi
+      e che siano adatti al suo status.
+    in_scope:
+      - Valutazione di conoscenze ed esperienza
+      - Restrizioni di accesso per la clientela retail
+      - Idoneità ai prodotti con leva
+      - Presa d'atto delle avvertenze sui rischi dei prodotti
+    out_of_scope:
+      - Adeguatezza per la consulenza in materia di investimenti tradizionali (Gestione delle operazioni di gestione patrimoniale)
+      - Limiti di leva e modelli di marginazione (Gestione della marginazione e del prestito di asset digitali)
+    source_hash: sha256-0b4daffa26113249
+  BC-5800.40.10:
+    name: Valutazione delle conoscenze in materia di cripto-attività
+    description: |
+      Valutazione delle conoscenze e dell'esperienza del cliente in materia di asset digitali prima
+      della concessione dell'accesso.
+    source_hash: sha256-4316d666eff88a54
+  BC-5800.40.20:
+    name: Restrizione dell'accesso per la clientela retail
+    description: |
+      Limitazione dei prodotti complessi o ad alto rischio per la clientela retail.
+    source_hash: sha256-41a896c9795b315b
+  BC-5800.40.30:
+    name: Valutazione dell'idoneità alla leva
+    description: |
+      Determinazione della possibilità per un cliente di accedere a prodotti con leva o a margine.
+    source_hash: sha256-0b788015f10093f5
+  BC-5800.40.40:
+    name: Presa d'atto delle avvertenze sui rischi
+    description: |
+      Registrazione della presa d'atto, da parte del cliente, delle avvertenze sui rischi specifici del prodotto.
+    source_hash: sha256-c64377160f4a1ace
+  BC-5800.50:
+    name: Informativa e comunicazione alla clientela
+    description: |
+      Messa a disposizione delle informazioni dovute alla clientela su servizi, costi, disponibilità
+      e incidenti relativi agli asset digitali.
+    in_scope:
+      - Avvertenze sui rischi delle cripto-attività
+      - Informativa su commissioni e costi
+      - Rendiconti alla clientela su disponibilità e operatività
+      - Notifica degli incidenti di servizio che interessano la clientela
+    out_of_scope:
+      - Campagne di marketing (Gestione del marketing)
+      - Redazione dei white paper dei token (Gestione dell'emissione e del ciclo di vita dei token)
+    source_hash: sha256-70bca66d067db524
+  BC-5800.50.10:
+    name: Informativa sui rischi dei servizi
+    description: |
+      Informativa sui rischi dei servizi su asset digitali e della detenzione di asset digitali.
+    source_hash: sha256-dbe22ebbdb266bc8
+  BC-5800.50.20:
+    name: Informativa su commissioni e costi
+    description: |
+      Informativa su commissioni e costi di negoziazione, conversione, rete e custodia.
+    source_hash: sha256-41ba86a54cf4139f
+  BC-5800.50.30:
+    name: Fornitura dei rendiconti alla clientela
+    description: |
+      Rendiconti periodici delle disponibilità e delle transazioni in asset digitali della clientela.
+    source_hash: sha256-a86af16def401a74
+  BC-5800.50.40:
+    name: Notifica degli incidenti alla clientela
+    description: |
+      Comunicazione tempestiva alla clientela di incidenti, interruzioni e perdite che interessano i suoi asset.
+    source_hash: sha256-ca70bb20aee31523
+  BC-5800.60:
+    name: Servicing dei conti della clientela
+    description: |
+      Manutenzione dei conti della clientela di asset digitali lungo tutto il ciclo di vita, incluse
+      le richieste di servizio e i reclami specifici degli asset digitali.
+    in_scope:
+      - Manutenzione e classificazione per livelli dei conti
+      - Richieste relative a depositi inviati erroneamente o non supportati
+      - Restrizione e chiusura dei conti
+      - Disponibilità dormienti e successioni ereditarie
+      - Reclami e rimedi
+    out_of_scope:
+      - Operatività generica del contact center (Gestione dell'assistenza clienti)
+      - Recupero tecnico di asset inviati erroneamente (Gestione della custodia di asset digitali)
+    source_hash: sha256-4ab71f1b7e0565c7
+  BC-5800.60.10:
+    name: Manutenzione del profilo del conto
+    description: |
+      Manutenzione dei dati del conto del cliente, delle preferenze e degli utenti autorizzati.
+    source_hash: sha256-62c9ed5a03e3106b
+  BC-5800.60.20:
+    name: Gestione dei limiti e dei livelli dei conti
+    description: |
+      Attribuzione dei livelli dei conti e dei limiti applicabili a ciascuno.
+    source_hash: sha256-02aff9422b70a82c
+  BC-5800.60.30:
+    name: Richieste per depositi inviati erroneamente
+    description: |
+      Acquisizione e risoluzione delle richieste della clientela per depositi inviati a reti errate
+      o non supportate.
+    source_hash: sha256-b9a3d2568259d2a6
+  BC-5800.60.40:
+    name: Restrizione e chiusura dei conti
+    description: |
+      Restrizione, uscita e chiusura dei conti della clientela con restituzione degli asset residui.
+    source_hash: sha256-7d0ff30248ee2f5b
+  BC-5800.60.50:
+    name: Asset di conti dormienti e successioni
+    description: |
+      Tutela e svincolo degli asset digitali presenti in conti dormienti e nelle successioni di clienti deceduti.
+    source_hash: sha256-a79f5c69cdf231be
+  BC-5800.60.60:
+    name: Risoluzione dei reclami della clientela
+    description: |
+      Registrazione, indagine e rimedio dei reclami della clientela sui servizi su asset digitali.
+    source_hash: sha256-3bce3a47c29bcf57
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

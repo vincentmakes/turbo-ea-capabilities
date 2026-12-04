@@ -1,0 +1,222 @@
+locale: fr
+source: L1-token-issuance-lifecycle-management.yaml
+entries:
+  BC-5880:
+    name: Gestion de l'émission et du cycle de vie des jetons
+    description: |
+      Conception, lancement et gestion des jetons émis par l'entreprise ou pour le compte de clients émetteurs, y compris les actifs réels tokenisés au niveau de l'émission — économie du jeton, documents d'offre, distribution primaire, contrôle de l'offre et événements du cycle de vie des détenteurs.
+    source_hash: sha256-84980049df4567d9
+  BC-5880.10:
+    name: Conception et économie des jetons
+    description: |
+      Définition des droits, de l'offre et de l'allocation d'un jeton avant son émission.
+    in_scope:
+      - Droits des détenteurs
+      - Calendrier d'émission de l'offre
+      - Acquisition progressive et allocation
+      - Avis de qualification côté émetteur
+    out_of_scope:
+      - Qualification des jetons tiers pour l'admission à la négociation (Gestion de l'admission à la négociation des actifs numériques)
+      - Ingénierie des contrats intelligents (Gestion de l'ingénierie des produits logiciels)
+    source_hash: sha256-a5846b8a801802cb
+  BC-5880.10.10:
+    name: Définition des droits attachés aux jetons
+    description: |
+      Droits et obligations attachés à la détention du jeton.
+    source_hash: sha256-f4d65b0bdfd8e65e
+  BC-5880.10.20:
+    name: Conception de l'offre de jetons
+    description: |
+      Offre initiale, calendrier d'émission et plafonds.
+    source_hash: sha256-fa7bc7ac64034545
+  BC-5880.10.30:
+    name: Calendrier d'acquisition et d'allocation
+    description: |
+      Allocation des jetons aux parties prenantes et leurs conditions d'acquisition progressive.
+    source_hash: sha256-96bb6b3cc0d1d5ad
+  BC-5880.10.40:
+    name: Qualification des jetons par l'émetteur
+    description: |
+      Qualification juridique par l'émetteur de son propre jeton.
+    source_hash: sha256-4e90e6f35d11970c
+  BC-5880.20:
+    name: Documentation d'offre
+    description: |
+      Préparation, notification et mise à jour des livres blancs et des communications relatives à l'offre.
+    in_scope:
+      - Rédaction des livres blancs
+      - Notification aux autorités
+      - Revue des communications relatives à l'offre
+      - Mises à jour des livres blancs
+    out_of_scope:
+      - Revue des livres blancs de tiers (Gestion de l'admission à la négociation des actifs numériques)
+      - Marketing général (Gestion du marketing)
+    source_hash: sha256-06cc0a095db9d6ea
+  BC-5880.20.10:
+    name: Rédaction du livre blanc
+    description: |
+      Rédaction du livre blanc du jeton comprenant les informations obligatoires.
+    source_hash: sha256-e03822c3172b2f6a
+  BC-5880.20.20:
+    name: Notification du livre blanc
+    description: |
+      Notification ou approbation du livre blanc auprès des autorités compétentes.
+    source_hash: sha256-3691933a23dc3994
+  BC-5880.20.30:
+    name: Revue des communications relatives à l'offre
+    description: |
+      Revue des communications commerciales relatives à l'offre.
+    source_hash: sha256-d3c90e1f91f648b5
+  BC-5880.20.40:
+    name: Mise à jour du livre blanc
+    description: |
+      Mises à jour du livre blanc à la suite de changements importants.
+    source_hash: sha256-2dedb8c1efa264b5
+  BC-5880.30:
+    name: Distribution primaire des jetons
+    description: |
+      Offre, placement et allocation des jetons nouvellement émis à leurs premiers détenteurs.
+    in_scope:
+      - Offres et ventes au public
+      - Placement
+      - Protection des fonds de souscription
+      - Registres d'allocation
+      - Demandes d'admission à la négociation
+    out_of_scope:
+      - Émission de dette de l'entreprise (Gestion de la trésorerie)
+      - Décisions d'admission par la plateforme (Gestion de l'admission à la négociation des actifs numériques)
+    source_hash: sha256-3acf75c8b954b34c
+  BC-5880.30.10:
+    name: Administration des ventes de jetons
+    description: |
+      Administration des offres au public et des ventes de jetons.
+    source_hash: sha256-8ee1e49ca1b0eaa0
+  BC-5880.30.20:
+    name: Placement des jetons
+    description: |
+      Placement des jetons auprès des investisseurs via des intermédiaires.
+    source_hash: sha256-223352a0e43c39a2
+  BC-5880.30.30:
+    name: Protection des fonds de souscription
+    description: |
+      Protection des fonds reçus avant la clôture de l'offre.
+    source_hash: sha256-ba42f742d925ad89
+  BC-5880.30.40:
+    name: Registres d'allocation et de distribution
+    description: |
+      Registres des jetons alloués et livrés à chaque détenteur.
+    source_hash: sha256-46bf9283cd96e2bc
+  BC-5880.30.50:
+    name: Demande d'admission à la négociation
+    description: |
+      Demandes d'admission du jeton à la négociation sur des plateformes.
+    source_hash: sha256-59634bae8559a1c5
+  BC-5880.40:
+    name: Contrôle de l'offre de jetons
+    description: |
+      Gouvernance de la capacité de l'émetteur à créer, détruire, suspendre ou mettre en réserve des jetons.
+    in_scope:
+      - Pouvoir de frappe et de destruction
+      - Plafonds d'offre
+      - Gouvernance des capacités de suspension et de gel
+      - Réserve de jetons de l'émetteur
+    out_of_scope:
+      - Frappe de stablecoins contre monnaie fiduciaire (Gestion des réserves et du remboursement des stablecoins)
+      - Sécurité des rôles privilégiés des contrats (Gestion des risques liés aux protocoles et aux contrats intelligents)
+      - Gel à des fins répressives (Gestion de la criminalité financière liée aux actifs numériques)
+    source_hash: sha256-22e76ef7f6180cd5
+  BC-5880.40.10:
+    name: Pouvoir de frappe et de destruction
+    description: |
+      Règles définissant qui peut créer et détruire des jetons, et à quel moment.
+    source_hash: sha256-e01e9ce2bf710b64
+  BC-5880.40.20:
+    name: Application des plafonds d'offre
+    description: |
+      Assurance que l'offre en circulation reste dans les limites définies.
+    source_hash: sha256-2b34585e9a77e8b4
+  BC-5880.40.30:
+    name: Gouvernance de la suspension des jetons
+    description: |
+      Critères et approbations pour la suspension des transferts de jetons.
+    source_hash: sha256-8c2572edfd5abc3b
+  BC-5880.40.40:
+    name: Réserve de jetons de l'émetteur
+    description: |
+      Gestion des jetons conservés par l'émetteur.
+    source_hash: sha256-bd4a5f64f17f3063
+  BC-5880.50:
+    name: Cycle de vie des détenteurs de jetons
+    description: |
+      Événements et obligations dus aux détenteurs de jetons après l'émission.
+    in_scope:
+      - Registre des détenteurs
+      - Distributions aux détenteurs
+      - Restrictions de transfert
+      - Échéance et remboursement des instruments tokenisés
+      - Communications aux détenteurs
+    out_of_scope:
+      - Services post-négociation des titres tokenisés par les conservateurs (Gestion des opérations sur les marchés des capitaux)
+      - Services des conservateurs sur les droits des clients (Gestion de la conservation d'actifs numériques)
+    source_hash: sha256-3032e21ad360400e
+  BC-5880.50.10:
+    name: Registre des détenteurs de jetons
+    description: |
+      Registre des détenteurs lorsque la nature juridique du jeton l'exige.
+    source_hash: sha256-e35e1b4b06a5745c
+  BC-5880.50.20:
+    name: Événements de distribution aux détenteurs
+    description: |
+      Versement de revenus ou d'autres distributions aux détenteurs.
+    source_hash: sha256-46d4a43ae286b7f6
+  BC-5880.50.30:
+    name: Règles de restriction des transferts
+    description: |
+      Restrictions d'éligibilité et de transfert intégrées au jeton.
+    source_hash: sha256-284d3dbff341c437
+  BC-5880.50.40:
+    name: Échéance et remboursement des jetons
+    description: |
+      Remboursement des jetons à l'échéance ou à la demande du détenteur.
+    source_hash: sha256-80cc6d60b3448713
+  BC-5880.50.50:
+    name: Communications aux détenteurs
+    description: |
+      Avis et rapports adressés aux détenteurs de jetons.
+    source_hash: sha256-9ae9dd395cf0c507
+  BC-5880.60:
+    name: Structuration des actifs tokenisés
+    description: |
+      Structuration des jetons représentant des actifs réels, de sorte que le jeton reflète fidèlement le sous-jacent.
+    in_scope:
+      - Lien entre le jeton et l'actif sous-jacent
+      - Structure juridique de la tokenisation
+      - Vérification des actifs off-chain
+      - Enregistrement des instruments tokenisés
+    out_of_scope:
+      - Gestion de l'immobilier, des fonds ou des titres sous-jacents (L1 sectoriels concernés)
+      - Stablecoins (Gestion des réserves et du remboursement des stablecoins)
+    source_hash: sha256-2cddc586de27bbb8
+  BC-5880.60.10:
+    name: Rattachement à l'actif sous-jacent
+    description: |
+      Mécanismes liant chaque jeton à son actif sous-jacent.
+    source_hash: sha256-3155bedae9358310
+  BC-5880.60.20:
+    name: Structure juridique de la tokenisation
+    description: |
+      Véhicule juridique et documentation conférant aux jetons leur créance.
+    source_hash: sha256-44a52c4cdb00fc30
+  BC-5880.60.30:
+    name: Vérification des actifs off-chain
+    description: |
+      Vérification indépendante de l'existence des actifs sous-jacents.
+    source_hash: sha256-5fa699c9a2e99fc6
+  BC-5880.60.40:
+    name: Enregistrement des instruments tokenisés
+    description: |
+      Enregistrement et identification des instruments tokenisés.
+    source_hash: sha256-60b3c2e74091a645
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

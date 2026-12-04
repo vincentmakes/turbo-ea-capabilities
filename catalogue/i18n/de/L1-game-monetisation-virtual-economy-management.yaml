@@ -1,0 +1,326 @@
+locale: de
+source: L1-game-monetisation-virtual-economy-management.yaml
+entries:
+  BC-5660:
+    name: Spielmonetarisierung und virtuelle Ökonomie
+    description: |
+      Monetarisierungsdesign, In-Game-Stores, virtuelle Währungen,
+      virtuelle Gegenstände und Berechtigungen, Season-Pässe,
+      zufallsbasierte Belohnungen, Ökonomie-Balance und Kaufschutz, die
+      einem Spiel faire und rechtmäßige Erlöse ermöglichen.
+    source_hash: sha256-41f9d1dadcbc3fbb
+  BC-5660.10:
+    name: Monetarisierungsstrategie und -design
+    description: |
+      Wahl des Geschäftsmodells und Gestaltung, wie ein Spiel Erlöse von
+      Spielern erzielt.
+    in_scope:
+      - Monetarisierungsmodell
+      - Preispunktarchitektur
+      - Angebots- und Bundle-Design
+      - Fairnessprüfung der Monetarisierung
+    out_of_scope:
+      - Unternehmensweite Preisstrategie (Preismanagement, BC-440)
+      - Storefront-Preise für Vollversionstitel (Regionale Storefront-Preisgestaltung, BC-5630.50.50)
+    source_hash: sha256-7dcbf59c6aa19372
+  BC-5660.10.10:
+    name: Design des Monetarisierungsmodells
+    description: |
+      Auswahl von Premium-, Free-to-Play-, Abonnement- oder hybriden
+      Geschäftsmodellen.
+    source_hash: sha256-bbae583cc25f9d41
+  BC-5660.10.20:
+    name: Preispunktarchitektur
+    description: |
+      Struktur der Preispunkte und Währungspaketgrößen über Märkte
+      hinweg.
+    source_hash: sha256-f613cfe8a5a498ae
+  BC-5660.10.30:
+    name: Angebots- und Bundle-Design
+    description: |
+      Gestaltung von Angeboten, Bundles und Starterpaketen.
+    source_hash: sha256-06fc2aa94faf2ce5
+  BC-5660.10.40:
+    name: Fairnessprüfung der Monetarisierung
+    description: |
+      Prüfung von Monetarisierungsdesigns auf Transparenz, Drucktaktiken
+      und Auswirkungen auf Minderjährige.
+    source_hash: sha256-3fda002d98d34583
+  BC-5660.20:
+    name: In-Game-Store-Management
+    description: |
+      Betrieb des Stores innerhalb eines Spiels, in dem Spieler
+      Gegenstände, Währung und Angebote kaufen.
+    in_scope:
+      - In-Game-Katalog
+      - Store-Rotation
+      - Personalisierte Angebote
+      - Kaufbestätigungskontrollen
+    out_of_scope:
+      - Plattform-Storefront (Storefront-Katalog und Merchandising, BC-5630.40)
+      - Zahlungsabwicklung (Storefront-Transaktionsmanagement, BC-5630.50)
+    source_hash: sha256-dc93b0f1ed547130
+  BC-5660.20.10:
+    name: In-Game-Katalogmanagement
+    description: |
+      Produkte, Preise und Verfügbarkeit im In-Game-Store.
+    source_hash: sha256-e944e35f8a37229c
+  BC-5660.20.20:
+    name: Store-Rotation und Featuring
+    description: |
+      Rotation und Hervorhebung von Store-Artikeln im Zeitverlauf.
+    source_hash: sha256-c5ffe0600f7445db
+  BC-5660.20.30:
+    name: Management personalisierter Angebote
+    description: |
+      Auf Spielersegmente zugeschnittene Angebote im Rahmen der
+      Fairnessregeln.
+    source_hash: sha256-7fcf13435c993055
+  BC-5660.20.40:
+    name: Kaufbestätigungskontrollen
+    description: |
+      Klare Echtgeldpreise und Bestätigungsschritte vor dem Kauf.
+    source_hash: sha256-114f8844da789b62
+  BC-5660.30:
+    name: Management virtueller Währungen
+    description: |
+      Ausgabe und Verwaltung käuflicher In-Game-Währungen als eine Form
+      gespeicherten Werts, der den Spielern geschuldet wird.
+    in_scope:
+      - Ausgabe und Bepreisung von Währungen
+      - Währungssaldo-Ledger
+      - Verbindlichkeit aus nicht ausgegebener Währung
+      - Breakage
+      - Meldungen zu Vorauszahlungsinstrumenten
+    out_of_scope:
+      - Plattform-Wallets (Plattform-Wallet-Management, BC-5630.50.30)
+      - Tokenisierte oder blockchainbasierte Assets (Branche Digitale Assets und Blockchain)
+      - Richtlinie zur Umsatzrealisierung (Finanzmanagement, BC-200)
+    source_hash: sha256-8bb37344294112b1
+  BC-5660.30.10:
+    name: Ausgabe virtueller Währungen
+    description: |
+      Festlegung und Verkauf von Währungspaketen einschließlich
+      Bonuswährung.
+    source_hash: sha256-1248fcdf6ec27828
+  BC-5660.30.20:
+    name: Währungssaldo-Ledger
+    description: |
+      Maßgeblicher Nachweis der bezahlten und erspielten Währungssalden
+      jedes Spielers.
+    source_hash: sha256-410a89243a74bc51
+  BC-5660.30.30:
+    name: Verbindlichkeit aus nicht ausgegebener Währung
+    description: |
+      Bewertung offener Währungssalden, die Spielern geschuldet werden,
+      für bilanzielle und regulatorische Zwecke.
+    source_hash: sha256-1bf1ae72b864cfdc
+  BC-5660.30.40:
+    name: Breakage-Management für Währungen
+    description: |
+      Behandlung von Währung, die voraussichtlich nie eingelöst wird.
+    source_hash: sha256-8332a481d1ed07c9
+  BC-5660.30.50:
+    name: Meldung als Vorauszahlungsinstrument
+    description: |
+      Regulatorische Meldungen und Sicherungsmaßnahmen, wo
+      In-Game-Währung als vorausbezahltes Zahlungsinstrument gilt.
+    source_hash: sha256-0e613ee1375f8d5b
+  BC-5660.40:
+    name: Management virtueller Gegenstände und Berechtigungen
+    description: |
+      Festlegung virtueller Gegenstände und Nachweis darüber, was jeder
+      Spieler besitzt.
+    in_scope:
+      - Katalog virtueller Gegenstände
+      - Spielerinventar-Ledger
+      - Gewährung und Widerruf von Berechtigungen
+      - Kontrollen für Handel und Geschenke
+    out_of_scope:
+      - Plattformübergreifende Synchronisierung (Crossplay- und Cross-Progression-Dienste, BC-5640.40)
+      - Missbrauch des Handels (Verhinderung von Konto- und Ökonomiemissbrauch im Spiel, BC-5680.50)
+    source_hash: sha256-31344d27d18d6b49
+  BC-5660.40.10:
+    name: Katalog virtueller Gegenstände
+    description: |
+      Festlegung von Gegenständen, Seltenheitsstufen und Attributen.
+    source_hash: sha256-8eed0905efe4d58f
+  BC-5660.40.20:
+    name: Spielerinventar-Ledger
+    description: |
+      Maßgeblicher Nachweis der Gegenstände, die jeder Spieler besitzt.
+    source_hash: sha256-460a9233157b63aa
+  BC-5660.40.30:
+    name: Gewährung und Widerruf von Gegenstandsberechtigungen
+    description: |
+      Gewährung gekaufter oder erspielter Berechtigungen und deren
+      Widerruf nach Rückerstattungen oder Sanktionen.
+    source_hash: sha256-bcfe20893f248f20
+  BC-5660.40.40:
+    name: Kontrollen für Gegenstandshandel und Geschenke
+    description: |
+      Regeln für den Handel und das Verschenken von Gegenständen
+      zwischen Spielern.
+    source_hash: sha256-e6371581fe0a3454
+  BC-5660.50:
+    name: Season-Pass- und Progressionsangebote
+    description: |
+      Gestaltung und Betrieb zeitlich begrenzter Belohnungspfade und
+      kostenpflichtiger Progressionsangebote, die fortgesetztes Spielen
+      belohnen und dabei gegenüber nicht zahlenden Spielern fair
+      bleiben.
+    in_scope:
+      - Pass-Belohnungspfade
+      - Premium-Stufen
+      - Kostenpflichtige Progressions-Boosts
+      - Monitoring des Pass-Abschlusses
+    out_of_scope:
+      - Plattformweite Abonnements (Management von Plattform-Abonnementdiensten, BC-5630.60)
+      - SaaS-Abonnementlebenszyklus (Abonnement-Lebenszyklus-Management, BC-4240)
+    source_hash: sha256-517b5753633140e0
+  BC-5660.50.10:
+    name: Design der Pass-Belohnungspfade
+    description: |
+      Gestaltung kostenloser und Premium-Belohnungspfade für jede
+      Season.
+    source_hash: sha256-3cad68b6031cf320
+  BC-5660.50.20:
+    name: Management der Premium-Pass-Stufen
+    description: |
+      Preise und Inhalte der Premium-Pass-Stufen.
+    source_hash: sha256-5ea0a8f441ced3db
+  BC-5660.50.30:
+    name: Kostenpflichtige Progressions-Boosts
+    description: |
+      Angebote, die die Progression gegen Bezahlung beschleunigen, im
+      Rahmen der Fairnessregeln.
+    source_hash: sha256-aeba2acaf1d3e393
+  BC-5660.50.40:
+    name: Monitoring des Pass-Abschlusses
+    description: |
+      Überwachung, dass der Pass-Abschluss mit angemessenem Spielaufwand
+      erreichbar ist.
+    source_hash: sha256-f06792d951019881
+  BC-5660.60:
+    name: Management zufallsbasierter Belohnungen
+    description: |
+      Gestaltung, Offenlegung und Kontrolle kostenpflichtiger
+      Zufallsbelohnungen wie Lootboxen.
+    in_scope:
+      - Konfiguration der Drop-Raten
+      - Offenlegung der Wahrscheinlichkeiten
+      - Garantiemechaniken
+      - Zugangsbeschränkungen
+      - Prüfung der Gewinnchancen
+    out_of_scope:
+      - Glücksspiel um Echtgeld (für diese Branche außerhalb des Umfangs)
+      - Einstufungsdeskriptoren für Zufallsgegenstände (Inhaltsdeskriptoren-Management, BC-5620.10.30)
+    source_hash: sha256-40f346ef84578161
+  BC-5660.60.10:
+    name: Konfiguration der Drop-Raten
+    description: |
+      Konfiguration und Änderungssteuerung der
+      Gegenstandswahrscheinlichkeiten.
+    source_hash: sha256-402444d8981d2c81
+  BC-5660.60.20:
+    name: Management der Wahrscheinlichkeitsoffenlegung
+    description: |
+      Veröffentlichung von Gegenstandswahrscheinlichkeiten für Spieler,
+      wo dies vorgeschrieben oder zugesagt ist.
+    source_hash: sha256-bf5e59369f2c3f24
+  BC-5660.60.30:
+    name: Management von Garantiemechaniken
+    description: |
+      Pity-Timer und garantierte Ergebnisse, die die Ausgaben eines
+      Spielers für ein bestimmtes Ergebnis begrenzen.
+    source_hash: sha256-5d71f386c55a73be
+  BC-5660.60.40:
+    name: Zugangsbeschränkungen für Zufallsbelohnungen
+    description: |
+      Alters- und rechtsraumbezogene Beschränkungen für kostenpflichtige
+      Zufallsbelohnungen.
+    source_hash: sha256-9fbab7a358e1bbad
+  BC-5660.60.50:
+    name: Audit der Chancenoffenlegung
+    description: |
+      Überprüfung, dass die tatsächlichen Ergebnisse den offengelegten
+      Wahrscheinlichkeiten entsprechen.
+    source_hash: sha256-77304325eaf9c772
+  BC-5660.70:
+    name: Balance-Management der virtuellen Ökonomie
+    description: |
+      Stabil- und Fairhalten der In-Game-Ökonomie, während Währungen und
+      Gegenstände zu- und abfließen.
+    in_scope:
+      - Quellen und Senken
+      - Inflationsmonitoring
+      - Ökonomiemodellierung
+      - Ökonomie-Eingriffe
+    out_of_scope:
+      - Gameplay-Balance (Spielbalance und Tuning, BC-5650.30)
+      - Analytik-Infrastruktur (Live-Game-Analytik, BC-5650.50)
+    source_hash: sha256-47d508a94fa34194
+  BC-5660.70.10:
+    name: Balance von Ökonomiequellen und -senken
+    description: |
+      Gleichgewicht zwischen Zu- und Abflüssen von Währungen und
+      Gegenständen.
+    source_hash: sha256-1749fcc89ffb4d67
+  BC-5660.70.20:
+    name: Inflationsmonitoring der Ökonomie
+    description: |
+      Beobachtung von Preisen und Salden auf Inflation oder Deflation.
+    source_hash: sha256-a8079ff7cc12c338
+  BC-5660.70.30:
+    name: Ökonomiesimulation und -modellierung
+    description: |
+      Modellierung der Auswirkungen von Änderungen vor ihrer
+      Veröffentlichung.
+    source_hash: sha256-c2cf8317f98c72f5
+  BC-5660.70.40:
+    name: Management von Ökonomie-Eingriffen
+    description: |
+      Korrekturänderungen, wenn die Ökonomie aus dem Gleichgewicht
+      gerät.
+    source_hash: sha256-5d7b3684dea83486
+  BC-5660.80:
+    name: Kaufschutz- und Rückerstattungsmanagement
+    description: |
+      Schutz von Spielern, die In-Game-Inhalte kaufen, einschließlich
+      Rückerstattungen und Ausgabenkontrollen.
+    in_scope:
+      - Widerrufsrechte
+      - In-Game-Rückerstattungen
+      - Ausgabenkontrollen für Spieler
+      - Behebung nicht autorisierter Käufe
+    out_of_scope:
+      - Plattformweite elterliche Ausgabenkontrollen (Plattform-Jugendschutz- und Familieneinstellungen, BC-5630.90)
+      - Erkennung von Zahlungsbetrug (Verhinderung von Konto- und Ökonomiemissbrauch im Spiel, BC-5680.50)
+      - Allgemeine Beschwerden (Kundenservicemanagement, BC-430)
+    source_hash: sha256-3c13dd09f065870b
+  BC-5660.80.10:
+    name: Widerrufsrechte bei Käufen
+    description: |
+      Wahrung gesetzlicher Widerrufs- und Kündigungsrechte bei digitalen
+      Käufen.
+    source_hash: sha256-539102896fe455cf
+  BC-5660.80.20:
+    name: In-Game-Rückerstattungsmanagement
+    description: |
+      Rückerstattung von In-Game-Käufen und zugehörige Rücknahme von
+      Berechtigungen.
+    source_hash: sha256-a795c624e5e9a4ab
+  BC-5660.80.30:
+    name: Ausgabenkontrollen für Spieler
+    description: |
+      Ausgabenlimits und -warnungen innerhalb eines Titels.
+    source_hash: sha256-50c27383c151a830
+  BC-5660.80.40:
+    name: Behebung nicht autorisierter Käufe
+    description: |
+      Abhilfe bei Käufen ohne Zustimmung des Kontoinhabers,
+      einschließlich Käufen durch Minderjährige.
+    source_hash: sha256-1e65a0169e50818e
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

@@ -1,0 +1,274 @@
+locale: de
+source: L1-ai-model-development-management.yaml
+entries:
+  BC-5220:
+    name: KI-Modellentwicklungs-Management
+    description: |
+      Erforschung, Design und Training der Modelle des Anbieters – von der
+      Architektur- und Skalierungsforschung über Pre-Training und Post-Training
+      bis zu einem Release-Kandidaten, der seine Fähigkeits- und
+      Verhaltensspezifikation erfüllt.
+    source_hash: sha256-db00fa3e822d7ac5
+  BC-5220.10:
+    name: Grundlagenforschung zu Modellen
+    description: |
+      Forschung, die die Fähigkeit des Anbieters verbessert, leistungsfähigere
+      und effizientere Modelle zu bauen – von Architekturen und
+      Skalierungsverhalten bis zu Trainingsalgorithmen.
+    in_scope:
+      - Forschung zu Modellarchitekturen
+      - Skalierungsforschung
+      - Forschung zu Trainingsalgorithmen
+      - Forschungsagenda und Publikationsentscheidungen
+    out_of_scope:
+      - Allgemeines F&E-Portfolio, Fördermittel und Steuergutschriften (abgedeckt durch Forschungs- und Entwicklungsmanagement)
+      - Alignment- und Interpretierbarkeitsforschung (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+      - Patentanmeldung (abgedeckt durch Schutzrechtsmanagement)
+    source_hash: sha256-d2982f605e024d56
+  BC-5220.10.10:
+    name: Modellarchitekturforschung
+    description: |
+      Forschung zu Modellarchitekturen, Modalitäten und Komponenten.
+    source_hash: sha256-e9eae201a9b75662
+  BC-5220.10.20:
+    name: Skalierungsforschung
+    description: |
+      Untersuchung, wie sich Fähigkeiten und Effizienz mit Daten, Parametern und
+      Rechenkapazität verändern.
+    source_hash: sha256-9cb3b0557fbd9473
+  BC-5220.10.30:
+    name: Trainingsalgorithmenforschung
+    description: |
+      Forschung zu Optimierung, Lernzielen und Trainingsmethoden.
+    source_hash: sha256-c74161be05cdbe2b
+  BC-5220.10.40:
+    name: Modellforschungsagenda
+    description: |
+      Priorisierung von Forschungsrichtungen anhand der Modellstrategie des
+      Anbieters.
+    source_hash: sha256-0cdfa8f92d210937
+  BC-5220.10.50:
+    name: Veröffentlichung von Modellforschung
+    description: |
+      Entscheidung über und Vorbereitung der externen Veröffentlichung von
+      Forschungsergebnissen.
+    source_hash: sha256-ce84aacd2cce7025
+  BC-5220.20:
+    name: Modellspezifikations-Management
+    description: |
+      Festlegung, was jedes Modell bzw. jede Modellfamilie sein soll –
+      einschließlich Zielfähigkeiten, beabsichtigtem Verhalten, Größenvarianten
+      und dem Trainingsplan, um diese zu erreichen.
+    in_scope:
+      - Planung von Modellfamilien und -größen
+      - Fähigkeitsziele
+      - Verhaltensspezifikation
+      - Pläne für Trainingsläufe
+    out_of_scope:
+      - Design und Positionierung kommerzieller Angebote (abgedeckt durch KI-Serviceangebots-Management)
+      - Risikoschwellen und erforderliche Schutzmaßnahmen (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+    source_hash: sha256-36d0ae4cfb3b060c
+  BC-5220.20.10:
+    name: Modellfamilienplanung
+    description: |
+      Planung von Modellfamilien, Größenvarianten und Modalitäten über eine
+      Generation hinweg.
+    source_hash: sha256-5b0de5c205cf63ab
+  BC-5220.20.20:
+    name: Definition von Fähigkeitszielen
+    description: |
+      Festlegung der Fähigkeitsziele, die ein in Entwicklung befindliches Modell
+      erreichen muss.
+    source_hash: sha256-4860375f8c17ddc5
+  BC-5220.20.30:
+    name: Modellverhaltensspezifikation
+    description: |
+      Schriftliche Spezifikation, wie sich das Modell verhalten soll,
+      einschließlich seiner Werte, seines Tons und seiner Prioritäten.
+    source_hash: sha256-6da9b33f1921242b
+  BC-5220.20.40:
+    name: Trainingslaufplanung
+    description: |
+      Planung von Daten, Rechenkapazität und Zeitplan für jeden größeren
+      Trainingslauf.
+    source_hash: sha256-9ed0aacc3779cbea
+  BC-5220.30:
+    name: Modell-Pre-Training
+    description: |
+      Groß angelegte Pre-Training-Läufe, die kuratierte Daten und zugeteilte
+      Rechenkapazität in Basismodelle umsetzen und trotz Instabilitäten und
+      Ausfällen bis zum Abschluss geführt werden.
+    in_scope:
+      - Durchführung von Pre-Training-Läufen
+      - Überwachung von Läufen
+      - Checkpointing
+      - Wiederherstellung von Läufen
+    out_of_scope:
+      - Cluster-Zuteilung und -Scheduling (abgedeckt durch KI-Recheninfrastruktur-Management)
+      - Design der Trainingsdatenmischung (abgedeckt durch KI-Trainingsdaten-Management)
+    source_hash: sha256-b972c0692c8021d0
+  BC-5220.30.10:
+    name: Durchführung von Pre-Training-Läufen
+    description: |
+      Planmäßige Durchführung von Pre-Training-Läufen vom Start bis zum finalen
+      Checkpoint.
+    source_hash: sha256-7215a59e10952613
+  BC-5220.30.20:
+    name: Trainingslauf-Überwachung
+    description: |
+      Überwachung von Loss-, Stabilitäts- und Durchsatzsignalen während der
+      Trainingsläufe.
+    source_hash: sha256-55a77c3e6292e3a4
+  BC-5220.30.30:
+    name: Checkpoint-Management
+    description: |
+      Erstellung, Aufbewahrung und Auswahl von Zwischen- und finalen
+      Checkpoints.
+    source_hash: sha256-47bb30779e5f81e8
+  BC-5220.30.40:
+    name: Trainingslauf-Wiederherstellung
+    description: |
+      Wiederherstellung von Läufen nach Hardwareausfällen, Divergenz oder
+      Datenproblemen.
+    source_hash: sha256-71eee0be09112840
+  BC-5220.40:
+    name: Modell-Post-Training
+    description: |
+      Formung von Basismodellen zu nützlichen, sich gut verhaltenden Modellen
+      durch Instruction Tuning, Reinforcement Learning und gezieltes
+      Fähigkeitstraining.
+    in_scope:
+      - Überwachtes Fine-Tuning
+      - Reinforcement Learning aus menschlichem und automatisiertem Feedback
+      - Entwicklung von Reward-Modellen
+      - Training für Werkzeugnutzung und mehrstufige Aufgaben
+    out_of_scope:
+      - Kundenspezifische Fine-Tuning-Services (abgedeckt durch KI-Serviceangebots-Management)
+      - Festlegung von Sicherheitstrainingszielen (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+    source_hash: sha256-26cd86913d5ef1d5
+  BC-5220.40.10:
+    name: Überwachtes Fine-Tuning
+    description: |
+      Fine-Tuning von Basismodellen auf kuratierten Demonstrationen und
+      Anweisungen.
+    source_hash: sha256-23ce0a228ff5c0a5
+  BC-5220.40.20:
+    name: Reinforcement-Learning-Training
+    description: |
+      Training von Modellen mit Reinforcement Learning anhand von Feedback durch
+      Menschen, Modelle oder Umgebungen.
+    source_hash: sha256-094e75438eb5f8ef
+  BC-5220.40.30:
+    name: Reward-Modell-Entwicklung
+    description: |
+      Entwicklung von Reward-Modellen und Bewertern, die Modellausgaben
+      bewerten.
+    source_hash: sha256-2f9a5b78316dc8cc
+  BC-5220.40.40:
+    name: Training der Werkzeugnutzung
+    description: |
+      Training von Modellen, Werkzeuge zu nutzen und mehrstufige Aufgaben
+      zuverlässig zu erledigen.
+    source_hash: sha256-4264078440a1e755
+  BC-5220.50:
+    name: Modelloptimierung und -komprimierung
+    description: |
+      Kleinere, schnellere und kostengünstigere Modellvarianten, die die
+      erforderlichen Fähigkeiten bewahren, erzeugt durch Destillation,
+      Quantisierung und verwandte Techniken.
+    in_scope:
+      - Modelldestillation
+      - Quantisierung
+      - Sparsity und Pruning
+      - Design für Inferenzeffizienz
+    out_of_scope:
+      - Laufzeitoptimierung beim Serving (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+    source_hash: sha256-592518012a7a7da2
+  BC-5220.50.10:
+    name: Modelldestillation
+    description: |
+      Übertragung von Fähigkeiten größerer Modelle auf kleinere
+      Schülermodelle.
+    source_hash: sha256-f14e6cc954b3e7d6
+  BC-5220.50.20:
+    name: Modellquantisierung
+    description: |
+      Verringerung der numerischen Genauigkeit unter Erhalt der Modellqualität.
+    source_hash: sha256-2309d5991831c144
+  BC-5220.50.30:
+    name: Modell-Sparsity und -Pruning
+    description: |
+      Entfernung redundanter Parameter oder Berechnungen aus trainierten
+      Modellen.
+    source_hash: sha256-eb18a8f009fad9b6
+  BC-5220.50.40:
+    name: Co-Design für Inferenzeffizienz
+    description: |
+      Ausrichtung von Modelldesign-Entscheidungen an Zielen für Serving-Kosten
+      und Latenz.
+    source_hash: sha256-b792f30f119b3cbb
+  BC-5220.60:
+    name: Werkzeuge für die Modellentwicklung
+    description: |
+      Gemeinsam genutzte Software und Umgebungen, die Modellforschung und
+      -training produktiv, reproduzierbar und skalierbar machen.
+    in_scope:
+      - Frameworks für verteiltes Training
+      - Experiment-Tracking
+      - Forschungsumgebungen
+    out_of_scope:
+      - Allgemeine CI- und Software-Delivery-Werkzeuge (abgedeckt durch Software-Release- und -Bereitstellungs-Management)
+      - Evaluierungs-Harnesses (abgedeckt durch KI-Modellevaluierungs-Management)
+    source_hash: sha256-1c7f109f6a3a9f3d
+  BC-5220.60.10:
+    name: Frameworks für verteiltes Training
+    description: |
+      Frameworks, die das Training über Tausende von Beschleunigern
+      parallelisieren.
+    source_hash: sha256-9c7be04771775427
+  BC-5220.60.20:
+    name: Tracking von Trainingsexperimenten
+    description: |
+      Aufzeichnung von Konfigurationen, Metriken und Ergebnissen von
+      Trainingsexperimenten.
+    source_hash: sha256-5f225b2f4a80004a
+  BC-5220.60.30:
+    name: Forschungsumgebungs-Management
+    description: |
+      Bereitstellung interaktiver Umgebungen, in denen Forschende Modelle
+      entwickeln und debuggen.
+    source_hash: sha256-14f3d5f1d9bf55be
+  BC-5220.70:
+    name: Management von Modell-Release-Kandidaten
+    description: |
+      Kontrollierte Versionierung und Auswahl trainierter Modellartefakte, sodass
+      ein einziger, eindeutig identifizierter Kandidat an Evaluierung,
+      Sicherheitsprüfung und Release übergeben wird.
+    in_scope:
+      - Registry für Modellartefakte
+      - Versions-Lineage
+      - Auswahl des Release-Kandidaten
+    out_of_scope:
+      - Sicherheitsentscheidungen zur Bereitstellung (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+      - Öffentliche Verfügbarkeit und Abkündigung von Modellen (abgedeckt durch KI-Serviceangebots-Management)
+    source_hash: sha256-93a0aadd5d267054
+  BC-5220.70.10:
+    name: Modellartefakt-Registry
+    description: |
+      Verzeichnis trainierter Modellartefakte mit Identität, Metadaten und
+      Zugriffskontrolle.
+    source_hash: sha256-4ac29d60d538b086
+  BC-5220.70.20:
+    name: Modellversions-Lineage
+    description: |
+      Aufzeichnung der Daten, des Codes und der Eltern-Checkpoints hinter jeder
+      Modellversion.
+    source_hash: sha256-dcd253b63a7fcedb
+  BC-5220.70.30:
+    name: Auswahl des Release-Kandidaten
+    description: |
+      Auswahl der Modellversion, die zur Release-Prüfung vorgelegt wird.
+    source_hash: sha256-8d2707cea6482d47
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

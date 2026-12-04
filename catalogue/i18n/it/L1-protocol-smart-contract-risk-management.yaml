@@ -1,0 +1,208 @@
+# Gestione del rischio dei protocolli e degli smart contract (it) — translations for L1-protocol-smart-contract-risk-management.yaml
+locale: it
+source: L1-protocol-smart-contract-risk-management.yaml
+entries:
+  BC-5910:
+    name: Gestione del rischio dei protocolli e degli smart contract
+    description: |
+      Individuazione, valutazione e controllo dei rischi propri della tecnologia a registro distribuito:
+      rischio di protocollo e di consenso, difetti degli smart contract, rischio dei ruoli privilegiati
+      e degli aggiornamenti, rischio di bridge e oracle, esposizione a protocolli esterni e risposta
+      agli exploit on-chain.
+    source_hash: sha256-a7f0b5d8b0f476b5
+  BC-5910.10:
+    name: Valutazione del rischio di protocollo
+    description: |
+      Valutazione della sicurezza e della resilienza delle reti utilizzate dall'impresa.
+    in_scope:
+      - Sicurezza del consenso
+      - Concentrazione dei validatori e della potenza di hash
+      - Punteggio di maturità dei protocolli
+      - Registro dei rischi di protocollo
+    out_of_scope:
+      - Integrità del mercato dei token (Gestione del listing di asset digitali)
+      - Framework di gestione del rischio aziendale (Gestione del rischio d'impresa)
+    source_hash: sha256-1e57b101032e50d8
+  BC-5910.10.10:
+    name: Valutazione della sicurezza del consenso
+    description: |
+      Valutazione del costo e della probabilità di attacchi al consenso.
+    source_hash: sha256-ff6d5c3fed35be28
+  BC-5910.10.20:
+    name: Analisi della concentrazione della rete
+    description: |
+      Analisi della concentrazione di validatori, attività di mining o software client.
+    source_hash: sha256-7342f250fdcf964a
+  BC-5910.10.30:
+    name: Punteggio di maturità dei protocolli
+    description: |
+      Attribuzione di un punteggio alla maturità, alla governance e allo storico degli incidenti dei protocolli.
+    source_hash: sha256-ab99b7f0c9891161
+  BC-5910.10.40:
+    name: Registro dei rischi di protocollo
+    description: |
+      Registro dei rischi di protocollo e dei relativi trattamenti.
+    source_hash: sha256-1a9119e5fdb3e9fc
+  BC-5910.20:
+    name: Assurance degli smart contract
+    description: |
+      Garanzia che gli smart contract distribuiti o utilizzati dall'impresa siano sicuri e si
+      comportino come previsto.
+    in_scope:
+      - Standard di sicurezza dei contratti
+      - Audit indipendenti
+      - Verifica formale
+      - Bug bounty
+      - Monitoraggio delle certificazioni
+    out_of_scope:
+      - Sviluppo dei contratti (Gestione dell'ingegneria del prodotto software)
+      - Sicurezza applicativa dei sistemi off-chain (Gestione della sicurezza informatica)
+    source_hash: sha256-b5b4305f845f9351
+  BC-5910.20.10:
+    name: Standard di sicurezza dei contratti
+    description: |
+      Requisiti di sicurezza applicati agli smart contract.
+    source_hash: sha256-beae85e758335a95
+  BC-5910.20.20:
+    name: Audit indipendente dei contratti
+    description: |
+      Audit di sicurezza di terze parti prima e dopo la distribuzione.
+    source_hash: sha256-a680d76a722f1cab
+  BC-5910.20.30:
+    name: Verifica formale
+    description: |
+      Verifica matematica delle proprietà critiche dei contratti.
+    source_hash: sha256-231784db99e74b3d
+  BC-5910.20.40:
+    name: Programma di bug bounty
+    description: |
+      Ricompense per la divulgazione responsabile delle vulnerabilità dei contratti.
+    source_hash: sha256-b6a1e64841eba853
+  BC-5910.20.50:
+    name: Monitoraggio delle certificazioni dei contratti
+    description: |
+      Monitoraggio dei livelli di certificazione di sicurezza raggiunti dai contratti.
+    source_hash: sha256-a428d7e5df2f410c
+  BC-5910.30:
+    name: Aggiornamento dei contratti e accessi privilegiati
+    description: |
+      Controllo di chi può modificare i contratti distribuiti o esercitare ruoli privilegiati.
+    in_scope:
+      - Politica di aggiornabilità
+      - Governance dei ruoli privilegiati
+      - Timelock
+      - Approvazione della distribuzione
+    out_of_scope:
+      - Decisioni di business di mint, burn o sospensione (Gestione dell'emissione e del ciclo di vita dei token)
+      - Quorum di firma della custodia (Gestione della custodia di asset digitali)
+    source_hash: sha256-3101cd4095f882c4
+  BC-5910.30.10:
+    name: Politica di aggiornabilità
+    description: |
+      Politica sulla possibilità e sulle modalità di aggiornamento dei contratti distribuiti.
+    source_hash: sha256-fdcc1be25e76fcdc
+  BC-5910.30.20:
+    name: Governance dei ruoli privilegiati
+    description: |
+      Attribuzione e controllo multi-parte dei ruoli amministrativi dei contratti.
+    source_hash: sha256-a08a07eeb3712fff
+  BC-5910.30.30:
+    name: Controlli di timelock sugli aggiornamenti
+    description: |
+      Ritardi obbligatori e preavviso prima che le modifiche ai contratti abbiano effetto.
+    source_hash: sha256-073799fbe9746f35
+  BC-5910.30.40:
+    name: Approvazione della distribuzione dei contratti
+    description: |
+      Punto di approvazione prima della distribuzione dei contratti sulle reti di produzione.
+    source_hash: sha256-6ae25afc1e0ca0b7
+  BC-5910.40:
+    name: Rischio di bridge e oracle
+    description: |
+      Valutazione e limitazione delle dipendenze da bridge cross-chain e da flussi di dati esterni.
+    in_scope:
+      - Valutazione della sicurezza dei bridge
+      - Valutazione della dipendenza dagli oracle
+      - Limiti di esposizione cross-chain
+    out_of_scope:
+      - Trasferimenti cross-chain operativi (Gestione dei trasferimenti e del regolamento di asset digitali)
+    source_hash: sha256-ce4bf0c5394c13c8
+  BC-5910.40.10:
+    name: Valutazione della sicurezza dei bridge
+    description: |
+      Valutazione della progettazione, della custodia e della sicurezza dei validatori dei bridge.
+    source_hash: sha256-774689fe5a65649d
+  BC-5910.40.20:
+    name: Valutazione della dipendenza dagli oracle
+    description: |
+      Valutazione della dipendenza da flussi esterni di prezzi e dati.
+    source_hash: sha256-16f0a8299cd5f167
+  BC-5910.40.30:
+    name: Limiti di esposizione cross-chain
+    description: |
+      Limiti sugli asset detenuti nei bridge o dipendenti da essi.
+    source_hash: sha256-c0fe8647b66d75a0
+  BC-5910.50:
+    name: Esposizione a protocolli esterni
+    description: |
+      Controllo dell'esposizione che si genera quando gli asset dell'impresa o della clientela
+      interagiscono con protocolli di terzi.
+    in_scope:
+      - Due diligence sui protocolli esterni
+      - Limiti di esposizione ai protocolli
+      - Revisione della copertura degli asset wrapped
+    out_of_scope:
+      - Esposizione creditizia verso controparti giuridiche (Gestione della marginazione e del prestito di asset digitali)
+    source_hash: sha256-6bb70fcc05dbc01a
+  BC-5910.50.10:
+    name: Due diligence sui protocolli esterni
+    description: |
+      Due diligence sui protocolli di terzi prima del loro utilizzo.
+    source_hash: sha256-f1705613718645c1
+  BC-5910.50.20:
+    name: Limiti di esposizione ai protocolli
+    description: |
+      Limiti sugli asset impiegati in protocolli di terzi.
+    source_hash: sha256-225e3fd515552f43
+  BC-5910.50.30:
+    name: Revisione della copertura degli asset wrapped
+    description: |
+      Revisione della copertura degli asset wrapped e trasferiti tramite bridge detenuti.
+    source_hash: sha256-420e74de1be74173
+  BC-5910.60:
+    name: Risposta agli exploit on-chain
+    description: |
+      Rilevamento, contenimento e ripristino in caso di exploit di contratti o protocolli da cui
+      l'impresa dipende.
+    in_scope:
+      - Monitoraggio dell'attività dei contratti
+      - Contenimento degli exploit
+      - Recupero dei fondi sottratti
+      - Revisione post-exploit
+    out_of_scope:
+      - Risposta agli incidenti informatici aziendali (Gestione della sicurezza informatica)
+      - Tracciamento dei fondi a fini investigativi (Gestione della criminalità finanziaria negli asset digitali)
+    source_hash: sha256-df9afd2961a08d0e
+  BC-5910.60.10:
+    name: Monitoraggio dell'attività dei contratti
+    description: |
+      Monitoraggio in tempo reale dei contratti per rilevare attività anomale.
+    source_hash: sha256-3e557489c465375b
+  BC-5910.60.20:
+    name: Contenimento degli exploit
+    description: |
+      Sospensione, limitazione o isolamento dei contratti e degli asset interessati.
+    source_hash: sha256-50b709f627ae770d
+  BC-5910.60.30:
+    name: Recupero dei fondi sottratti
+    description: |
+      Coordinamento per il recupero o il congelamento dei fondi sottratti tramite exploit.
+    source_hash: sha256-d3be03cbfad2da07
+  BC-5910.60.40:
+    name: Revisione post-exploit
+    description: |
+      Analisi delle cause profonde e rimedio a seguito di un exploit.
+    source_hash: sha256-639b59d56f2b0ed3
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

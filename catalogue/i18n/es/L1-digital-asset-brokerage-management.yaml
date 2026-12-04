@@ -1,0 +1,191 @@
+locale: es
+source: L1-digital-asset-brokerage-management.yaml
+entries:
+  BC-5830:
+    name: Gestión de intermediación de activos digitales
+    description: |
+      Negociación de activos digitales de cara al cliente: intercambio por moneda fiduciaria u
+      otros activos digitales, ejecución y transmisión de órdenes de clientes en distintos
+      centros de negociación y negociación por solicitud de cotización y extrabursátil, con
+      controles de mejor ejecución y de conflictos de intereses.
+    source_hash: sha256-c5458a61c5383909
+  BC-5830.10:
+    name: Ejecución de órdenes de activos digitales
+    description: |
+      Ejecución de las órdenes de clientes en las mejores condiciones disponibles en los centros
+      de negociación propios de la empresa y de terceros.
+    in_scope:
+      - "Aceptación de órdenes de clientes"
+      - "Enrutamiento entre centros de negociación"
+      - "Política de mejor ejecución"
+      - "Revisión de la calidad de ejecución"
+    out_of_scope:
+      - "Casación de órdenes en el centro de negociación de la empresa (Gestión de plataformas de negociación de activos digitales)"
+      - "Gestión de órdenes del front-office bancario (Negociación en mercados de capitales)"
+    source_hash: sha256-9dc41d7aa192d4b4
+  BC-5830.10.10:
+    name: Aceptación de órdenes de clientes
+    description: |
+      Aceptación y validación de las órdenes e instrucciones de los clientes.
+    source_hash: sha256-c18b14993c36ec48
+  BC-5830.10.20:
+    name: Enrutamiento de órdenes multicentro
+    description: |
+      Enrutamiento de las órdenes de clientes al centro de negociación que ofrece el mejor
+      resultado.
+    source_hash: sha256-c0e7feca37eb9e14
+  BC-5830.10.30:
+    name: Política de mejor ejecución
+    description: |
+      Política que define los factores de ejecución y la selección de centros de negociación
+      para las órdenes de clientes.
+    source_hash: sha256-fc3eca74c2015ecb
+  BC-5830.10.40:
+    name: Revisión de la calidad de ejecución
+    description: |
+      Revisión periódica de los resultados de ejecución frente a la política de mejor
+      ejecución.
+    source_hash: sha256-e54e1c075d57fa0a
+  BC-5830.20:
+    name: Conversión entre moneda fiduciaria y criptoactivos
+    description: |
+      Intercambio de activos digitales por moneda fiduciaria u otros activos digitales para los
+      clientes a precios cotizados.
+    in_scope:
+      - "Compra y venta contra moneda fiduciaria"
+      - "Conversión entre criptoactivos"
+      - "Diferenciales de conversión cotizados"
+      - "Planes de compra periódica"
+    out_of_scope:
+      - "Infraestructuras de pago en moneda fiduciaria (Gestión de pagos y tarjetas)"
+      - "Riesgo de tipo de cambio corporativo (Gestión de tesorería)"
+    source_hash: sha256-5d604a52ec19d650
+  BC-5830.20.10:
+    name: Cotización de conversión instantánea
+    description: |
+      Cotizaciones en firme a los clientes para la conversión inmediata.
+    source_hash: sha256-e3f563a96f01cab8
+  BC-5830.20.20:
+    name: Gestión de diferenciales de conversión
+    description: |
+      Fijación y seguimiento de los diferenciales aplicados a las conversiones.
+    source_hash: sha256-06a142084d0ddd58
+  BC-5830.20.30:
+    name: Conversión entre criptoactivos
+    description: |
+      Intercambio directo entre dos activos digitales para los clientes.
+    source_hash: sha256-9a674489ec2f9e34
+  BC-5830.20.40:
+    name: Planes de compra periódica
+    description: |
+      Compras programadas de activos digitales por parte de los clientes.
+    source_hash: sha256-280b51134a6e2779
+  BC-5830.30:
+    name: Negociación extrabursátil
+    description: |
+      Negociación bilateral con clientes institucionales y de gran patrimonio fuera del libro de
+      órdenes.
+    in_scope:
+      - "Negociación por solicitud de cotización"
+      - "Operaciones de bloque"
+      - "Cobertura de mesa institucional"
+      - "Condiciones de liquidación bilateral"
+    out_of_scope:
+      - "Libros de órdenes del centro de negociación (Gestión de plataformas de negociación de activos digitales)"
+      - "Liquidación de operaciones OTC acordadas (Gestión de transferencia y liquidación de activos digitales)"
+    source_hash: sha256-dedfbe77b926a057
+  BC-5830.30.10:
+    name: Negociación por solicitud de cotización
+    description: |
+      Suministro de precios en firme de compra y venta en respuesta a solicitudes de clientes.
+    source_hash: sha256-951d865e1d5e0396
+  BC-5830.30.20:
+    name: Negociación de operaciones de bloque
+    description: |
+      Negociación de grandes operaciones con un impacto mínimo en el mercado.
+    source_hash: sha256-6d9a0436666fc5ed
+  BC-5830.30.30:
+    name: Cobertura de mesa institucional
+    description: |
+      Gestión de la relación con los clientes institucionales de negociación.
+    source_hash: sha256-8ed1c26904ffec13
+  BC-5830.30.40:
+    name: Condiciones de liquidación bilateral
+    description: |
+      Plazos de liquidación, prefinanciación y condiciones de crédito acordados para las
+      operaciones OTC.
+    source_hash: sha256-82038a35cc80a115
+  BC-5830.40:
+    name: Liquidez e inventario por cuenta propia
+    description: |
+      Gestión del inventario de negociación de la empresa y de las fuentes de liquidez
+      utilizadas para atender las operaciones de los clientes.
+    in_scope:
+      - "Inventario de negociación"
+      - "Cobertura del flujo de clientes"
+      - "Proveedores externos de liquidez"
+      - "Límites de riesgo del inventario"
+    out_of_scope:
+      - "Tenencias de tesorería de la empresa (Gestión de tesorería)"
+      - "Programas de creadores de mercado del centro de negociación (Gestión de plataformas de negociación de activos digitales)"
+    source_hash: sha256-528c4fb8de35eee7
+  BC-5830.40.10:
+    name: Gestión del inventario del intermediario
+    description: |
+      Mantenimiento y reequilibrio del inventario de activos digitales para facilitar las
+      operaciones de los clientes.
+    source_hash: sha256-017fe3a636408dc5
+  BC-5830.40.20:
+    name: Cobertura del flujo de clientes
+    description: |
+      Cobertura de las exposiciones generadas por las operaciones de los clientes.
+    source_hash: sha256-dbaf514911a79251
+  BC-5830.40.30:
+    name: Relaciones con proveedores de liquidez
+    description: |
+      Selección y supervisión de los proveedores externos de liquidez.
+    source_hash: sha256-f547f69c7cb72827
+  BC-5830.40.40:
+    name: Límites de riesgo del inventario
+    description: |
+      Límites sobre las posiciones de negociación y su seguimiento.
+    source_hash: sha256-01496ddd090bbbc4
+  BC-5830.50:
+    name: Controles de conducta en la intermediación
+    description: |
+      Controles que garantizan una negociación justa con los clientes cuando la empresa actúa
+      en varias capacidades.
+    in_scope:
+      - "Controles de conflictos de intereses"
+      - "Tratamiento y prioridad equitativos de las órdenes"
+      - "Controles de incentivos"
+      - "Registros para la reconstrucción de operaciones"
+    out_of_scope:
+      - "Programa corporativo de ética y conducta (Gestión del cumplimiento)"
+      - "Supervisión del abuso de mercado (Gestión de plataformas de negociación de activos digitales)"
+    source_hash: sha256-beb0df03d051098f
+  BC-5830.50.10:
+    name: Controles de conflictos en la negociación
+    description: |
+      Gestión de los conflictos entre la negociación por cuenta propia y las órdenes de
+      clientes.
+    source_hash: sha256-f75570d911e7bcb1
+  BC-5830.50.20:
+    name: Prioridad equitativa de órdenes
+    description: |
+      Secuenciación equitativa de las órdenes de clientes entre sí y frente a la empresa.
+    source_hash: sha256-f09ff55fd61d469f
+  BC-5830.50.30:
+    name: Controles de incentivos
+    description: |
+      Restricciones sobre los pagos y beneficios recibidos por el enrutamiento de órdenes de
+      clientes.
+    source_hash: sha256-632bfcf00153766d
+  BC-5830.50.40:
+    name: Registros para la reconstrucción de operaciones
+    description: |
+      Registros suficientes para reconstruir cada orden de cliente y su ejecución.
+    source_hash: sha256-9b4818f4fc2629dc
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

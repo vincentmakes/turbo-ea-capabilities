@@ -1,0 +1,252 @@
+locale: de
+source: L1-ai-model-inference-operations-management.yaml
+entries:
+  BC-5260:
+    name: KI-Modell-Inferenzbetriebs-Management
+    description: |
+      Betrieb freigegebener Modelle als produktiver Inferenzdienst, der die
+      Kapazität, Latenz, den Durchsatz, die Verfügbarkeit und die
+      Kosteneffizienz liefert, auf die Kunden und Produkte angewiesen sind.
+    source_hash: sha256-83f50ec6393b69a5
+  BC-5260.10:
+    name: Inferenzkapazitäts-Management
+    description: |
+      Serving-Kapazität für jedes Modell, jede Region und jeden
+      Bereitstellungstyp, die mit der Nachfrage Schritt hält.
+    in_scope:
+      - Prognose der Serving-Nachfrage
+      - Kapazitätsbereitstellung je Modell
+      - Autoscaling-Richtlinie
+      - Regionale Serving-Kapazität
+    out_of_scope:
+      - Flottenweite Zuteilung zwischen Forschung, Training und Serving (abgedeckt durch KI-Recheninfrastruktur-Management)
+    source_hash: sha256-ad739aa5fea646fe
+  BC-5260.10.10:
+    name: Prognose der Inferenznachfrage
+    description: |
+      Prognose der Anfrage- und Token-Nachfrage nach Modell, Kundenstufe und
+      Region.
+    source_hash: sha256-fd910a56ab9aad85
+  BC-5260.10.20:
+    name: Modellkapazitätsbereitstellung
+    description: |
+      Bereitstellung von Serving-Kapazität für jedes Modell und jede Version.
+    source_hash: sha256-073f18f54d406d39
+  BC-5260.10.30:
+    name: Inferenz-Autoscaling-Richtlinie
+    description: |
+      Regeln für die Skalierung der Serving-Kapazität entsprechend der
+      Nachfrage.
+    source_hash: sha256-85f51fafc06c2815
+  BC-5260.10.40:
+    name: Regionale Serving-Kapazität
+    description: |
+      Verteilung der Serving-Kapazität auf Regionen, um Latenz- und
+      Datenresidenzanforderungen zu erfüllen.
+    source_hash: sha256-aa9d24428c4a1e07
+  BC-5260.20:
+    name: Modell-Serving-Engineering
+    description: |
+      Effiziente und korrekte Ausführung von Modellen in der Produktion,
+      paketiert für die Serving-Plattform.
+    in_scope:
+      - Serving-Laufzeitumgebung
+      - Durchsatzoptimierung
+      - Kontext-Caching
+      - Paketierung für die Bereitstellung
+    out_of_scope:
+      - Offline-Modellkomprimierung (abgedeckt durch KI-Modellentwicklungs-Management)
+      - Allgemeines Release-Engineering (abgedeckt durch Software-Release- und -Bereitstellungs-Management)
+    source_hash: sha256-ddacc3c3f3115109
+  BC-5260.20.10:
+    name: Serving-Laufzeit-Management
+    description: |
+      Pflege der Laufzeitumgebung, die Modelle in der Produktion ausführt.
+    source_hash: sha256-e813a07a4f4391bd
+  BC-5260.20.20:
+    name: Optimierung des Inferenzdurchsatzes
+    description: |
+      Steigerung der pro Beschleuniger ausgelieferten Tokens ohne
+      Qualitätsverlust.
+    source_hash: sha256-8c9e863a4323f4e3
+  BC-5260.20.30:
+    name: Kontext-Cache-Management
+    description: |
+      Wiederverwendung berechneter Kontexte über Anfragen hinweg zur Senkung von
+      Latenz und Kosten.
+    source_hash: sha256-b6ed6c057cbef264
+  BC-5260.20.40:
+    name: Paketierung für die Modellbereitstellung
+    description: |
+      Paketierung freigegebener Modelle in bereitstellbare Serving-Artefakte.
+    source_hash: sha256-adfcfbf337918c8b
+  BC-5260.30:
+    name: Inferenz-Traffic-Management
+    description: |
+      Routing und Zulassung von Anfragen, sodass jede das richtige Modell und
+      die richtige Region erreicht und die Kapazität entsprechend Kundenstufe und
+      Priorität geteilt wird.
+    in_scope:
+      - Routing von Anfragen
+      - Durchsetzung von Ratenlimits
+      - Prioritätsstufen
+      - Lastabwurf
+    out_of_scope:
+      - Kommerzielle Festlegung von Stufen und Limits (abgedeckt durch KI-Serviceangebots-Management)
+      - API-Schlüssel und Entwickler-Zugangsdaten (abgedeckt durch Entwicklerplattform und API-Ökosystem)
+    source_hash: sha256-1400aab743cc0086
+  BC-5260.30.10:
+    name: Routing von Modellanfragen
+    description: |
+      Routing von Anfragen über Modelle, Versionen und Regionen hinweg.
+    source_hash: sha256-c96243a3029a2eb8
+  BC-5260.30.20:
+    name: Durchsetzung von Ratenlimits
+    description: |
+      Durchsetzung von Anfrage- und Token-Limits je Kunde und Stufe.
+    source_hash: sha256-86983688b99e3f57
+  BC-5260.30.30:
+    name: Traffic-Priorisierungs-Management
+    description: |
+      Priorisierung von Traffic-Klassen bei begrenzter Kapazität.
+    source_hash: sha256-b694fa01234ce6f3
+  BC-5260.30.40:
+    name: Lastabwurf-Management
+    description: |
+      Kontrollierte Abweisung überschüssiger Last zum Schutz der
+      Gesamtfunktionsfähigkeit des Dienstes.
+    source_hash: sha256-ed190efc319ec8b5
+  BC-5260.40:
+    name: Inferenz-Zuverlässigkeits-Management
+    description: |
+      Verlässlicher Inferenzdienst, der seine Ziele erfüllt, Modelländerungen
+      sicher ausrollt und sich schnell von Ausfällen erholt.
+    in_scope:
+      - Service-Level-Ziele für die Inferenz
+      - Rollout von Modellen ins Serving
+      - Failover
+      - Reaktion auf Inferenzvorfälle
+    out_of_scope:
+      - Allgemeine SRE- und Observability-Praxis (abgedeckt durch SaaS-Plattformbetrieb Management)
+      - Sicherheitsvorfälle (abgedeckt durch KI-Sicherheits- und Alignment-Management)
+    source_hash: sha256-71d9ea8fd694535d
+  BC-5260.40.10:
+    name: Service-Level-Ziele für die Inferenz
+    description: |
+      Festlegung und Nachverfolgung von Verfügbarkeits- und Latenzzielen für
+      das Serving.
+    source_hash: sha256-b6d9e39e1ee677f2
+  BC-5260.40.20:
+    name: Modell-Rollout-Management
+    description: |
+      Schrittweiser Rollout und Rollback von Modellversionen im Serving.
+    source_hash: sha256-679337332d8d0365
+  BC-5260.40.30:
+    name: Serving-Failover-Management
+    description: |
+      Umleitung des Traffics über Cluster und Regionen hinweg bei Störungen.
+    source_hash: sha256-31add75c98566eca
+  BC-5260.40.40:
+    name: Reaktion auf Inferenzvorfälle
+    description: |
+      Reaktion auf und Wiederherstellung nach Vorfällen im Inferenzdienst.
+    source_hash: sha256-16f751fe641ae3b8
+  BC-5260.50:
+    name: Überwachung der Inferenzqualität
+    description: |
+      Gewissheit, dass ausgelieferte Ausgaben der Qualität des freigegebenen
+      Modells entsprechen und sich in der Produktion nicht verschlechtern.
+    in_scope:
+      - Verifizierung der Serving-Korrektheit
+      - Überwachung der Ausgabequalität
+      - Erkennung von Regressionen
+    out_of_scope:
+      - Evaluierung vor dem Release (abgedeckt durch KI-Modellevaluierungs-Management)
+      - Missbrauchserkennung (abgedeckt durch KI-Nutzungsrichtlinien- und Missbrauchs-Management)
+    source_hash: sha256-3c871559af85df8b
+  BC-5260.50.10:
+    name: Verifizierung der Serving-Korrektheit
+    description: |
+      Verifizierung, dass das produktive Serving die Ausgaben des
+      Referenzmodells reproduziert.
+    source_hash: sha256-5c9b57144d3a7486
+  BC-5260.50.20:
+    name: Überwachung der Ausgabequalität
+    description: |
+      Überwachung von Qualitätssignalen der produktiven Ausgaben im Zeitverlauf.
+    source_hash: sha256-9bda109dd0be3bc5
+  BC-5260.50.30:
+    name: Erkennung von Inferenzregressionen
+    description: |
+      Erkennung von Qualitätsregressionen, die durch Serving-Änderungen
+      entstehen.
+    source_hash: sha256-f149ab2968f94a31
+  BC-5260.60:
+    name: Inferenz-Kosteneffizienz
+    description: |
+      Serving-Kosten je Ausgabeeinheit, die die Angebote des Anbieters
+      wirtschaftlich tragfähig halten.
+    in_scope:
+      - Kosten pro Token
+      - Serving-Auslastung
+      - Programm zur Inferenzeffizienz
+    out_of_scope:
+      - Preisfestsetzung (abgedeckt durch Preismanagement und KI-Serviceangebots-Management)
+      - Abrechnung und Rechnungsstellung (abgedeckt durch Abonnementabrechnung und -Umsatz-Management)
+    source_hash: sha256-1980622b1431c9df
+  BC-5260.60.10:
+    name: Kosten-pro-Token-Management
+    description: |
+      Messung und Steuerung der Serving-Kosten pro Token nach Modell und
+      Bereitstellung.
+    source_hash: sha256-d28420ccdd80c025
+  BC-5260.60.20:
+    name: Serving-Auslastungs-Management
+    description: |
+      Management der Beschleunigerauslastung in Serving-Clustern.
+    source_hash: sha256-dd100e4447e9e428
+  BC-5260.60.30:
+    name: Programm zur Inferenzeffizienz
+    description: |
+      Portfolio von Verbesserungen, die die Serving-Kosten senken.
+    source_hash: sha256-1ab78ec902706630
+  BC-5260.70:
+    name: Inferenz-Bereitstellungsumgebungen
+    description: |
+      Betrieb der Modelle in jeder vom Anbieter angebotenen Umgebung – vom
+      gemeinsam genutzten mandantenfähigen Serving bis zu dedizierten, bei
+      Partnern gehosteten und an Datenresidenz gebundenen Bereitstellungen.
+    in_scope:
+      - Gemeinsam genutzte Serving-Umgebung
+      - Umgebungen mit dedizierter Kapazität
+      - Bereitstellungen in Partner-Clouds
+      - Datenresidenz bei der Inferenz
+    out_of_scope:
+      - Vertragliche Gestaltung von Bereitstellungsangeboten (abgedeckt durch KI-Serviceangebots-Management)
+      - Mandantenkonfiguration von SaaS-Anwendungen (abgedeckt durch SaaS-Mandanten-Management)
+    source_hash: sha256-eb2e3b20890ec962
+  BC-5260.70.10:
+    name: Gemeinsam genutzte Inferenzumgebung
+    description: |
+      Betrieb der mandantenfähigen Serving-Umgebung.
+    source_hash: sha256-69812fd624e0d27f
+  BC-5260.70.20:
+    name: Umgebungen mit dedizierter Kapazität
+    description: |
+      Betrieb von Kapazität, die für einzelne Kunden reserviert ist.
+    source_hash: sha256-36e163c872eb0568
+  BC-5260.70.30:
+    name: Betrieb von Partner-Cloud-Bereitstellungen
+    description: |
+      Betrieb von Modellen, die auf Cloud-Plattformen von Partnern gehostet
+      werden.
+    source_hash: sha256-849712144fe78c7b
+  BC-5260.70.40:
+    name: Datenresidenz bei der Inferenz
+    description: |
+      Sicherstellung, dass Inferenzverarbeitung und Daten innerhalb der
+      vorgeschriebenen Rechtsräume bleiben.
+    source_hash: sha256-8e61aecf6f94933f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

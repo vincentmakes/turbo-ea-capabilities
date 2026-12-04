@@ -1,0 +1,296 @@
+locale: de
+source: L1-ai-safety-alignment-management.yaml
+entries:
+  BC-5240:
+    name: KI-Sicherheits- und Alignment-Management
+    description: |
+      Identifikation, Bewertung und Minderung schwerwiegender und systemischer
+      Risiken der Modelle des Anbieters sowie Sicherstellung, dass das
+      Modellverhalten an den beabsichtigten Werten ausgerichtet bleibt – durch
+      Risikorahmenwerke, Bewertung gefährlicher Fähigkeiten, Schutzmaßnahmen,
+      Sicherheitsentscheidungen zur Bereitstellung und Vorfallreaktion.
+    source_hash: sha256-b16396f76f0a6e39
+  BC-5240.10:
+    name: Frontier-Sicherheitsrahmenwerk
+    description: |
+      Das maßgebliche Rahmenwerk des Anbieters für schwerwiegende Modellrisiken –
+      welche Risiken relevant sind, ab welchen Fähigkeitsniveaus sie wesentlich
+      werden und welche Schutzmaßnahmen jedes Niveau erfordert.
+    in_scope:
+      - Taxonomie systemischer Risiken
+      - Fähigkeitsschwellen
+      - Anforderungen an Schutzmaßnahmen je Schwelle
+      - Governance und Überprüfung des Rahmenwerks
+    out_of_scope:
+      - Unternehmensweite Risikoaggregation (abgedeckt durch Unternehmensweites Risikomanagement)
+      - Veröffentlichung des Rahmenwerks (abgedeckt durch KI-Regulierungs-Compliance- und Transparenz-Management)
+    source_hash: sha256-d1478c08aedc1168
+  BC-5240.10.10:
+    name: Taxonomie systemischer Risiken
+    description: |
+      Katalog der Kategorien schwerwiegender und systemischer Risiken, die der
+      Anbieter steuert.
+    source_hash: sha256-ee41f5efef6b9aec
+  BC-5240.10.20:
+    name: Definition von Fähigkeitsschwellen
+    description: |
+      Festlegung der Fähigkeitsniveaus, ab denen jedes Risiko wesentlich wird.
+    source_hash: sha256-2316ed9d272c5238
+  BC-5240.10.30:
+    name: Anforderungen an Schutzniveaus
+    description: |
+      Spezifikation der Schutzmaßnahmen, die erforderlich sind, bevor ein
+      Modell auf der jeweiligen Schwelle bereitgestellt wird.
+    source_hash: sha256-f0b6855bdb5120ba
+  BC-5240.10.40:
+    name: Governance des Sicherheitsrahmenwerks
+    description: |
+      Verantwortung, Überprüfungszyklus und Entscheidungsrechte für das
+      Sicherheitsrahmenwerk.
+    source_hash: sha256-dcbb8fde711cb2c9
+  BC-5240.20:
+    name: Bewertung gefährlicher Fähigkeiten
+    description: |
+      Nachweise darüber, ob ein Modell in den Risikodomänen mit dem höchsten
+      Schweregrad Fähigkeitsschwellen erreicht.
+    in_scope:
+      - Befähigungsgewinn bei chemischen, biologischen, radiologischen und nuklearen Gefahren
+      - Offensive Cyberfähigkeiten
+      - Autonomie und Selbstverbreitung
+      - Manipulation und Überzeugung
+      - Studien zum Befähigungsgewinn von Menschen
+    out_of_scope:
+      - Allgemeine Fähigkeits-Benchmarks (abgedeckt durch KI-Modellevaluierungs-Management)
+    source_hash: sha256-430894ecf448fc3d
+  BC-5240.20.10:
+    name: Bewertung chemischer und biologischer Risiken
+    description: |
+      Bewertung des Befähigungsgewinns, den ein Modell für chemische,
+      biologische, radiologische oder nukleare Schäden liefern könnte.
+    source_hash: sha256-fc4dff12744c1c65
+  BC-5240.20.20:
+    name: Bewertung offensiver Cyberfähigkeiten
+    description: |
+      Bewertung der Fähigkeit eines Modells, Cyberangriffe zu ermöglichen oder
+      zu automatisieren.
+    source_hash: sha256-b5e57f9048c2d62e
+  BC-5240.20.30:
+    name: Bewertung autonomer Fähigkeiten
+    description: |
+      Bewertung autonomer Replikation, Ressourcenbeschaffung und
+      Forschungsbeschleunigung.
+    source_hash: sha256-bb5722f30c46b842
+  BC-5240.20.40:
+    name: Bewertung von Manipulationsrisiken
+    description: |
+      Bewertung der Fähigkeit zu Täuschung, Überzeugung und Manipulation in
+      großem Maßstab.
+    source_hash: sha256-c226695420e34635
+  BC-5240.20.50:
+    name: Management von Uplift-Studien
+    description: |
+      Kontrollierte Studien, die messen, wie stark ein Modell die menschliche
+      Fähigkeit erhöht, Schaden zu verursachen.
+    source_hash: sha256-e70120ee87c20465
+  BC-5240.30:
+    name: Red-Teaming-Management
+    description: |
+      Adversariale Prüfung von Modellen und ihren Schutzmaßnahmen durch interne,
+      externe und staatliche Tester, um schädliches Verhalten vor und nach dem
+      Release aufzudecken.
+    in_scope:
+      - Betrieb interner Red Teams
+      - Externes Red-Team-Programm
+      - Testkooperation mit staatlichen KI-Sicherheitsinstituten
+      - Behebung von Red-Team-Befunden
+    out_of_scope:
+      - Penetrationstests der Infrastruktur (abgedeckt durch Cybersicherheitsmanagement)
+      - Angriffe auf Modellgewichte und Pipelines (abgedeckt durch KI-Modell-Security-Management)
+    source_hash: sha256-1370129e0c7d45ba
+  BC-5240.30.10:
+    name: Betrieb interner Red Teams
+    description: |
+      Ständige interne Teams, die Modelle adversarial auf schädliches Verhalten
+      prüfen.
+    source_hash: sha256-679f153be5503256
+  BC-5240.30.20:
+    name: Externes Red-Team-Programm
+    description: |
+      Einbindung und Steuerung externer Domänenexperten als Red Teamer.
+    source_hash: sha256-970aee7dd0937e64
+  BC-5240.30.30:
+    name: Kooperation bei staatlichen Sicherheitstests
+    description: |
+      Vereinbarungen über Tests vor der Bereitstellung mit staatlichen
+      Instituten für KI-Sicherheit.
+    source_hash: sha256-99c8e05e6859935b
+  BC-5240.30.40:
+    name: Behebung von Red-Team-Befunden
+    description: |
+      Nachverfolgung von Red-Team-Befunden bis zur Minderung und erneuten
+      Prüfung.
+    source_hash: sha256-478b6d4653ade816
+  BC-5240.40:
+    name: Alignment-Forschung
+    description: |
+      Forschung und Trainingsziele, die dafür sorgen, dass Modelle zuverlässig
+      die beabsichtigten Ziele verfolgen, ehrlich sind und beaufsichtigbar
+      bleiben – einschließlich der Fähigkeit nachzuvollziehen, warum Modelle
+      sich so verhalten.
+    in_scope:
+      - Interpretierbarkeitsforschung
+      - Forschung zu skalierbarer Aufsicht
+      - Alignment-Trainingsziele
+      - Audits auf fehlausgerichtetes Verhalten
+    out_of_scope:
+      - Fähigkeitsforschung (abgedeckt durch KI-Modellentwicklungs-Management)
+      - Durchführung von Post-Training-Läufen (abgedeckt durch KI-Modellentwicklungs-Management)
+    source_hash: sha256-e20804b959593fac
+  BC-5240.40.10:
+    name: Interpretierbarkeitsforschung
+    description: |
+      Forschung zu den internen Mechanismen, die das Modellverhalten erzeugen.
+    source_hash: sha256-e7e76c36fe46c84c
+  BC-5240.40.20:
+    name: Forschung zu skalierbarer Aufsicht
+    description: |
+      Methoden, mit denen Menschen Modelle bei Aufgaben beaufsichtigen können,
+      die über eine direkte menschliche Bewertung hinausgehen.
+    source_hash: sha256-38a27c6b9b42b4b1
+  BC-5240.40.30:
+    name: Alignment-Trainingsziele
+    description: |
+      Spezifikation der Ziele und Daten, die Modelle auf beabsichtigte Werte hin
+      trainieren.
+    source_hash: sha256-3ef287f5b68aa401
+  BC-5240.40.40:
+    name: Audit von Fehlausrichtungsverhalten
+    description: |
+      Audits, die Modelle auf Täuschung, Sabotage und anderes
+      fehlausgerichtetes Verhalten prüfen.
+    source_hash: sha256-d14d0596154b91f5
+  BC-5240.50:
+    name: Management von Modell-Schutzmaßnahmen
+    description: |
+      Technische Schutzmaßnahmen im Modell und um das Modell herum, die
+      schädliche Ausgaben verhindern, samt Nachweis ihrer Wirksamkeit.
+    in_scope:
+      - Ablehnungsverhalten des Modells
+      - Sicherheitsklassifikatoren
+      - Ausgabefilterung
+      - Wirksamkeitstests der Schutzmaßnahmen
+    out_of_scope:
+      - Durchsetzung bei Missbrauch auf Kontoebene (abgedeckt durch KI-Nutzungsrichtlinien- und Missbrauchs-Management)
+      - Abwehr von Prompt-Injection- und Extraktionsangriffen (abgedeckt durch KI-Modell-Security-Management)
+    source_hash: sha256-7349ac5f1a5cdcac
+  BC-5240.50.10:
+    name: Richtlinie zum Ablehnungsverhalten
+    description: |
+      Spezifikation, welche Anfragen ein Modell ablehnen muss und auf welche
+      Weise.
+    source_hash: sha256-161aa0969d56b8e5
+  BC-5240.50.20:
+    name: Sicherheitsklassifikator-Management
+    description: |
+      Entwicklung und Feinabstimmung von Klassifikatoren, die schädliche
+      Eingaben und Ausgaben erkennen.
+    source_hash: sha256-56691321061673c7
+  BC-5240.50.30:
+    name: Schutzmaßnahmen zur Ausgabefilterung
+    description: |
+      Filter auf Systemebene, die schädliche Modellausgaben blockieren oder
+      verändern.
+    source_hash: sha256-0c8921d293853542
+  BC-5240.50.40:
+    name: Wirksamkeitstests der Schutzmaßnahmen
+    description: |
+      Messung, wie zuverlässig Schutzmaßnahmen die Schäden verhindern, auf die
+      sie abzielen.
+    source_hash: sha256-8f602be617ef42e4
+  BC-5240.60:
+    name: Sicherheitsentscheidungen zur Bereitstellung
+    description: |
+      Evidenzbasierte Entscheidungen darüber, ob, wie und für wen ein Modell
+      bereitgestellt werden darf, sowie fortlaufende Überwachung, dass die
+      Entscheidung nach dem Release tragfähig bleibt.
+    in_scope:
+      - Safety Cases
+      - Risikoprüfung vor der Bereitstellung
+      - Entscheidungen über gestuften und kontrollierten Zugang
+      - Risikobewertung von Open-Weight-Releases
+      - Sicherheitsüberwachung nach der Bereitstellung
+    out_of_scope:
+      - Zeitpunkt und Paketierung der kommerziellen Markteinführung (abgedeckt durch KI-Serviceangebots-Management)
+      - Mechanik des Serving-Rollouts (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+    source_hash: sha256-b6312a903a9f50fc
+  BC-5240.60.10:
+    name: Erstellung von Modell-Safety-Cases
+    description: |
+      Strukturierte Argumentation und Nachweise, dass ein Modell hinreichend
+      sicher für die Bereitstellung ist.
+    source_hash: sha256-86ebd4f4c53c0ee2
+  BC-5240.60.20:
+    name: Risikoprüfung vor der Bereitstellung
+    description: |
+      Formale Prüfung und Entscheidung über die Bereitstellung anhand des
+      Sicherheitsrahmenwerks.
+    source_hash: sha256-d9ad43a218368286
+  BC-5240.60.30:
+    name: Entscheidungen über gestuften Zugang
+    description: |
+      Entscheidungen über die Phasen eingeschränkter Zugang, Zugang für
+      vertrauenswürdige Tester und allgemeine Verfügbarkeit.
+    source_hash: sha256-6b5c0b87bd09e98a
+  BC-5240.60.40:
+    name: Bewertung von Open-Weight-Releases
+    description: |
+      Bewertung der irreversiblen Risiken einer öffentlichen Freigabe von
+      Modellgewichten.
+    source_hash: sha256-0dd6517ce024db9f
+  BC-5240.60.50:
+    name: Sicherheitsüberwachung nach der Bereitstellung
+    description: |
+      Überwachung bereitgestellter Modelle auf neu entstehende Risiken, die die
+      Bereitstellungsentscheidung verändern.
+    source_hash: sha256-c1baf0153324126e
+  BC-5240.70:
+    name: Sicherheitsvorfall-Management
+    description: |
+      Erkennung, Untersuchung, Meldung und Lernen aus Vorfällen, bei denen ein
+      Modell schweren Schaden verursacht oder beinahe verursacht.
+    in_scope:
+      - Erkennung von Sicherheitsvorfällen
+      - Vorfalluntersuchung
+      - Meldung kritischer Vorfälle an Behörden
+      - Lessons Learned
+    out_of_scope:
+      - Serviceausfälle (abgedeckt durch KI-Modell-Inferenzbetriebs-Management)
+      - Cybervorfälle (abgedeckt durch Cybersicherheitsmanagement und KI-Modell-Security-Management)
+      - Verzeichnis regulatorischer Pflichten (abgedeckt durch KI-Regulierungs-Compliance- und Transparenz-Management)
+    source_hash: sha256-b2a272320e62b801
+  BC-5240.70.10:
+    name: Erkennung von Sicherheitsvorfällen
+    description: |
+      Identifikation von Ereignissen, bei denen Modellverhalten schweren
+      Schaden verursacht oder riskiert.
+    source_hash: sha256-a825ebf443e0db21
+  BC-5240.70.20:
+    name: Untersuchung von Sicherheitsvorfällen
+    description: |
+      Ursachenanalyse von Sicherheitsvorfällen und Beinahe-Vorfällen.
+    source_hash: sha256-b1d44514bec6b29c
+  BC-5240.70.30:
+    name: Meldung kritischer Vorfälle
+    description: |
+      Meldung schwerwiegender oder kritischer Sicherheitsvorfälle an Behörden
+      innerhalb der vorgeschriebenen Fristen.
+    source_hash: sha256-9013003da6a31c96
+  BC-5240.70.40:
+    name: Lernen aus Sicherheitsvorfällen
+    description: |
+      Rückführung der Erkenntnisse aus Vorfällen in Rahmenwerk,
+      Schutzmaßnahmen und Training.
+    source_hash: sha256-43c7111bf36952c2
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"
