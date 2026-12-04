@@ -10022,3 +10022,311 @@ value_streams:
         process_ids:
           - BP-370.90
         notes: Realise concession and tariff revenue within economic and safety regulation over the term
+  - id: VS-660
+    name: Train-to-Serve
+    industries:
+      - Artificial Intelligence Services
+    description: Provider-side model lifecycle from specifying a new model and preparing its training data and compute, through training, evaluation, safety review and regulatory disclosure, to launching it as a served AI offering, operating it in production and finally retiring it.
+    stages:
+      - id: VS-660.10
+        stage_order: 1
+        stage_name: Model Specification
+        capability_ids:
+          - BC-5220
+          - BC-5270
+        process_ids: []
+        notes: "Model family, capability targets and behaviour specification; positioning against the offering roadmap"
+      - id: VS-660.20
+        stage_order: 2
+        stage_name: Training Data Preparation
+        capability_ids:
+          - BC-5210
+          - BC-150
+        process_ids: []
+        notes: "Sourcing, rights clearance, annotation, curation and provenance of the training corpus; negotiation of training content licences"
+      - id: VS-660.30
+        stage_order: 3
+        stage_name: Model Training
+        capability_ids:
+          - BC-5220
+          - BC-5200
+          - BC-5250
+        process_ids: []
+        notes: Pre-training and post-training runs; compute allocation and cluster operations for the run; training pipeline integrity and checkpoint weight protection
+      - id: VS-660.40
+        stage_order: 4
+        stage_name: Model Evaluation
+        capability_ids:
+          - BC-5230
+        process_ids: []
+        notes: "Capability, trustworthiness and efficiency evaluation of the release candidate"
+      - id: VS-660.50
+        stage_order: 5
+        stage_name: Safety & Release Review
+        capability_ids:
+          - BC-5240
+          - BC-5250
+        process_ids: []
+        notes: "Dangerous-capability assessment, red teaming, safeguards and the deployment safety decision; AI security testing and adversarial robustness"
+      - id: VS-660.60
+        stage_order: 6
+        stage_name: Model Documentation & Disclosure
+        capability_ids:
+          - BC-5290
+        process_ids: []
+        notes: "Technical documentation, model card, training-content summary and required registrations"
+      - id: VS-660.70
+        stage_order: 7
+        stage_name: Model Launch
+        capability_ids:
+          - BC-5270
+          - BC-5260
+          - BC-400
+        process_ids: []
+        notes: "Launch readiness, version availability, access tiers and channel distribution; serving capacity provisioning and progressive roll-out; launch announcement"
+      - id: VS-660.80
+        stage_order: 8
+        stage_name: Production Serving & Monitoring
+        capability_ids:
+          - BC-5260
+          - BC-5280
+          - BC-5240
+        process_ids: []
+        notes: "Inference traffic, reliability, quality and cost; misuse detection and enforcement; post-deployment safety monitoring"
+      - id: VS-660.90
+        stage_order: 9
+        stage_name: Model Retirement
+        capability_ids:
+          - BC-5270
+          - BC-5260
+        process_ids: []
+        notes: "Deprecation notice, retirement and customer migration to successor models; release of serving capacity"
+  - id: VS-670
+    name: Collect-to-Publish
+    industries:
+      - Data & Information Services
+    description: Data-provider production of a data product release, from capture of observations and licensed source inputs through ingestion, entity linkage, validation, and derivation to a published release delivered to clients and re-users within their entitlements.
+    stages:
+      - id: VS-670.10
+        stage_order: 1
+        stage_name: Input Acquisition
+        capability_ids:
+          - BC-5400
+          - BC-5410
+        process_ids: []
+        notes: "Third-party source, contributor, furnisher and public-record inputs; provider-owned observation, survey and field capture"
+      - id: VS-670.20
+        stage_order: 2
+        stage_name: Ingestion & Normalisation
+        capability_ids:
+          - BC-5420
+        process_ids: []
+        notes: "Feed and file intake; schema, unit, convention and coordinate harmonisation"
+      - id: VS-670.30
+        stage_order: 3
+        stage_name: Entity Identification & Linkage
+        capability_ids:
+          - BC-5430
+        process_ids: []
+        notes: "Identifier assignment and symbology cross-referencing; legal-entity, corporate-hierarchy and place linkage"
+      - id: VS-670.40
+        stage_order: 4
+        stage_name: Content Validation & Correction
+        capability_ids:
+          - BC-5420
+        process_ids: []
+        notes: "Validation rules, anomaly detection and expert review; correction and restatement before release"
+      - id: VS-670.50
+        stage_order: 5
+        stage_name: Derivation & Evaluation
+        capability_ids:
+          - BC-5440
+          - BC-5450
+        process_ids: []
+        notes: "Evaluated prices, scores, ratings, forecasts and estimates; index and benchmark calculation under oversight"
+      - id: VS-670.60
+        stage_order: 6
+        stage_name: Release Preparation
+        capability_ids:
+          - BC-5460
+          - BC-5480
+        process_ids: []
+        notes: "Product versioning, documentation and change notice; licence-policy and source-rights clearance of the release"
+      - id: VS-670.70
+        stage_order: 7
+        stage_name: Publication & Distribution
+        capability_ids:
+          - BC-5470
+          - BC-5480
+          - BC-5490
+        process_ids: []
+        notes: "Release calendar, embargo and feed, file, on-demand or cloud-share delivery within entitlements; regulated terms such as free delayed data and public re-use"
+      - id: VS-670.80
+        stage_order: 8
+        stage_name: Post-Release Feedback
+        capability_ids:
+          - BC-5420
+          - BC-5480
+        process_ids: []
+        notes: Client content queries and correction notices; usage declaration and measurement
+  - id: VS-680
+    name: Launch-to-Sunset
+    industries:
+      - Gaming & Interactive Entertainment
+    description: Operation of a game as a live service from commercial launch through recurring seasons of content, events, competition, and in-game commerce to delisting and an orderly end of service, keeping players engaged, safe, and fairly treated throughout.
+    stages:
+      - id: VS-680.10
+        stage_order: 1
+        stage_name: Launch & Stabilisation
+        capability_ids:
+          - BC-5620
+          - BC-5640
+          - BC-5650
+        process_ids:
+          - BP-1030.80.10
+        notes: "Regional release timing, pre-load unlock, and day-one patch; launch server capacity and player account onboarding; launch incident coordination and server-side hotfixes"
+      - id: VS-680.20
+        stage_order: 2
+        stage_name: Season Planning
+        capability_ids:
+          - BC-5650
+          - BC-5660
+        process_ids: []
+        notes: "Season and content calendar, live roadmap prioritisation; season pass reward tracks and store offer plan"
+      - id: VS-680.30
+        stage_order: 3
+        stage_name: Content Update Release
+        capability_ids:
+          - BC-5610
+          - BC-5620
+        process_ids: []
+        notes: Production and QA of new seasonal content; patch and downloadable content release with recertification and reclassification where content changes
+      - id: VS-680.40
+        stage_order: 4
+        stage_name: Live Events & Competitive Play
+        capability_ids:
+          - BC-5650
+          - BC-5690
+        process_ids: []
+        notes: "In-game events, limited-time modes, and balance tuning; league and tournament operation on the live title"
+      - id: VS-680.50
+        stage_order: 5
+        stage_name: Store & Economy Operation
+        capability_ids:
+          - BC-5660
+        process_ids: []
+        notes: "In-game store rotation, season pass sales, and randomised reward disclosure; virtual economy balance and purchase protection"
+      - id: VS-680.60
+        stage_order: 6
+        stage_name: Community & Retention
+        capability_ids:
+          - BC-5670
+          - BC-5650
+          - BC-430
+        process_ids:
+          - BP-1050.70
+        notes: "Community channels, creator programmes, and player communications; segmented in-game messaging and churn prediction; player support enquiries"
+      - id: VS-680.70
+        stage_order: 7
+        stage_name: Player Safety & Fair Play
+        capability_ids:
+          - BC-5680
+        process_ids: []
+        notes: "Player reporting, moderation, and sanctions; anti-cheat and account and economy abuse prevention; minor protection and online safety duties"
+      - id: VS-680.80
+        stage_order: 8
+        stage_name: Title Performance Review
+        capability_ids:
+          - BC-5600
+          - BC-5650
+        process_ids:
+          - BP-1030.90
+        notes: "Title profit and loss and post-launch review against the business case; live analytics informing continue, reinvest, or sunset decisions"
+      - id: VS-680.90
+        stage_order: 9
+        stage_name: Delisting & End of Service
+        capability_ids:
+          - BC-5620
+          - BC-5640
+          - BC-5660
+        process_ids: []
+        notes: Delisting authorisation and end-of-service player notice; server decommissioning and player data retention; treatment of unspent virtual currency and refunds
+  - id: VS-690
+    name: Deposit-to-Withdrawal
+    industries:
+      - Digital Assets & Blockchain
+    description: Client digital-asset journey from onboarding and the first deposit of funds or tokens, through safekeeping, trading, leverage and staking, to the screened and final withdrawal of assets or fiat proceeds, with client statements and tax reporting.
+    stages:
+      - id: VS-690.10
+        stage_order: 1
+        stage_name: Client Onboarding & Verification
+        capability_ids:
+          - BC-5800
+        process_ids:
+          - BP-1050.60
+        notes: "Onboarding, due diligence and appropriateness; self-hosted address ownership verification"
+      - id: VS-690.20
+        stage_order: 2
+        stage_name: Deposit & Funding
+        capability_ids:
+          - BC-5860
+          - BC-5850
+          - BC-5920
+        process_ids: []
+        notes: "Deposit address issuance, on-chain deposit crediting and fiat on-ramp settlement; inbound address screening and Travel Rule data receipt"
+      - id: VS-690.30
+        stage_order: 3
+        stage_name: Asset Safekeeping
+        capability_ids:
+          - BC-5850
+        process_ids: []
+        notes: Wallet tiering and client asset segregation; client entitlement ledger
+      - id: VS-690.40
+        stage_order: 4
+        stage_name: Trading & Conversion
+        capability_ids:
+          - BC-5830
+          - BC-5820
+        process_ids: []
+        notes: "Order execution, fiat and crypto conversion, over-the-counter trading; venue order matching and market controls"
+      - id: VS-690.50
+        stage_order: 5
+        stage_name: Leverage & Staking Services
+        capability_ids:
+          - BC-5840
+          - BC-5870
+        process_ids: []
+        notes: "Optional margin trading and crypto-collateralised lending; client staking delegation, rewards and unbonding"
+      - id: VS-690.60
+        stage_order: 6
+        stage_name: Settlement & Reconciliation
+        capability_ids:
+          - BC-5860
+          - BC-5850
+        process_ids: []
+        notes: Over-the-counter and off-exchange trade settlement; on-chain balance reconciliation and proof of reserves
+      - id: VS-690.70
+        stage_order: 7
+        stage_name: Withdrawal Request & Screening
+        capability_ids:
+          - BC-5860
+          - BC-5920
+          - BC-5800
+        process_ids: []
+        notes: "Withdrawal validation, limits and allow-listed addresses; pre-transfer address screening, Travel Rule data exchange and scam intervention"
+      - id: VS-690.80
+        stage_order: 8
+        stage_name: Withdrawal Release & Finality
+        capability_ids:
+          - BC-5850
+          - BC-5860
+        process_ids: []
+        notes: "Signing authorisation; transfer broadcast, network fees and finality monitoring; fiat off-ramp settlement"
+      - id: VS-690.90
+        stage_order: 9
+        stage_name: Client Statements & Tax Reporting
+        capability_ids:
+          - BC-5800
+          - BC-5930
+        process_ids: []
+        notes: Client holdings and activity statements; crypto-asset tax reporting and user tax statements
