@@ -5,6 +5,7 @@ entries:
     name: Gestion de la sécurité des modèles d'IA
     description: |
       Protection des poids des modèles, des pipelines d'entraînement et de la chaîne d'approvisionnement des modèles, et défense des modèles et services d'IA du fournisseur contre les attaques adverses visant leurs données, leurs paramètres ou leur comportement.
+    source_hash: sha256-92e49c2a647c782d
   BC-5250.10:
     name: Protection des poids des modèles
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - Identités et accès à privilèges de l'entreprise (relève de la Gestion de la cybersécurité)
       - Sécurité physique des centres de données (relève de la Gestion de l'infrastructure de calcul pour l'IA)
+    source_hash: sha256-a459cd6c505bdade
   BC-5250.10.10:
     name: Contrôle d'accès aux poids
     description: |
       Contrôle selon le moindre privilège et approbation de chaque voie d'accès aux poids des modèles.
+    source_hash: sha256-23e3c860145e7980
   BC-5250.10.20:
     name: Sécurité du stockage des poids
     description: |
       Chiffrement et durcissement des systèmes qui stockent et transfèrent les poids.
+    source_hash: sha256-4ca8ddcbfb586aa1
   BC-5250.10.30:
     name: Détection de l'exfiltration des poids
     description: |
       Détection des tentatives de copie ou de transfert des poids hors des périmètres autorisés.
+    source_hash: sha256-4d65fe826066be76
   BC-5250.10.40:
     name: Gestion du risque interne lié aux poids
     description: |
       Contrôles qui limitent et surveillent les possibilités de compromission des poids par des personnes internes.
+    source_hash: sha256-b5fec32c7648343c
   BC-5250.20:
     name: Intégrité des pipelines d'entraînement
     description: |
@@ -43,18 +49,22 @@ entries:
       - Détection des portes dérobées
     out_of_scope:
       - Qualité des données et filtrage des contenus préjudiciables (relève de la Gestion des données d'entraînement de l'IA)
+    source_hash: sha256-230681b153a9ca3f
   BC-5250.20.10:
     name: Défense contre l'empoisonnement des données
     description: |
       Détection et prévention des données d'entraînement délibérément corrompues.
+    source_hash: sha256-477e1f565fb25d92
   BC-5250.20.20:
     name: Protection des pipelines d'entraînement contre l'altération
     description: |
       Contrôles d'intégrité du code, de la configuration et des artefacts d'entraînement.
+    source_hash: sha256-b3badffe5933f477
   BC-5250.20.30:
     name: Détection des portes dérobées dans les modèles
     description: |
       Tests des modèles entraînés pour détecter des déclencheurs implantés et des comportements cachés.
+    source_hash: sha256-2b219cf0f27020f9
   BC-5250.30:
     name: Sécurité de la chaîne d'approvisionnement des modèles
     description: |
@@ -68,22 +78,27 @@ entries:
       - Sécurité générique de la chaîne d'approvisionnement logicielle (relève de la Gestion de l'ingénierie des produits logiciels)
       - Gestion des risques fournisseurs (relève de la Gestion des fournisseurs)
       - Inventaires des jeux de données (relève de la Gestion des données d'entraînement de l'IA)
+    source_hash: sha256-363bdea481a8d4cf
   BC-5250.30.10:
     name: Revue d'intégration des modèles tiers
     description: |
       Revue de sécurité des modèles et points de contrôle externes avant leur utilisation interne.
+    source_hash: sha256-76c155cfad777954
   BC-5250.30.20:
     name: Signature des artefacts de modèles
     description: |
       Signature cryptographique et vérification des artefacts de modèles publiés.
+    source_hash: sha256-837dd2dafb53b27c
   BC-5250.30.30:
     name: Nomenclature IA
     description: |
       Inventaire lisible par machine des modèles, jeux de données et composants qui constituent un système d'IA.
+    source_hash: sha256-eac6015fe7cce8b8
   BC-5250.30.40:
     name: Gestion des risques liés aux dépendances ML
     description: |
       Surveillance des vulnérabilités des bibliothèques et environnements d'exécution d'apprentissage automatique.
+    source_hash: sha256-ec34949344847087
   BC-5250.40:
     name: Ingénierie de la robustesse adverse
     description: |
@@ -95,22 +110,27 @@ entries:
       - Défense contre l'inférence d'appartenance et l'inversion de modèle
     out_of_scope:
       - Définition du comportement de refus et de la politique en matière de préjudices (relève de la Gestion de la sûreté et de l'alignement de l'IA)
+    source_hash: sha256-2ea416c91a2eb0b3
   BC-5250.40.10:
     name: Défense contre l'injection de prompt
     description: |
       Protection contre les instructions introduites clandestinement dans les entrées des modèles à partir de contenus non fiables.
+    source_hash: sha256-159a69a68cfaf9b2
   BC-5250.40.20:
     name: Résistance au jailbreak
     description: |
       Durcissement des modèles contre les entrées conçues pour contourner leurs garde-fous.
+    source_hash: sha256-2de2c035c67cdac0
   BC-5250.40.30:
     name: Défense contre l'extraction de modèles
     description: |
       Prévention de la réplication des modèles ou de leur distillation non autorisée au moyen de requêtes.
+    source_hash: sha256-0d03764c02608342
   BC-5250.40.40:
     name: Défense contre l'inférence des données d'entraînement
     description: |
       Protection contre la reconstitution des données d'entraînement ou de l'appartenance à celles-ci à partir des sorties des modèles.
+    source_hash: sha256-9d457b563b39e890
   BC-5250.50:
     name: Tests de sécurité de l'IA
     description: |
@@ -122,18 +142,22 @@ entries:
     out_of_scope:
       - Tests d'intrusion de l'infrastructure (relève de la Gestion de la cybersécurité)
       - Red teaming de sûreté (relève de la Gestion de la sûreté et de l'alignement de l'IA)
+    source_hash: sha256-c7f7fe37228824c4
   BC-5250.50.10:
     name: Tests d'apprentissage automatique adverse
     description: |
       Tests des modèles face aux attaques par évasion, empoisonnement, extraction et atteinte à la confidentialité.
+    source_hash: sha256-c6460a49bafc48bc
   BC-5250.50.20:
     name: Tests de sécurité des applications d'IA
     description: |
       Tests de sécurité des applications, agents et intégrations reposant sur l'IA.
+    source_hash: sha256-a441c7c1feb8a483
   BC-5250.50.30:
     name: Programme de divulgation des vulnérabilités de l'IA
     description: |
       Réception et récompense des vulnérabilités de sécurité de l'IA signalées par des tiers.
+    source_hash: sha256-7988c64a14609a04
   BC-5250.60:
     name: Réponse aux menaces visant l'IA
     description: |
@@ -145,15 +169,22 @@ entries:
     out_of_scope:
       - Usages abusifs du service par les clients (relève de la Gestion de la politique d'utilisation et des usages abusifs de l'IA)
       - Opérations de sécurité de l'entreprise (relève de la Gestion de la cybersécurité)
+    source_hash: sha256-cf8322b6a303a83c
   BC-5250.60.10:
     name: Renseignement sur les menaces visant l'IA
     description: |
       Renseignement sur les acteurs et les techniques ciblant les modèles, les poids et les services d'IA.
+    source_hash: sha256-089ca26361f675c3
   BC-5250.60.20:
     name: Modélisation des menaces visant l'IA
     description: |
       Modélisation des menaces pesant sur les systèmes d'IA tout au long de leur cycle de vie.
+    source_hash: sha256-346de58550bea820
   BC-5250.60.30:
     name: Réponse aux incidents de sécurité de l'IA
     description: |
       Confinement des incidents touchant les modèles, les poids ou les pipelines et rétablissement après ceux-ci.
+    source_hash: sha256-a020afc4a01fc69e
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

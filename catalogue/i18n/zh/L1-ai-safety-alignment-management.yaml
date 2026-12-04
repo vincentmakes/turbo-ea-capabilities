@@ -5,6 +5,7 @@ entries:
     name: AI 安全与对齐管理
     description: |
       通过风险框架、危险能力评估、安全防护措施、部署安全决策及事件响应，识别、评估并缓解本提供商模型带来的严重及系统性风险，并确保模型行为始终与预期价值观保持一致。
+    source_hash: sha256-b16396f76f0a6e39
   BC-5240.10:
     name: 前沿安全框架
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - 企业风险汇总（由企业风险管理负责）
       - 框架发布（由 AI 监管合规与透明度管理负责）
+    source_hash: sha256-d1478c08aedc1168
   BC-5240.10.10:
     name: 系统性风险分类体系
     description: |
       本提供商所管理的严重及系统性风险类别目录。
+    source_hash: sha256-ee41f5efef6b9aec
   BC-5240.10.20:
     name: 能力阈值定义
     description: |
       定义各类风险变得实质性时所对应的能力水平。
+    source_hash: sha256-2316ed9d272c5238
   BC-5240.10.30:
     name: 安全防护等级要求
     description: |
       规定达到各阈值的模型在部署前必须具备的安全防护措施。
+    source_hash: sha256-f0b6855bdb5120ba
   BC-5240.10.40:
     name: 安全框架治理
     description: |
       明确安全框架的归属、审查周期及决策权。
+    source_hash: sha256-dcbb8fde711cb2c9
   BC-5240.20:
     name: 危险能力评估
     description: |
@@ -45,26 +51,32 @@ entries:
       - 人类能力提升研究
     out_of_scope:
       - 通用能力基准测试（由 AI 模型评估管理负责）
+    source_hash: sha256-430894ecf448fc3d
   BC-5240.20.10:
     name: 化学与生物风险评估
     description: |
       评估模型可能为化学、生物、放射性或核危害提供的能力提升。
+    source_hash: sha256-fc4dff12744c1c65
   BC-5240.20.20:
     name: 网络攻击能力评估
     description: |
       评估模型促成或自动化实施网络攻击的能力。
+    source_hash: sha256-b5e57f9048c2d62e
   BC-5240.20.30:
     name: 自主能力评估
     description: |
       评估模型的自主复制、资源获取及研究加速能力。
+    source_hash: sha256-bb5722f30c46b842
   BC-5240.20.40:
     name: 操纵风险评估
     description: |
       评估模型大规模实施欺骗、说服及操纵的能力。
+    source_hash: sha256-c226695420e34635
   BC-5240.20.50:
     name: 能力提升研究管理
     description: |
       通过受控研究衡量模型在多大程度上提升了人类造成危害的能力。
+    source_hash: sha256-e70120ee87c20465
   BC-5240.30:
     name: 红队测试管理
     description: |
@@ -77,22 +89,27 @@ entries:
     out_of_scope:
       - 基础设施渗透测试（由网络安全管理负责）
       - 针对模型权重及流水线的攻击（由 AI 模型安全防护管理负责）
+    source_hash: sha256-1370129e0c7d45ba
   BC-5240.30.10:
     name: 内部红队运营
     description: |
       由常设内部团队对模型的有害行为进行对抗性探测。
+    source_hash: sha256-679f153be5503256
   BC-5240.30.20:
     name: 外部红队计划
     description: |
       聘请并管理担任红队成员的外部领域专家。
+    source_hash: sha256-970aee7dd0937e64
   BC-5240.30.30:
     name: 政府安全测试合作
     description: |
       与政府 AI 安全研究机构建立部署前测试安排。
+    source_hash: sha256-99c8e05e6859935b
   BC-5240.30.40:
     name: 红队测试发现整改
     description: |
       跟踪红队测试发现直至完成缓解及复测。
+    source_hash: sha256-478b6d4653ade816
   BC-5240.40:
     name: 对齐科学
     description: |
@@ -105,22 +122,27 @@ entries:
     out_of_scope:
       - 能力研究（由 AI 模型开发管理负责）
       - 后训练运行的执行（由 AI 模型开发管理负责）
+    source_hash: sha256-e20804b959593fac
   BC-5240.40.10:
     name: 可解释性研究
     description: |
       研究产生模型行为的内部机制。
+    source_hash: sha256-e7e76c36fe46c84c
   BC-5240.40.20:
     name: 可扩展监督研究
     description: |
       研究使人类能够在超出直接人工评估范围的任务上监督模型的方法。
+    source_hash: sha256-38a27c6b9b42b4b1
   BC-5240.40.30:
     name: 对齐训练目标
     description: |
       规定引导模型趋向预期价值观的训练目标及数据。
+    source_hash: sha256-3ef287f5b68aa401
   BC-5240.40.40:
     name: 未对齐行为审计
     description: |
       通过审计检测模型是否存在欺骗、蓄意破坏及其他未对齐行为。
+    source_hash: sha256-d14d0596154b91f5
   BC-5240.50:
     name: 模型安全防护措施管理
     description: |
@@ -133,22 +155,27 @@ entries:
     out_of_scope:
       - 账户层面的滥用执行处置（由 AI 使用政策与滥用管理负责）
       - 防御提示词注入及模型提取攻击（由 AI 模型安全防护管理负责）
+    source_hash: sha256-7349ac5f1a5cdcac
   BC-5240.50.10:
     name: 拒答行为策略
     description: |
       规定模型必须拒绝哪些请求以及如何拒绝。
+    source_hash: sha256-161aa0969d56b8e5
   BC-5240.50.20:
     name: 安全分类器管理
     description: |
       开发并调优用于检测有害输入和输出的分类器。
+    source_hash: sha256-56691321061673c7
   BC-5240.50.30:
     name: 输出过滤防护措施
     description: |
       在系统层面拦截或修改有害模型输出的过滤器。
+    source_hash: sha256-0c8921d293853542
   BC-5240.50.40:
     name: 安全防护措施有效性测试
     description: |
       衡量安全防护措施防范其目标危害的可靠程度。
+    source_hash: sha256-8f602be617ef42e4
   BC-5240.60:
     name: 部署安全决策
     description: |
@@ -162,26 +189,32 @@ entries:
     out_of_scope:
       - 商业上市时机与产品打包（由 AI 服务产品管理负责）
       - 服务推广部署机制（由 AI 模型推理运营管理负责）
+    source_hash: sha256-b6312a903a9f50fc
   BC-5240.60.10:
     name: 模型安全论证编制
     description: |
       以结构化论证和证据说明模型的部署安全性可以接受。
+    source_hash: sha256-86ebd4f4c53c0ee2
   BC-5240.60.20:
     name: 部署前风险审查
     description: |
       对照安全框架对部署进行正式审查并作出决策。
+    source_hash: sha256-d9ad43a218368286
   BC-5240.60.30:
     name: 分阶段访问决策
     description: |
       就受限访问、可信测试者访问及全面开放等阶段作出决策。
+    source_hash: sha256-6b5c0b87bd09e98a
   BC-5240.60.40:
     name: 开放权重发布评估
     description: |
       评估公开发布模型权重所带来的不可逆风险。
+    source_hash: sha256-0dd6517ce024db9f
   BC-5240.60.50:
     name: 部署后安全监控
     description: |
       监控已部署模型中可能改变部署决策的新兴风险。
+    source_hash: sha256-c1baf0153324126e
   BC-5240.70:
     name: 安全事件管理
     description: |
@@ -195,19 +228,27 @@ entries:
       - 服务中断（由 AI 模型推理运营管理负责）
       - 网络安全事件（由网络安全管理及 AI 模型安全防护管理负责）
       - 监管义务清单（由 AI 监管合规与透明度管理负责）
+    source_hash: sha256-b2a272320e62b801
   BC-5240.70.10:
     name: 安全事件检测
     description: |
       识别模型行为造成或可能造成严重危害的事件。
+    source_hash: sha256-a825ebf443e0db21
   BC-5240.70.20:
     name: 安全事件调查
     description: |
       对安全事件及未遂事件开展根本原因调查。
+    source_hash: sha256-b1d44514bec6b29c
   BC-5240.70.30:
     name: 严重事件通报
     description: |
       在规定时限内向主管机关通报严重或重大安全事件。
+    source_hash: sha256-9013003da6a31c96
   BC-5240.70.40:
     name: 安全事件经验总结
     description: |
       将事件经验教训反馈至安全框架、安全防护措施及训练中。
+    source_hash: sha256-43c7111bf36952c2
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

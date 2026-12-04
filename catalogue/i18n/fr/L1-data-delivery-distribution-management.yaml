@@ -8,6 +8,7 @@ entries:
       les modes dont ils ont besoin, notamment flux en temps réel, fichiers,
       accès à la demande, affichage et partage cloud, avec contrôle des
       publications et niveaux de service de livraison.
+    source_hash: sha256-90a40ff6dc24a7e3
   BC-5470.10:
     name: Distribution des flux en temps réel
     description: |
@@ -20,20 +21,24 @@ entries:
     out_of_scope:
       - Surveillance des flux entrants (couverte par la gestion des opérations de contenu de données)
       - Streaming audiovisuel (couvert par la gestion de la distribution et de la diffusion de contenu)
+    source_hash: sha256-7c51e78b4a310077
   BC-5470.10.10:
     name: Fourniture de flux à faible latence
     description: |
       Fourniture de flux directs et en colocation pour les clients sensibles à la
       latence.
+    source_hash: sha256-8eabdd78a0fbfd6e
   BC-5470.10.20:
     name: Fourniture de flux conflatés
     description: |
       Fourniture de flux à débit limité pour l'affichage et les usages moins
       sensibles.
+    source_hash: sha256-66df0dbd173d0f1e
   BC-5470.10.30:
     name: Reprise et rejeu des flux
     description: |
       Récupération des messages manqués et rejeu de l'historique des flux.
+    source_hash: sha256-1e5639dda7b70a13
   BC-5470.20:
     name: Livraison en masse et par fichiers
     description: |
@@ -45,20 +50,24 @@ entries:
       - Confirmation de livraison
     out_of_scope:
       - Intégration en masse des sources (couverte par la gestion des opérations de contenu de données)
+    source_hash: sha256-56ad3a557394418c
   BC-5470.20.10:
     name: Livraison planifiée de fichiers
     description: |
       Livraison des fichiers produits périodiques vers les destinations des
       clients.
+    source_hash: sha256-3c042be707cde85b
   BC-5470.20.20:
     name: Téléchargement en masse de jeux de données
     description: |
       Téléchargement en libre-service de jeux de données complets et
       incrémentaux.
+    source_hash: sha256-d5f8bb19d9c1578b
   BC-5470.20.30:
     name: Confirmation de livraison des fichiers
     description: |
       Confirmation et rapprochement des fichiers livrés avec les clients.
+    source_hash: sha256-cd75b9aa5c62ba4b
   BC-5470.30:
     name: Accès aux données à la demande
     description: |
@@ -71,20 +80,24 @@ entries:
     out_of_scope:
       - Portail développeur et SDK des produits logiciels (couverts par la gestion de la plateforme développeur et de l'écosystème API)
       - Règles de droits d'accès (couvertes par la gestion des licences de données et des droits d'accès)
+    source_hash: sha256-f4ebbfcb331a1bad
   BC-5470.30.10:
     name: Service de requête de données
     description: |
       Fourniture d'un accès en requête et en consultation au contenu des
       produits.
+    source_hash: sha256-8dc1f540b9dfc623
   BC-5470.30.20:
     name: Services de cartes et d'entités
     description: |
       Fourniture de services géospatiaux de cartes, de tuiles et d'entités.
+    source_hash: sha256-bb05be2538ebcc0e
   BC-5470.30.30:
     name: Traitement des demandes ponctuelles de données
     description: |
       Traitement des demandes ponctuelles de données des clients à partir du
       contenu standard.
+    source_hash: sha256-c9dab20d19b89a4f
   BC-5470.40:
     name: Livraison par affichage et alertes
     description: |
@@ -97,20 +110,24 @@ entries:
     out_of_scope:
       - Ingénierie logicielle des applications d'affichage (couverte par la gestion de l'ingénierie des produits logiciels)
       - Avertissements météorologiques publics émis par les autorités nationales (couverts par la gestion des opérations de sécurité publique et d'urgence)
+    source_hash: sha256-9681b8b4c01550f4
   BC-5470.40.10:
     name: Service d'affichage interactif
     description: |
       Fourniture d'un affichage interactif des données aux utilisateurs finaux.
+    source_hash: sha256-7b9c7031227f5f9a
   BC-5470.40.20:
     name: Rendu de cartes et de graphiques
     description: |
       Rendu de cartes, de graphiques et de produits visuels à partir des
       données.
+    source_hash: sha256-ea0f4a20638de9ac
   BC-5470.40.30:
     name: Notification d'alertes sur les données
     description: |
       Notification des utilisateurs lorsque les données remplissent des
       conditions définies.
+    source_hash: sha256-18b93b4b4e6ec383
   BC-5470.50:
     name: Partage de données dans le cloud
     description: |
@@ -123,20 +140,24 @@ entries:
     out_of_scope:
       - Hébergement des tenants des produits logiciels (couvert par la gestion des tenants SaaS)
       - Exploitation de la plateforme cloud de l'entreprise (couverte par la gestion des technologies de l'information)
+    source_hash: sha256-b53ec454c96072f0
   BC-5470.50.10:
     name: Provisionnement des partages cloud
     description: |
       Provisionnement de partages de données sur place vers les comptes cloud
       des clients.
+    source_hash: sha256-8dd25fd4ac470e01
   BC-5470.50.20:
     name: Collaboration en salle blanche de données
     description: |
       Analyse conjointe avec les clients sans échange des enregistrements
       sous-jacents.
+    source_hash: sha256-57ae4294935a23bb
   BC-5470.50.30:
     name: Gestion du référencement sur les places de marché cloud
     description: |
       Gestion des fiches produits sur les places de marché de données cloud.
+    source_hash: sha256-f6963a54f1722f15
   BC-5470.60:
     name: Gestion des canaux de redistribution
     description: |
@@ -150,19 +171,23 @@ entries:
     out_of_scope:
       - Conditions de licence et audit de la redistribution (couverts par la gestion des licences de données et des droits d'accès)
       - Relations partenaires des places de marché logicielles (couvertes par la gestion de la plateforme développeur et de l'écosystème API)
+    source_hash: sha256-833cbb1baea8df9d
   BC-5470.60.10:
     name: Intégration des redistributeurs
     description: |
       Intégration technique et commerciale des redistributeurs.
+    source_hash: sha256-086cf6c4a879c5e1
   BC-5470.60.20:
     name: Livraison du contenu aux canaux
     description: |
       Livraison du contenu aux redistributeurs et à leurs plateformes.
+    source_hash: sha256-175e2e2a59ffc5bd
   BC-5470.60.30:
     name: Planification de la couverture des canaux
     description: |
       Planification de la couverture des canaux par segment de clientèle et par
       région.
+    source_hash: sha256-a5a6de67fb6f759d
   BC-5470.70:
     name: Gestion des publications et des embargos
     description: |
@@ -177,23 +202,28 @@ entries:
     out_of_scope:
       - Ordonnancement de la production (couvert par la gestion des opérations de contenu de données)
       - Communication au marché des résultats propres de l'entreprise (couverte par la gestion des relations investisseurs)
+    source_hash: sha256-af3f3601d68fa5bd
   BC-5470.70.10:
     name: Gestion des calendriers de publication
     description: |
       Publication et mise à jour des calendriers de publication anticipés.
+    source_hash: sha256-dbb33c92a0cea998
   BC-5470.70.20:
     name: Contrôle des embargos et des huis clos
     description: |
       Contrôle des publications sous embargo et des dispositifs de huis clos.
+    source_hash: sha256-19b40aba881a3372
   BC-5470.70.30:
     name: Contrôle de l'accès avant publication
     description: |
       Contrôle et divulgation des accès privilégiés avant publication.
+    source_hash: sha256-99b1f578f16687c0
   BC-5470.70.40:
     name: Garantie de publication simultanée
     description: |
       Assurance que les publications parviennent à tous les utilisateurs au même
       moment.
+    source_hash: sha256-cb1cf9e51a1a6117
   BC-5470.80:
     name: Gestion des niveaux de service de livraison
     description: |
@@ -206,18 +236,25 @@ entries:
     out_of_scope:
       - Clauses contractuelles de niveau de service (couvertes par la gestion des licences de données et des droits d'accès)
       - Continuité d'activité de l'entreprise (couverte par la gestion de la continuité d'activité)
+    source_hash: sha256-206a6fa009080f76
   BC-5470.80.10:
     name: Suivi de la performance de livraison
     description: |
       Suivi de la ponctualité et de l'exhaustivité des livraisons au regard des
       niveaux de service.
+    source_hash: sha256-408bd6b18f8c463c
   BC-5470.80.20:
     name: Communication sur les incidents de livraison
     description: |
       Communication avec les clients sur les incidents de livraison et leur
       résolution.
+    source_hash: sha256-7119ca6e7f08338c
   BC-5470.80.30:
     name: Dispositifs de continuité de livraison
     description: |
       Itinéraires et sites de livraison alternatifs qui assurent la continuité
       des livraisons aux clients.
+    source_hash: sha256-48f24348097b85ac
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

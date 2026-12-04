@@ -5,6 +5,7 @@ entries:
     name: AI 模型安全防护管理
     description: |
       保护模型权重、训练流水线及模型供应链，并防御针对本提供商模型及 AI 服务的数据、参数或行为的对抗性攻击。
+    source_hash: sha256-92e49c2a647c782d
   BC-5250.10:
     name: 模型权重保护
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - 企业身份与特权访问（由网络安全管理负责）
       - 数据中心物理安全（由 AI 算力基础设施管理负责）
+    source_hash: sha256-a459cd6c505bdade
   BC-5250.10.10:
     name: 权重访问控制
     description: |
       对模型权重的每条访问路径实施最小权限控制及审批。
+    source_hash: sha256-23e3c860145e7980
   BC-5250.10.20:
     name: 权重存储安全
     description: |
       对存储和传输权重的系统进行加密及加固。
+    source_hash: sha256-4ca8ddcbfb586aa1
   BC-5250.10.30:
     name: 权重外泄检测
     description: |
       检测将权重复制或传输至授权边界之外的企图。
+    source_hash: sha256-4d65fe826066be76
   BC-5250.10.40:
     name: 权重内部人员风险管理
     description: |
       通过控制措施限制并监控内部人员危害权重安全的机会。
+    source_hash: sha256-b5fec32c7648343c
   BC-5250.20:
     name: 训练流水线完整性
     description: |
@@ -43,18 +49,22 @@ entries:
       - 后门检测
     out_of_scope:
       - 数据质量及有害内容过滤（由 AI 训练数据管理负责）
+    source_hash: sha256-230681b153a9ca3f
   BC-5250.20.10:
     name: 数据投毒防御
     description: |
       检测并防范被蓄意污染的训练数据。
+    source_hash: sha256-477e1f565fb25d92
   BC-5250.20.20:
     name: 训练流水线防篡改保护
     description: |
       对训练代码、配置及制品实施完整性控制。
+    source_hash: sha256-b3badffe5933f477
   BC-5250.20.30:
     name: 模型后门检测
     description: |
       测试已训练模型中是否存在被植入的触发器及隐藏行为。
+    source_hash: sha256-2b219cf0f27020f9
   BC-5250.30:
     name: 模型供应链安全
     description: |
@@ -68,22 +78,27 @@ entries:
       - 通用软件供应链安全（由软件产品工程管理负责）
       - 供应商风险管理（由供应商管理负责）
       - 数据集清单（由 AI 训练数据管理负责）
+    source_hash: sha256-363bdea481a8d4cf
   BC-5250.30.10:
     name: 第三方模型引入审查
     description: |
       在内部使用前对外部模型及检查点进行安全审查。
+    source_hash: sha256-76c155cfad777954
   BC-5250.30.20:
     name: 模型制品签名
     description: |
       对已发布的模型制品进行加密签名及验证。
+    source_hash: sha256-837dd2dafb53b27c
   BC-5250.30.30:
     name: AI 物料清单
     description: |
       以机器可读形式列出构成 AI 系统的模型、数据集及组件。
+    source_hash: sha256-eac6015fe7cce8b8
   BC-5250.30.40:
     name: 机器学习依赖风险管理
     description: |
       监控机器学习库及运行时中的漏洞。
+    source_hash: sha256-ec34949344847087
   BC-5250.40:
     name: 对抗稳健性工程
     description: |
@@ -95,22 +110,27 @@ entries:
       - 成员推断及模型反演防御
     out_of_scope:
       - 拒答行为及危害政策的定义（由 AI 安全与对齐管理负责）
+    source_hash: sha256-2ea416c91a2eb0b3
   BC-5250.40.10:
     name: 提示词注入防御
     description: |
       防范从不可信内容夹带进模型输入的指令。
+    source_hash: sha256-159a69a68cfaf9b2
   BC-5250.40.20:
     name: 越狱抵御
     description: |
       加固模型，抵御为绕过其安全防护措施而精心构造的输入。
+    source_hash: sha256-2de2c035c67cdac0
   BC-5250.40.30:
     name: 模型提取防御
     description: |
       防止通过查询复制模型或对其进行未经授权的蒸馏。
+    source_hash: sha256-0d03764c02608342
   BC-5250.40.40:
     name: 训练数据推断防御
     description: |
       防范通过模型输出还原训练数据或推断数据成员身份。
+    source_hash: sha256-9d457b563b39e890
   BC-5250.50:
     name: AI 安全防护测试
     description: |
@@ -122,18 +142,22 @@ entries:
     out_of_scope:
       - 基础设施渗透测试（由网络安全管理负责）
       - 安全红队测试（由 AI 安全与对齐管理负责）
+    source_hash: sha256-c7f7fe37228824c4
   BC-5250.50.10:
     name: 对抗性机器学习测试
     description: |
       测试模型对规避、投毒、提取及隐私攻击的抵御能力。
+    source_hash: sha256-c6460a49bafc48bc
   BC-5250.50.20:
     name: AI 应用安全测试
     description: |
       对 AI 赋能的应用、智能体及集成进行安全测试。
+    source_hash: sha256-a441c7c1feb8a483
   BC-5250.50.30:
     name: AI 漏洞披露计划
     description: |
       受理外部报告的 AI 安全漏洞并给予奖励。
+    source_hash: sha256-7988c64a14609a04
   BC-5250.60:
     name: AI 威胁响应
     description: |
@@ -145,15 +169,22 @@ entries:
     out_of_scope:
       - 客户对服务的滥用（由 AI 使用政策与滥用管理负责）
       - 企业安全运营（由网络安全管理负责）
+    source_hash: sha256-cf8322b6a303a83c
   BC-5250.60.10:
     name: AI 威胁情报
     description: |
       收集针对模型、权重及 AI 服务的攻击者与攻击技术的情报。
+    source_hash: sha256-089ca26361f675c3
   BC-5250.60.20:
     name: AI 威胁建模
     description: |
       在 AI 系统整个生命周期内对其进行威胁建模。
+    source_hash: sha256-346de58550bea820
   BC-5250.60.30:
     name: AI 安全防护事件响应
     description: |
       对影响模型、权重或流水线的事件进行遏制并从中恢复。
+    source_hash: sha256-a020afc4a01fc69e
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

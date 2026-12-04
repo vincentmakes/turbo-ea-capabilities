@@ -5,6 +5,7 @@ entries:
     name: Gestão de transferência e liquidação de ativos digitais
     description: |
       Movimentação de ativos digitais em registos distribuídos e entre eles, para clientes e para a empresa: depósitos, levantamentos, comissões de rede, finalidade e exceções, transferências entre cadeias e liquidação de negócios e de componentes em moeda fiduciária.
+    source_hash: sha256-88f9509714bc9ccc
   BC-5860.10:
     name: Creditação de depósitos
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - Pedidos de clientes relativos a depósitos mal encaminhados (Gestão de clientes de ativos digitais)
       - Rastreio de fundos recebidos (Gestão de crime financeiro em ativos digitais)
+    source_hash: sha256-f1c9a805b9dfcf2c
   BC-5860.10.10:
     name: Deteção de transferências recebidas
     description: |
       Deteção de transferências para endereços controlados pela empresa.
+    source_hash: sha256-112dcc07e108291a
   BC-5860.10.20:
     name: Política de limiares de confirmação
     description: |
       Número de confirmações exigido por rede antes da creditação.
+    source_hash: sha256-aae6e4f1821cfbc4
   BC-5860.10.30:
     name: Creditação de depósitos de clientes
     description: |
       Creditação dos depósitos confirmados nos saldos dos clientes.
+    source_hash: sha256-63d5f0d5b6982939
   BC-5860.10.40:
     name: Quarentena de depósitos não suportados
     description: |
       Isolamento de depósitos em ativos ou redes não suportados.
+    source_hash: sha256-f44234f154afb6d4
   BC-5860.20:
     name: Libertação de levantamentos
     description: |
@@ -45,22 +51,27 @@ entries:
     out_of_scope:
       - Aprovações de assinatura (Gestão de custódia de ativos digitais)
       - Endereços de clientes na lista de permitidos (Gestão de clientes de ativos digitais)
+    source_hash: sha256-a80c59877821fe44
   BC-5860.20.10:
     name: Validação de pedidos de levantamento
     description: |
       Validação do saldo, do endereço e da rede dos pedidos de levantamento.
+    source_hash: sha256-3e747e8b42bd7dcf
   BC-5860.20.20:
     name: Controlos de limites de levantamento
     description: |
       Limites por cliente e agregados ao montante e à frequência dos levantamentos.
+    source_hash: sha256-1f10fd82ec833ff7
   BC-5860.20.30:
     name: Agrupamento de levantamentos
     description: |
       Agrupamento de levantamentos para otimizar comissões e assinaturas.
+    source_hash: sha256-8166902d5f13543b
   BC-5860.20.40:
     name: Gestão de filas de levantamentos
     description: |
       Ordenação e priorização dos levantamentos pendentes.
+    source_hash: sha256-c2948225fd1ec1dd
   BC-5860.30:
     name: Gestão de comissões de rede
     description: |
@@ -73,22 +84,27 @@ entries:
     out_of_scope:
       - Divulgação de comissões aos clientes (Gestão de clientes de ativos digitais)
       - Contabilidade de custos da empresa (Gestão financeira)
+    source_hash: sha256-48f6a796a1c30384
   BC-5860.30.10:
     name: Estimativa de comissões de rede
     description: |
       Estimativa das comissões necessárias para a inclusão atempada das transferências.
+    source_hash: sha256-63c032276b0e8b6a
   BC-5860.30.20:
     name: Aceleração de transferências bloqueadas
     description: |
       Substituição ou aceleração de transferências que permanecem por confirmar.
+    source_hash: sha256-a9daf755d9b04b55
   BC-5860.30.30:
     name: Repercussão de comissões de rede
     description: |
       Recuperação das comissões de rede junto dos clientes.
+    source_hash: sha256-5718bed01b16de84
   BC-5860.30.40:
     name: Monitorização do orçamento de comissões
     description: |
       Monitorização da despesa com comissões de rede face ao orçamento.
+    source_hash: sha256-bf7613f0989f6e64
   BC-5860.40:
     name: Finalidade da liquidação e exceções
     description: |
@@ -101,22 +117,27 @@ entries:
     out_of_scope:
       - Incidentes à escala da rede (Gestão de operações de redes blockchain)
       - Discrepâncias de reconciliação da custódia (Gestão de custódia de ativos digitais)
+    source_hash: sha256-b2d5a6b403dd3250
   BC-5860.40.10:
     name: Monitorização do estado de finalidade
     description: |
       Acompanhamento das transferências até atingirem a finalidade exigida.
+    source_hash: sha256-5400ec778921075d
   BC-5860.40.20:
     name: Resposta a reorganizações da cadeia
     description: |
       Correção de saldos após uma reorganização da cadeia.
+    source_hash: sha256-30ef35bb38fcbf2f
   BC-5860.40.30:
     name: Investigação de transferências falhadas
     description: |
       Investigação de transferências que falham, são revertidas ou descartadas.
+    source_hash: sha256-641773c0161e1509
   BC-5860.40.40:
     name: Fila de exceções de transferências
     description: |
       Fila e responsabilidade pelas exceções de transferência não resolvidas.
+    source_hash: sha256-18a73d83aed6243d
   BC-5860.50:
     name: Gestão de transferências entre cadeias
     description: |
@@ -127,18 +148,22 @@ entries:
       - Acompanhamento de transferências por pontes
     out_of_scope:
       - Avaliação da segurança de pontes (Gestão de risco de protocolos e contratos inteligentes)
+    source_hash: sha256-a57b41f442cc40a4
   BC-5860.50.10:
     name: Seleção de rotas entre cadeias
     description: |
       Seleção da rede e da rota utilizadas para movimentar um ativo.
+    source_hash: sha256-927f91217256f9c9
   BC-5860.50.20:
     name: Conversão de ativos encapsulados
     description: |
       Conversão entre ativos nativos e as respetivas representações encapsuladas.
+    source_hash: sha256-1783d177ffbefdcb
   BC-5860.50.30:
     name: Acompanhamento de transferências por pontes
     description: |
       Acompanhamento de transferências em trânsito entre redes.
+    source_hash: sha256-4b80a42217b8a1e0
   BC-5860.60:
     name: Liquidação de negócios e de moeda fiduciária
     description: |
@@ -152,23 +177,32 @@ entries:
       - Processamento de pagamentos em moeda fiduciária (Gestão de pagamentos e cartões)
       - Gestão de contas bancárias (Gestão de tesouraria)
       - Liquidação de valores mobiliários (Gestão de operações dos mercados de capitais)
+    source_hash: sha256-ea0ddb9e1f543679
   BC-5860.60.10:
     name: Liquidação de negócios OTC
     description: |
       Entrega de ativos e fundos relativos a negócios bilaterais acordados.
+    source_hash: sha256-9dbdcaf573bace68
   BC-5860.60.20:
     name: Mecanismos de liquidação fora da plataforma de negociação
     description: |
       Mecanismos que permitem aos clientes negociar em plataformas de negociação enquanto os ativos permanecem junto de um custodiante.
+    source_hash: sha256-459dd3ab7d656dbe
   BC-5860.60.30:
     name: Liquidação de entradas de moeda fiduciária
     description: |
       Correspondência da moeda fiduciária recebida com os saldos dos clientes.
+    source_hash: sha256-4ccfbe277043bdd5
   BC-5860.60.40:
     name: Liquidação de saídas de moeda fiduciária
     description: |
       Libertação do produto em moeda fiduciária para as contas bancárias dos clientes.
+    source_hash: sha256-00fe78ded21df36f
   BC-5860.60.50:
     name: Liquidação com parceiros bancários
     description: |
       Liquidação e acordo de posições com parceiros bancários de moeda fiduciária.
+    source_hash: sha256-5ad77e01baf4aab4
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

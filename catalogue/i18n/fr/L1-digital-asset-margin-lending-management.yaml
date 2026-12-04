@@ -5,6 +5,7 @@ entries:
     name: Gestion des marges et des prêts d'actifs numériques
     description: |
       Fourniture d'effet de levier et de crédit contre des garanties en actifs numériques — négociation sur marge, liquidation automatisée, prêts et emprunts garantis, et ressources en cas de défaut qui absorbent les insuffisances.
+    source_hash: sha256-3fe15a0f6227aa07
   BC-5840.10:
     name: Gestion des comptes sur marge
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - Marge de la chambre de compensation (Gestion des opérations sur les marchés des capitaux)
       - Éligibilité des clients au levier (Gestion de la clientèle d'actifs numériques)
+    source_hash: sha256-8bee4e304c436c81
   BC-5840.10.10:
     name: Calibrage des modèles de marge
     description: |
       Calibrage des exigences de marge initiale et de marge de maintien.
+    source_hash: sha256-4d511d03eccd287c
   BC-5840.10.20:
     name: Fixation des limites de levier
     description: |
       Levier maximal par produit, actif et catégorie de clients.
+    source_hash: sha256-469952fa9a5a4ce6
   BC-5840.10.30:
     name: Marge croisée et isolée
     description: |
       Règles de mutualisation ou de cantonnement des garanties entre positions.
+    source_hash: sha256-aa4e5a08333bbd05
   BC-5840.10.40:
     name: Notification des appels de marge
     description: |
       Information en temps utile des clients approchant des seuils de marge.
+    source_hash: sha256-d88f01c51f3da362
   BC-5840.20:
     name: Valorisation des garanties et décotes
     description: |
@@ -45,22 +51,27 @@ entries:
     out_of_scope:
       - Publication des données des plateformes (Gestion des plateformes de négociation d'actifs numériques)
       - Optimisation des garanties bancaires (Gestion des opérations sur les marchés des capitaux)
+    source_hash: sha256-7dc96287580e6184
   BC-5840.20.10:
     name: Liste des garanties éligibles
     description: |
       Liste des actifs acceptés en garantie et de leurs conditions.
+    source_hash: sha256-050f4e3e6ca77d22
   BC-5840.20.20:
     name: Calibrage des décotes sur garanties
     description: |
       Décotes reflétant la volatilité et la liquidité de chaque actif remis en garantie.
+    source_hash: sha256-0f2e4d3d50d98c7f
   BC-5840.20.30:
     name: Limites de concentration des garanties
     description: |
       Limites de dépendance à l'égard d'un actif de garantie unique.
+    source_hash: sha256-6848c35ac88a2d64
   BC-5840.20.40:
     name: Approvisionnement en prix des garanties
     description: |
       Prix de référence robustes utilisés pour valoriser les garanties.
+    source_hash: sha256-e1b4d79d9d6e2365
   BC-5840.30:
     name: Gestion des liquidations et des défauts
     description: |
@@ -74,26 +85,32 @@ entries:
     out_of_scope:
       - Suspensions de la négociation (Gestion des plateformes de négociation d'actifs numériques)
       - Recouvrement des créances de l'entreprise (Gestion financière)
+    source_hash: sha256-ecc2f4f9f0bb822c
   BC-5840.30.10:
     name: Surveillance des seuils de liquidation
     description: |
       Surveillance continue des positions au regard des seuils de liquidation.
+    source_hash: sha256-89ad2660c060ccc7
   BC-5840.30.20:
     name: Liquidation des positions
     description: |
       Liquidation ordonnée des positions qui ne respectent plus les exigences de maintien.
+    source_hash: sha256-e7ab05e5c4eb6bd7
   BC-5840.30.30:
     name: Gouvernance du désendettement automatique
     description: |
       Règles de réduction des positions opposées lorsque les ressources en cas de défaut sont épuisées.
+    source_hash: sha256-6fc35dc041e707d1
   BC-5840.30.40:
     name: Gestion du fonds d'assurance
     description: |
       Alimentation, utilisation et publication du fonds d'assurance contre les défauts.
+    source_hash: sha256-e374dac6db9006f0
   BC-5840.30.50:
     name: Politique de mutualisation des pertes
     description: |
       Politique de répartition des pertes résiduelles entre les participants.
+    source_hash: sha256-7b3935668feee5b7
   BC-5840.40:
     name: Prêt d'actifs numériques
     description: |
@@ -107,26 +124,32 @@ entries:
       - Souscription de crédit en monnaie fiduciaire (Gestion du crédit et de l'octroi de crédit)
       - Prêt de titres (Gestion des opérations sur les marchés des capitaux)
       - Programmes de staking (Gestion du staking d'actifs numériques)
+    source_hash: sha256-d4e4aeef45927386
   BC-5840.40.10:
     name: Octroi de prêts garantis par des crypto-actifs
     description: |
       Octroi de prêts garantis par des actifs numériques.
+    source_hash: sha256-9697087c59bd0157
   BC-5840.40.20:
     name: Suivi des garanties des prêts
     description: |
       Suivi du ratio prêt-valeur et des compléments de garantie pendant la durée du prêt.
+    source_hash: sha256-6bb6b770a000159d
   BC-5840.40.30:
     name: Emprunt d'actifs auprès d'institutionnels
     description: |
       Emprunt d'actifs numériques auprès de prêteurs institutionnels.
+    source_hash: sha256-46ba6bab94724577
   BC-5840.40.40:
     name: Programme de prêt des clients
     description: |
       Programmes dans le cadre desquels les clients prêtent leurs actifs à l'entreprise ou à des tiers.
+    source_hash: sha256-4d72eb39aa9f5fad
   BC-5840.40.50:
     name: Consentement à la réhypothécation
     description: |
       Consentement des clients et limites applicables à la réutilisation des actifs nantis.
+    source_hash: sha256-25993d885b2c6111
   BC-5840.50:
     name: Expositions et limites de crédit
     description: |
@@ -139,19 +162,27 @@ entries:
     out_of_scope:
       - Risque de crédit de contrepartie bancaire (Gestion des risques bancaires)
       - Appétence au risque de l'entreprise (Gestion des risques d'entreprise)
+    source_hash: sha256-0548c99a1d4f1704
   BC-5840.50.10:
     name: Évaluation du crédit des contreparties
     description: |
       Évaluation de la solvabilité des clients institutionnels et des contreparties.
+    source_hash: sha256-05944a67024d89d4
   BC-5840.50.20:
     name: Administration des lignes de crédit
     description: |
       Approbation et tenue des lignes de crédit et des dispenses de préfinancement.
+    source_hash: sha256-4a3ef63af7055371
   BC-5840.50.30:
     name: Agrégation des expositions
     description: |
       Agrégation des expositions entre plateformes, produits et entités juridiques.
+    source_hash: sha256-f853a5a0eec5d555
   BC-5840.50.40:
     name: Remontée des dépassements de limites
     description: |
       Remontée et remédiation des dépassements de limites de crédit.
+    source_hash: sha256-4332fb4e8f6646f5
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

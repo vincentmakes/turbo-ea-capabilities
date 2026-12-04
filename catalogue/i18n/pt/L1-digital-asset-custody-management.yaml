@@ -5,6 +5,7 @@ entries:
     name: Gestão de custódia de ativos digitais
     description: |
       Guarda e administração de ativos digitais para clientes e para a empresa: controlo das chaves de assinatura, estrutura de carteiras, segregação, registos de ativos de clientes, reconciliação e evidência de reservas, e serviços sobre ativos.
+    source_hash: sha256-913180fd808b6469
   BC-5850.10:
     name: Gestão do ciclo de vida das chaves
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - Criptografia e PKI da empresa (Gestão de cibersegurança)
       - Chaves de assinatura de validadores (Gestão de operações de redes blockchain)
+    source_hash: sha256-d1f8d3c540fbc1a1
   BC-5850.10.10:
     name: Cerimónia de geração de chaves
     description: |
       Geração controlada e testemunhada das chaves de custódia.
+    source_hash: sha256-94a1ade12adf67fd
   BC-5850.10.20:
     name: Cópia de segurança e armazenamento de chaves
     description: |
       Cópia de segurança geograficamente resiliente e armazenamento seguro do material criptográfico.
+    source_hash: sha256-2e63f47fb5471a97
   BC-5850.10.30:
     name: Guarda de fragmentos de chaves
     description: |
       Nomeação e supervisão das pessoas que detêm fragmentos de chaves.
+    source_hash: sha256-d138104768e75db2
   BC-5850.10.40:
     name: Rotação e destruição de chaves
     description: |
       Rotação e destruição segura do material criptográfico retirado de uso.
+    source_hash: sha256-e7cac0357ebe317b
   BC-5850.20:
     name: Governação da autorização de assinatura
     description: |
@@ -45,22 +51,27 @@ entries:
     out_of_scope:
       - Limites e filas de levantamentos (Gestão de transferência e liquidação de ativos digitais)
       - Gestão de acessos da empresa (Gestão de cibersegurança)
+    source_hash: sha256-f1ccfdf728f6a5d0
   BC-5850.20.10:
     name: Política de quórum de assinatura
     description: |
       Número e funções dos aprovadores necessários para assinar transferências.
+    source_hash: sha256-f08c2a5e25d115d3
   BC-5850.20.20:
     name: Política de aprovação de transações
     description: |
       Regras sobre montantes, destinos e horários que exigem aprovação adicional.
+    source_hash: sha256-ff88e9d08849f384
   BC-5850.20.30:
     name: Mecanismos de assinatura de emergência
     description: |
       Mecanismos previamente acordados para assinar quando os aprovadores habituais não estão disponíveis.
+    source_hash: sha256-406ee1dea047240f
   BC-5850.20.40:
     name: Recertificação do acesso dos signatários
     description: |
       Revisão periódica de quem detém poderes de assinatura.
+    source_hash: sha256-bb1e2c8ad2f72960
   BC-5850.30:
     name: Estrutura e níveis de carteiras
     description: |
@@ -73,22 +84,27 @@ entries:
     out_of_scope:
       - Endereços externos dos clientes (Gestão de clientes de ativos digitais)
       - Construção e difusão de transferências (Gestão de transferência e liquidação de ativos digitais)
+    source_hash: sha256-9e2f81d50c698007
   BC-5850.30.10:
     name: Política de níveis de carteiras
     description: |
       Proporção dos ativos detidos em cada nível e respetivos controlos.
+    source_hash: sha256-b56d5421419589c4
   BC-5850.30.20:
     name: Limiares de reequilíbrio de carteiras
     description: |
       Limiares e aprovações para a movimentação de ativos entre níveis.
+    source_hash: sha256-ac638b787fa9313d
   BC-5850.30.30:
     name: Geração de endereços de depósito
     description: |
       Emissão de endereços de depósito para os clientes.
+    source_hash: sha256-1cc71185c35e0ca5
   BC-5850.30.40:
     name: Registo do inventário de carteiras
     description: |
       Registo de todas as carteiras, da sua finalidade, responsável e controlos.
+    source_hash: sha256-0b8d85203b815c67
   BC-5850.40:
     name: Segregação e registos de ativos de clientes
     description: |
@@ -101,22 +117,27 @@ entries:
     out_of_scope:
       - Guarda de valores mobiliários através de centrais de valores mobiliários (Gestão de operações dos mercados de capitais)
       - Segregação das reservas de stablecoins (Gestão de reservas e resgate de stablecoins)
+    source_hash: sha256-74a161c8a73f5dec
   BC-5850.40.10:
     name: Conceção do modelo de segregação
     description: |
       Escolha entre estruturas de detenção ómnibus ou segregadas individualmente.
+    source_hash: sha256-eb8556e0ff653a3e
   BC-5850.40.20:
     name: Registo de direitos dos clientes
     description: |
       Livros e registos dos direitos de cada cliente sobre ativos digitais.
+    source_hash: sha256-68be34aa5262e467
   BC-5850.40.30:
     name: Mecanismos de proteção de ativos de clientes
     description: |
       Proteções fiduciárias, de afastamento do risco de insolvência e contratuais para os ativos dos clientes.
+    source_hash: sha256-5a8b60443db0f61c
   BC-5850.40.40:
     name: Supervisão de subcustodiantes
     description: |
       Diligência devida e monitorização de custodiantes terceiros.
+    source_hash: sha256-e7e844ef827a1881
   BC-5850.50:
     name: Reconciliação e reservas de custódia
     description: |
@@ -129,22 +150,27 @@ entries:
     out_of_scope:
       - Atestação das reservas de stablecoins (Gestão de reservas e resgate de stablecoins)
       - Reconciliação do razão geral (Gestão financeira)
+    source_hash: sha256-76965f1aa1ca1a3a
   BC-5850.50.10:
     name: Reconciliação de saldos on-chain
     description: |
       Reconciliação dos saldos on-chain com os registos dos clientes e da empresa.
+    source_hash: sha256-1ccdaa4e4f3d790a
   BC-5850.50.20:
     name: Resolução de discrepâncias de reconciliação
     description: |
       Investigação e resolução de diferenças de reconciliação.
+    source_hash: sha256-78d8fe9c00f12272
   BC-5850.50.30:
     name: Atestação da prova de reservas
     description: |
       Evidência independente de que os ativos detidos cobrem as responsabilidades perante os clientes.
+    source_hash: sha256-68b782a6f2aa2ed4
   BC-5850.50.40:
     name: Verificação da completude das responsabilidades
     description: |
       Verificação de que todas as responsabilidades perante clientes estão incluídas na evidência de reservas.
+    source_hash: sha256-cbeac3171230d71a
   BC-5850.60:
     name: Serviços sobre ativos em custódia
     description: |
@@ -157,19 +183,27 @@ entries:
     out_of_scope:
       - Decisões de suporte a eventos de rede (Gestão de listagem de ativos digitais)
       - Recompensas de staking (Gestão de staking de ativos digitais)
+    source_hash: sha256-4a4fe733af9cf49f
   BC-5850.60.10:
     name: Direitos resultantes de forks e airdrops
     description: |
       Cálculo e crédito dos direitos dos clientes resultantes de forks e airdrops.
+    source_hash: sha256-8124e65b6d3f3925
   BC-5850.60.20:
     name: Serviços de migração de tokens
     description: |
       Conversão das detenções dos clientes durante migrações de contratos ou de redes.
+    source_hash: sha256-a2c294f4395080cf
   BC-5850.60.30:
     name: Votação de governação por conta de clientes
     description: |
       Exercício de votos de governação on-chain segundo as instruções dos clientes.
+    source_hash: sha256-fd633cdec628bc50
   BC-5850.60.40:
     name: Recuperação de ativos mal encaminhados
     description: |
       Recuperação técnica de ativos enviados para endereços ou redes não suportados.
+    source_hash: sha256-01e6b34b6288009d
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

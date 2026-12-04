@@ -5,6 +5,7 @@ entries:
     name: 估值与衍生数据管理
     description: |
       通过方法论或模型生成的增值发布数据，如估值价格、信用与风险评分、ESG评级、预报、衍生地理空间产品及统计估计，并对其背后的方法论进行治理。
+    source_hash: sha256-0c34a8157f76760c
   BC-5440.10:
     name: 估值定价管理
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - 指数与基准数值（由指数与基准编制管理负责）
       - 企业自身头寸估值（由财务管理负责）
+    source_hash: sha256-a15800b6e841d987
   BC-5440.10.10:
     name: 债券估值定价
     description: |
       基于观察到的输入及模型输入对债券和固定收益价格进行估值。
+    source_hash: sha256-dbd0ed9e10afdf8d
   BC-5440.10.20:
     name: 非流动性资产估值
     description: |
       对交易稀少的资产及私募资产进行估值。
+    source_hash: sha256-62161739bd4e2c42
   BC-5440.10.30:
     name: 估值质询审查
     description: |
       在客户质询估值价格时进行审查并予以答复。
+    source_hash: sha256-3e864331fe5fd61e
   BC-5440.10.40:
     name: 估值输入透明度
     description: |
       披露每次估值背后输入数据的质量及可观察性。
+    source_hash: sha256-d78165a2c43a5c9e
   BC-5440.20:
     name: 信用与风险评分
     description: |
@@ -45,22 +51,27 @@ entries:
     out_of_scope:
       - 贷款机构内部信用模型（由信贷与贷款管理负责）
       - 注册评级机构出具的信用评级（不属于本行业范围）
+    source_hash: sha256-037de01df9342b33
   BC-5440.20.10:
     name: 消费者信用评分
     description: |
       开发并生产消费者信用风险评分。
+    source_hash: sha256-f2d06eb6606055b8
   BC-5440.20.20:
     name: 企业信用评分
     description: |
       开发并生产企业信用及经营失败风险评分。
+    source_hash: sha256-a35e85450b2af5c4
   BC-5440.20.30:
     name: 欺诈与身份风险评分
     description: |
       开发并生产欺诈及身份风险评分。
+    source_hash: sha256-67148531de4d8e2b
   BC-5440.20.40:
     name: 评分原因代码管理
     description: |
       维护用于解释个体评分的原因代码。
+    source_hash: sha256-f29284cfa5bee6a9
   BC-5440.30:
     name: ESG评级与评分生产
     description: |
@@ -72,18 +83,22 @@ entries:
     out_of_scope:
       - ESG评级提供商的监管行为义务（由信息服务监管合规管理负责）
       - 企业自身的可持续发展披露（由可持续发展管理负责）
+    source_hash: sha256-98c1a3543a35e213
   BC-5440.30.10:
     name: ESG指标估算
     description: |
       在发行人未披露时估算ESG指标。
+    source_hash: sha256-a1b68422b8dd3cce
   BC-5440.30.20:
     name: ESG评级评估
     description: |
       依据ESG评级方法论对发行人进行评估。
+    source_hash: sha256-c146b18d6d71c751
   BC-5440.30.30:
     name: 争议事件评估
     description: |
       评估影响ESG评级的争议及事件。
+    source_hash: sha256-a2b47b4b32c40604
   BC-5440.40:
     name: 预报与预测产品
     description: |
@@ -97,26 +112,32 @@ entries:
     out_of_scope:
       - 航空天气预报（由航空气象管理负责）
       - 企业财务预测（由财务规划与分析负责）
+    source_hash: sha256-fb7bb7d4a5f5c989
   BC-5440.40.10:
     name: 数值预报运行
     description: |
       运行生成预报场的数值预报模式。
+    source_hash: sha256-123984bba98b9531
   BC-5440.40.20:
     name: 临近预报生产
     description: |
       基于最新观测生产超短期预报。
+    source_hash: sha256-4130ef1b1aecf8b2
   BC-5440.40.30:
     name: 预报校准与降尺度
     description: |
       对模式输出进行统计校准并降尺度至本地条件。
+    source_hash: sha256-216721b556d5329a
   BC-5440.40.40:
     name: 气候预估产品
     description: |
       生产气候预估及情景数据集。
+    source_hash: sha256-d03795bd328d3137
   BC-5440.40.50:
     name: 预报检验
     description: |
       对照实况检验预报技巧。
+    source_hash: sha256-0c3983929a354ef2
   BC-5440.50:
     name: 衍生地理空间产品
     description: |
@@ -129,22 +150,27 @@ entries:
     out_of_scope:
       - 影像与地理要素的一手采集（由一手数据采集管理负责）
       - 自有资产的建筑信息模型（由数字工程与资产信息管理负责）
+    source_hash: sha256-62ed0af59479060e
   BC-5440.50.10:
     name: 高程与地形模型
     description: |
       生产高程、地表及地形模型。
+    source_hash: sha256-87ef69d9b56cbb38
   BC-5440.50.20:
     name: 土地覆盖分类
     description: |
       基于影像对土地覆盖及土地利用进行分类。
+    source_hash: sha256-176348dab3f1de0c
   BC-5440.50.30:
     name: 可通行路网数据
     description: |
       生产可用于路径规划的道路、步道及交通网络数据。
+    source_hash: sha256-1aae6472cb24e8b3
   BC-5440.50.40:
     name: 制图产品编制
     description: |
       按规定比例尺编制地图及制图产品。
+    source_hash: sha256-24e1814700344f01
   BC-5440.60:
     name: 统计估计与指标
     description: |
@@ -157,22 +183,27 @@ entries:
     out_of_scope:
       - 调查设计与实地作业（由一手数据采集管理负责）
       - 内部管理报告（由信息与数据管理负责）
+    source_hash: sha256-67d20d75ccab2bb7
   BC-5440.60.10:
     name: 一致预期编制
     description: |
       基于分析师提交的预估编制一致预期。
+    source_hash: sha256-dc4fbfa1d36ab321
   BC-5440.60.20:
     name: 统计插补
     description: |
       采用有文档记录的方法估计缺失值及无回答。
+    source_hash: sha256-316c6042a526d008
   BC-5440.60.30:
     name: 季节调整
     description: |
       对时间序列进行季节及日历调整。
+    source_hash: sha256-b6112d64d70c5f59
   BC-5440.60.40:
     name: 指标编制
     description: |
       编制经济、社会及环境指标。
+    source_hash: sha256-b7de96c85d1117cb
   BC-5440.70:
     name: 方法论与输出模型治理
     description: |
@@ -184,19 +215,27 @@ entries:
     out_of_scope:
       - 指数与基准方法论（由指数与基准编制管理负责）
       - 企业自用AI模型治理（由信息与数据管理负责）
+    source_hash: sha256-805d6f5d1499b3ce
   BC-5440.70.10:
     name: 方法论文档编制与审批
     description: |
       为已发布输出的方法论编制文档并进行正式审批。
+    source_hash: sha256-2c3542d04d090e79
   BC-5440.70.20:
     name: 输出模型验证
     description: |
       对生成已发布输出的模型进行独立验证。
+    source_hash: sha256-3a8f08f668dc7156
   BC-5440.70.30:
     name: 方法论变更征询
     description: |
       就重大方法论变更征询客户及利益相关方意见。
+    source_hash: sha256-683ca98a527f0b9d
   BC-5440.70.40:
     name: 输出模型绩效审查
     description: |
       定期对照实际结果审查模型表现。
+    source_hash: sha256-589a96ddc6f4dad8
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

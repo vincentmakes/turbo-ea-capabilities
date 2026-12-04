@@ -7,6 +7,7 @@ entries:
     description: |
       Esercizio dei modelli rilasciati come servizio di inferenza in produzione, garantendo la capacità,
       la latenza, il throughput, la disponibilità e l'efficienza dei costi su cui fanno affidamento clienti e prodotti.
+    source_hash: sha256-83f50ec6393b69a5
   BC-5260.10:
     name: Gestione della capacità di inferenza
     description: |
@@ -18,23 +19,28 @@ entries:
       - Capacità di erogazione regionale
     out_of_scope:
       - Allocazione a livello di parco tra ricerca, addestramento ed erogazione (coperta da Gestione dell'infrastruttura di calcolo AI)
+    source_hash: sha256-ad739aa5fea646fe
   BC-5260.10.10:
     name: Previsione della domanda di inferenza
     description: |
       Previsione della domanda di richieste e di token per modello, livello cliente e regione.
+    source_hash: sha256-fd910a56ab9aad85
   BC-5260.10.20:
     name: Predisposizione della capacità dei modelli
     description: |
       Predisposizione della capacità di erogazione per ciascun modello e versione.
+    source_hash: sha256-073f18f54d406d39
   BC-5260.10.30:
     name: Policy di autoscaling dell'inferenza
     description: |
       Regole per adeguare la capacità di erogazione alla domanda.
+    source_hash: sha256-85f51fafc06c2815
   BC-5260.10.40:
     name: Capacità di erogazione regionale
     description: |
       Distribuzione della capacità di erogazione tra le regioni per soddisfare i requisiti di latenza
       e di residenza dei dati.
+    source_hash: sha256-aa9d24428c4a1e07
   BC-5260.20:
     name: Ingegneria dell'erogazione dei modelli
     description: |
@@ -47,22 +53,27 @@ entries:
     out_of_scope:
       - Compressione offline dei modelli (coperta da Gestione dello sviluppo dei modelli AI)
       - Release engineering generica (coperta da Gestione del rilascio e della distribuzione del software)
+    source_hash: sha256-ddacc3c3f3115109
   BC-5260.20.10:
     name: Gestione del runtime di erogazione
     description: |
       Manutenzione del runtime che esegue i modelli in produzione.
+    source_hash: sha256-e813a07a4f4391bd
   BC-5260.20.20:
     name: Ottimizzazione del throughput dell'inferenza
     description: |
       Aumento dei token erogati per acceleratore senza perdita di qualità.
+    source_hash: sha256-8c9e863a4323f4e3
   BC-5260.20.30:
     name: Gestione della cache del contesto
     description: |
       Riutilizzo del contesto già calcolato tra le richieste per ridurre latenza e costi.
+    source_hash: sha256-b6ed6c057cbef264
   BC-5260.20.40:
     name: Packaging dei modelli per il deployment
     description: |
       Confezionamento dei modelli rilasciati in artefatti di erogazione distribuibili.
+    source_hash: sha256-adfcfbf337918c8b
   BC-5260.30:
     name: Gestione del traffico di inferenza
     description: |
@@ -76,22 +87,27 @@ entries:
     out_of_scope:
       - Definizione commerciale di livelli e limiti (coperta da Gestione dell'offerta di servizi AI)
       - Chiavi API e credenziali degli sviluppatori (coperte da Gestione della piattaforma per sviluppatori ed ecosistema API)
+    source_hash: sha256-1400aab743cc0086
   BC-5260.30.10:
     name: Instradamento delle richieste ai modelli
     description: |
       Instradamento delle richieste tra modelli, versioni e regioni.
+    source_hash: sha256-c96243a3029a2eb8
   BC-5260.30.20:
     name: Applicazione dei rate limit
     description: |
       Applicazione dei limiti di richieste e di token per cliente e livello.
+    source_hash: sha256-86983688b99e3f57
   BC-5260.30.30:
     name: Gestione delle priorità del traffico
     description: |
       Prioritizzazione delle classi di traffico quando la capacità è limitata.
+    source_hash: sha256-b694fa01234ce6f3
   BC-5260.30.40:
     name: Gestione del load shedding
     description: |
       Rifiuto controllato del carico in eccesso per tutelare lo stato complessivo del servizio.
+    source_hash: sha256-ed190efc319ec8b5
   BC-5260.40:
     name: Gestione dell'affidabilità dell'inferenza
     description: |
@@ -105,22 +121,27 @@ entries:
     out_of_scope:
       - Pratiche generiche di SRE e observability (coperte da Gestione operativa della piattaforma SaaS)
       - Incidenti di sicurezza dell'AI (coperti da Gestione della sicurezza e dell'allineamento dell'AI)
+    source_hash: sha256-71d9ea8fd694535d
   BC-5260.40.10:
     name: Obiettivi di livello di servizio dell'inferenza
     description: |
       Definizione e monitoraggio degli obiettivi di disponibilità e di latenza per l'erogazione.
+    source_hash: sha256-b6d9e39e1ee677f2
   BC-5260.40.20:
     name: Gestione del rollout dei modelli
     description: |
       Rollout progressivo e rollback delle versioni dei modelli in erogazione.
+    source_hash: sha256-679337332d8d0365
   BC-5260.40.30:
     name: Gestione del failover dell'erogazione
     description: |
       Failover del traffico tra cluster e regioni in caso di disservizio.
+    source_hash: sha256-31add75c98566eca
   BC-5260.40.40:
     name: Risposta agli incidenti dell'inferenza
     description: |
       Risposta agli incidenti del servizio di inferenza e ripristino.
+    source_hash: sha256-16f751fe641ae3b8
   BC-5260.50:
     name: Monitoraggio della qualità dell'inferenza
     description: |
@@ -133,18 +154,22 @@ entries:
     out_of_scope:
       - Valutazione pre-rilascio (coperta da Gestione della valutazione dei modelli AI)
       - Rilevamento dell'uso improprio (coperto da Gestione delle policy d'uso e dell'uso improprio dell'AI)
+    source_hash: sha256-3c871559af85df8b
   BC-5260.50.10:
     name: Verifica della correttezza dell'erogazione
     description: |
       Verifica che l'erogazione in produzione riproduca gli output del modello di riferimento.
+    source_hash: sha256-5c9b57144d3a7486
   BC-5260.50.20:
     name: Monitoraggio della qualità degli output
     description: |
       Monitoraggio nel tempo dei segnali di qualità degli output in produzione.
+    source_hash: sha256-9bda109dd0be3bc5
   BC-5260.50.30:
     name: Rilevamento delle regressioni dell'inferenza
     description: |
       Rilevamento delle regressioni di qualità introdotte da modifiche all'erogazione.
+    source_hash: sha256-f149ab2968f94a31
   BC-5260.60:
     name: Efficienza dei costi dell'inferenza
     description: |
@@ -156,18 +181,22 @@ entries:
     out_of_scope:
       - Definizione dei prezzi (coperta da Gestione della tariffazione e Gestione dell'offerta di servizi AI)
       - Addebito e fatturazione (coperti da Gestione della fatturazione e dei ricavi da abbonamento)
+    source_hash: sha256-1980622b1431c9df
   BC-5260.60.10:
     name: Gestione del costo per token
     description: |
       Misurazione e gestione del costo di erogazione per token per modello e deployment.
+    source_hash: sha256-d28420ccdd80c025
   BC-5260.60.20:
     name: Gestione dell'utilizzo dell'erogazione
     description: |
       Gestione dell'utilizzo degli acceleratori nei cluster di erogazione.
+    source_hash: sha256-dd100e4447e9e428
   BC-5260.60.30:
     name: Programma di efficienza dell'inferenza
     description: |
       Portafoglio di miglioramenti che riducono il costo di erogazione.
+    source_hash: sha256-1ab78ec902706630
   BC-5260.70:
     name: Ambienti di deployment dell'inferenza
     description: |
@@ -181,19 +210,27 @@ entries:
     out_of_scope:
       - Progettazione contrattuale delle offerte di deployment (coperta da Gestione dell'offerta di servizi AI)
       - Configurazione dei tenant delle applicazioni SaaS (coperta da Gestione dei tenant SaaS)
+    source_hash: sha256-eb2e3b20890ec962
   BC-5260.70.10:
     name: Ambiente di inferenza condiviso
     description: |
       Esercizio dell'ambiente di erogazione multi-tenant.
+    source_hash: sha256-69812fd624e0d27f
   BC-5260.70.20:
     name: Ambienti a capacità dedicata
     description: |
       Esercizio della capacità riservata a singoli clienti.
+    source_hash: sha256-36e163c872eb0568
   BC-5260.70.30:
     name: Esercizio dei deployment su cloud dei partner
     description: |
       Esercizio dei modelli ospitati sulle piattaforme cloud dei partner.
+    source_hash: sha256-849712144fe78c7b
   BC-5260.70.40:
     name: Residenza dei dati dell'inferenza
     description: |
       Mantenimento dell'elaborazione e dei dati di inferenza all'interno delle giurisdizioni richieste.
+    source_hash: sha256-8e61aecf6f94933f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

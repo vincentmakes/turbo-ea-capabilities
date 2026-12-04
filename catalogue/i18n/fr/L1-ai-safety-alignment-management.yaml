@@ -5,6 +5,7 @@ entries:
     name: Gestion de la sûreté et de l'alignement de l'IA
     description: |
       Identification, évaluation et atténuation des risques graves et systémiques liés aux modèles du fournisseur, et assurance que le comportement des modèles reste aligné sur les valeurs visées, au moyen de cadres de risque, de l'évaluation des capacités dangereuses, de garde-fous, de décisions de sûreté du déploiement et de la réponse aux incidents.
+    source_hash: sha256-b16396f76f0a6e39
   BC-5240.10:
     name: Cadre de sûreté pour l'IA de pointe
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - Agrégation des risques de l'entreprise (relève de la Gestion des risques d'entreprise)
       - Publication du cadre (relève de la Gestion de la conformité réglementaire et de la transparence de l'IA)
+    source_hash: sha256-d1478c08aedc1168
   BC-5240.10.10:
     name: Taxonomie des risques systémiques
     description: |
       Catalogue des catégories de risques graves et systémiques gérées par le fournisseur.
+    source_hash: sha256-ee41f5efef6b9aec
   BC-5240.10.20:
     name: Définition des seuils de capacités
     description: |
       Définition des niveaux de capacité à partir desquels chaque risque devient significatif.
+    source_hash: sha256-2316ed9d272c5238
   BC-5240.10.30:
     name: Exigences de garde-fous par niveau
     description: |
       Spécification des garde-fous requis avant le déploiement d'un modèle ayant atteint chaque seuil.
+    source_hash: sha256-f0b6855bdb5120ba
   BC-5240.10.40:
     name: Gouvernance du cadre de sûreté
     description: |
       Responsabilité, cycle de revue et droits de décision relatifs au cadre de sûreté.
+    source_hash: sha256-dcbb8fde711cb2c9
   BC-5240.20:
     name: Évaluation des capacités dangereuses
     description: |
@@ -45,26 +51,32 @@ entries:
       - Études de gain de capacité humaine
     out_of_scope:
       - Benchmarks de capacités générales (relève de la Gestion de l'évaluation des modèles d'IA)
+    source_hash: sha256-430894ecf448fc3d
   BC-5240.20.10:
     name: Évaluation des risques chimiques et biologiques
     description: |
       Évaluation du gain de capacité qu'un modèle pourrait apporter en vue de préjudices chimiques, biologiques, radiologiques ou nucléaires.
+    source_hash: sha256-fc4dff12744c1c65
   BC-5240.20.20:
     name: Évaluation des capacités cyberoffensives
     description: |
       Évaluation de la capacité d'un modèle à permettre ou à automatiser des cyberattaques.
+    source_hash: sha256-b5e57f9048c2d62e
   BC-5240.20.30:
     name: Évaluation des capacités autonomes
     description: |
       Évaluation de la réplication autonome, de l'acquisition de ressources et de l'accélération de la recherche.
+    source_hash: sha256-bb5722f30c46b842
   BC-5240.20.40:
     name: Évaluation des risques de manipulation
     description: |
       Évaluation de la capacité de tromperie, de persuasion et de manipulation à grande échelle.
+    source_hash: sha256-c226695420e34635
   BC-5240.20.50:
     name: Gestion des études de gain de capacité
     description: |
       Études contrôlées mesurant dans quelle mesure un modèle accroît la capacité humaine à causer des préjudices.
+    source_hash: sha256-e70120ee87c20465
   BC-5240.30:
     name: Gestion du red teaming
     description: |
@@ -77,22 +89,27 @@ entries:
     out_of_scope:
       - Tests d'intrusion de l'infrastructure (relève de la Gestion de la cybersécurité)
       - Attaques contre les poids et les pipelines des modèles (relève de la Gestion de la sécurité des modèles d'IA)
+    source_hash: sha256-1370129e0c7d45ba
   BC-5240.30.10:
     name: Opérations de red teaming internes
     description: |
       Équipes internes permanentes qui sondent les modèles de manière adverse pour détecter les comportements préjudiciables.
+    source_hash: sha256-679f153be5503256
   BC-5240.30.20:
     name: Programme de red teaming externe
     description: |
       Recrutement et gestion d'experts de domaine externes en tant que red teamers.
+    source_hash: sha256-970aee7dd0937e64
   BC-5240.30.30:
     name: Collaboration aux tests de sûreté gouvernementaux
     description: |
       Dispositifs de tests préalables au déploiement avec les instituts gouvernementaux de sûreté et de sécurité de l'IA.
+    source_hash: sha256-99c8e05e6859935b
   BC-5240.30.40:
     name: Correction des constats de red teaming
     description: |
       Suivi des constats de red teaming jusqu'à leur atténuation et à un nouveau test.
+    source_hash: sha256-478b6d4653ade816
   BC-5240.40:
     name: Science de l'alignement
     description: |
@@ -105,22 +122,27 @@ entries:
     out_of_scope:
       - Recherche sur les capacités (relève de la Gestion du développement des modèles d'IA)
       - Exécution des post-entraînements (relève de la Gestion du développement des modèles d'IA)
+    source_hash: sha256-e20804b959593fac
   BC-5240.40.10:
     name: Recherche en interprétabilité
     description: |
       Recherche sur les mécanismes internes qui produisent le comportement des modèles.
+    source_hash: sha256-e7e76c36fe46c84c
   BC-5240.40.20:
     name: Recherche sur la supervision évolutive
     description: |
       Méthodes permettant aux personnes de superviser les modèles sur des tâches qui dépassent l'évaluation humaine directe.
+    source_hash: sha256-38a27c6b9b42b4b1
   BC-5240.40.30:
     name: Objectifs d'entraînement à l'alignement
     description: |
       Spécification des objectifs et des données qui orientent l'entraînement des modèles vers les valeurs visées.
+    source_hash: sha256-3ef287f5b68aa401
   BC-5240.40.40:
     name: Audit des comportements non alignés
     description: |
       Audits qui testent les modèles pour détecter la tromperie, le sabotage et d'autres comportements non alignés.
+    source_hash: sha256-d14d0596154b91f5
   BC-5240.50:
     name: Gestion des garde-fous des modèles
     description: |
@@ -133,22 +155,27 @@ entries:
     out_of_scope:
       - Application des mesures contre les usages abusifs au niveau des comptes (relève de la Gestion de la politique d'utilisation et des usages abusifs de l'IA)
       - Défense contre les attaques par injection de prompt et par extraction (relève de la Gestion de la sécurité des modèles d'IA)
+    source_hash: sha256-7349ac5f1a5cdcac
   BC-5240.50.10:
     name: Politique de comportement de refus
     description: |
       Spécification des requêtes qu'un modèle doit refuser et de la manière de le faire.
+    source_hash: sha256-161aa0969d56b8e5
   BC-5240.50.20:
     name: Gestion des classifieurs de sûreté
     description: |
       Développement et réglage des classifieurs qui détectent les entrées et sorties préjudiciables.
+    source_hash: sha256-56691321061673c7
   BC-5240.50.30:
     name: Garde-fous de filtrage des sorties
     description: |
       Filtres au niveau du système qui bloquent ou modifient les sorties préjudiciables des modèles.
+    source_hash: sha256-0c8921d293853542
   BC-5240.50.40:
     name: Tests d'efficacité des garde-fous
     description: |
       Mesure de la fiabilité avec laquelle les garde-fous préviennent les préjudices qu'ils ciblent.
+    source_hash: sha256-8f602be617ef42e4
   BC-5240.60:
     name: Décisions de sûreté du déploiement
     description: |
@@ -162,26 +189,32 @@ entries:
     out_of_scope:
       - Calendrier et packaging du lancement commercial (relève de la Gestion de l'offre de services d'IA)
       - Mécanique de déploiement en inférence (relève de la Gestion des opérations d'inférence des modèles d'IA)
+    source_hash: sha256-b6312a903a9f50fc
   BC-5240.60.10:
     name: Élaboration des dossiers de sûreté des modèles
     description: |
       Argumentaires structurés et éléments probants démontrant qu'un modèle est suffisamment sûr pour être déployé.
+    source_hash: sha256-86ebd4f4c53c0ee2
   BC-5240.60.20:
     name: Revue des risques avant déploiement
     description: |
       Revue formelle et décision de déploiement au regard du cadre de sûreté.
+    source_hash: sha256-d9ad43a218368286
   BC-5240.60.30:
     name: Décisions d'accès progressif
     description: |
       Décisions relatives aux étapes d'accès restreint, de testeurs de confiance et de disponibilité générale.
+    source_hash: sha256-6b5c0b87bd09e98a
   BC-5240.60.40:
     name: Évaluation de la publication à poids ouverts
     description: |
       Évaluation des risques irréversibles liés à la publication des poids d'un modèle.
+    source_hash: sha256-0dd6517ce024db9f
   BC-5240.60.50:
     name: Surveillance de la sûreté après déploiement
     description: |
       Surveillance des modèles déployés pour détecter les risques émergents qui remettent en cause la décision de déploiement.
+    source_hash: sha256-c1baf0153324126e
   BC-5240.70:
     name: Gestion des incidents de sûreté
     description: |
@@ -195,19 +228,27 @@ entries:
       - Interruptions de service (relève de la Gestion des opérations d'inférence des modèles d'IA)
       - Cyberincidents (relève de la Gestion de la cybersécurité et de la Gestion de la sécurité des modèles d'IA)
       - Inventaire des obligations réglementaires (relève de la Gestion de la conformité réglementaire et de la transparence de l'IA)
+    source_hash: sha256-b2a272320e62b801
   BC-5240.70.10:
     name: Détection des incidents de sûreté
     description: |
       Identification des événements dans lesquels le comportement d'un modèle cause ou risque de causer un préjudice grave.
+    source_hash: sha256-a825ebf443e0db21
   BC-5240.70.20:
     name: Investigation des incidents de sûreté
     description: |
       Analyse des causes profondes des incidents de sûreté et des quasi-incidents.
+    source_hash: sha256-b1d44514bec6b29c
   BC-5240.70.30:
     name: Notification des incidents critiques
     description: |
       Notification aux autorités des incidents de sûreté graves ou critiques dans les délais requis.
+    source_hash: sha256-9013003da6a31c96
   BC-5240.70.40:
     name: Retour d'expérience sur les incidents de sûreté
     description: |
       Intégration des enseignements des incidents dans le cadre, les garde-fous et l'entraînement.
+    source_hash: sha256-43c7111bf36952c2
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

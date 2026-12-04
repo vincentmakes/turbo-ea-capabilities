@@ -5,6 +5,7 @@ entries:
     name: 标识符与参考实体管理
     description: |
       对数据所描述的对象（包括金融工具、法律实体、地点及分类体系）进行权威标识，无论是由提供商签发标识符，还是为市场维护参考实体及交叉引用。
+    source_hash: sha256-b2d3d1b3bff8cb40
   BC-5430.10:
     name: 标识符签发管理
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - 企业内部对标识符的使用（由信息与数据管理负责）
       - 视听作品标识符（由媒体资产管理负责）
+    source_hash: sha256-529370c4729b8e41
   BC-5430.10.10:
     name: 标识符分配规则
     description: |
       规定所签发标识符的资格、唯一性及结构的规则。
+    source_hash: sha256-8531dc997bda3195
   BC-5430.10.20:
     name: 标识符赋码
     description: |
       根据请求或签发事件为对象赋予并注册标识符。
+    source_hash: sha256-9008937df22b3925
   BC-5430.10.30:
     name: 标识符生命周期维护
     description: |
       维护已签发标识符的续期、失效、合并及注销状态。
+    source_hash: sha256-936881199047e5cf
   BC-5430.10.40:
     name: 注册机构合规
     description: |
       以签发方身份履行对标准机构及监督委员会负有的义务。
+    source_hash: sha256-0c2f3813e04c41fe
   BC-5430.20:
     name: 金融工具参考数据
     description: |
@@ -45,22 +51,27 @@ entries:
     out_of_scope:
       - 托管机构的公司行动处理（由资本市场运营管理负责）
       - 估值价格（由估值与衍生数据管理负责）
+    source_hash: sha256-fe8a47f8b1e4e883
   BC-5430.20.10:
     name: 金融工具条款与条件
     description: |
       捕获并维护已发行金融工具的描述性条款。
+    source_hash: sha256-6472ba9071ed8782
   BC-5430.20.20:
     name: 金融工具分类分配
     description: |
       为金融工具分配标准分类代码及简称。
+    source_hash: sha256-f3efa3fe9cf1d69e
   BC-5430.20.30:
     name: 公司行动事件数据
     description: |
       捕获公告并维护公司行动事件详情。
+    source_hash: sha256-15631a89c1bdb10e
   BC-5430.20.40:
     name: 交易场所参考数据
     description: |
       关于交易所、交易平台及其上市证券的参考数据。
+    source_hash: sha256-a61eefcdfd892c93
   BC-5430.30:
     name: 法律实体与企业关联
     description: |
@@ -73,22 +84,27 @@ entries:
     out_of_scope:
       - 企业自身的客户与供应商主数据（由信息与数据管理负责）
       - 银行开展的了解你的客户（KYC）核查（由银行客户管理负责）
+    source_hash: sha256-02b090bdb9473a33
   BC-5430.30.10:
     name: 实体身份识别
     description: |
       将来自多个来源的记录匹配至一个经核实的法律实体。
+    source_hash: sha256-25ddc15df0a9a304
   BC-5430.30.20:
     name: 企业层级关联
     description: |
       维护实体之间的母公司、子公司及分支机构关系。
+    source_hash: sha256-0d092b018821b136
   BC-5430.30.30:
     name: 受益所有权数据
     description: |
       捕获并维护最终受益所有权信息。
+    source_hash: sha256-8b9d2848fb0354a3
   BC-5430.30.40:
     name: 实体状态监测
     description: |
       跟踪公司成立、解散、破产及名称变更。
+    source_hash: sha256-55bf6fb6b795249c
   BC-5430.40:
     name: 地点与位置参考
     description: |
@@ -101,22 +117,27 @@ entries:
     out_of_scope:
       - 地图要素采集（由一手数据采集管理负责）
       - 航空数据集（由航空信息管理负责）
+    source_hash: sha256-a5ff4615e235e170
   BC-5430.40.10:
     name: 地名词典管理
     description: |
       维护权威地名及其位置。
+    source_hash: sha256-5fd6368ed45cfa8d
   BC-5430.40.20:
     name: 地址参考管理
     description: |
       维护权威地址记录及其地理编码。
+    source_hash: sha256-383f67455999977b
   BC-5430.40.30:
     name: 行政区划边界数据
     description: |
       维护随时间变化的行政区划及统计区划边界数据。
+    source_hash: sha256-1604b3c117743a3b
   BC-5430.40.40:
     name: 观测站名录
     description: |
       登记观测站及其标识符和特征。
+    source_hash: sha256-059617d89b0f5fb2
   BC-5430.50:
     name: 交叉引用与代码符号映射
     description: |
@@ -127,18 +148,22 @@ entries:
       - 关联置信度评分
     out_of_scope:
       - 数据源模式映射（由数据内容运营管理负责）
+    source_hash: sha256-12dd0b3cbf13e276
   BC-5430.50.10:
     name: 标识符交叉引用维护
     description: |
       维护已签发标识符、公共标识符及专有标识符之间的映射。
+    source_hash: sha256-60913630b9a95229
   BC-5430.50.20:
     name: 股票代码符号映射
     description: |
       将交易场所股票代码及显示符号映射至稳定的标识符。
+    source_hash: sha256-cd8ef60ae2b89385
   BC-5430.50.30:
     name: 关联置信度评分
     description: |
       对每条交叉引用关联的置信度进行评分。
+    source_hash: sha256-bcf4a5d4d3e748a1
   BC-5430.60:
     name: 分类体系管理
     description: |
@@ -150,15 +175,22 @@ entries:
     out_of_scope:
       - 企业知识内容分类法（由知识管理负责）
       - 零售产品分类（由产品信息管理负责）
+    source_hash: sha256-40c72f5b4891e5ca
   BC-5430.60.10:
     name: 行业分类分配
     description: |
       为实体分配行业及板块代码。
+    source_hash: sha256-a9112ff1d9137c37
   BC-5430.60.20:
     name: 分类版本管理
     description: |
       对分类体系进行版本管理及变更控制。
+    source_hash: sha256-787cd24362592baa
   BC-5430.60.30:
     name: 分类对照管理
     description: |
       维护各分类体系及其版本之间的对应关系。
+    source_hash: sha256-86972513fd6441e1
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"

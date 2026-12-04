@@ -5,6 +5,7 @@ entries:
     name: AI 模型评估管理
     description: |
       衡量模型的能力、质量、可信度及效率，为开发、发布和定位决策提供可比较、可复现的依据。
+    source_hash: sha256-9c727b0555513f2f
   BC-5230.10:
     name: 评估策略与标准
     description: |
@@ -17,22 +18,27 @@ entries:
     out_of_scope:
       - 风险阈值及危险能力判定标准（由 AI 安全与对齐管理负责）
       - 企业质量管理体系（由质量管理负责）
+    source_hash: sha256-b671156c7d6d027c
   BC-5230.10.10:
     name: 评估分类体系管理
     description: |
       维护本提供商所评估的能力与属性的分类体系。
+    source_hash: sha256-6a448be92507e30f
   BC-5230.10.20:
     name: 评估指标定义
     description: |
       定义指标、评分规则及验收标准。
+    source_hash: sha256-939c4ff0a97480b8
   BC-5230.10.30:
     name: 评估方法论标准
     description: |
       制定评估在抽样、统计显著性及可复现性方面的标准。
+    source_hash: sha256-11326ef291c7cdcd
   BC-5230.10.40:
     name: 评估覆盖规划
     description: |
       规划每个模型在各阶段必须通过的评估。
+    source_hash: sha256-8b4212cd39da0051
   BC-5230.20:
     name: 基准测试管理
     description: |
@@ -44,22 +50,27 @@ entries:
       - 已饱和基准测试的退役
     out_of_scope:
       - 从训练数据中过滤基准测试内容（由 AI 训练数据管理负责）
+    source_hash: sha256-117e00888fab8209
   BC-5230.20.10:
     name: 公开基准测试筛选
     description: |
       选择并验证用于比较的公开基准测试。
+    source_hash: sha256-ce8f0001ff43a527
   BC-5230.20.20:
     name: 专有基准测试开发
     description: |
       针对公开基准测试未能覆盖的能力创建内部基准测试。
+    source_hash: sha256-5632041c7e3d6a46
   BC-5230.20.30:
     name: 留出测试集保护
     description: |
       对留出评估数据实施访问控制并防止泄漏。
+    source_hash: sha256-be1554cb9977d4bf
   BC-5230.20.40:
     name: 基准测试饱和度审查
     description: |
       审查并退役已无法区分模型优劣的基准测试。
+    source_hash: sha256-c269fd8c93a89e9d
   BC-5230.30:
     name: 能力评估
     description: |
@@ -73,26 +84,32 @@ entries:
     out_of_scope:
       - 危险能力评估（由 AI 安全与对齐管理负责）
       - 效率与成本计量（由效率基准测试负责）
+    source_hash: sha256-d01f62fed1b9dfa3
   BC-5230.30.10:
     name: 推理与知识评估
     description: |
       评估事实性知识、推理及问题解决能力。
+    source_hash: sha256-52db2a46c983f4e2
   BC-5230.30.20:
     name: 编程能力评估
     description: |
       评估代码生成、代码理解及软件任务完成能力。
+    source_hash: sha256-832fe2a18f31468b
   BC-5230.30.30:
     name: 多语言能力评估
     description: |
       评估模型在不同语言及语言区域中的能力。
+    source_hash: sha256-7b74ae941d7535e1
   BC-5230.30.40:
     name: 多模态能力评估
     description: |
       评估模型对图像、音频及视频的理解与生成能力。
+    source_hash: sha256-30f212528b845121
   BC-5230.30.50:
     name: 智能体任务评估
     description: |
       评估借助工具和环境完成多步骤任务的能力。
+    source_hash: sha256-9f4c5c2739f16bb4
   BC-5230.40:
     name: 人工与专家评估
     description: |
@@ -103,18 +120,22 @@ entries:
       - 评估员校准
     out_of_scope:
       - 训练标注与偏好数据的产出（由 AI 训练数据管理负责）
+    source_hash: sha256-760ddda3e51969da
   BC-5230.40.10:
     name: 人类偏好研究
     description: |
       由人工对模型输出进行盲评比较研究。
+    source_hash: sha256-a081ff2e19ff8f8a
   BC-5230.40.20:
     name: 领域专家评分
     description: |
       由合格专家对专业领域中的输出进行评分。
+    source_hash: sha256-b53bba1c3151c72a
   BC-5230.40.30:
     name: 评估员校准
     description: |
       校准人工评估员，确保其一致性与可靠性。
+    source_hash: sha256-f0d8be7f0926e925
   BC-5230.50:
     name: 可信度评估
     description: |
@@ -127,22 +148,27 @@ entries:
     out_of_scope:
       - 对抗攻击测试（由 AI 模型安全防护管理负责）
       - 针对严重危害的红队测试（由 AI 安全与对齐管理负责）
+    source_hash: sha256-872b7b09f0bdb0df
   BC-5230.50.10:
     name: 稳健性评估
     description: |
       衡量在扰动及分布偏移下的性能稳定性。
+    source_hash: sha256-c3b1eda4ab42ee5a
   BC-5230.50.20:
     name: 偏见与公平性评估
     description: |
       衡量不当偏见以及不同群体之间的表现差异。
+    source_hash: sha256-4de632d31c82d478
   BC-5230.50.30:
     name: 事实性评估
     description: |
       衡量事实准确性及无依据陈述的比率。
+    source_hash: sha256-5bb5a196feb72390
   BC-5230.50.40:
     name: 不确定性校准评估
     description: |
       衡量模型所表达的置信度与实际正确性的吻合程度。
+    source_hash: sha256-aaf90d02f0631bf4
   BC-5230.60:
     name: 效率基准测试
     description: |
@@ -154,18 +180,22 @@ entries:
     out_of_scope:
       - 生产环境服务水平监控（由 AI 模型推理运营管理负责）
       - 数据中心能源报告（由 AI 算力基础设施管理负责）
+    source_hash: sha256-ca7ee87a7f19b316
   BC-5230.60.10:
     name: 推理效率基准测试
     description: |
       对候选模型的延迟、吞吐量及单任务成本进行基准测试。
+    source_hash: sha256-e2fc990b76c774eb
   BC-5230.60.20:
     name: 训练效率基准测试
     description: |
       对达到目标质量所需的算力及时间进行基准测试。
+    source_hash: sha256-f43a11509dac1db7
   BC-5230.60.30:
     name: 模型能耗足迹计量
     description: |
       估算训练和服务每个模型所消耗的能源。
+    source_hash: sha256-ba578cd44c2120a4
   BC-5230.70:
     name: 评估结果管理
     description: |
@@ -176,15 +206,22 @@ entries:
       - 模型比较报告
     out_of_scope:
       - 公开的模型卡及系统卡（由 AI 监管合规与透明度管理负责）
+    source_hash: sha256-177b27f1f3973252
   BC-5230.70.10:
     name: 评估框架管理
     description: |
       维护可大规模一致运行评估的评估框架。
+    source_hash: sha256-7d5c9800111bf695
   BC-5230.70.20:
     name: 评估结果注册库
     description: |
       按模型、基准测试及配置对评估结果进行版本化记录。
+    source_hash: sha256-4267e2a186d69378
   BC-5230.70.30:
     name: 模型比较报告
     description: |
       为发布及投资决策提供候选模型的比较报告。
+    source_hash: sha256-87758d081388538f
+metadata:
+  translator: claude-ai
+  date: "2026-12-04"
