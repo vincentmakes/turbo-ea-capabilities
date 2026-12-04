@@ -1,0 +1,186 @@
+locale: pt
+source: L1-token-issuance-lifecycle-management.yaml
+entries:
+  BC-5880:
+    name: Gestão da emissão e ciclo de vida de tokens
+    description: |
+      Conceção, lançamento e acompanhamento de tokens emitidos pela empresa ou para clientes emitentes, incluindo ativos do mundo real tokenizados ao nível da emissão: economia do token, documentos de oferta, distribuição primária, controlos da oferta em circulação e eventos do ciclo de vida dos detentores.
+  BC-5880.10:
+    name: Conceção e economia de tokens
+    description: |
+      Definição dos direitos, da oferta e da alocação de um token antes da emissão.
+    in_scope:
+      - Direitos dos detentores
+      - Calendário da oferta
+      - Aquisição progressiva de direitos e alocação
+      - Parecer de classificação do lado do emitente
+    out_of_scope:
+      - Classificação de tokens de terceiros para listagem (Gestão de listagem de ativos digitais)
+      - Engenharia de contratos inteligentes (Gestão de engenharia de produto de software)
+  BC-5880.10.10:
+    name: Definição dos direitos do token
+    description: |
+      Direitos e obrigações associados à detenção do token.
+  BC-5880.10.20:
+    name: Conceção da oferta de tokens
+    description: |
+      Oferta inicial, calendário de emissão e limites máximos.
+  BC-5880.10.30:
+    name: Calendário de aquisição progressiva e alocação
+    description: |
+      Alocação de tokens às partes interessadas e respetivas condições de aquisição progressiva de direitos.
+  BC-5880.10.40:
+    name: Classificação do token pelo emitente
+    description: |
+      Classificação jurídica, pelo emitente, do seu próprio token.
+  BC-5880.20:
+    name: Documentação da oferta
+    description: |
+      Preparação, notificação e manutenção de livros brancos e comunicações relativas à oferta.
+    in_scope:
+      - Redação do livro branco
+      - Notificação às autoridades
+      - Revisão das comunicações relativas à oferta
+      - Atualizações do livro branco
+    out_of_scope:
+      - Análise de livros brancos de terceiros (Gestão de listagem de ativos digitais)
+      - Marketing geral (Gestão de marketing)
+  BC-5880.20.10:
+    name: Redação do livro branco
+    description: |
+      Elaboração do livro branco do token com as divulgações obrigatórias.
+  BC-5880.20.20:
+    name: Notificação do livro branco
+    description: |
+      Notificação ou aprovação do livro branco junto das autoridades competentes.
+  BC-5880.20.30:
+    name: Revisão das comunicações relativas à oferta
+    description: |
+      Revisão das comunicações de marketing relativas à oferta.
+  BC-5880.20.40:
+    name: Manutenção do livro branco
+    description: |
+      Atualizações do livro branco após alterações significativas.
+  BC-5880.30:
+    name: Distribuição primária de tokens
+    description: |
+      Oferta, colocação e alocação dos tokens recém-emitidos aos seus primeiros detentores.
+    in_scope:
+      - Ofertas públicas e vendas
+      - Colocação
+      - Salvaguarda dos fundos de subscrição
+      - Registos de alocação
+      - Pedidos de admissão à negociação
+    out_of_scope:
+      - Emissão de dívida da empresa (Gestão de tesouraria)
+      - Decisões de admissão pela plataforma de negociação (Gestão de listagem de ativos digitais)
+  BC-5880.30.10:
+    name: Administração da venda de tokens
+    description: |
+      Administração de ofertas públicas e vendas de tokens.
+  BC-5880.30.20:
+    name: Colocação de tokens
+    description: |
+      Colocação de tokens junto de investidores através de intermediários.
+  BC-5880.30.30:
+    name: Salvaguarda dos fundos de subscrição
+    description: |
+      Salvaguarda dos fundos recebidos antes da conclusão da oferta.
+  BC-5880.30.40:
+    name: Registos de alocação e distribuição
+    description: |
+      Registos dos tokens alocados e entregues a cada detentor.
+  BC-5880.30.50:
+    name: Pedido de admissão à negociação
+    description: |
+      Pedidos de admissão do token à negociação em plataformas de negociação.
+  BC-5880.40:
+    name: Controlo da oferta de tokens
+    description: |
+      Governação da capacidade do emitente para criar, destruir, pausar ou reservar tokens.
+    in_scope:
+      - Poder de cunhagem e queima
+      - Limites máximos da oferta
+      - Governação das capacidades de pausa e congelamento
+      - Reserva de tokens do emitente
+    out_of_scope:
+      - Cunhagem contra moeda fiduciária para stablecoins (Gestão de reservas e resgate de stablecoins)
+      - Segurança das funções privilegiadas dos contratos (Gestão de risco de protocolos e contratos inteligentes)
+      - Congelamento para efeitos de aplicação da lei (Gestão de crime financeiro em ativos digitais)
+  BC-5880.40.10:
+    name: Poder de cunhagem e queima
+    description: |
+      Regras sobre quem pode criar e destruir tokens e quando.
+  BC-5880.40.20:
+    name: Cumprimento dos limites máximos da oferta
+    description: |
+      Garantia de que a oferta em circulação se mantém dentro dos limites definidos.
+  BC-5880.40.30:
+    name: Governação da pausa de tokens
+    description: |
+      Critérios e aprovações para pausar as transferências de tokens.
+  BC-5880.40.40:
+    name: Reserva de tokens do emitente
+    description: |
+      Gestão dos tokens retidos pelo emitente.
+  BC-5880.50:
+    name: Ciclo de vida dos detentores de tokens
+    description: |
+      Eventos e obrigações devidos aos detentores de tokens após a emissão.
+    in_scope:
+      - Registo de detentores
+      - Distribuições aos detentores
+      - Restrições à transferência
+      - Vencimento e resgate de instrumentos tokenizados
+      - Comunicações aos detentores
+    out_of_scope:
+      - Serviços pós-negociação de valores mobiliários tokenizados prestados por custodiantes (Gestão de operações dos mercados de capitais)
+      - Serviços do custodiante sobre direitos dos clientes (Gestão de custódia de ativos digitais)
+  BC-5880.50.10:
+    name: Registo de detentores de tokens
+    description: |
+      Registo dos detentores, quando exigido pela natureza jurídica do token.
+  BC-5880.50.20:
+    name: Eventos de distribuição aos detentores
+    description: |
+      Pagamento de rendimentos ou outras distribuições aos detentores.
+  BC-5880.50.30:
+    name: Regras de restrição à transferência
+    description: |
+      Restrições de elegibilidade e de transferência incorporadas no token.
+  BC-5880.50.40:
+    name: Vencimento e resgate de tokens
+    description: |
+      Resgate de tokens no vencimento ou a pedido do detentor.
+  BC-5880.50.50:
+    name: Comunicações aos detentores
+    description: |
+      Avisos e relatórios aos detentores de tokens.
+  BC-5880.60:
+    name: Estruturação de ativos tokenizados
+    description: |
+      Estruturação de tokens que representam ativos do mundo real, para que o token reflita de forma fiável o ativo subjacente.
+    in_scope:
+      - Ligação entre o token e o ativo subjacente
+      - Estrutura jurídica da tokenização
+      - Verificação off-chain dos ativos
+      - Registo de instrumentos tokenizados
+    out_of_scope:
+      - Gestão dos imóveis, fundos ou valores mobiliários subjacentes (L1 dos respetivos setores)
+      - Stablecoins (Gestão de reservas e resgate de stablecoins)
+  BC-5880.60.10:
+    name: Ligação ao ativo subjacente
+    description: |
+      Mecanismos que associam cada token ao respetivo ativo subjacente.
+  BC-5880.60.20:
+    name: Estrutura jurídica da tokenização
+    description: |
+      Veículo jurídico e documentação que conferem aos tokens o seu direito.
+  BC-5880.60.30:
+    name: Verificação off-chain dos ativos
+    description: |
+      Verificação independente da existência dos ativos subjacentes.
+  BC-5880.60.40:
+    name: Registo de instrumentos tokenizados
+    description: |
+      Registo e identificação de instrumentos tokenizados.

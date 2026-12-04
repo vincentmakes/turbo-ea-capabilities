@@ -1,0 +1,168 @@
+locale: pt
+source: L1-protocol-smart-contract-risk-management.yaml
+entries:
+  BC-5910:
+    name: Gestão de risco de protocolos e contratos inteligentes
+    description: |
+      Identificação, avaliação e controlo dos riscos próprios da tecnologia de registo distribuído: risco de protocolo e de consenso, defeitos de contratos inteligentes, risco de funções privilegiadas e de atualizações, risco de pontes e de oráculos, exposição a protocolos externos e resposta a explorações on-chain.
+  BC-5910.10:
+    name: Avaliação de risco de protocolos
+    description: |
+      Avaliação da segurança e da resiliência das redes que a empresa utiliza.
+    in_scope:
+      - Segurança do consenso
+      - Concentração de validadores e de poder de computação
+      - Classificação da maturidade dos protocolos
+      - Registo de riscos de protocolos
+    out_of_scope:
+      - Integridade do mercado de tokens (Gestão de listagem de ativos digitais)
+      - Quadro de risco da empresa (Gestão de risco empresarial)
+  BC-5910.10.10:
+    name: Avaliação da segurança do consenso
+    description: |
+      Avaliação do custo e da probabilidade de ataques ao consenso.
+  BC-5910.10.20:
+    name: Análise da concentração da rede
+    description: |
+      Análise da concentração de validadores, de mineração ou de software cliente.
+  BC-5910.10.30:
+    name: Classificação da maturidade dos protocolos
+    description: |
+      Classificação da maturidade, da governação e do historial de incidentes dos protocolos.
+  BC-5910.10.40:
+    name: Registo de riscos de protocolos
+    description: |
+      Registo dos riscos de protocolos e respetivos tratamentos.
+  BC-5910.20:
+    name: Garantia de contratos inteligentes
+    description: |
+      Garantia de que os contratos inteligentes que a empresa implementa ou de que depende são seguros e se comportam como previsto.
+    in_scope:
+      - Normas de segurança de contratos
+      - Auditorias independentes
+      - Verificação formal
+      - Programas de recompensa por vulnerabilidades
+      - Acompanhamento de certificações
+    out_of_scope:
+      - Desenvolvimento de contratos (Gestão de engenharia de produto de software)
+      - Segurança aplicacional de sistemas off-chain (Gestão de cibersegurança)
+  BC-5910.20.10:
+    name: Normas de segurança de contratos
+    description: |
+      Requisitos de segurança aplicados aos contratos inteligentes.
+  BC-5910.20.20:
+    name: Auditoria independente de contratos
+    description: |
+      Auditorias de segurança por terceiros antes e depois da implementação.
+  BC-5910.20.30:
+    name: Verificação formal
+    description: |
+      Verificação matemática de propriedades críticas dos contratos.
+  BC-5910.20.40:
+    name: Programa de recompensa por vulnerabilidades
+    description: |
+      Recompensas pela divulgação responsável de vulnerabilidades de contratos.
+  BC-5910.20.50:
+    name: Acompanhamento da certificação de contratos
+    description: |
+      Acompanhamento dos níveis de certificação de segurança alcançados pelos contratos.
+  BC-5910.30:
+    name: Atualização de contratos e acesso privilegiado
+    description: |
+      Controlo de quem pode alterar contratos implementados ou exercer funções privilegiadas.
+    in_scope:
+      - Política de atualizabilidade
+      - Governação das funções privilegiadas
+      - Bloqueios temporais
+      - Aprovação da implementação
+    out_of_scope:
+      - Decisões de negócio de cunhagem, queima ou pausa (Gestão da emissão e ciclo de vida de tokens)
+      - Quóruns de assinatura de custódia (Gestão de custódia de ativos digitais)
+  BC-5910.30.10:
+    name: Política de atualizabilidade
+    description: |
+      Política sobre se e como os contratos implementados podem ser atualizados.
+  BC-5910.30.20:
+    name: Governação das funções privilegiadas
+    description: |
+      Atribuição e controlo multipartido das funções administrativas dos contratos.
+  BC-5910.30.30:
+    name: Controlos de bloqueio temporal de atualizações
+    description: |
+      Atrasos obrigatórios e aviso prévio antes de as alterações aos contratos produzirem efeitos.
+  BC-5910.30.40:
+    name: Aprovação da implementação de contratos
+    description: |
+      Ponto de aprovação antes de os contratos serem implementados em redes de produção.
+  BC-5910.40:
+    name: Risco de pontes e de oráculos
+    description: |
+      Avaliação e limitação das dependências de pontes entre cadeias e de fluxos de dados externos.
+    in_scope:
+      - Avaliação da segurança de pontes
+      - Avaliação da dependência de oráculos
+      - Limites de exposição entre cadeias
+    out_of_scope:
+      - Transferências operacionais entre cadeias (Gestão de transferência e liquidação de ativos digitais)
+  BC-5910.40.10:
+    name: Avaliação da segurança de pontes
+    description: |
+      Avaliação da conceção, da custódia e da segurança dos validadores das pontes.
+  BC-5910.40.20:
+    name: Avaliação da dependência de oráculos
+    description: |
+      Avaliação da dependência de fluxos externos de preços e de dados.
+  BC-5910.40.30:
+    name: Limites de exposição entre cadeias
+    description: |
+      Limites aos ativos detidos em pontes ou delas dependentes.
+  BC-5910.50:
+    name: Exposição a protocolos externos
+    description: |
+      Controlo da exposição que surge quando ativos da empresa ou de clientes interagem com protocolos de terceiros.
+    in_scope:
+      - Diligência devida de protocolos externos
+      - Limites de exposição a protocolos
+      - Análise do lastro de ativos encapsulados
+    out_of_scope:
+      - Exposição de crédito a contrapartes jurídicas (Gestão de margem e empréstimo de ativos digitais)
+  BC-5910.50.10:
+    name: Diligência devida de protocolos externos
+    description: |
+      Diligência devida sobre protocolos de terceiros antes da sua utilização.
+  BC-5910.50.20:
+    name: Limites de exposição a protocolos
+    description: |
+      Limites aos ativos aplicados em protocolos de terceiros.
+  BC-5910.50.30:
+    name: Análise do lastro de ativos encapsulados
+    description: |
+      Análise do lastro dos ativos encapsulados e transferidos por pontes que são detidos.
+  BC-5910.60:
+    name: Resposta a explorações on-chain
+    description: |
+      Deteção, contenção e recuperação de explorações de contratos ou protocolos de que a empresa depende.
+    in_scope:
+      - Monitorização da atividade dos contratos
+      - Contenção de explorações
+      - Recuperação de fundos explorados
+      - Revisão pós-exploração
+    out_of_scope:
+      - Resposta empresarial a incidentes cibernéticos (Gestão de cibersegurança)
+      - Rastreamento de fundos para investigações (Gestão de crime financeiro em ativos digitais)
+  BC-5910.60.10:
+    name: Monitorização da atividade dos contratos
+    description: |
+      Monitorização em tempo real dos contratos para detetar atividade anómala.
+  BC-5910.60.20:
+    name: Contenção de explorações
+    description: |
+      Pausa, limitação ou isolamento dos contratos e ativos afetados.
+  BC-5910.60.30:
+    name: Recuperação de fundos explorados
+    description: |
+      Coordenação para recuperar ou congelar os fundos explorados.
+  BC-5910.60.40:
+    name: Revisão pós-exploração
+    description: |
+      Análise de causas profundas e correção após uma exploração.

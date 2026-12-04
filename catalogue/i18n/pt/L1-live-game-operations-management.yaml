@@ -1,0 +1,234 @@
+locale: pt
+source: L1-live-game-operations-management.yaml
+entries:
+  BC-5650:
+    name: Gestão de operações de jogos ao vivo
+    description: |
+      Planeamento e operação de um jogo após o lançamento como serviço ao
+      vivo: roteiro de conteúdos, eventos no jogo, afinação do equilíbrio,
+      configuração ao vivo, análise ao vivo, coordenação de incidentes com
+      impacto nos jogadores e mensagens aos jogadores dentro do jogo.
+  BC-5650.10:
+    name: Gestão do roteiro de conteúdos ao vivo
+    description: |
+      Planeamento do fluxo pós-lançamento de temporadas, eventos e
+      lançamentos de conteúdos que mantêm um jogo ao vivo renovado.
+    in_scope:
+      - Calendário de temporadas e conteúdos
+      - Planeamento de eventos no jogo
+      - Calendarização de lançamentos de conteúdos
+      - Priorização do roteiro ao vivo
+    out_of_scope:
+      - Planeamento da produção pré-lançamento (Gestão de pré-produção de jogos, BC-5610.10)
+      - Planeamento de franquias (Estratégia de portefólio e franquias de jogos, BC-5600.20)
+  BC-5650.10.10:
+    name: Calendário de temporadas e conteúdos
+    description: |
+      Calendário de temporadas, atualizações e momentos de conteúdo ao longo
+      do ano de operação ao vivo.
+  BC-5650.10.20:
+    name: Planeamento de eventos no jogo
+    description: |
+      Planeamento de eventos por tempo limitado, colaborações e celebrações.
+  BC-5650.10.30:
+    name: Calendarização de lançamentos de conteúdos
+    description: |
+      Calendarização dos lançamentos de novos conteúdos em função dos prazos
+      de produção e de certificação.
+  BC-5650.10.40:
+    name: Priorização do roteiro ao vivo
+    description: |
+      Priorização de conteúdos e funcionalidades ao vivo com base em
+      evidências dos jogadores e comerciais.
+  BC-5650.20:
+    name: Operações de eventos no jogo
+    description: |
+      Operação de eventos e modos por tempo limitado depois de entrarem em
+      funcionamento.
+    in_scope:
+      - Configuração de eventos
+      - Recompensas de eventos
+      - Modos por tempo limitado
+      - Revisão do desempenho dos eventos
+    out_of_scope:
+      - Torneios de esports (Operações de ligas e torneios, BC-5690.20)
+      - Eventos presenciais para fãs (Gestão de eventos e operações de grupo, BC-4110)
+  BC-5650.20.10:
+    name: Configuração de eventos
+    description: |
+      Configuração das regras, horários e conteúdos dos eventos no jogo ao
+      vivo.
+  BC-5650.20.20:
+    name: Gestão de recompensas de eventos
+    description: |
+      Definição e atribuição de recompensas de eventos e acompanhamento da
+      sua conclusão.
+  BC-5650.20.30:
+    name: Gestão de modos por tempo limitado
+    description: |
+      Introdução e retirada de modos de jogo temporários.
+  BC-5650.20.40:
+    name: Revisão do desempenho dos eventos
+    description: |
+      Revisão da participação e dos resultados após cada evento.
+  BC-5650.30:
+    name: Equilíbrio e afinação do jogo
+    description: |
+      Ajuste contínuo do equilíbrio da jogabilidade após o lançamento para
+      manter o jogo justo e cativante.
+    in_scope:
+      - Monitorização do equilíbrio
+      - Alterações de equilíbrio
+      - Afinação da dificuldade e da progressão
+      - Avaliação do meta competitivo
+    out_of_scope:
+      - Equilíbrio pré-lançamento (Gestão do design de jogo, BC-5610.20)
+      - Equilíbrio da economia (Gestão do equilíbrio da economia virtual, BC-5660.70)
+      - Regulamentos de esports (Regras competitivas e arbitragem, BC-5690.50)
+  BC-5650.30.10:
+    name: Monitorização do equilíbrio da jogabilidade
+    description: |
+      Monitorização de taxas de vitória, utilização e dados de resultados
+      para detetar problemas de equilíbrio.
+  BC-5650.30.20:
+    name: Gestão de alterações de equilíbrio
+    description: |
+      Decisão, teste e comunicação de alterações de equilíbrio.
+  BC-5650.30.30:
+    name: Afinação da dificuldade e da progressão
+    description: |
+      Ajuste das curvas de dificuldade e do ritmo de progressão.
+  BC-5650.30.40:
+    name: Avaliação do meta competitivo
+    description: |
+      Avaliação das estratégias dominantes e do seu efeito no jogo
+      competitivo.
+  BC-5650.40:
+    name: Gestão da configuração ao vivo
+    description: |
+      Controlo dos parâmetros e conteúdos do lado do servidor que alteram o
+      jogo ao vivo sem um lançamento do cliente.
+    in_scope:
+      - Parâmetros ao vivo
+      - Correções urgentes do lado do servidor
+      - Reversão de configurações
+    out_of_scope:
+      - Patches do cliente (Lançamento de atualizações e patches de títulos, BC-5620.70)
+      - Feature flags de SaaS (Gestão de lançamento e implementação de software, BC-4210)
+  BC-5650.40.10:
+    name: Gestão de parâmetros ao vivo
+    description: |
+      Controlo de alterações dos parâmetros de jogabilidade, loja e eventos
+      do lado do servidor.
+  BC-5650.40.20:
+    name: Gestão de correções urgentes do lado do servidor
+    description: |
+      Correções urgentes do lado do servidor para problemas de jogabilidade
+      ou de conteúdo.
+  BC-5650.40.30:
+    name: Gestão da reversão de configurações
+    description: |
+      Reversão de alterações ao vivo que causam problemas com impacto nos
+      jogadores.
+  BC-5650.50:
+    name: Análise de jogos ao vivo
+    description: |
+      Medição do envolvimento, da retenção e do comportamento dos jogadores
+      no jogo ao vivo para fundamentar as decisões de operação.
+    in_scope:
+      - Métricas de envolvimento e retenção
+      - Segmentação de jogadores
+      - Desempenho dos conteúdos ao vivo
+      - Experiências ao vivo
+      - Previsão do abandono
+    out_of_scope:
+      - Recolha de eventos de jogo (Serviços de dados e gravações de jogadores, BC-5640.60)
+      - Telemetria de produtos SaaS (Gestão de telemetria e experimentação de produto, BC-4280)
+      - Resultados do título (Gestão do desempenho financeiro do título, BC-5600.70)
+  BC-5650.50.10:
+    name: Métricas de envolvimento e retenção
+    description: |
+      Medidas diárias, semanais e por coorte da atividade e retenção dos
+      jogadores.
+  BC-5650.50.20:
+    name: Análise de segmentação de jogadores
+    description: |
+      Segmentação dos jogadores por comportamento, gastos e fase do ciclo de
+      vida.
+  BC-5650.50.30:
+    name: Análise do desempenho dos conteúdos ao vivo
+    description: |
+      Análise do desempenho dos novos conteúdos, eventos e modos junto dos
+      jogadores.
+  BC-5650.50.40:
+    name: Gestão de experiências ao vivo
+    description: |
+      Experiências controladas sobre funcionalidades e parâmetros do jogo ao
+      vivo.
+  BC-5650.50.50:
+    name: Previsão do abandono de jogadores
+    description: |
+      Previsão dos jogadores em risco de abandono para fundamentar ações de
+      retenção.
+  BC-5650.60:
+    name: Coordenação de incidentes do serviço ao vivo
+    description: |
+      Coordenação dirigida aos jogadores quando interrupções ou defeitos
+      perturbam o jogo ao vivo.
+    in_scope:
+      - Avaliação do impacto nos jogadores
+      - Comunicação do estado do serviço
+      - Compensação aos jogadores
+      - Revisões de aprendizagem com incidentes
+    out_of_scope:
+      - Resposta técnica a incidentes e análises pós-incidente (Gestão de operações da plataforma SaaS, BC-4220)
+      - Gestão de crises empresariais (Gestão da continuidade de negócio, BC-160)
+  BC-5650.60.10:
+    name: Avaliação do impacto nos jogadores
+    description: |
+      Avaliação de quantos jogadores e de que compras ou progresso são
+      afetados por um incidente.
+  BC-5650.60.20:
+    name: Comunicação do estado do serviço
+    description: |
+      Atualizações atempadas do estado do serviço aos jogadores durante as
+      perturbações.
+  BC-5650.60.30:
+    name: Gestão de compensações por incidentes
+    description: |
+      Decisão e atribuição de compensações aos jogadores afetados.
+  BC-5650.60.40:
+    name: Revisão de aprendizagem com incidentes
+    description: |
+      Revisão do impacto nos jogadores após incidentes para evitar a sua
+      repetição.
+  BC-5650.70:
+    name: Mensagens aos jogadores no jogo
+    description: |
+      Comunicação com os jogadores dentro do cliente de jogo que os mantém
+      informados sem os sobrecarregar nem pressionar.
+    in_scope:
+      - Anúncios no jogo
+      - Mensagens segmentadas
+      - Governação da frequência de mensagens
+      - Inquéritos no jogo
+    out_of_scope:
+      - Comunicações fora do jogo (Gestão de comunicações com jogadores, BC-5670.30)
+      - Campanhas de marketing (Gestão de marketing, BC-400)
+  BC-5650.70.10:
+    name: Gestão de anúncios no jogo
+    description: |
+      Anúncios, painéis de notícias e avisos apresentados no cliente de jogo.
+  BC-5650.70.20:
+    name: Mensagens segmentadas aos jogadores
+    description: |
+      Mensagens dirigidas a segmentos de jogadores e a fases do ciclo de
+      vida.
+  BC-5650.70.30:
+    name: Governação da frequência de mensagens
+    description: |
+      Limites que impedem mensagens no jogo excessivas ou manipuladoras.
+  BC-5650.70.40:
+    name: Gestão de inquéritos no jogo
+    description: |
+      Inquéritos apresentados aos jogadores dentro do jogo.
