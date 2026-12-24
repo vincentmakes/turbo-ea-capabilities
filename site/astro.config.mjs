@@ -7,7 +7,7 @@ import { join } from "node:path";
 const REPO_ROOT = fileURLToPath(new URL("..", import.meta.url));
 
 export default defineConfig({
-  site: "https://business-capabilities.turbo-ea.org",
+  site: "https://catalog.turbo-ea.org",
   integrations: [react()],
   outDir: join(REPO_ROOT, "dist", "site"),
   // Copy the static JSON API artefacts emitted by `npm run build:api`

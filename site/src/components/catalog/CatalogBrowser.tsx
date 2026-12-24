@@ -9,6 +9,7 @@ import {
   type ValueStreamStage,
 } from "./types";
 import { compareIds, download, splitIndustry, toCsv } from "./exporters";
+import { capabilityUrl, processUrl } from "../../data/urls";
 
 interface Props {
   kind: CatalogKind;
@@ -1025,7 +1026,7 @@ function DetailModal({
                 <div class="meta-key">Realizes capabilities</div>
                 <div class="meta-val tag-list">
                   {node.realizes_capability_ids.map((cid) => (
-                    <a key={cid} class="cap-industry" href={`/capability/${cid}`}>{cid}</a>
+                    <a key={cid} class="cap-industry" href={capabilityUrl(cid)}>{cid}</a>
                   ))}
                 </div>
               </div>
@@ -1035,7 +1036,7 @@ function DetailModal({
                 <div class="meta-key">Capabilities</div>
                 <div class="meta-val tag-list">
                   {node.capability_ids.map((cid) => (
-                    <a key={cid} class="cap-industry" href={`/capability/${cid}`}>{cid}</a>
+                    <a key={cid} class="cap-industry" href={capabilityUrl(cid)}>{cid}</a>
                   ))}
                 </div>
               </div>
@@ -1045,7 +1046,7 @@ function DetailModal({
                 <div class="meta-key">Processes</div>
                 <div class="meta-val tag-list">
                   {node.process_ids.map((pid) => (
-                    <a key={pid} class="cap-industry" href={`/business-process/${pid}`}>{pid}</a>
+                    <a key={pid} class="cap-industry" href={processUrl(pid)}>{pid}</a>
                   ))}
                 </div>
               </div>

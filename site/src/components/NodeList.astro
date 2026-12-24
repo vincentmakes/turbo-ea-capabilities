@@ -1,0 +1,35 @@
+---
+// SPDX-License-Identifier: MIT
+/** Linked list of catalogue nodes with their descriptions, for detail pages. */
+interface ListedNode {
+  id: string;
+  name: string;
+  level: number;
+  description?: string;
+  deprecated?: boolean;
+}
+
+interface Props {
+  heading: string;
+  nodes: ListedNode[];
+  hrefFor: (id: string) => string;
+}
+const { heading, nodes, hrefFor } = Astro.props;
+---
+
+<section>
+  <div class="section-header">
+    <h2>{heading}</h2>
+  </div>
+  <div class="cap-list">
+    {nodes.map((n) => (
+      <a class="cap-list-row" href={hrefFor(n.id)}>
+        <span class="cap-id">{n.id}</span>
+        <span class="cap-name">{n.name}</span>
+        <span class="cap-level">L{n.level}</span>
+        {n.deprecated && <span class="cap-deprecated-badge">Deprecated</span>}
+        {n.description && <span class="cap-desc">{n.description}</span>}
+      </a>
+    ))}
+  </div>
+</section>

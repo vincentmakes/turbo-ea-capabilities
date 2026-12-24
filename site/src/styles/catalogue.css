@@ -1177,7 +1177,40 @@
   margin-left: var(--space-xs);
 }
 
+.cap-desc {
+  flex-basis: 100%;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
 /* Detail page */
+.detail-position {
+  margin-top: var(--space-sm);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-muted);
+}
+
+.inherited-note {
+  margin-bottom: var(--space-sm);
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.detail-position a,
+.inherited-note a {
+  color: var(--color-accent);
+}
+
+.scope-list {
+  padding-left: 18px;
+}
+
+.detail-card ~ section {
+  margin-top: var(--space-lg);
+}
+
 .detail-breadcrumb {
   display: flex;
   flex-wrap: wrap;
@@ -1228,6 +1261,7 @@
 .detail-meta-grid .meta-val {
   font-size: 14px;
   color: var(--color-text);
+  overflow-wrap: anywhere;
 }
 
 .tag-list {

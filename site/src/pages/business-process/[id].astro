@@ -1,7 +1,17 @@
 ---
 // SPDX-License-Identifier: MIT
 import Base from "../../layouts/Base.astro";
-import { bpFlat, getBpById, getBpAncestors, getStageById, getById } from "../../data/load.ts";
+import NodeList from "../../components/NodeList.astro";
+import {
+  bpFlat,
+  getBpById,
+  getBpAncestors,
+  getBpChildren,
+  getStageById,
+  getById,
+} from "../../data/load.ts";
+import { breadcrumbJsonLd } from "../../data/seo.ts";
+import { PROCESSES_URL, capabilityUrl, processUrl, valueStreamUrl } from "../../data/urls.ts";
 
 export function getStaticPaths() {
   return bpFlat.map((b) => ({
@@ -19,7 +29,9 @@ if (!node) {
   throw new Error(`Business process ${id} not found at build time`);
 }
 const ancestors = getBpAncestors(id);
-const directChildren = bpFlat.filter((b) => b.parent_id === id);
+const directChildren = getBpChildren(id);
+const parent = ancestors.at(-1);
+const siblings = parent ? getBpChildren(parent.id).filter((b) => b.id !== id) : [];
 const successor = node.successor_id ? getBpById(node.successor_id) : null;
 const githubUrl = `https://github.com/vincentmakes/turbo-ea-capabilities/tree/main/catalogue/processes`;
 
@@ -30,19 +42,28 @@ const realizesCaps = (node.realizes_capability_ids ?? [])
 const realizedInStages = (node.realized_in_value_streams ?? [])
   .map((sid) => getStageById(sid))
   .filter((x): x is NonNullable<ReturnType<typeof getStageById>> => Boolean(x));
+
+const jsonLd = breadcrumbJsonLd(
+  [
+    { name: "Processes", path: PROCESSES_URL },
+    ...[...ancestors, node].map((b) => ({ name: b.name, path: processUrl(b.id) })),
+  ],
+  Astro.site!
+);
 ---
 
 <Base
   title={`${node.id} · ${node.name}`}
   description={node.description ?? `Business Process ${node.id} - ${node.name}.`}
+  jsonLd={jsonLd}
 >
   <main class="main">
     <nav class="detail-breadcrumb">
-      <a href="/business-processes">Processes</a>
+      <a href={PROCESSES_URL}>Processes</a>
       {ancestors.map((a) => (
         <>
           <span class="sep">/</span>
-          <a href={`/business-process/${a.id}`}>{a.name}</a>
+          <a href={processUrl(a.id)}>{a.name}</a>
         </>
       ))}
       <span class="sep">/</span>
@@ -62,7 +83,7 @@ const realizedInStages = (node.realized_in_value_streams ?? [])
           <strong>Deprecated.</strong> {node.deprecation_reason}
           {successor && (
             <>
-              {" "}Successor: <a href={`/business-process/${successor.id}`}>{successor.id} {successor.name}</a>.
+              {" "}Successor: <a href={processUrl(successor.id)}>{successor.id} {successor.name}</a>.
             </>
           )}
         </div>
@@ -125,7 +146,7 @@ const realizedInStages = (node.realized_in_value_streams ?? [])
         </div>
         <div class="cap-list">
           {directChildren.map((c) => (
-            <a class="cap-list-row" href={`/business-process/${c.id}`}>
+            <a class="cap-list-row" href={processUrl(c.id)}>
               <span class="cap-id">{c.id}</span>
               <span class="cap-name">{c.name}</span>
               <span class="cap-level">L{c.level}</span>
@@ -136,6 +157,16 @@ const realizedInStages = (node.realized_in_value_streams ?? [])
       </section>
     )}
 
+    {parent && <NodeList heading="Parent process" nodes={[parent]} hrefFor={processUrl} />}
+
+    {parent && siblings.length > 0 && (
+      <NodeList
+        heading={`Other processes in ${parent.name} (${siblings.length})`}
+        nodes={siblings}
+        hrefFor={processUrl}
+      />
+    )}
+
     {realizesCaps.length > 0 && (
       <section>
         <div class="section-header">
@@ -143,7 +174,7 @@ const realizedInStages = (node.realized_in_value_streams ?? [])
         </div>
         <div class="cap-list">
           {realizesCaps.map((c) => (
-            <a class="cap-list-row" href={`/capability/${c.id}`}>
+            <a class="cap-list-row" href={capabilityUrl(c.id)}>
               <span class="cap-id">{c.id}</span>
               <span class="cap-name">{c.name}</span>
               <span class="cap-level">L{c.level}</span>
@@ -161,7 +192,7 @@ const realizedInStages = (node.realized_in_value_streams ?? [])
         <ul class="cap-list">
           {realizedInStages.map(({ stream, stage }) => (
             <li class="cap-list-row">
-              <a href={`/value-streams#${stream.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>
+              <a href={valueStreamUrl(stream.name)}>
                 <span class="cap-id">{stage.id}</span>
                 <span class="cap-name">
                   <strong>{stream.name}</strong> · stage {stage.stage_order} ({stage.stage_name})

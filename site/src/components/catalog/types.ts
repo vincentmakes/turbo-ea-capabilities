@@ -4,6 +4,7 @@
  * (capabilities, business processes, value streams) flatten into the same
  * `FlatNode` shape so a single React tree component can render them.
  */
+import { CAPABILITIES_URL, PROCESSES_URL, VALUE_STREAMS_URL } from "../../data/urls";
 
 export type CatalogKind = "capability" | "process" | "value-stream";
 
@@ -78,7 +79,7 @@ function fileSlug(name: string): string {
 export const CATALOG_KINDS: Record<CatalogKind, CatalogKindConfig> = {
   capability: {
     breadcrumbLabel: "Capabilities",
-    breadcrumbHref: "/capabilities",
+    breadcrumbHref: CAPABILITIES_URL,
     exportStem: "capabilities",
     githubPathFor: (node, rootName) => {
       // Macros live in the dedicated single-file artefact. Routing logic:
@@ -96,14 +97,14 @@ export const CATALOG_KINDS: Record<CatalogKind, CatalogKindConfig> = {
   },
   process: {
     breadcrumbLabel: "Processes",
-    breadcrumbHref: "/business-processes",
+    breadcrumbHref: PROCESSES_URL,
     exportStem: "processes",
     githubPathFor: (_node, rootName) =>
       `${REPO_BLOB}/catalogue/processes/BP1-${fileSlug(rootName)}.yaml`,
   },
   "value-stream": {
     breadcrumbLabel: "Value Streams",
-    breadcrumbHref: "/value-streams",
+    breadcrumbHref: VALUE_STREAMS_URL,
     exportStem: "value-streams",
     githubPathFor: () => `${REPO_BLOB}/catalogue/_value-streams.yaml`,
   },
