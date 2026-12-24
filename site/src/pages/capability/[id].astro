@@ -52,6 +52,26 @@ const involvedStages = (stageSource.value_stream_stages ?? [])
   .map((sid) => getStageById(sid))
   .filter((x): x is NonNullable<ReturnType<typeof getStageById>> => Boolean(x));
 
+// Inherited lists are identical on every descendant of their source, so they
+// are shown compactly: one row per value stream, and only the top-most
+// processes. The source's own page carries the full lists.
+const stagesInherited = stageSource !== node;
+const processesInherited = processSource !== node;
+const streamRows = [
+  ...involvedStages
+    .reduce((rows, { stream }) => {
+      const row = rows.get(stream.id) ?? { stream, stageCount: 0 };
+      row.stageCount += 1;
+      return rows.set(stream.id, row);
+    }, new Map<string, { stream: (typeof involvedStages)[number]["stream"]; stageCount: number }>())
+    .values(),
+];
+const shownProcesses = processesInherited
+  ? realizingProcesses.filter(
+      (p) => !realizingProcesses.some((other) => p.id.startsWith(`${other.id}.`))
+    )
+  : realizingProcesses;
+
 const context = parent
   ? `Level ${node.level} capability in ${parent.name} (${parent.id})${
       topAncestor ? `, part of ${topAncestor.name} (${topAncestor.id})` : ""
@@ -219,16 +239,27 @@ const jsonLd = [
       <section>
         <div class="section-header">
           <h2>
-            Exercised in Value Streams{stageSource !== node && ` via ${stageSource.name}`} ({involvedStages.length})
+            Exercised in Value Streams{stagesInherited && ` via ${stageSource.name}`} ({stagesInherited ? streamRows.length : involvedStages.length})
           </h2>
         </div>
-        {stageSource !== node && (
+        {stagesInherited && (
           <p class="inherited-note">
-            Inherited from <a href={capabilityUrl(stageSource.id)}>{stageSource.name}</a> ({stageSource.id}).
+            Inherited from <a href={capabilityUrl(stageSource.id)}>{stageSource.name}</a> ({stageSource.id}),
+            which lists every stage.
           </p>
         )}
         <ul class="cap-list">
-          {involvedStages.map(({ stream, stage }) => (
+          {stagesInherited && streamRows.map(({ stream, stageCount }) => (
+            <li class="cap-list-row">
+              <a href={valueStreamUrl(stream.name)}>
+                <span class="cap-id">{stream.id}</span>
+                <span class="cap-name">
+                  <strong>{stream.name}</strong> · {stageCount} {stageCount === 1 ? "stage" : "stages"}
+                </span>
+              </a>
+            </li>
+          ))}
+          {!stagesInherited && involvedStages.map(({ stream, stage }) => (
             <li class="cap-list-row">
               <a href={valueStreamUrl(stream.name)}>
                 <span class="cap-id">{stage.id}</span>
@@ -247,16 +278,17 @@ const jsonLd = [
       <section>
         <div class="section-header">
           <h2>
-            Realized by Processes{processSource !== node && ` via ${processSource.name}`} ({realizingProcesses.length})
+            Realized by Processes{processesInherited && ` via ${processSource.name}`} ({shownProcesses.length})
           </h2>
         </div>
-        {processSource !== node && (
+        {processesInherited && (
           <p class="inherited-note">
-            Inherited from <a href={capabilityUrl(processSource.id)}>{processSource.name}</a> ({processSource.id}).
+            Inherited from <a href={capabilityUrl(processSource.id)}>{processSource.name}</a> ({processSource.id}),
+            which lists every process.
           </p>
         )}
         <div class="cap-list">
-          {realizingProcesses.map((p) => (
+          {shownProcesses.map((p) => (
             <a class="cap-list-row" href={processUrl(p.id)}>
               <span class="cap-id">{p.id}</span>
               <span class="cap-name">{p.name}</span>
