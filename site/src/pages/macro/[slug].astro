@@ -9,6 +9,7 @@ import {
   macros,
   valueStreams,
 } from "../../data/load.ts";
+import { CAPABILITIES_URL } from "../../data/urls.ts";
 import type { FlatCapability } from "../../../../scripts/lib/load.ts";
 
 export function getStaticPaths() {
@@ -49,7 +50,7 @@ const totalCount = subsetSource.length;
     <nav class="detail-breadcrumb">
       <a href="/">Catalog</a>
       <span class="sep">/</span>
-      <a href="/capabilities">Capabilities</a>
+      <a href={CAPABILITIES_URL}>Capabilities</a>
       <span class="sep">/</span>
       <span>{macro.name}</span>
     </nav>

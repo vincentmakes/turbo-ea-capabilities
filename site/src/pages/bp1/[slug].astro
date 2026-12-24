@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: MIT
 import Base from "../../layouts/Base.astro";
 import { bp1List, bpFlat, getBpById } from "../../data/load.ts";
+import { PROCESSES_URL, processUrl } from "../../data/urls.ts";
 
 export function getStaticPaths() {
   return bp1List().map(({ slug, root }) => ({
@@ -36,7 +37,7 @@ const root = getBpById(rootId);
 <Base title={rootName}>
   <main class="main">
     <nav class="detail-breadcrumb">
-      <a href="/business-processes">Processes</a>
+      <a href={PROCESSES_URL}>Processes</a>
       <span class="sep">/</span>
       <span>{rootName}</span>
     </nav>
@@ -55,7 +56,7 @@ const root = getBpById(rootId);
 
     <div class="cap-list" style="margin-top: 16px;">
       {subset.map((b) => (
-        <a class="cap-list-row" href={`/business-process/${b.id}`} style={`padding-left: ${(b.level - 1) * 20}px;`}>
+        <a class="cap-list-row" href={processUrl(b.id)} style={`padding-left: ${(b.level - 1) * 20}px;`}>
           <span class="cap-id">{b.id}</span>
           <span class="cap-name">{b.name}</span>
           <span class="cap-level">L{b.level}</span>

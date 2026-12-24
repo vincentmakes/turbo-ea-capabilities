@@ -3,6 +3,7 @@
 import Base from "../layouts/Base.astro";
 import HeroTessellation from "../components/HeroTessellation.astro";
 import { bpFlat, flat, macros, valueStreams, version } from "../data/load.ts";
+import { CAPABILITIES_URL, PROCESSES_URL, VALUE_STREAMS_URL } from "../data/urls.ts";
 
 const capabilityCount = version.node_count ?? flat.length;
 const processCount = version.process_count ?? bpFlat.length;
@@ -23,7 +24,7 @@ const macroCount = macros.length;
 
   <main class="main">
     <section class="catalog-tile-grid" aria-label="Reference catalogues">
-      <a class="catalog-tile" href="/capabilities">
+      <a class="catalog-tile" href={CAPABILITIES_URL}>
         <div class="catalog-tile-icon" aria-hidden="true">
           <span class="material-symbols-outlined">account_tree</span>
         </div>
@@ -49,7 +50,7 @@ const macroCount = macros.length;
         </div>
       </a>
 
-      <a class="catalog-tile" href="/business-processes">
+      <a class="catalog-tile" href={PROCESSES_URL}>
         <div class="catalog-tile-icon" aria-hidden="true">
           <span class="material-symbols-outlined">route</span>
         </div>
@@ -69,7 +70,7 @@ const macroCount = macros.length;
         </div>
       </a>
 
-      <a class="catalog-tile" href="/value-streams">
+      <a class="catalog-tile" href={VALUE_STREAMS_URL}>
         <div class="catalog-tile-icon" aria-hidden="true">
           <span class="material-symbols-outlined">label_important</span>
         </div>

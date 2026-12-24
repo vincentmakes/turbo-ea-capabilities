@@ -329,6 +329,7 @@ body {
 
 .section-header::before {
   content: "";
+  flex-shrink: 0;
   width: 4px;
   height: 28px;
   background: var(--color-accent);
@@ -386,6 +387,7 @@ body {
 
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--space-md);
   align-items: center;
 }

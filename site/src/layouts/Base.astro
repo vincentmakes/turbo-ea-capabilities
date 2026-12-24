@@ -3,6 +3,8 @@
 import "../styles/global.css";
 import "../styles/catalogue.css";
 import { valueStreams, version } from "../data/load.ts";
+import { serializeJsonLd } from "../data/seo.ts";
+import { CAPABILITIES_URL, PROCESSES_URL, VALUE_STREAMS_URL, canonicalPath } from "../data/urls.ts";
 
 const streamCount = valueStreams.length;
 
@@ -10,9 +12,14 @@ interface Props {
   title: string;
   description?: string;
   navTransparent?: boolean;
+  /** Keep the page out of search indexes (views that duplicate other pages). */
+  noindex?: boolean;
+  /** Page-specific JSON-LD, emitted next to the site-wide block. */
+  jsonLd?: object | object[];
 }
 
-const { title, description, navTransparent = false } = Astro.props;
+const { title, description, navTransparent = false, noindex = false, jsonLd = [] } = Astro.props;
+const canonicalUrl = new URL(canonicalPath(Astro.url.pathname), Astro.site).href;
 const pageTitle = title
   ? `${title} · Enterprise Architecture Reference Catalog`
   : "Enterprise Architecture Reference Catalog";
@@ -56,6 +63,9 @@ const structuredData = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={pageDescription} />
     <title>{pageTitle}</title>
+    {noindex
+      ? <meta name="robots" content="noindex, follow" />
+      : <link rel="canonical" href={canonicalUrl} />}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -71,12 +81,11 @@ const structuredData = {
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={pageDescription} />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
     <link rel="author" href="https://www.turbo-ea.org" />
-    <script
-      type="application/ld+json"
-      is:inline
-      set:html={JSON.stringify(structuredData)}
-    />
+    {[structuredData, ...[jsonLd].flat()].map((block) => (
+      <script type="application/ld+json" is:inline set:html={serializeJsonLd(block)} />
+    ))}
   </head>
   <body>
     <nav class={navClass}>
@@ -88,9 +97,9 @@ const structuredData = {
           <a href="/#about" class="nav-about">About</a>
           <div class="nav-links" id="primary-nav">
             <a href="/">Home</a>
-            <a href="/capabilities">Capabilities</a>
-            <a href="/business-processes">Processes</a>
-            <a href="/value-streams">Value Streams</a>
+            <a href={CAPABILITIES_URL}>Capabilities</a>
+            <a href={PROCESSES_URL}>Processes</a>
+            <a href={VALUE_STREAMS_URL}>Value Streams</a>
             <a href="/api/tree.json">API</a>
             <a
               href="https://github.com/vincentmakes/turbo-ea-capabilities"

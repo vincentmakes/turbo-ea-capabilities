@@ -79,6 +79,20 @@ for (const c of flat) byId.set(c.id, c);
 const bpById = new Map<string, FlatBusinessProcess>();
 for (const b of bpFlat) bpById.set(b.id, b);
 
+function groupByParent<T extends { parent_id: string | null }>(nodes: T[]): Map<string, T[]> {
+  const groups = new Map<string, T[]>();
+  for (const n of nodes) {
+    if (!n.parent_id) continue;
+    const group = groups.get(n.parent_id);
+    if (group) group.push(n);
+    else groups.set(n.parent_id, [n]);
+  }
+  return groups;
+}
+
+const childrenByParent = groupByParent(flat);
+const bpChildrenByParent = groupByParent(bpFlat);
+
 const vsById = new Map<string, ValueStream>();
 for (const s of valueStreams) vsById.set(s.id, s);
 
@@ -98,6 +112,14 @@ export function getById(id: string): FlatCapability | undefined {
 
 export function getBpById(id: string): FlatBusinessProcess | undefined {
   return bpById.get(id);
+}
+
+export function getChildren(id: string): FlatCapability[] {
+  return childrenByParent.get(id) ?? [];
+}
+
+export function getBpChildren(id: string): FlatBusinessProcess[] {
+  return bpChildrenByParent.get(id) ?? [];
 }
 
 export function getVsById(id: string): ValueStream | undefined {
@@ -169,20 +191,15 @@ export function findSubtree(id: string): NestedCapability | undefined {
   return undefined;
 }
 
+const bpSubtreeById = new Map<string, NestedBusinessProcess>();
+function indexBpSubtrees(node: NestedBusinessProcess) {
+  bpSubtreeById.set(node.id, node);
+  for (const child of node.children ?? []) indexBpSubtrees(child);
+}
+for (const root of bpTree) indexBpSubtrees(root);
+
 export function findBpSubtree(id: string): NestedBusinessProcess | undefined {
-  function walk(node: NestedBusinessProcess): NestedBusinessProcess | undefined {
-    if (node.id === id) return node;
-    for (const c of node.children ?? []) {
-      const hit = walk(c);
-      if (hit) return hit;
-    }
-    return undefined;
-  }
-  for (const root of bpTree) {
-    const hit = walk(root);
-    if (hit) return hit;
-  }
-  return undefined;
+  return bpSubtreeById.get(id);
 }
 
 // ---------------------------------------------------------------------------

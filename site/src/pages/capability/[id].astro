@@ -1,7 +1,19 @@
 ---
 // SPDX-License-Identifier: MIT
 import Base from "../../layouts/Base.astro";
-import { flat, getById, getAncestors, getBpById, getMacroById, getStageById } from "../../data/load.ts";
+import NodeList from "../../components/NodeList.astro";
+import {
+  flat,
+  getById,
+  getAncestors,
+  getBpById,
+  getChildren,
+  getMacroById,
+  getStageById,
+} from "../../data/load.ts";
+import type { FlatCapability } from "../../../../scripts/lib/load.ts";
+import { breadcrumbJsonLd, definedTermJsonLd, metaDescription } from "../../data/seo.ts";
+import { capabilityUrl, macroUrl, processUrl, valueStreamUrl } from "../../data/urls.ts";
 
 export function getStaticPaths() {
   return flat.map((c) => ({
@@ -19,22 +31,73 @@ if (!node) {
   throw new Error(`Capability ${id} not found at build time`);
 }
 const ancestors = getAncestors(id);
-const directChildren = flat.filter((c) => c.parent_id === id);
+const directChildren = getChildren(id);
+const parent = ancestors.at(-1);
+const topAncestor = ancestors.length > 1 ? ancestors[0] : undefined;
+const siblings = parent ? getChildren(parent.id).filter((c) => c.id !== id) : [];
 const successor = node.successor_id ? getById(node.successor_id) : null;
 const macro = node.macro_id ? getMacroById(node.macro_id) : undefined;
 const githubUrl = `https://github.com/vincentmakes/turbo-ea-capabilities/tree/main/catalogue`;
 
-const realizingProcesses = (node.realizes_processes ?? [])
+// Value-stream and process links are recorded high in the tree. A node without
+// its own shows those of its nearest ancestor that has them.
+const lineage: FlatCapability[] = [node, ...ancestors.toReversed()];
+const processSource = lineage.find((c) => c.realizes_processes?.length) ?? node;
+const stageSource = lineage.find((c) => c.value_stream_stages?.length) ?? node;
+
+const realizingProcesses = (processSource.realizes_processes ?? [])
   .map((pid) => getBpById(pid))
   .filter((p): p is NonNullable<ReturnType<typeof getBpById>> => Boolean(p));
-const involvedStages = (node.value_stream_stages ?? [])
+const involvedStages = (stageSource.value_stream_stages ?? [])
   .map((sid) => getStageById(sid))
   .filter((x): x is NonNullable<ReturnType<typeof getStageById>> => Boolean(x));
+
+// Inherited lists are identical on every descendant of their source, so they
+// are shown compactly: one row per value stream, and only the top-most
+// processes. The source's own page carries the full lists.
+const stagesInherited = stageSource !== node;
+const processesInherited = processSource !== node;
+const streamRows = [
+  ...involvedStages
+    .reduce((rows, { stream }) => {
+      const row = rows.get(stream.id) ?? { stream, stageCount: 0 };
+      row.stageCount += 1;
+      return rows.set(stream.id, row);
+    }, new Map<string, { stream: (typeof involvedStages)[number]["stream"]; stageCount: number }>())
+    .values(),
+];
+const shownProcesses = processesInherited
+  ? realizingProcesses.filter(
+      (p) => !realizingProcesses.some((other) => p.id.startsWith(`${other.id}.`))
+    )
+  : realizingProcesses;
+
+const context = parent
+  ? `Level ${node.level} capability in ${parent.name} (${parent.id})${
+      topAncestor ? `, part of ${topAncestor.name} (${topAncestor.id})` : ""
+    }.`
+  : `Level ${node.level} business capability${macro ? ` in ${macro.name}` : ""}${
+      node.industry ? `, industry: ${node.industry}` : ""
+    }.`;
+
+const site = Astro.site!;
+const jsonLd = [
+  definedTermJsonLd(node, capabilityUrl(id), site),
+  breadcrumbJsonLd(
+    [
+      { name: "Catalog", path: "/" },
+      ...(macro ? [{ name: macro.name, path: macroUrl(macro.id) }] : []),
+      ...[...ancestors, node].map((c) => ({ name: c.name, path: capabilityUrl(c.id) })),
+    ],
+    site
+  ),
+];
 ---
 
 <Base
   title={`${node.id} · ${node.name}`}
-  description={node.description ?? `Business Capability ${node.id} - ${node.name}.`}
+  description={metaDescription(node, context)}
+  jsonLd={jsonLd}
 >
   <main class="main">
     <nav class="detail-breadcrumb">
@@ -42,13 +105,13 @@ const involvedStages = (node.value_stream_stages ?? [])
       {macro && (
         <>
           <span class="sep">/</span>
-          <a href={`/macro/${macro.id}`}>{macro.name}</a>
+          <a href={macroUrl(macro.id)}>{macro.name}</a>
         </>
       )}
       {ancestors.map((a) => (
         <>
           <span class="sep">/</span>
-          <a href={`/capability/${a.id}`}>{a.name}</a>
+          <a href={capabilityUrl(a.id)}>{a.name}</a>
         </>
       ))}
       <span class="sep">/</span>
@@ -68,7 +131,7 @@ const involvedStages = (node.value_stream_stages ?? [])
           <strong>Deprecated.</strong> {node.deprecation_reason}
           {successor && (
             <>
-              {" "}Successor: <a href={`/capability/${successor.id}`}>{successor.id} {successor.name}</a>.
+              {" "}Successor: <a href={capabilityUrl(successor.id)}>{successor.id} {successor.name}</a>.
             </>
           )}
         </div>
@@ -78,11 +141,40 @@ const involvedStages = (node.value_stream_stages ?? [])
         <p style="margin-top: 16px; font-size: 16px; line-height: 1.7;">{node.description}</p>
       )}
 
+      <p class="detail-position">
+        {node.name} is a level {node.level} capability{
+          parent
+            ? <>{" in "}<a href={capabilityUrl(parent.id)}>{parent.name}</a> ({parent.id})</>
+            : " at the top of the capability hierarchy"
+        }{
+          topAncestor &&
+            <>, part of <a href={capabilityUrl(topAncestor.id)}>{topAncestor.name}</a> ({topAncestor.id})</>
+        }.{
+          macro && <>{" It belongs to the macro capability "}<a href={macroUrl(macro.id)}>{macro.name}</a>.</>
+        }{node.industry && ` Industry scope: ${node.industry}.`}
+      </p>
+
       <div class="detail-meta-grid">
         {node.industry && (
           <div>
             <div class="meta-key">Industry</div>
             <div class="meta-val">{node.industry}</div>
+          </div>
+        )}
+        {node.in_scope && node.in_scope.length > 0 && (
+          <div>
+            <div class="meta-key">In scope</div>
+            <ul class="meta-val scope-list">
+              {node.in_scope.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+        )}
+        {node.out_of_scope && node.out_of_scope.length > 0 && (
+          <div>
+            <div class="meta-key">Out of scope</div>
+            <ul class="meta-val scope-list">
+              {node.out_of_scope.map((item) => <li>{item}</li>)}
+            </ul>
           </div>
         )}
         {node.aliases && node.aliases.length > 0 && (
@@ -122,7 +214,7 @@ const involvedStages = (node.value_stream_stages ?? [])
         </div>
         <div class="cap-list">
           {directChildren.map((c) => (
-            <a class="cap-list-row" href={`/capability/${c.id}`}>
+            <a class="cap-list-row" href={capabilityUrl(c.id)}>
               <span class="cap-id">{c.id}</span>
               <span class="cap-name">{c.name}</span>
               <span class="cap-level">L{c.level}</span>
@@ -133,15 +225,43 @@ const involvedStages = (node.value_stream_stages ?? [])
       </section>
     )}
 
+    {parent && <NodeList heading="Parent capability" nodes={[parent]} hrefFor={capabilityUrl} />}
+
+    {parent && siblings.length > 0 && (
+      <NodeList
+        heading={`Other capabilities in ${parent.name} (${siblings.length})`}
+        nodes={siblings}
+        hrefFor={capabilityUrl}
+      />
+    )}
+
     {involvedStages.length > 0 && (
       <section>
         <div class="section-header">
-          <h2>Exercised in Value Streams ({involvedStages.length})</h2>
+          <h2>
+            Exercised in Value Streams{stagesInherited && ` via ${stageSource.name}`} ({stagesInherited ? streamRows.length : involvedStages.length})
+          </h2>
         </div>
+        {stagesInherited && (
+          <p class="inherited-note">
+            Inherited from <a href={capabilityUrl(stageSource.id)}>{stageSource.name}</a> ({stageSource.id}),
+            which lists every stage.
+          </p>
+        )}
         <ul class="cap-list">
-          {involvedStages.map(({ stream, stage }) => (
+          {stagesInherited && streamRows.map(({ stream, stageCount }) => (
             <li class="cap-list-row">
-              <a href={`/value-streams#${stream.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}>
+              <a href={valueStreamUrl(stream.name)}>
+                <span class="cap-id">{stream.id}</span>
+                <span class="cap-name">
+                  <strong>{stream.name}</strong> · {stageCount} {stageCount === 1 ? "stage" : "stages"}
+                </span>
+              </a>
+            </li>
+          ))}
+          {!stagesInherited && involvedStages.map(({ stream, stage }) => (
+            <li class="cap-list-row">
+              <a href={valueStreamUrl(stream.name)}>
                 <span class="cap-id">{stage.id}</span>
                 <span class="cap-name">
                   <strong>{stream.name}</strong> · stage {stage.stage_order} ({stage.stage_name})
@@ -157,11 +277,19 @@ const involvedStages = (node.value_stream_stages ?? [])
     {realizingProcesses.length > 0 && (
       <section>
         <div class="section-header">
-          <h2>Realized by Processes ({realizingProcesses.length})</h2>
+          <h2>
+            Realized by Processes{processesInherited && ` via ${processSource.name}`} ({shownProcesses.length})
+          </h2>
         </div>
+        {processesInherited && (
+          <p class="inherited-note">
+            Inherited from <a href={capabilityUrl(processSource.id)}>{processSource.name}</a> ({processSource.id}),
+            which lists every process.
+          </p>
+        )}
         <div class="cap-list">
-          {realizingProcesses.map((p) => (
-            <a class="cap-list-row" href={`/business-process/${p.id}`}>
+          {shownProcesses.map((p) => (
+            <a class="cap-list-row" href={processUrl(p.id)}>
               <span class="cap-id">{p.id}</span>
               <span class="cap-name">{p.name}</span>
               <span class="cap-level">L{p.level}</span>
